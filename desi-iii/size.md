@@ -24,7 +24,7 @@ So 6 minutes are enough for 20 to 25 steps. The windows for hatching and dimensi
 
 ## Must show
 
-1. Thick lines in ten colours on black. The width chooses the colour.
+1. Lines in ten colours on black. The width chooses the colour. On the screen all lines are one pixel wide, so solid fills are what makes a picture bright.
 2. A snap by one letter, such as a click with `C` for the centre of a circle.
 3. Group: one spoke, or tooth, or petal, copied round a centre.
 4. Hatching, and "Full" for solid shapes.

@@ -57,7 +57,7 @@ When the pointer is a pointing hand, it's asking for an object. Click near one, 
 | line | width and pattern |
 | layer | state and name of the 32 layers |
 
-Lines have ten widths, and each has its own colour on the screen:
+Lines have ten widths, and each has its own colour on the screen. There, every line is one pixel wide whatever its width. A plot holds no widths either. It asks for pen 1 to 10 by the number of the width, and the pens in the plotter do the rest. The colours:
 
 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
 |---|---|---|---|---|---|---|---|---|---|
@@ -119,7 +119,7 @@ The pointer must be over the sheet when you type. Anything typed while it's over
 
 Positions are in the unit and scale of the drawing, from its origin.
 
-**Areas:** when a command asks for an area, click both corners. With a typed second corner it picked only some of the objects inside.
+**Areas:** when a command asks for an area, click both corners. With a typed second corner it picked only some of the objects inside. An area takes everything that it touches, and its corners go to the grid when the snap is on.
 
 | Snap | Letter |
 |---|---|
@@ -204,7 +204,7 @@ There are two ways.
 - **Closed items:** click a rectangle, polygon, circle, ellipse or closed curve, and say yes. Then set the parameters.
 - **Definition of areas:** click the lines round the area, one after the other in order. Click the first one again to close it, then an empty place to go on to the parameters.
 
-Parameters: mode (single, crossed, double, double crossed, triple, triple crossed), angle, line width, distance and shift. The distance "Full" fills the shape solid.
+Parameters: mode (single, crossed, double, double crossed, triple, triple crossed), angle, line width, distance and shift. The distance "Full" fills the shape solid. It puts the lines 0.05 mm closer than their width. With a wide pen that shows as stripes on the screen, where the lines are thin: with pen 7, choose a distance of 0.5 instead. Zoomed in, every fill shows its lines.
 
 Don't leave a half-defined area by clicking another button. The program stopped with an error. Right-click out of it instead.
 
@@ -264,7 +264,7 @@ Most of these ask for an object with the pointing hand, then "Is it the indicate
 | Button | How |
 |---|---|
 | Move | click the item, then its new place |
-| Copy | Single or Multiple, the item, the new place, then the number of copies. They make an evenly spaced row |
+| Copy | Single or Multiple, the item, the new place, then the number of copies. They make an evenly spaced row. Click the new place, or use Group: each time that the place was typed, a second copy came up somewhere else. A copy stays on the layer of its original |
 | Mirror | set "Around a line" or "Around a point" and whether to erase the originals, Ok, click a line that's there as the mirror, then the items |
 | Trim | to a point, to an item, or to each other |
 | Parallels | through a point, or at a distance. Click the line, the side, then the two ends on the endless line that appears |
@@ -289,6 +289,12 @@ Group copies, turns and scales many objects at once. To make a wheel with twelve
 5. Type the new place, a hair beside the origin: `300.001\210`.
 
 With exactly the same place as the origin, or without Translate, nothing is copied. The hair doesn't show, but it's in the file.
+
+Choose One area even for a single object. One item doesn't ask for the origin, and turns the copies round the object's own point.
+
+When shapes with fills lie on top of each other, the copies can come out in the other order, with the top one below. Draw them side by side, or copy the lower one first.
+
+Undo takes back one copied object at a time.
 
 Draw the spoke first and the circles after it. A box round a spoke catches every circle that passes through it too, and those would be copied as well.
 

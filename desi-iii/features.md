@@ -2,7 +2,7 @@
 
 | Area | What there is | How well it works | On film |
 |---|---|---|---|
-| Lines | single lines, several parallel lines in one stroke, 10 widths in 10 colours, 16 patterns | well. The pattern list is off by one, and pattern 9 hangs | good: thick coloured lines on black |
+| Lines | single lines, several parallel lines in one stroke, 10 widths in 10 colours, 16 patterns | well. The pattern list is off by one, and pattern 9 hangs | fair: ten colours on black, but every line is one pixel wide on the screen. A plot asks for one pen for each width |
 | Shapes | rectangles, polygons, 13 ways to a circle, 8 to an ellipse, arcs, sectors, segments | well. Irregular polygons crashed | good |
 | Curves | smooth, open or closed, through the points | well | very good |
 | Hatching | 6 modes, any angle, solid | well on closed shapes. Areas are fussy | very good |
