@@ -1,0 +1,3 @@
+#!/bin/bash
+# waitjob [SECS] - waits until the running job on EMU_HOST ends
+e=$((SECONDS+${1:-165})); while [ $SECONDS -lt $e ]; do ssh EMU_HOST 'pgrep -u $USER -f cad-vantage-learn/[j]ob.py >/dev/null' 2>/dev/null || { echo finished; exit; }; sleep 6; done; echo still running

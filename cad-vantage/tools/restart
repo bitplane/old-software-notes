@@ -1,0 +1,3 @@
+#!/bin/bash
+# restart - (laptop) starts the program again and fetches the letter that the notice asks for as shots/letter.png
+ssh EMU_HOST "MODE=$MODE;"'cd ~/tmp/cad-vantage-learn; export MODE='$MODE'; bash tools/stop.sh; bash tools/start.sh; convert shots/now.png -crop 270x35+30+450 +repage shots/letter.png' 2>/dev/null; ~/tmp/cad-vantage-learn/tools/pull letter

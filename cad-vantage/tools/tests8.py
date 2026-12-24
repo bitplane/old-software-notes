@@ -1,0 +1,8 @@
+key('Escape'); x('mousemove',380,12); x('click','--repeat',2,'--delay',80,1); nap(1); shot('y0','1024x768+0+0')
+openf('P2BOAT.DWG'); pick((0,92),(133,98)); edit('delete'); nap(.3); menu('view',84); nap(.4); done('P2BOAT','practice piece: a sailing boat, drawn with the pointer'); os.remove(f'{D}/box/pfx9/drive_c/d/P2BOAT.json')
+fresh(); val('plotscale',25); just(0,0); sett(font='Arial',style='Regular',size=14,tcol=0,h=0,v=0)
+for i,s in enumerate(('x','a b  c','1/2" + 3\'','# % & * ( ) [ ] { } < > ? !','\u00e9 \u00fc \u00f1 \u00df \u00b0 \u00b1 \u00f8 \u00a3','abcdefghijklmnopqrstuvwxyz0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ','A & B','\\ ~ ` ^ | _')): T((5,95-11*i),s)
+done('11CHARS','spaces, signs, accented letters, a long string')
+opt('cursor'); sel(20); key('Return'); cmd('p'); x('mousemove',300,300); nap(.2); shot('y1'); key('Right'); nap(.2); shot('y2'); key('Escape'); val('cursor',5)
+opt('selcolor'); click((73,118+23)); click(OKB['color']); nap(.2); pick((0,70),(40,100)); shot('y3')
+click((18,41)); nap(.2); click((60,164)); nap(.6); shot('y4','1024x768+0+0'); key('n'); nap(1.5); shot('y5','1024x768+0+0')

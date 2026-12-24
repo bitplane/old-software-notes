@@ -1,0 +1,4 @@
+#!/bin/bash
+# go - runs the Python lines given on standard input with cv.py, then fetches the named pictures
+{ echo 'import sys; sys.path.insert(0,"$HOME/tmp/cad-vantage-learn/tools"); from cv import *'; cat; } | ssh EMU_HOST 'cat > ~/tmp/cad-vantage-learn/job.py; python3 -I ~/tmp/cad-vantage-learn/job.py' 2>&1 | grep --line-buffered -v -E '^bind|channel_setup'
+[ $# -gt 0 ] && ~/tmp/cad-vantage-learn/tools/pull "$@"

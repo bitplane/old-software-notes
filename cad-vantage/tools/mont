@@ -1,0 +1,4 @@
+#!/bin/bash
+# mont OUT CROP NAMES... - several pictures side by side in one
+cd ~/tmp/cad-vantage-learn/shots; o=$1; c=$2; shift 2; a=(); for n in "$@"; do a+=("$n.png"); done
+montage "${a[@]}" -crop $c +repage -tile ${T:-3x} -geometry +6+6 -background gray +dither PNG8:$o.png
