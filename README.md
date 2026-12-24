@@ -22,7 +22,7 @@ Each program that `oldcad` supports gets all five:
 | [X-CAD 2000](x-cad-2000/) | 2D yes, 3D no | yes, 3D model not read yet | yes | wind pump | [YouTube](https://youtu.be/cnmJWEe4sgk) |
 | [DraftChoice 2.15](draftchoice/) | no, layout known | yes | yes | covered wagon | [YouTube](https://youtu.be/uxTnX42DiwM) |
 | [ProtoCAD 3D 2.0](protocad-3d/) | no, layout known | yes | yes | chess pieces | [YouTube](https://youtu.be/i8P2f0zrrNc) |
-| [DESI-III 6.03](desi-iii/) | no, layout known | yes | yes | stained glass window, being planned | being planned |
+| [DESI-III 6.03](desi-iii/) | no, layout known | yes | yes | stained glass window | being recorded |
 | [NorthCAD-3D](northcad-3d/) | no, layout known | yes | yes | sailing boat | [YouTube](https://youtu.be/gBHtIS_sZrs) |
 | [PC-Draft-CAD 3](pc-draft-cad/) | no, layout known | yes | yes | blacksmith's workshop | [YouTube](https://youtu.be/_kP7sEDUva4) |
 | [ST-CAD 1.63](st-cad/) | no, layout known | yes | yes | oil lantern | [YouTube](https://youtu.be/vNAE1plgyaU) |
