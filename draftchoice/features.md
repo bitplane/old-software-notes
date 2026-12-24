@@ -61,7 +61,7 @@
 | Fill patterns, about 45 | `O F` | 10.4 | 5 | care | the letter S closes the window |
 | Hatches, 13 | `O H` | ~9 | 4 | yes | |
 | Line styles, 14 | `O S` | 9.3 | 3 | yes | |
-| Line thickness | `O S` | ~5 | 3 | care | thick boxes can hang two exports |
+| Line thickness | `O S` | ~5 | 3 | care | thick boxes and wide circles can hang three exports |
 | Change layer | LAYER button | 4.1 | 2 | yes | |
 | Name and colour a layer | LAYER button | 9 each | 2 | yes | 7 layers took 65 seconds |
 | Marks off, clean picture | `O T M` | ~4 | 4 | yes | practice-shed |
@@ -93,8 +93,9 @@
 |---|---|---|---|---|---|
 | Save | `F S` | 4.5 first, 3.1 again | 2 | yes | |
 | Load | `F L` | ~5 | 2 | care | throws away unsaved work |
-| Lotus PIC, WordPerfect WPG | `F X P`, `F X W` | ~5 | 1 | care | PIC can hang on thick boxes |
-| VALUE, SYM, PCX, BSAVE, part DCH | `F X` | ~5 | 1 | yes | |
+| Lotus PIC, WordPerfect WPG | `F X P`, `F X W` | ~5 | 1 | care | PIC can hang on thick boxes and wide circles. WPG comes back in without circles |
+| VALUE, SYM, BSAVE, part DCH | `F X` | ~5 | 1 | yes | |
+| PCX | `F X C` | ~5 | 1 | **no** | saves the wrong part of the screen in DOSBox-X |
 | HPGL plot | `F P` | 48 for a full sheet | 1 | care | click the name field; thick boxes can hang it |
 | PostScript | `F P` | 27 for a full sheet | 1 | care | boxes with a thick or no outline can hang it |
 | Epson printer | `F P` | ~5 | 1 | **no** | 15 dots on a metric sheet |

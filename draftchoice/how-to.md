@@ -162,10 +162,13 @@ Line, Slant, Horizontal, Vertical, Balloon, Flexlead: click the tip, then the en
    - **To get rid of it:** Edit, Erase, window, with a typed window that covers only the stray line, then Y, then Image, All. Windows of `1E20,-900` to `1E35,900`, and once `-1,0.0001` to `1,0.0004`, caught it.
    - Save before using Angle. Check with Image, All afterwards.
 4. **Balloons are not saved.** They show on the screen, but are gone after Save and Load.
-5. **Boxes with a thick outline can hang File, Xtract, PIC and the HPGL plot**, for good. The status line stops (31% and 44% in my drawings), no key helps, and only restarting the PC does.
+5. **Thick and Fat outlines can hang File, Xtract, PIC and the HPGL plot**, for good. The status line stops (31% and 44% in my drawings), no key helps, and only restarting the PC does.
    - A Thick box did it at both sizes I tried (40x20 and 17x13 mm), the first alone on an empty sheet. A Fat box did it at 17x13 and not at 40x20. With both small boxes erased, everything exported.
    - PostScript stopped with a Thick box, and with a box of width None. Without all three it wrote its file in 27 seconds.
-   - Thick lines, circles and open shapes were fine. So were WPG, VALUE, PCX, BSAVE and SYMBOLS with the boxes in the drawing.
+   - Circles and complex lines can do it too. PIC stopped on a Fat circle of radius 15 mm, on Thick and Fat ones of 40 mm, and on an open Fat polyline. A Thick circle of 15 mm, a Thick open polyline, and single lines of any thickness were fine.
+   - The covered wagon, with its Fat and Thick wheels, stopped PIC, and stopped PostScript at 15%.
+   - WPG, VALUE and SYMBOLS were fine with all of these in the drawing.
+   - Xtract, PCX finished too, but saved the wrong part of the screen, with noise in it. This was in DOSBox-X.
    - Draw such a frame as four Thick lines, and save before exporting.
 6. **New** keeps the layer names but resets their colours, and clears the symbols.
 
