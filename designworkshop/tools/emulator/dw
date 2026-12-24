@@ -1,0 +1,5 @@
+#!/bin/bash
+# dw [FILE] - start DesignWorkshop Lite once and wait until its first window is there
+cd $HOME/tmp/designworkshop-learn; wake; [ "$(mine)" ] && { echo running already; exit 1; }
+BOOT=4 start "c:\\Program Files (x86)\\DesignWorkshop Lite\\dwlite.exe" "$@"
+for i in $(seq 40); do sleep .5; DISPLAY=:281 xdotool search --name "Object Info|^untitled|Sketch" >/dev/null 2>&1 && break; done; sleep ${SETTLE:-6}

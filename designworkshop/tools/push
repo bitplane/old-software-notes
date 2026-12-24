@@ -1,0 +1,3 @@
+#!/bin/bash
+# push - send the scripts in rs/ to the emulator machine
+rsync -q -e "ssh -o ClearAllForwardings=yes" $HOME/tmp/designworkshop-learn/rs/* EMU_HOST:tmp/designworkshop-learn/scripts/

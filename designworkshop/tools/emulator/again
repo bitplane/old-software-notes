@@ -1,0 +1,6 @@
+#!/bin/bash
+# again [FILE] - start the program once more in the Wine session that is already there, after it was closed
+cd $HOME/tmp/designworkshop-learn; wake
+[ "$(pgrep -u $(id -u) -x dwlite.exe)" ] && { echo running already; exit 1; }
+setsid sand /opt/wine-stable/bin/wine explorer /desktop=cad,1024x768 "c:\\Program Files (x86)\\DesignWorkshop Lite\\dwlite.exe" "$@" </dev/null >wine.log 2>&1 &
+sleep ${SETTLE:-14}

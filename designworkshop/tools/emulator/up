@@ -1,0 +1,6 @@
+#!/bin/bash
+# up - start the hidden display and a small window manager
+cd $HOME/tmp/designworkshop-learn; . scripts/hidden-display.sh
+[ -S /tmp/.X11-unix/X281 ] || { nice setsid Xvfb :281 -screen 0 ${GEO:-1024x768}x24 -nolisten tcp </dev/null >xvfb.log 2>&1 & echo $! > xvfb.pid; }
+hidden_ready 281 || exit 1
+[ -f wm.pid ] && kill -0 $(cat wm.pid) 2>/dev/null || { DISPLAY=:281 nice setsid openbox --config-file $HOME/tmp/designworkshop-learn/scripts/ob.xml --sm-disable </dev/null >wm.log 2>&1 & echo $! > wm.pid; }

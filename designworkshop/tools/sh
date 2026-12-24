@@ -1,0 +1,4 @@
+#!/bin/bash
+# sh COLS NAME... - put pictures from shots/ on the emulator machine side by side, fetch as shots/v.png. NAME:WxH+X+Y cuts; W=width of each
+cd $HOME/tmp/designworkshop-learn; c=$1; shift; a=""; for n in "$@"; do g=${n#*:}; [ "$g" = "$n" ] && a+=" shots/$n.png" || a+=" '(' shots/${n%%:*}.png -crop $g +repage ')'"; done
+./r "montage $a -tile ${c}x -geometry ${W:+${W}x}+4+4 -background magenta PNG8:shots/v.png"; rsync -q -e "ssh -o ClearAllForwardings=yes -o ControlPath=$PWD/work/ssh.sock" EMU_HOST:tmp/designworkshop-learn/shots/v.png shots/
