@@ -114,7 +114,8 @@ Click an object to select it. It turns purple, with a blue handle where you clic
 | Fillet (F) | set the radius, then click both lines |
 | Trim (E) | the line, then the one to trim it to. Trim Shorter End is ticked |
 | Section Delete (D) | two corners. It cuts out what's between them |
-| Draw > Array, Circular Array | the number of copies, then the points. The copies follow the pointer |
+| Draw > Circular Array | the number in all, the angle they spread over (minus is clockwise), then the middle |
+| Draw > Array | the number of copies, then the points. The copies follow the pointer |
 | Undo (Ctrl+Z) | several steps |
 | See and change its settings (Ctrl+I) | the Info Box: layer, colour, points, length, area, line, material |
 
@@ -126,10 +127,13 @@ Click the 2D button. There are four windows: front, top, side, and a main one th
 
 | To make | Do |
 |---|---|
-| Box, sphere, cylinder, cone, ring, tube, pyramid | Solids menu **[macro]** |
+| Box (]) | two opposite corners, typed or clicked |
+| Cylinder, cone | Solids menu: middle of the foot, a point on its edge, the top |
+| Sphere, ring | Solids menu: the middle and a point on it; for a ring one more, for the thickness |
+| Half sphere, tube, pyramid, rounded box | Solids menu **[macro]** |
 | Join, cut away, keep the overlap | Solids > Solid Add (Ctrl+J), Subtract (Ctrl+U), Solid Intersect **[macro]** |
 | Turned shapes | draw half the outline, select it, W, choose the axis, and click a point on it |
-| Pulled shapes | select, X **[macro]** |
+| Pulled shapes | select, X, then two points that far apart, Return |
 | A surface between lines, or in four curves | Draw > Surface Connect, Surface Patch **[macro]** |
 
 The goblet in `pictures/goblet.png` is one line of ten typed points, turned round the Y axis in 20 steps.
@@ -189,3 +193,16 @@ Save As has ticks for a flat copy of the view, with or without hidden lines, and
 - "STOREBENCHWORKSHOP": the Text box added each word to the last.
 - The snap grid put a dimension on round numbers beside the wall. Gravity put it on the wall's points, and it read 90.000 exactly.
 - "Br" in the material list chose Roof, as each letter starts again.
+
+### Found while making the film
+
+- Doors and windows don't cut a round double wall, only straight ones. The film draws an arc, leaves the gap, and puts the door in a straight wall that joins it.
+- Circular Array counts the object that you start with. 11 over 330 degrees gave eleven posts, 33 degrees apart. 12 over 360 gave twelve, 30 degrees apart, and none on top of another.
+- That box also keeps its axis, number and angle for the next drawing.
+- A new drawing starts with the grid snap off. An outline clicked by eye came out .03 ft too high.
+- Capitals are as tall as the text size, so lines of text one unit apart touch at size 1.
+- Sweep doesn't work in a flat drawing. Switch to four views first.
+- Solid Subtract by clicking took the base instead of the room that stood on it.
+- What's drawn in black is light grey when shaded.
+- The program starts flat or in four windows, whichever it was in last. With 3D on, clicks for a flat drawing go wrong.
+- In Wine, the drawing goes black after a save until Ctrl+R, and Ctrl+Shift+W leaves the main window half drawn.

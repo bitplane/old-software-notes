@@ -1,0 +1,10 @@
+# the tower, part 2: the entry's roof and door, the rail, materials, the view, shading, saving. follows s2 at once
+exec(open(D+'/scenes/inc.py').read()); record('s3')
+mark('h1'); click(1008,156,after=.5); key('v',after=.5); exact(27,10,-4); exact(27,13,0); exact(27,10,4); exact(27,10,-4); key('Return'); wait(.6); shot('h1')
+mark('h2'); click(800,532,after=.8); key('x',after=.8); mark('h2.1'); exact(27,10,0); exact(17,10,0); wait(.3); key('Return'); wait(.9); shot('h2')
+mark('h3'); click(950,350,after=.4); box((26.3,2,-1.5),(26.7,8.5,1.5)); shot('h3')
+mark('h4'); click(1008,288,after=.5); solid(CYL,(19.5,29,0),(19.7,29,0),(19.5,32,0)); shot('h4')
+mark('h5'); click(700,300,after=.7); click(208,37,after=.4); move(230,331,.3); click(255,331,after=.9); wait(.3)
+mark('h5b'); click(82,112); mark('h5b.1'); dbl(160,162); typ('12'); dbl(160,186); typ('360'); wait(.4); mark('h5b.2'); rc(633,644,after=1.4); click(950,350,after=.5); shot('h5')
+mark('h6'); solid(TOR,(14,32,0),(19.5,32,0),(19.8,32,0)); wait(.4); shot('h6')
+end('s3')

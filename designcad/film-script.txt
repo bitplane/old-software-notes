@@ -1,0 +1,47 @@
+# chapter|id|line|extra seconds
+The job|a1|The harbor needs a light at the end of its wall. A mason has to build the tower, and the people paying for it want to see it first.|0
+The job|a2|So it takes two drawings. A flat plan with the sizes, and a solid one to look at. This is DesignCAD 3D MAX, for Windows, from two thousand three, and it does both. It's a thirty day trial.|0
+Setting up|b1|It never asks what a unit is. The doors it comes with are sized in feet, so a unit's a foot. Q opens the options. Under Dimension, have the sizes written out in feet and inches.|0
+Setting up|b1b|Letters are measured in feet, too, and they start out two feet high. One is plenty.|0
+Setting up|b2|G turns on the snap, and a click can only land on a whole foot. Then Z, and two corners, to get in closer.|0
+Walls|c1|These two bars turn every line into a pair, and that's a wall. Type how thick. Two feet. AutoTrim tidies up where one wall runs into another.|0
+Walls|c2|Now, a door won't cut a round wall. I tried it. So I'll use an arc in place of a circle, and leave the gap myself. The middle first, then four over and three up. That comes to five feet out, right on the nose.|0
+Walls|c3|A small entry room closes the gap, with walls a foot thick. Pick the line tool with the mouse. Press V for it now, and the V lands in the box with the thickness.|0
+Walls|c4|Straight walls do get cut. Draw, Window. Set it as thick as the wall, and click the middle of the wall. The second click says where the note goes.|0
+Walls|c5|Same with a door. It swings over to whichever side you point at. Click when it suits you.|0
+Stairs|d1|Turn off the double lines. A round post in the middle, and one line for a stair.|0
+Stairs|d2|Pick the line. Then Draw, Circular Array. Eight lines, spread over a hundred and eighty degrees. The minus sign sends them clockwise. Click the middle, and that's the whole flight.|0
+Stairs|d3|Next, the base it all stands on, and three steps up to the door.|0
+Sizes|e1|Sizes belong on their own layer. L opens the list. Give it a name and a color. Then press Make Current, or you'll go right on drawing on the old one.|0
+Sizes|e2|The at sign starts a dimension. One end, the other end, and a place for the number.|0
+Sizes|e3|The base is twenty two feet by sixteen, and the tower's twelve across.|0
+Sizes|e4|T is for text. Type it, click where it goes, and press Return.|0
+Sizes|e4b|That box holds on to your last words. Clear them out, or the new ones just get mixed in.|0
+Sizes|e4c|He needs the height, too, and a flat plan can't show it. So write it down. Twenty seven feet, from the base up to the walkway.|0
+Sizes|e5|Control S saves it. That's the mason's drawing done.|0
+The tower|f1|Control N, for a new sheet. The snap's off again there, so press G.|0
+The tower|f2|For the solid, you only draw half the tower's outline. From the middle out, up the side, out again for a walkway, and back to the middle.|0
+The tower|f3|Now press the two D button, and you're not flat any more. You've got the front, the top, the side, and a big view from off the corner.|0
+The tower|f4|W is Sweep. That spins the outline around. Take the Y axis, the one that stands up, and click the bottom end with the right button. The right button takes hold of the nearest point.|0
+The tower|g1|A box is two opposite corners. Press the colon key, and you can type them. So far across, so far up, and so far toward you.|0
+The tower|g2|One more for the entry room.|0
+The tower|g2b|And three for the steps, each one half a foot lower than the last.|0
+The top|g3|Click yellow on the strip, and what you draw next is yellow. The lamp room's a cylinder. You give it the middle, how wide, and how high. A thin yellow box does for a window.|0
+The top|g4|The roof's a cone. It goes in just the same way.|0
+The top|g4b|And a red ball on the tip.|0
+The top|g5|Control, Shift, and W fits it all in, in every view.|0
+The top|h1|The entry wants a pitched roof. Draw the end of it, and that's a triangle.|0
+The top|h2|Click it, and press X, for Extrude. It pushes a flat shape out straight, from one point to another.|0
+The top|h3|A thin box makes the door.|0
+The rail|h4|The walkway needs a rail, or somebody's going over the side. Start with one post.|0
+The rail|h5|Circular Array again. Look at that. It's still set for the stairs. These boxes keep your last numbers, so read them before you click.|0
+The rail|h5b|This time it's the Y axis. Twelve posts, the whole way around, three hundred and sixty degrees. That number counts the one you've already got.|0
+The rail|h6|A torus is a ring. That's the top of the rail.|0
+Looking at it|k1|Click the base, and Control I tells you all about it. Down there is what it's made of. Press the first letter until the right one comes up. Concrete.|0
+Looking at it|k2|Roof, for both roofs. And oak, for the door.|0
+Looking at it|l1|Save this one, too.|0
+Looking at it|l2|File, Export writes D X F and D W G, for people with some other program. You can choose from eight versions of AutoCAD, from two point five to two thousand.|0
+Looking at it|m1|Y turns the view. Drag it until you can see the door.|0
+Looking at it|m2|Then Tools, Shading. Phong is the best of the three.|0
+Looking at it|m3|What you drew in black comes out gray, and that's about right for stone.|0
+Looking at it|n1|The mason can build from the one, and the people paying can see what they'll get from the other.|1
