@@ -1,6 +1,6 @@
 # Hullform: raw notes
 
-Version 3.28A for DOS (1990, manual of February 1991), run in DOSBox-X as a 486 with VGA. Everything here was seen in the program unless it is marked *(read)* or *(not tried)*.
+Version 3.28A for DOS, from 1990: the program and its other files are dated 3 November 1990, except `UPGRADE.TXT`, which is from 1995. The manual in the same package says 2 February 1991 on its first page. The title screen has no year. Run in DOSBox-X as a 486 with VGA. Everything here was seen in the program unless it is marked *(read)* or *(not tried)*.
 
 ## Which version
 
@@ -81,11 +81,13 @@ Choose the line (1), then what to smooth: 2 distance from the middle, 3 height, 
 
 Changes are made at once. There is no undo, so save first.
 
+**After changing one section of many** there is a kink beside it. For the film's boat, a wider transom at section 12: S, `8:11`, 1, for the distance and height of line 2 and the height of line 3. Before R, the old and the new curve are both on the screen.
+
 ## Drawing
 
 Options 2 to 5 ask for sections, diagonals, buttock lines and waterlines. The bow is at the left in the plan and side view. In the end view the front half is at the right and the back half at the left. One colour.
 
-Perspective has three colours: yellow for the hull lines, green for the sections, red for the waterlines. Only the top edge is on at first. 7, 8 and 9 turn lines, waterlines and sections on and off. It keeps its settings, so a second view is one number. The waterlines start at the current waterline.
+Perspective has three colours: yellow for the hull lines, green for the sections, red for the waterlines. Only the top edge is on at first. 7, 8 and 9 turn lines, waterlines and sections on and off. It keeps its settings, so a second view is one number. The viewing position is a height and a distance: 14 and 22 is close to a boat of 12 ft. Azimuth 0 with 0 and 60, waterlines on and 10 degrees of heel shows a lean best. The waterlines start at the current waterline.
 
 ## Calculations
 
@@ -102,7 +104,7 @@ Checked: a box of 4 x 1 m with 0.2 m in the water gives 0.800 m³ and 820.1 kg. 
 
 ## Traps
 
-- **Heel and pitch stay** when another hull is opened. A curved waterline doesn't. A box showed a pitch of -0.52 degrees from the boat before it. Set 1 and 2 to 0.
+- **Heel and pitch stay** when another hull is opened. A curved waterline doesn't. A box showed a pitch of -0.52 degrees from the boat before it. Set 1 and 2 to 0. They also go into the perspective, and pitch into the three views and the plot, where the water then slants. The offsets and the saved hull are the same with or without. The height of the water isn't kept: it was at 0.4 ft each time one of the film's three hulls was opened, until the boat was floated.
 - **Return at the main menu means exit.** It does ask. It doesn't say that the hull isn't saved.
 - A corner of the hull exactly on the waterline can give nonsense. Our catamaran had 11 m² of water area instead of 2. Move the waterline a little.
 - Converting to feet leaves the height of the centre of mass as it was.

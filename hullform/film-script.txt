@@ -1,0 +1,37 @@
+# chapter|id|line|extra seconds
+The job|a1|A yard is going to build this rowboat. The old one has rotted through, and they want another like it, for hire on a pond. It has to carry two or three people.|0
+The job|a2|There's hardly a straight line in a boat. So a yard works from offsets. That's a table that says how far out and how high the side is, at every foot of the length.|0
+The job|a3|This is Hullform three, for DOS, from nineteen ninety. It makes that table. First, though, it can float the boat and tell you if the shape is any good.|0
+Setting up|b1|There's no mouse. You type a number and press Return. Five is the settings. Four picks the graphics screen, and three is feet and pounds.|0
+Setting up|b2|It asks how heavy the water is. Salt water is one point oh two five. A pond is fresh, so that's one.|0
+Three sections|c1|A hull is described in sections, as if you'd sawed it across. The place where you cut is called a station. I'll put one at zero, one at six feet, and one at eleven. It draws a guess each time, and I keep it for now.|0
+Three sections|c2|Lines run the length of the boat and tie the sections together. It starts with the top edge and the keel. Four, two puts one more in between, low on the side.|0
+Three sections|d1|Now the real numbers. Here's where everybody goes wrong. The first section isn't a cut at all. It's the stem, the front edge of the boat, seen from the side. So these numbers go forward, not out.|0
+Three sections|d2|One point one is how far forward the top is. A foot. One point two is how high. The fourth number bends the curve, and a half gives you a plain round one.|0
+Three sections|e1|Section two is a proper cut. Two point two feet from the middle out to the top edge. You only type one side, and the other side is the same. So it's near four and a half feet wide.|0
+Three sections|e2|The last one is the transom. That's the flat board across the back. It's a good deal narrower.|0
+Three sections|f1|Save that. Then three, two draws it from the end, from the side, and from above.|0
+Three sections|f2|Between sections, it only draws straight lines. With three of them, you get corners.|0
+Smooth sides|g1|Two, nine cuts new sections. I ask for twelve, so there's one at every foot. It runs a smooth curve through my three, and takes the new ones off that.|0
+Smooth sides|g2|The same three views again. The sides are round now. The rings in the view from above are level slices, one over the other. Water would come up to one of those.|0
+Smooth sides|g3|Three, one is the perspective. Turn the boat thirty-five degrees, and stand up close. Turn on the other lines, and turn off the level slices. Then ten draws it. The lines come out yellow, and the sections green.|0
+Afloat|h1|Four is where you float it. The boat ought to weigh about a hundred and fifty pounds. Say a hundred and sixty for each person. With three aboard, that's six hundred and thirty.|0
+Afloat|h2|It has to know where the middle of all that weight is, how far back and how high. You work that out yourself, from where the seats are.|0
+Afloat|h3|Seven floats it. The draught is how deep it sits. That's seven inches. The freeboard is how much side is left above the water, and that's thirteen. It's within half a degree of level.|0
+Afloat|h4|Now only two, one rowing and one on the back seat. The pitch is over three degrees. The bow's up in the air, and the stern's down in the water.|0
+A wider stern|i1|There's not enough boat under the back seat. So the transom gets wider down low, and a little deeper. Save first, because there's no undo. It's section twelve now.|0
+A wider stern|i2|That one change put a kink in the line. Two, six shows a line by itself. The top half is how far out it goes, measured downward. The bottom half is how hard it bends. It ought to go in even steps, and there's one great big one by the stern.|0
+A wider stern|i3|A boatbuilder would lay a thin strip of wood along there, and let it find its own curve. S does the same. I let go of sections eight through eleven, and hold the rest. One means take all of the new curve. The big step's gone.|0
+A wider stern|i4|The height of that line needs the same, and so does the keel.|0
+A wider stern|j1|Float those two again. It was three and a quarter degrees, and now it's under two and a half. That's better, but it's not level.|0
+A wider stern|j2|The rest is where people sit. Put whoever's rowing two feet farther forward, and it's three quarters of a degree. So this boat gets two rowing seats.|0
+Leaning|j3|Somebody will always sit off to one side. Lean it ten degrees, with three aboard. It pushes back with a hundred and twenty-four foot-pounds. That's one person sitting about nine inches off the middle.|0
+Leaning|j4|Here it is from the front, leaning. The red lines are level with the water. On the low side, there's still close to nine inches of boat above it.|0
+For the yard|k1|Set it upright and level again, and save it. That's the finished hull, seen from behind.|0
+For the yard|k2|One, five writes the offsets. Give it a file name, and how far apart you want the points. Half a foot will do.|0
+For the yard|k3|A plot goes to a file, too. In the settings, eleven takes the name, and nine is a pen plotter. Then draw the three views the same as before.|0
+For the yard|k7|This is what the pen would draw. A plot or a printout is all you get, though. The program can't write a D X F, so the drawing won't go into another CAD program.|0
+For the yard|k5|Return at the main menu means you want to leave. It asks if you're sure. It doesn't say a word about a hull you haven't saved.|0
+For the yard|k6|And here's the table. This is the transom, eleven feet back. The first row is the top edge. One foot seven out, and one foot four and three quarters up. It even gives you feet and inches.|0
+For the yard|l1|Version six came later. This is only the demo, and it won't save. But it opens the same hull, and shades it.|0
+For the yard|l2|From that table, the yard can draw every section full size, cut the frames to it, and bend the planks around them.|1
