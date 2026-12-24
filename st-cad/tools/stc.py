@@ -139,3 +139,10 @@ def symbol(row,x,y,scale=None,turn=None,name=None):
     if turn is not None: field(390,434,turn)
     if name: shot(name)
     clickat(511,457,1.2); pt(x,y); time.sleep(.8); end(); end()
+def sel(a,b): mark('none'); end(); mark('window',a,b); end(); end()
+def mine():
+    """a new drawing from our own template, chosen with Andere"""
+    key('Control_L+n'); time.sleep(1.4); key('Alt_L+d'); time.sleep(1.5); typ('MEIN.PTP'); key('Return'); time.sleep(2.2); park()
+def snap(k,x,y):
+    """catches a point near x,y (mm) with one of the letter keys, no click"""
+    move(40+2.676*x,644-2.676*y); time.sleep(.2); key(k); time.sleep(.7)

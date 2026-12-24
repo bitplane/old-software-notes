@@ -1,6 +1,8 @@
 # ST-CAD test drawings
 
-We drew all of these for this purpose, in ST-CAD 1.63. There are no names in them. They are `.DVG` files, version 0110. The unregistered program can't export DXF, so there is no second format.
+We drew all of these for this purpose, in ST-CAD 1.63. There are no names in them. They are `.DVG` files, version 0110. The unregistered program can't export DXF, so there is no second format. Only `TEST.DXF`, which we wrote ourselves to import, is DXF.
+
+`screen/` in the copy of this set in oldcad has what ST-CAD shows for each one after opening it again, with the whole sheet in view. We ran it with the free font program fVDI, so in those pictures all text is level and of normal width, the middles of the points are missing, and text sizes are only roughly right. The numbers in this list are the ones to trust.
 
 All are on A4 sideways (297 x 210 mm), millimetres, scale 1:1, origin at the bottom left, one layer called "0", except where it says so. Coordinates are in mm, X to the right and Y up. Angles run anticlockwise from the right. "By layer" means the object takes the layer's colour and line type, which are black and solid on layer 0. The font is Liberation Sans (number 5693) except where it says so.
 
@@ -26,5 +28,12 @@ All are on A4 sideways (297 x 210 mm), millimetres, scale 1:1, origin at the bot
 | PARTS.SYM | Our own symbol library. "Plate" has eight objects: rectangle 20,20 to 50,40, circle, half circle, filled rectangle and the text A1, base point 20,20. "Arrow" is a triangle, base point 85,20 |
 | 16SCALE | A3 upright, scale 1:2, centimetres, line group 1.0, second dimension style, origin moved to 92.669,215.231. Red rectangle 0,0 to 200,100 with a dimension that reads 20, and a text |
 | 17INFO | Free sheet size, 150 x 100 mm, inches. The keyword line and the four note lines are filled in. The author line is empty. Circle 76.2,50.8 radius 25.4 |
+| 18COPIES | By layer, 49 objects. A triangle 20,20 40,20 40,30 with the text Tx. Three copies of it, each 25 mm higher (copy in a row). A copy turned 30 degrees and moved, and that one mirrored on the line 145,10 to 145,60. A triangle 235,130 255,130 245,137 with the text R, and five more round 220,130, every 60 degrees |
+| TEST.DXF | A small DXF of version R12, written by hand. It has a layer PARTS |
+| 19DXF | TEST.DXF as ST-CAD imports it, on a sheet from the program's own template (line group 0.5). On layer PARTS (red): line 20,20 to 80,60, circle 120,40 radius 20. On layer 0: arc 180,40 radius 20 from 30 to 150 degrees, text FROM DXF at 20,80, 5 mm high, a triangle 220,20 260,20 240,60 as three lines, and a point 100,100. The text has font number 1, which isn't installed |
+| 20DOOR | A practice drawing, a front door. Light blue filled rectangle clicked near 100,20 to 160,130, with a black outline. Four panels 20 x 40, a fan of five lines in a half circle round 130,130, radius 30 and 36, a hatched step, a magenta filled rectangle, a circle, dimensions 60, 110 and R36, and a title. 65 objects |
+| 21FLANGE | A practice drawing, a flange from the front and in section. Circles round 90,105 with radius 45, 38, 15 and 10, six holes of radius 4 on radius 30, two red construction lines, a hatched section with a rounded corner that was mirrored, and dimensions ø90 and 35. 62 objects |
+| 22EDIT | Results of the editing tools, by layer. Lines trimmed to a corner at 50,20 and against a line at 110,20. Corner at 140,20 rounded with radius 8. Corner at 200,20 cut off, 10 and 5. A line at y 80 with the piece from 39.98 to 60.16 cut out. A line set to a length of 80, from 100,80. A line 180,80 to 240,80 with three points that divide it in four. Circle 60,130 radius 20, made from an arc. Circle 120,130 radius 20 with a very small piece cut out, so an arc of nearly 360 degrees |
+| 23ORDER | 13FILLS with the rectangle 100,80 to 150,100 put behind the rest, and the brightness of the others 8 lower, or still 0. One area was still selected when it was saved, so its flags aren't 0 |
 
 All drawings use the pen widths of the program's template, in mm: 0.13 0.13 0.5 0.18 0.35 0.25 0.7 1 1.4, then 0.1 for the rest except pen 12 with 0.25.
