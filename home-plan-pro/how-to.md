@@ -93,7 +93,7 @@ Exact sizes: **Auto Draw** has a line, dimension, circle, ellipse, rectangle, wa
 
 **Figures.** Furniture, kitchen, cabinets, bath, office, garden and utilities, seen from above, some from the side. Symbols for plumbing, electricity, heating and alarms. Windows and doors seen from the front. A right click turns the figure by 45 degrees before it is placed, `+` makes it 10 percent bigger.
 
-**Text.** Opens a window for words, font, size, colour and direction. **Fast text** writes straight on the plan with the last font. Every line becomes an object of its own. The words `PrintScale`, `CurrentDate` and `CurrentTime` get replaced when printing **[read only]**.
+**Text.** Opens a window for words, font, size, colour and direction. **Fast text** writes straight on the plan with the last font. Every line becomes an object of its own. **Keep to one word.** When we typed "Main room", the R after the space opened the colour window. The words `PrintScale`, `CurrentDate` and `CurrentTime` get replaced when printing **[read only]**.
 
 **Hide.** A white rectangle. It covers what is there, and what is drawn later shows on top.
 
@@ -117,7 +117,7 @@ Click the select tool, then the **edge** of the object. The middle doesn't count
 
 ## 7. Layers
 
-Layers > Add a Layer (F11), a name of up to 10 letters, then "Make new layer the active layer?". F12 opens the small window with Active and Visible. It can hide behind the main window. "Make All Non-Active Layers Invisible" is good for a quick look.
+Layers > Add a Layer (F11), a name of up to 10 letters, then "Make new layer the active layer?". F12 opens the small window with Active and Visible, but behind the main window when that's maximised. "Make All Non-Active Layers Invisible" and "Make All Layers Visible" in the Layers menu always work.
 
 A layer without anything on it isn't saved. Nor is it saved which layers are switched off.
 
@@ -129,7 +129,8 @@ A layer without anything on it isn't saved. Nor is it saved which layers are swi
 ## 9. Views
 
 - The dots at the bottom go from 1/32 inch for each pixel outwards. `+` and `-` go one step.
-- View > Make Drawing Fit Screen, and Tools > Magnify Area **[read only]**.
+- Tools > Magnify Area: click two corners. View > Make Drawing Fit Screen brings back the whole drawing. It also moves the drawing to the upper left of the plan, so its coordinates change.
+- **`Ctrl+S` doesn't save. It's the key for Make Drawing Fit Screen.** Save from the File menu.
 - Options > Metric Drawing Mode changes the rulers and figures. It asks first. The mode belongs to the program and not to the plan. **A metric plan opened in USA mode shows wrong sizes**, without a warning: 5000 mm became 13 feet 1/4 inch. Set the mode first, then open. We didn't try converting (F9).
 
 ## 10. Files
