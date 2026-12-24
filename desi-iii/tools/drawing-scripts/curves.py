@@ -1,0 +1,20 @@
+def curve(n,kind='Sin'):
+
+    if 'CURVE TYPES' not in s.menu(): s.back('Curves'); s.until('CURVE TYPES')
+    s.pick(kind); time.sleep(.6)
+    if where(): s.field('Intermediate'); time.sleep(.5)
+    s.pick(n,nth=-1); time.sleep(.6);
+    if not where(): print('list',s.menu()[:12]); s.press(); time.sleep(.5)
+    s.ok(); step('curve '+n)
+curve('5')
+con('50\\50','100\\90','150\\40','200\\80','200\\80'); step('open')
+curve('0')
+con('250\\50','300\\90','350\\40','400\\80','400\\80'); step('open0')
+curve('10')
+con('50\\150','100\\200','150\\150','100\\120','50\\150'); step('closed')
+curve('15'); con(*[f'{200+15*i}\\{150+20*(i%2)}' for i in range(12)]); con('365\\170'); step('12 points')
+shot('curves'); both('Curves')
+new('Hatch')
+for i in range(6): s.back('Rectangles','2 Opposite'); con(f'{30+90*i}\\50',f'{100+90*i}\\100')
+for i in range(3): s.back('Rectangles','2 Opposite'); con(f'{30+90*i}\\150',f'{100+90*i}\\200')
+s.back('Cross','Closed'); step('closed items'); s.on_item(30,75); step('1'); shot('h1')

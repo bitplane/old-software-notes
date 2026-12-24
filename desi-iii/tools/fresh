@@ -1,0 +1,3 @@
+#!/bin/bash
+# fresh - starts the PC again with DESI-III 6.03 at its task menu
+cd $HOME/tmp/desi-learn; BOOT=${BOOT:-7} ./up 'cd \DESI3;DESI3.EXE' > /dev/null; echo 's.start()' | ./p

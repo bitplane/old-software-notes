@@ -1,0 +1,11 @@
+# Tools
+
+Copies of the scripts that worked DESI-III. They are for reference and won't run as they are. `EMU_HOST` is the machine that DOSBox-X ran on, under a hidden display.
+
+| File | What it does |
+|---|---|
+| `desi_din.py FILE [-l]` | reads a `.din` or `.bin` drawing file and lists what's in it. This one runs anywhere |
+| `pair.py ASC DIN` | finds each number of the text export in the binary export of the same drawings |
+| `studio.py` | reads the program's screen and moves its mouse: menus, lists, typed positions, exports |
+| `p`, `pp`, `bg`, `r`, `pull`, `fresh` | run a script in the emulator, fetch pictures and files, restart the PC |
+| `drawing-scripts/` | the scripts that made the test drawings, with `prelude.py` put in front of each |

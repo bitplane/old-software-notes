@@ -1,0 +1,3 @@
+#!/bin/bash
+# pull - copies the drawings made in the PC to drawings/
+cd $HOME/tmp/desi-learn; rsync -a -e "ssh -o ClearAllForwardings=yes -o ControlPath=$PWD/work/ssh.sock" --exclude DRAWINGS.DIN $EMU_HOST:tmp/desi-learn/c/DESI3/FILES/ drawings/

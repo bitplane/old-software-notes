@@ -1,0 +1,7 @@
+#!/bin/bash
+# bg SCRIPT - runs a script in the background, waits up to 165 s, prints what it said. bg alone waits on.
+cd $HOME/tmp/desi-learn
+for i in $(seq 100); do flock -n work/.lock true && break; sleep 1; done
+if [ -n "$1" ]; then (T=${T:-900} ./pp < "$1"; echo "== end") > work/a.log 2>&1 & fi
+flock -w 1 work/.lock true || true
+for i in $(seq 165); do sleep 1; grep -q '^== end' work/a.log && break; done; cat work/a.log

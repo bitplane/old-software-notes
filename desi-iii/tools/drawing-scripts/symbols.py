@@ -1,0 +1,5 @@
+new('Part')
+for a in ((0,0,20,0),(20,0,20,10),(20,10,0,10),(0,10,0,0)): s.line(*a)
+s.back('Circle arcs','Centre + Point'); con('5\\5','8\\5','Circle'); step('part')
+new('Placed')
+s.cmd('symbol'); time.sleep(1); step('sym'); print(s.menu()); shot('y1')
