@@ -59,7 +59,7 @@ The program answers at once. The rest is my estimate: 30 seconds to change the s
 
 Each has a reason for the drawing. The numbers of 1 and 3 came from CADRE. The others were only worked out with our own solver, which agrees with it.
 
-1. **A gantry for lifting an engine.** A small garage wants one welded up from steel tube, for an engine of 350 kg over 2.4 m. The first beam, 40 x 40 x 3, sinks 48 mm and is stressed to 412 N/mm², more than mild steel takes. One of 50 x 100 x 4 sinks 3.4 mm, at about 57. Three-dimensional, an honest failure, and one changed row puts it right.
+1. **A gantry for lifting an engine.** A small garage wants one welded up from steel tube, for an engine of 350 kg over 2.4 m. The first beam, 40 x 40 x 3, sinks 48 mm and is stressed to 412 N/mm², more than mild steel takes. One of 50 x 100 x 4 sinks 3.4 mm, at about 73. Three-dimensional, an honest failure, and one changed row puts it right.
 2. **A footbridge that sags.** A farm track crosses a ditch of 6 m on two old beams of 75 x 200, and it has to be made stronger without a new one. Each beam sinks 36 mm under 3 x 1500 N. A post under the middle with two 12 mm rods brings that down to 6. New beams can be added with the mouse.
 3. **A barn's roof truss under snow.** Before the slates go back on, a carpenter needs to know where the webs go. Rafters and a tie alone: the tie sinks 15 mm. With four webs: 1.4 mm. Pretty, and it explains pinned joints, but the first try isn't dangerous, only springy.
 4. **A shelf bracket** for paint tins, to be bent by a smith from flat bar of 30 x 5, reaching 300. Without a strut it sinks 17 mm and bends for good, at 360 N/mm². With one, 0.4 mm. The simplest, and good for a short film of 4 minutes.
