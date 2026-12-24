@@ -26,7 +26,7 @@ Each program that `oldcad` supports gets all five:
 | [NorthCAD-3D](northcad-3d/) | no, layout known | yes | yes | sailing boat | made, not uploaded |
 | [PC-Draft-CAD 3](pc-draft-cad/) | no, layout known | made, not in oldcad yet | yes | blacksmith's workshop, being planned | being planned |
 | ST-CAD (`st-cad/`) | no, layout known | being made | being written | | |
-| [GammaCAD 3.00](gammacad/) | no, layout known | made, not in oldcad yet | yes | steam locomotive, being planned | being planned |
+| [GammaCAD 3.00](gammacad/) | no, layout known | made, not in oldcad yet | yes | steam locomotive, being made | being recorded |
 | [CadStd Lite](cadstd-lite/) | no, layout known | made, not in oldcad yet | yes | bicycle, being planned | being planned |
 | CAD Vantage 1.00 (`cad-vantage/`) | no, layout not known | being made | being written | | |
 | Generic CADD 6 demo, DesignCAD 2-D demo or Home Plan Pro, whichever can save | layouts partly known | being checked | | | |
