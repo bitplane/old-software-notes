@@ -24,7 +24,7 @@ Each program that `oldcad` supports gets all five:
 | [ProtoCAD 3D 2.0](protocad-3d/) | no, layout known | being made | being written | | |
 | [DESI-III](desi-iii/) | no, layout not known | being made | being written | | |
 | [NorthCAD-3D](northcad-3d/) | no, layout known | yes | yes | sailing boat | made, not uploaded |
-| [PC-Draft-CAD 3](pc-draft-cad/) | no, layout known | made, not in oldcad yet | yes | blacksmith's workshop, being planned | being planned |
+| [PC-Draft-CAD 3](pc-draft-cad/) | no, layout known | made, not in oldcad yet | yes | blacksmith's workshop, being made | being recorded |
 | ST-CAD (`st-cad/`) | no, layout known | being made | being written | | |
 | [GammaCAD 3.00](gammacad/) | no, layout known | made, not in oldcad yet | yes | steam locomotive, being made | being recorded |
 | [CadStd Lite](cadstd-lite/) | no, layout known | made, not in oldcad yet | yes | bicycle, being made | being recorded |
