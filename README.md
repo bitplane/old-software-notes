@@ -27,7 +27,7 @@ Each program that `oldcad` supports gets all five:
 | PC-Draft-CAD 3 (`pc-draft-cad/`) | no, layout known | being made | being written | | |
 | ST-CAD (`st-cad/`) | no, layout known | being made | being written | | |
 | [GammaCAD 3.00](gammacad/) | no, layout known | made, not in oldcad yet | yes | steam locomotive, being planned | being planned |
-| CadStd Lite (`cadstd-lite/`) | no, layout not known | being made | being written | | |
+| [CadStd Lite](cadstd-lite/) | no, layout known | made, not in oldcad yet | yes | bicycle, being planned | being planned |
 | CAD Vantage 1.00 (`cad-vantage/`) | no, layout not known | being made | being written | | |
 
 Next in line: the demos of DynaCADD and Aegis Draw (Amiga, neither can save), Generic CADD and DesignCAD (DOS). The shared drawing model has to be reviewed before more readers are written, and `oldcad` stays private until there is something to show.
