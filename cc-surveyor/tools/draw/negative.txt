@@ -1,0 +1,3 @@
+s.quiet(1); s.toggles('DP')
+s.points((1,-120.25,-75.5,1,'SW'),(2,80,-75.5,2,'NW'),(3,80,24.5,3,'NE'),(4,-20,24.5,4,'SE'))
+s.toggles('DP'); s.draw([1,2,3,4,1]); s.save('NEGATIVE')

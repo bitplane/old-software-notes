@@ -1,0 +1,7 @@
+s.quiet(1); s.toggles('DP')
+s.menu('t','Radial'); s.say(1,1000,1000,'SETUP',50,4.8,1,'25'); s.say(7,'140',-1.25,88,4.8,'FENCE',71); s.say(7,'265.3','2.4',131.5,6,'BANK',72); s.esc(3); s.log()
+s.menu('t','Elev'); s.say(1,72,3.1); s.esc(3); s.log()
+s.toggles('DPZ'); s.menu('t','Radial'); s.say(1,'4.8',1,'25'); s.say(7,'60','85',200,'4.8','ZEN',73); s.esc(3); s.log()
+s.menu('t','Stadia'); s.say(1,4.8,1,'25'); s.say(7,'300','80',150,'4.8','STAD',74); s.esc(3); s.log()
+s.toggles('DP'); s.menu('t','Traverse/elev'); s.ask(1,5,1,25); s.ask(7,'100','2.5',80); s.ask('4','HUB',75); s.esc(3); s.log()
+s.save('TOPO')

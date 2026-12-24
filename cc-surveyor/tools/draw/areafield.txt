@@ -1,0 +1,6 @@
+s.quiet(1); s.toggles('LP'); s.open('PRACTICE')
+s.menu('r','area/Rot'); s.say(1,3,5,3,4)
+s.type('123456.789012'); s.quiet(.4); print(s.prompt()); s.key('Escape'); s.quiet(); s.esc(3)
+s.menu('r','area/Rot'); s.say(1,3,5,3,4)
+for c in '18631.59': s.key(NAMES.get(c,c)); time.sleep(.3)
+s.quiet(.4); print(s.prompt()); s.key('Return'); s.quiet(.4); s.say(8); s.esc(2); s.log()

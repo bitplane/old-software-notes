@@ -1,0 +1,4 @@
+s.quiet(1); s.esc(2); s.menu('s','Config plot'); show(); s.pick('Hewlett'); s.pick('COM1'); s.pick('9600,E,7,1'); s.esc(3)
+s.open('PRACTICE'); s.menu('p','Scale'); s.say(80); s.menu('p','Origin'); s.pick('A '); s.quiet(.6); s.key('space'); s.quiet(.6); s.menu('p','plot to File'); show(); s.key('y'); s.quiet(1.5); show()
+s.menu('s','Config print'); s.pick('Epson LQ'); s.quiet(); s.esc(2); s.menu('p','paper W'); s.say(8); s.esc(2)
+s.menu('p','Dot plot'); s.key('y'); time.sleep(3); s.quiet(1.5,40); s.key('n'); s.quiet(1,20); s.esc(3); time.sleep(3)

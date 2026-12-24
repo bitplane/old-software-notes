@@ -1,0 +1,19 @@
+#!/bin/bash
+# p < python - runs python on EMU_HOST with s = the Studio (PC awake), then fetches the pictures taken with shot('x'). T=seconds allowed, SPEED=how fast the hand moves
+exec 9>work/.lock; flock -n 9 || { echo "another run is still going"; exit 9; }
+cd $HOME/tmp/cc-surveyor-learn; mkdir -p work/run; { cat <<'P'
+import sys,time,math,os; sys.path.insert(0,'/home/USER/tmp/cc-surveyor-learn')
+from cc import *
+awake(1); s=CC(speed=float(os.environ.get("SPEED","3")))
+open(D+'/shots/new.txt','w').close()
+def shot(n,box=None): im=grab(); (im.crop(box) if box else im).save(f'{D}/shots/{n}.png'); print(n+'.png',file=open(D+'/shots/new.txt','a'))
+try:
+P
+cat work/run/prelude.py 2>/dev/null | sed 's/^/    /'; sed 's/^/    /'; cat <<'P'
+    pass
+except Problem as e: print('PROBLEM',e); shot('problem')
+finally: s.close(); awake(0)
+P
+} > work/run/run.py
+rsync -q -e "ssh -o ClearAllForwardings=yes -o ControlPath=$PWD/work/ssh.sock" hand.py cc.py work/run/run.py EMU_HOST:tmp/cc-surveyor-learn/
+./r "SPEED=${SPEED:-3} timeout ${T:-110} python3 -u run.py"; rc=$?; exit $rc

@@ -1,0 +1,6 @@
+s.quiet(1); s.toggles('DLP')
+s.menu('c','Traverse'); s.say(1,500,2000,'POB',1,'40',150,'BC',2)
+s.say('-','65.3',120,3,'EC',4,0); print(s.prompt()); s.key('Return'); s.quiet(); s.say(80,'BC2',5)
+s.say('-','-110',60,6,'EC2',7,0); print(s.prompt()); s.key('Return'); s.quiet(); s.say(50,'END',8); s.key('F4'); s.quiet()
+s.esc(2); s.save('CURVES')
+s.menu('c','Inverse'); s.say(1,2,'-3',4,5,'-6',7,8,1); s.key('F4'); s.quiet(); s.esc(2); s.log()

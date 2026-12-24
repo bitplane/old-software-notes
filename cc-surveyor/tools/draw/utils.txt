@@ -1,0 +1,8 @@
+s.quiet(1); s.toggles('DP')
+s.menu('u','Triangles'); s.ask('ok','ok','ok',30,40,50); s.esc(4); s.log()
+s.menu('u','Curve sol'); s.ask('60',100,'ok','ok'); s.esc(4); s.log()
+s.menu('u','Grades'); s.ask(1000,1230,50,'.02'); s.ask('a',50); s.esc(4); s.log()
+s.menu('u','tangent'); s.ask(1000,50,1400,48,'.03','-.02'); s.esc(4); s.log()
+s.menu('u','Vertical'); s.ask(1500,100,'.03','-.02',400); s.ask('a',100); s.esc(4); s.log()
+s.menu('u','print N'); s.ask('A note'); s.esc(4); s.log()
+s.menu('f','Capacity'); show(); s.esc(4)

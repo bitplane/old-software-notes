@@ -1,0 +1,7 @@
+s.quiet(1); s.toggles('P')
+s.points(*[(i+1+7*j,1000+20*i,500+150*j+5*i*j,'','') for j in range(2) for i in range(7)])
+s.draw(*[[i+1,i+8] for i in range(7)])
+for k in range(2,8): s.layer(k,k,k); s.layer(k,k+7,k+7)
+for k in range(2,7): s.linetype(k,k)
+s.linetype(7,4)
+s.save('LAYERS')

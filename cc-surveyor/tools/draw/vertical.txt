@@ -1,0 +1,1 @@
+s.quiet(1); s.toggles('P'); s.menu('u','Vertical'); s.say(1500,100,400,'.03','-.02'); s.ask('a',100); s.esc(4); s.log()

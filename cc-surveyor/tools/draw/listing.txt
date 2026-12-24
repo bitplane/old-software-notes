@@ -1,0 +1,1 @@
+s.quiet(1); s.toggles('DP'); s.open('BOUND'); s.menu('e','list Us'); s.say(1,99); s.esc(3); s.menu('c','Inverse'); s.say(1,2,3,4,5,1); s.key('F4'); s.quiet(.5); s.esc(4); time.sleep(3)

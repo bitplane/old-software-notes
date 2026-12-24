@@ -1,0 +1,5 @@
+s.quiet(1); s.toggles('DLP')
+s.points((1,1000,1000,'','START'),(2,1173.2050808,1100,'','CENTRE'),(41,600,1500,'','START2'),(42,600,1800,'','END2'))
+s.menu('r','cul De sac'); s.ask(2); s.ask(1); s.ask(10); s.ask(25,45,20); shot('a'); s.ask('c'); s.esc(3); s.log()
+s.menu('r','cul De sac'); s.ask(42,41,50,20,45,18,'l'); s.esc(3); s.log()
+s.save('CULDESAC')

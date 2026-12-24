@@ -1,0 +1,10 @@
+s.quiet(1); s.toggles('ADLP')
+def last(): return s.prompt()
+# strange angles, azimuth, a point over 99, a point with 0,0
+s.menu('c','Traverse'); s.say(1,1000,1000,'A',1,'200',100,'B',2); s.ask(1,'12.7590',100,'C',3); s.ask(1,'45',100,'D',100); s.esc(4); s.log()
+s.toggles('DP'); s.menu('e','edit/enter'); s.ask(5,0,0,'','ZERO'); s.esc(3); s.menu('e','list Us'); s.say(1,99); s.esc(3); s.log()
+s.menu('e','edit/enter'); s.ask(6,1000,1100,5,'TWO WORDS'); s.ask(7,1100,1100,5,'A12345678901234'); s.esc(3); s.log()
+# overwriting an existing point
+s.menu('c','Traverse'); s.say(1,1,'90',50,'X',2); print(last()); shot('a'); s.key('n'); s.quiet(); print(last()); s.esc(4); s.log()
+# merge and reset
+s.menu('f','Merge'); s.pick('LOT'); s.quiet(.6); print(last()); s.key('Return'); s.quiet(.5); s.esc(2); s.log(); s.plot('merged')

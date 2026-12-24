@@ -1,0 +1,4 @@
+s.quiet(1); s.toggles('DLP')
+s.menu('c','Traverse'); s.say(1,1000,5000,'START', 1,'12.3045',240,'A',2, 2,'78.1520',310.55,'B',3, 2,'8.4010',95.4,'C',4, 3,'63.2230',205.75,'D',5, 4,'85.16',187.20,'E',6); s.key('F4'); s.quiet(); s.esc(2)
+s.menu('c','Inverse'); s.say(6,1); s.esc(2)
+s.save('BOUND')

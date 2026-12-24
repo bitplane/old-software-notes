@@ -1,0 +1,6 @@
+s.quiet(1); s.toggles('DLP')
+s.menu('c','Traverse'); s.say(1,300,700,'BC',1,'30',0,'BC',2)
+print(s.prompt()); s.say('-','200',50,3,'EC',4); print(s.prompt()); s.esc(2); s.log()
+s.menu('c','Traverse'); s.say(10,300,900,'BC',1,'30',0,'BC',11,'-','180',50,12,'EC',13); print(s.prompt()); s.esc(2); s.log()
+s.save('CURVBIG')
+s.menu('c','Inverse'); s.say(2,'-3',4); print(s.prompt()); s.esc(3); s.menu('c','Inverse'); s.say(11,'-12',13); print(s.prompt()); s.esc(3); s.log()

@@ -1,0 +1,7 @@
+# a fresh COGO opens every saved survey, and its plot is compared with the picture from before saving
+import glob
+s.quiet(1); s.esc(2)
+for n in sorted(os.path.basename(f)[:-4] for f in glob.glob(D+'/c/S/*.CCC')):
+    s.open(n); s.key('F10'); s.quiet(.8); b=hand.grab(640,480); s.key('Escape'); s.quiet(.4); a=Image.open(f'{D}/pics/cogo-{n.lower()}.png').convert('RGB')
+    d=int((np.asarray(a)!=np.asarray(b)).any(2).sum()); print(n,'same picture' if d==0 else f'{d} pixels differ'); 
+    if d: b.save(f'{D}/shots/re-{n.lower()}.png')

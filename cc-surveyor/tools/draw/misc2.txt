@@ -1,0 +1,11 @@
+s.quiet(1); s.toggles('DP')
+s.menu('f','Import'); s.key('Return'); s.quiet(.4); show(); s.pick('EDITED'); s.quiet(.6); print(s.prompt()); s.key('Return'); s.quiet(.4); s.esc(3); s.log(); s.menu('e','list Us'); s.say(1,99); s.esc(3); s.log()
+# layer names stay after Reset
+s.open('LAYERS'); s.menu('s','reName'); s.key('Return'); s.quiet(); s.key('Alt_L+c'); s.quiet(.2); s.say('FENCE'); show(); s.esc(3)
+s.menu('f','Reset'); s.key('y'); s.quiet(.6); s.points((1,10,20,'','P')); s.menu('s','linetY'); show(); shot('a'); s.esc(3)
+# the mouse
+s.move(90,7); s.press(); s.quiet(.4); show(); shot('b'); s.esc(2)
+# other module
+s.open('CULDESAC'); s.menu('m','Plot'); print(s.prompt()); s.key('Escape'); s.quiet(2,30); show()
+s.key('Escape'); s.quiet(); s.menu('m','Cogo'); print(s.prompt()); s.key('Escape'); s.quiet(2,30); show()
+s.menu('f','Quit'); print(s.prompt()); s.key('y'); s.quiet(1); show()

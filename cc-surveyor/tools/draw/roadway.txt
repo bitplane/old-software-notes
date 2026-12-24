@@ -1,0 +1,4 @@
+s.quiet(1); s.toggles('DLP')
+s.points((1,1000,1000,'','CL1'),(2,1200,1100,'','CL2'),(3,1250,1300,'','CL3'))
+s.menu('r','right'); s.ask(20,30,1,2,3); shot('b'); s.ask(10,11); s.esc(4); s.log()
+s.save('ROADWAY')

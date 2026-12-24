@@ -1,0 +1,4 @@
+s.quiet(1); s.toggles('DP')
+s.points((1,1000,1000,'','SETUP'),(2,1100,1000,'','BACK'),(41,1200,1000,'','BC'),(42,1200,1100,'','RP'),(43,1300,1100,'','EC'))
+s.menu('u','Curve stake'); s.ask(41,42,43); s.ask(1020,50,0); s.ask('d'); s.esc(4); s.log()
+s.menu('u','Radial stake'); s.ask(1,2,41,43); s.ask(500); s.esc(4); s.log()

@@ -1,0 +1,3 @@
+#!/bin/bash
+# get FILE... - copies files from the shots folder of EMU_HOST: shots/ to work/
+cd $HOME/tmp/cc-surveyor-learn; exec rsync -q -e "ssh -o ClearAllForwardings=yes -o ControlPath=$PWD/work/ssh.sock" $(printf 'EMU_HOST:tmp/cc-surveyor-learn/shots/%s ' "$@") work/

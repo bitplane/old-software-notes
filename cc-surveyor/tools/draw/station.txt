@@ -1,0 +1,5 @@
+s.quiet(1); s.toggles('DP')
+s.points((1,1000,1000,'','BASE'),(41,1200,1000,'','BC'),(42,1200,1100,'','RP'),(43,1300,1100,'','EC'))
+s.menu('u','Station line'); s.say(1,1000,1,'70'); s.ask('s',1040,-10,2); s.ask(1055,12.5,3); s.esc(); s.ask('a',1100,1160,10,15,25,10); s.esc(4); s.log()
+s.menu('u','Station curve'); s.ask(41,2000,42,43); s.ask('a',2000,2150,10,0,50,50); s.esc(4); s.log()
+s.save('STATION')
