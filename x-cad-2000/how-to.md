@@ -185,7 +185,7 @@ The right button gives File, Draw, Edit, Display, Layer, Plot, Verify, Select. `
     execute file norequesters      plays commands from a text file
 
 ### A smooth turn
-A text file with one `rotate display x 72 z N ` for each degree, each followed by an empty line, turns the model round once in 3.6 seconds. A copy is `drawings/turn1`. Every 10 degrees is too quick to see (0.3 seconds).
+**Wrong, corrected in film-problems.md: this draws only the last view unless the file starts with `select display immediate`.** A text file with one `rotate display x 72 z N ` for each degree, each followed by an empty line, turns the model round once in 3.6 seconds. A copy is `drawings/turn1`. Every 10 degrees is too quick to see (0.3 seconds).
 
 ### Bringing in a 2D drawing
 Save it in 2D, start 3D, `add xcad norequesters`, name, Return, then a position for the sheet's corner. Give that position's Y with the sign turned round (for a drawing centred at 150,140 use `xyz -150 140 0`).

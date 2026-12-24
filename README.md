@@ -4,12 +4,14 @@ How to use old drawing and CAD programs, found out by running them. Each program
 
 ## Programs
 
+The finished usage notes for the CAD programs are in the `oldcad` repo, in `docs/`, one page each. This repo has the raw notes, the feature tables and everything for the films.
+
 | Program | System | How-to | Film |
 |---|---|---|---|
 | [Professional Draw](professional-draw/) | Amiga | **missing**, only the film's script | [YouTube](https://youtu.be/uVoIl3bo5z4) |
 | [DrawStudio Lite 2.0](drawstudio/) | Amiga | [yes](drawstudio/how-to.md) | [YouTube](https://youtu.be/i_8etHcvJrQ) |
 | [Imagemaster R/t 1.60](imagemaster/) | Amiga | [yes](imagemaster/how-to.md) | [YouTube](https://youtu.be/RNxZatjfOiI) |
-| [X-CAD 2000](x-cad-2000/) | Amiga | [yes](x-cad-2000/how-to.md) | being recorded |
+| [X-CAD 2000](x-cad-2000/) | Amiga | in oldcad's docs, `x-cad.md`; [raw notes](x-cad-2000/how-to.md) | being recorded |
 | [DraftChoice 2.15](draftchoice/) | DOS | being written | |
 | [ProtoCAD 3D 2.0](protocad-3d/) | DOS | being written | |
 | [DESI-III](desi-iii/) | DOS | being written | |
