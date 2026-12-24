@@ -1,0 +1,5 @@
+#!/bin/bash
+# serve - start GammaCAD through serve.js, on a Wine desktop, and note the use in uses.log
+cd $HOME/tmp/gammacad-learn; scripts/up; n=$(($(wc -l < uses.log)+1)); [ $n -le 38 ] || { echo "too many uses"; exit 1; }; echo "$n $(date -Is) automation start" >> uses.log
+W=box/pfx/drive_c/work; sed 's/$/\r/' scripts/serve.js > $W/serve.js; rm -f $W/cmd.txt $W/out.txt
+WINEDEBUG=${WINEDEBUG:-err+all} setsid scripts/sand /opt/wine-stable/bin/wine explorer /desktop=gcad,1024x768 cscript //nologo "c:\\work\\serve.js" </dev/null >wine.log 2>&1 & echo use $n

@@ -1,0 +1,10 @@
+#!/bin/bash
+# sand CMD... - run CMD boxed in: no network, no home but this folder, own pid space not used (so pids can be stopped)
+B=$HOME/tmp/gammacad-learn; . $B/scripts/hidden-display.sh; hidden_ready 221 || exit 1
+exec nice bwrap --ro-bind /usr /usr --ro-bind /opt/wine-stable /opt/wine-stable --ro-bind $B/ole32-fixed.dll /opt/wine-stable/lib/wine/i386-windows/ole32.dll --ro-bind /etc /etc --ro-bind $B/scripts/printcap /run/cups/printcap \
+ --symlink usr/lib /lib --symlink usr/lib64 /lib64 --symlink usr/bin /bin --symlink usr/sbin /sbin \
+ --ro-bind /dev/null /usr/lib/x86_64-linux-gnu/libcups.so.2 --proc /proc --dev /dev --bind $B/box/tmp /tmp --bind /tmp/.X11-unix/X221 /tmp/.X11-unix/X221 \
+ --tmpfs $HOME --bind $B/box $HOME/box --unshare-net --unshare-ipc --die-with-parent \
+ --unsetenv WAYLAND_DISPLAY --unsetenv XDG_RUNTIME_DIR --unsetenv SSH_AUTH_SOCK \
+ --setenv HOME $HOME/box --setenv DISPLAY :221 --setenv WINEPREFIX $HOME/box/pfx --setenv WINEDEBUG "${WINEDEBUG:--all}" \
+ --setenv WINEDLLOVERRIDES "winemenubuilder.exe=d;mscoree=d;mshtml=d" --chdir $HOME/box "$@"

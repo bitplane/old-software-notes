@@ -1,0 +1,6 @@
+#!/bin/bash
+# e WORDS... - like ./m, with names for menu items: move copy rotate scale mirror adjust change list one; bend bmid ext off fillet explode chtext oc redef
+cd $HOME/tmp/gammacad-learn; o=(); for w in "$@"; do case $w in
+ move) o+=(46,37 w:.2 80,254 w:.3);; copy) o+=(46,37 w:.2 80,271 w:.3);; rotate) o+=(46,37 w:.2 80,288 w:.3);; scale) o+=(46,37 w:.2 80,305 w:.3);; mirror) o+=(46,37 w:.2 80,322 w:.3);; adjust) o+=(46,37 w:.2 80,339 w:.3);; change) o+=(46,37 w:.2 80,356 w:.4);; list) o+=(46,37 w:.2 80,373 w:.4);; one) o+=(46,37 w:.2 80,83 w:.3);;
+ bend) o+=(85,37 w:.2 120,57 w:.3);; bmid) o+=(85,37 w:.2 120,74 w:.3);; ext) o+=(85,37 w:.2 120,91 w:.3);; off) o+=(85,37 w:.2 120,108 w:.3);; fillet) o+=(85,37 w:.2 120,125 w:.4);; explode) o+=(85,37 w:.2 120,142 w:.3);; chtext) o+=(85,37 w:.2 120,159 w:.3);; oc) o+=(85,37 w:.2 120,176 w:.3);; redef) o+=(85,37 w:.2 120,193 w:.4);;
+ *) o+=("$w");; esac; done; ./m "${o[@]}"

@@ -1,0 +1,4 @@
+#!/bin/bash
+# do < COMMANDS - give VBScript lines to the running serve.vbs and print what they say
+cd $HOME/tmp/gammacad-learn/box/pfx/drive_c/work; rm -f out.txt; sed 's/$/\r/' > cmd.new; mv cmd.new cmd.txt
+for i in $(seq ${T:-60}); do [ -f out.txt ] && { sleep .1; tr -d '\r' < out.txt; echo; exit 0; }; sleep .25; done; echo "no answer"; exit 1

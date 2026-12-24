@@ -1,0 +1,3 @@
+#!/bin/bash
+# run FILE.js - split at lines starting "//// NAME", run each part, and take a picture named d-NAME after it
+cd $HOME/tmp/gammacad-learn; awk '/^\/\/\/\/ /{n=$2; f="gen/part-" n ".js"; printf "" > f; print n; next} {print > f}' $1 | while read n; do cat gen/part-$n.js | ./do; ./m w:.3 shot:d-$n </dev/null; done

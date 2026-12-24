@@ -1,0 +1,3 @@
+#!/bin/bash
+# mine - list the ids of processes whose WINEPREFIX is this folder's and that run on display :221
+for p in $(pgrep -u $(id -u)); do e=$(tr '\0' '\n' < /proc/$p/environ 2>/dev/null); grep -qx "WINEPREFIX=$HOME/box/pfx" <<<"$e" && grep -qx "DISPLAY=:221" <<<"$e" && echo $p; done
