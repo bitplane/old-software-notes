@@ -1,0 +1,5 @@
+#!/bin/bash
+# k TOKEN... - see pv.py; runs on EMU_HOST, then fetches the pictures asked for
+cd ~/tmp/pv-elite-learn; q=$(printf '%q ' "$@")
+./r "timeout ${W:-170} python3 -I pv.py $q"; rc=$?
+P=(); for a in "$@"; do [[ $a == p:* ]] && P+=("${a#p:}.png"); done; [ $rc = 0 ] && [ ${#P[@]} -gt 0 ] && ./get "${P[@]}"; exit $rc

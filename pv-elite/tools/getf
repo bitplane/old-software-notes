@@ -1,0 +1,3 @@
+#!/bin/bash
+# getf NAME... - fetches saved files from the demo's folder into drawings/
+cd ~/tmp/pv-elite-learn; exec rsync -q -e "ssh -o ClearAllForwardings=yes -o ControlPath=$PWD/work/ssh.sock" $(printf 'EMU_HOST:tmp/pv-elite-learn/c/PVDEMO/%s ' "$@") drawings/

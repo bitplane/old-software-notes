@@ -1,0 +1,5 @@
+#!/bin/bash
+# py COLS < python - runs python with pvlib on EMU_HOST (PC awake, frozen afterwards), then fetches a sheet of the pictures taken with shot('x')
+cd ~/tmp/pv-elite-learn; { echo 'from pvlib import *; import traceback; awake(1); open(D+"/shots/new.txt","w").close()'; echo 'try:'; sed 's/^/    /'; printf '    pass\nexcept BaseException: traceback.print_exc(); shot("problem")\nfinally: awake(0)\n'; } > run/job.py
+./put run/job.py pvlib.py pv.py sheet.py; ./r "timeout ${W:-170} python3 -u job.py"
+./r "[ -s shots/new.txt ] && python3 -I sheet.py sheet $1 \$(sed 's/\$/$2/' shots/new.txt)" && ./get sheet.png

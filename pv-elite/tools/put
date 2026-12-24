@@ -1,0 +1,3 @@
+#!/bin/bash
+# put FILE... - copies files to EMU_HOST's work folder
+cd ~/tmp/pv-elite-learn; exec rsync -q -e "ssh -o ClearAllForwardings=yes -o ControlPath=$PWD/work/ssh.sock" "$@" EMU_HOST:tmp/pv-elite-learn/

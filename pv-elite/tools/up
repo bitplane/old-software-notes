@@ -1,0 +1,4 @@
+#!/bin/bash
+# up "cmd;cmd" - (re)starts the PC on EMU_HOST
+cd ~/tmp/pv-elite-learn; ./put pv.conf boot.sh pv.py font9.b85
+./r "[ -s pids ] && { read _ u < pids; [ -n \"\$u\" ] && kill -CONT \$u && touch stop && sleep 3; }; (AUTO='$*' CYCLES=${CYCLES:-25000} setsid nohup ./boot.sh ${T:-14400} > live.log 2>&1 < /dev/null &); sleep ${BOOT:-6}; cat live.log pids"

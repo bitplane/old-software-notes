@@ -1,0 +1,3 @@
+#!/bin/bash
+# sh COLS NAME[:box]... - a sheet of pictures, fetched as work/sheet.png
+cd ~/tmp/pv-elite-learn; ./put sheet.py; ./r "python3 -I sheet.py sheet $*" && ./get sheet.png
