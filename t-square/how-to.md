@@ -87,12 +87,12 @@ Picking an object: click on it. It gets a small X or it flashes, and some comman
 | Dimension | DIMS > Line Dims: two points, then the place of the figure |
 | Dimensions from one line | DIMS > Datum Dims: click the line, then the end point and height of each |
 | Dimensions end to end | DIMS > Chain Dims: points, and one height |
-| Hatch | AREAS > Hatch Area: click a line of the outline, F8 first for a circle, then its islands, right click |
+| Hatch | AREAS > Hatch Area: click a line of the outline, or F8 first and click a circle. Then F9 for each island and a click on it, with F8 between them for a circle. F8 at the end accepts, F10 gives up |
 | Symbol | SYM's > Options for name, scale and angle, then Draw and its place |
 
 **The third point of a dimension decides its direction.** It counts from the second point. If you go level from there, give or take 22 degrees, the dimension is upright. If you go up or down, it's level. Anything between is slanting. So for a level dimension put the third point straight above or below the second. A wrong direction gives 0.00. One upright dimension, from 200,20 to 200,80 with the third point at 215,50, drew nothing at all, twice.
 
-**Own symbol**: draw the parts, SYM's > Save, type a name, click two corners round them, then the origin and two snapping points. Our own symbols can hold other symbols.
+**Own symbol**: draw the parts, SYM's > Save, click two corners round them, then the origin. It asks whether you want snapping points, and N is fine. Type the name last, up to four characters. To place it, SYM's > Draw asks for the name first, then a point for each copy. Look in SYM's > Options before that: at 1:2 it's set to 7.5 by 5 (15 by 10 divided by the ruler scale), so put in 1 and 1. Our own symbols can hold other symbols.
 
 **Hatching** follows the outline by itself. The outline has to be closed. Spacing of 0.5 looks solid on the screen, and that is the way to fill an area.
 
