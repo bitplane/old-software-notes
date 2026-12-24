@@ -251,7 +251,7 @@ The file window: F, type the name, Return, O. Saving over an old file asks first
 | Config | F C | printer, output, colours, defaults |
 | Get Info | F G | counts, memory, last drawing time |
 
-- **DXF** numbers are a tenth of what the program shows. Lines go out as 3DLINE and the rest as POLYLINE. Text, Bezier curves and splines are **left out** without a word. Everything is on layer 0, and the colour number is the layer's number. Objects on hidden layers go out too. A DXF that goes out and comes back lies on its side, as import takes Z as up.
+- **DXF** numbers are a tenth of what the program shows. Lines go out as 3DLINE, faces with holes as 3DFACE triangles and the rest as POLYLINE. Text, Bezier curves and splines are **left out** without a word. Everything is on layer 0 with the layer's number as its colour number, except the triangles, which have no layer or colour at all. Objects on hidden layers go out too. A DXF that goes out and comes back lies on its side, as import takes Z as up.
 - **HPGL file:** File, Config, Printer: click HP7470, which also closes the window. Then Config, Save Config, or the next File, New goes back to the old printer. Config, Output: 5, type a file name, O. Then Plot, Go, O, O. It draws the view on the screen, text included.
 - **Printers:** 16 kinds are listed. We printed to a file with the Epson FX80 choice and it wrote graphics for that printer. We had no paper to check it on.
 - **Trap:** after Xtract, the drawing has the export's name.
@@ -266,7 +266,7 @@ A wheel with seven holes, a hub and a turned knob took 16 steps and two and a ha
 1. ASPECT to 1, `/EV`, the unit and the printer saved in the config.
 2. Name the layers and choose their colours.
 3. Draw outlines in the front view with typed positions.
-4. Bind the holes, Xtrude or Revolve, and erase the outlines you no longer need.
+4. Bind the holes, then Xtrude or Revolve. Both use up the outline, so save or copy it first if you need it again.
 5. Copy, Array and Mirror the parts.
 6. Save under a new name after each part, as there is no undo, and always before shading.
 7. Iso, Image All, Facets Uni-Side, shade in VESA 256.
