@@ -31,7 +31,7 @@ Each program that `oldcad` supports gets all five:
 | [CAD Vantage 1.00](cad-vantage/) | no, layout known | yes | yes | pocket compass | [YouTube](https://youtu.be/XdqcH1w8A2Q) |
 | [Home Plan Pro 5.2.19](home-plan-pro/) | no, layout known | yes | yes | small cabin | made, not uploaded |
 | [DesignCAD 3D MAX 12](designcad/) | no, layout mostly known | yes | yes | harbour light, being planned | being planned |
-| [ArCon+ 5.04](https://discmaster.textfiles.com/browse/13390) | no, layout partly known | being made | being written | | |
+| [ArCon+ 5.04](arcon/) | no, layout mostly known | yes | yes | bakery with a flat above, being planned | being planned |
 
 Next in line: the demos of Generic CADD 6 (DOS), DynaCADD and Aegis Draw (Amiga). None of them can save, so they'd give a guide and a film, but no test data. The DesignCAD 2-D demo is only a slide show, and the ProCAD+ demo can't save. The shared drawing model has to be reviewed before more readers are written, and `oldcad` stays private until there is something to show.
 
