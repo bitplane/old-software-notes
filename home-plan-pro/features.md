@@ -44,14 +44,18 @@
 | Layers: add, active, hide the others | Layers | 4 | yes | empty layers aren't saved |
 | Walk through all objects | Tools > View / Alter | 2 | yes | we only looked |
 | Zoom steps | dots at the bottom | 3 | yes | |
-| Metric plan | Options | 2 | yes | asks first |
+| Metric plan | Options | 2 | care | set it before opening a metric plan, or the sizes are wrong |
+| Flip | bar | 3 | yes | |
+| Change the size of the whole plan | Edit | 2 | yes | saves first |
+| Contiguous walls | Auto Draw | 3 | yes | angle and length. We drew one wall |
+| Print preview | File | 1 | yes | needs a printer |
 | Undo | `U`, button | 2 | yes | |
 | Save, save as, back up | File | 2 | yes | |
-| DXF, EMF, BMP, GIF, JPG | File > Export | 2 | yes | |
+| DXF, EMF, BMP, GIF, JPG | File > Export | 2 | yes | the DXF's size depends on the zoom |
 | PDF | File | 3 | care | wants a default printer |
-| Clip file | File | 2 | yes | saving only |
+| Clip file, saving and loading | File | 3 | yes | double-click puts it down |
 | Preferences, 15 pages | Preferences | 2 | yes | |
 
 ## Not tried
 
-Printing, preview, snapshot, fax, email. Contiguous lines, dimensions, walls and curves. Circle, ellipse, rectangle, wall and dimension with typed sizes. Dimension between two walls. Search for plans, manage backups, usage log, calendar, calculator. Edit colours of the whole plan, change the size of the plan, convert to metric. Snap grid. Loading a clip. View All Text, column of text. Copying layers to a new plan.
+Moving, resizing and deleting one object. Printing, snapshot, fax, email. Contiguous lines, dimensions and curves. Circle, ellipse, rectangle, wall and dimension with typed sizes. Dimension between two walls. Search for plans, manage backups, usage log, calendar, calculator. Edit colours of the whole plan, convert to metric. Snap grid. View All Text, column of text. Copying layers to a new plan.

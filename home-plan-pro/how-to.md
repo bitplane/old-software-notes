@@ -75,7 +75,7 @@ Keys while drawing:
 
 Two helpers are on at first, both in Preferences > Drawing. Lines are kept level or upright, and Shift switches that off for the moment **[read only]**. A new line starts at the end of an old one if that's within 10 pixels, and Ctrl switches that off **[read only]**. We turned both off for the test drawings.
 
-Exact sizes: **Auto Draw** has a line, dimension, circle, ellipse, rectangle, wall and walled area "from Cursor Position". Click where it starts and type the size. The line takes an angle too. We tried the line and the walled area. The others are **[read only]**.
+Exact sizes: **Auto Draw** has a line, dimension, circle, ellipse, rectangle, wall and walled area "from Cursor Position". Click where it starts and type the size. The line takes an angle too. We tried the line and the walled area, and only opened the one for the rectangle. The others are **[read only]**. "Contiguous Walls" asks for angle and length too, draws the wall, and offers another from its end.
 
 ## 5. The tools one by one
 
@@ -105,14 +105,15 @@ Exact sizes: **Auto Draw** has a line, dimension, circle, ellipse, rectangle, wa
 
 ## 6. Changing things
 
-Click the select tool, then the **edge** of the object. The middle doesn't count. A right click on the edge selects it and opens a menu: delete, move, turn, resize, copy, flip, colour, line style, fill, properties.
+Click the select tool, then the **edge** of the object. The middle doesn't count. A right click on the edge selects it and opens a menu: delete, move, turn, resize, copy, flip, colour, line style, fill, properties. We tried turn, fill and properties there.
 
 - **Properties** shows the place and size in feet, inches and 1/32, and they can be typed. It also has the order, layer, line style and colour. This is the way to put something exactly.
 - **Turn** has buttons from 5 to 45 degrees, 90 and 180, and a field.
 - **Group**: the second select tool with a box, or `Ctrl+A` for everything. Then the same buttons in the bar.
 - **Copy**: Edit > Make a Copy. The copy follows the mouse. Double-click to put it down.
 - Tools > Divide a Line Into Two cuts a line where it's clicked.
-- Edit > Change Size of Entire Plan asks for a percentage. We only opened it.
+- Edit > Change Size of Entire Plan saves the plan first, then asks for a percentage. 50 made everything half as big.
+- The two arrows in the bar flip what is picked, level or upright.
 
 ## 7. Layers
 
@@ -129,7 +130,7 @@ A layer without anything on it isn't saved. Nor is it saved which layers are swi
 
 - The dots at the bottom go from 1/32 inch for each pixel outwards. `+` and `-` go one step.
 - View > Make Drawing Fit Screen, and Tools > Magnify Area **[read only]**.
-- Options > Metric Drawing Mode changes the rulers and figures. It asks first. An empty plan became metric. We didn't convert a drawn one (F9).
+- Options > Metric Drawing Mode changes the rulers and figures. It asks first. The mode belongs to the program and not to the plan. **A metric plan opened in USA mode shows wrong sizes**, without a warning: 5000 mm became 13 feet 1/4 inch. Set the mode first, then open. We didn't try converting (F9).
 
 ## 10. Files
 
@@ -137,13 +138,15 @@ A layer without anything on it isn't saved. Nor is it saved which layers are swi
 |---|---|
 | Save | File > Save As. `.pln` |
 | Copy to another disk | File > Make a Backup. It's the same file again |
-| Save a part | select, then File > Save Selected to Clip File. `.clp`. Load Clip File brings it back **[read only]** |
+| Save a part | select, then File > Save Selected to Clip File. `.clp`. Load Clip File puts it on the mouse, and a double click puts it down |
 | DXF | File > Export. AutoCAD 2000 or 14. With several layers it asks how to treat them |
 | EMF | File > Export |
 | BMP, GIF, JPG | File > Export. Asks for the width, 800 at first |
-| PDF | File > Save as PDF File, or Export. Fits letter paper, or a scale such as 1/4 inch to the foot. Works without registering |
+| PDF | File > Save as PDF File, or Export. It fits the drawing to paper, or takes a scale such as 1/4 inch to the foot. The page is cut to the drawing, and can lose a bit at the edge. The 39 small fill patterns don't come out. Works without registering |
 
+- File > Preview shows the page, and needs a printer.
 - It can't read DXF.
+- **A DXF counts in screen dots.** Its size depends on the zoom.
 - Pictures go to the program's own folder at first, not next to the plan.
 - When a plan is opened, the view starts at its top left corner and the zoom fits it. Preferences > Start up can keep the saved zoom instead **[read only]**.
 
@@ -163,4 +166,4 @@ A layer without anything on it isn't saved. Nor is it saved which layers are swi
 
 ## 12. Not tried
 
-Printing on paper, fax and email. Search for Plan Files, Manage Backed Up Plans, the usage log, Edit Existing Colors, toolbar shortcut keys, Contiguous lines, walls and curves, dimension between two parallel walls, View All Text and Create a Column. Converting a drawn plan to metric. Loading a clip file.
+Printing on paper, fax and email. Search for Plan Files, Manage Backed Up Plans, the usage log, Edit Existing Colors, toolbar shortcut keys, contiguous lines, dimensions and curves, the snap grid, dimension between two parallel walls, View All Text and Create a Column. Converting a plan to metric.

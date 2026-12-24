@@ -9,18 +9,20 @@ Every drawing is there in these formats, except where it says so:
 | `NAME.pln` | the drawing, as it was saved |
 | `NAME-2000.dxf`, `NAME-r14.dxf` | DXF for AutoCAD 2000 and 14 |
 | `NAME.emf` | Windows metafile |
-| `NAME.pdf` | PDF, fitted to letter paper |
+| `NAME.pdf` | PDF, with the page cut to the size of the drawing. Some lose a bit at the right or the bottom |
 | `NAME.gif` | picture, 800 wide |
 | `NAME.clp` | clip file of everything in the drawing |
-| `flat.bmp`, `flat.jpg` | the two other picture formats, for one drawing only, as they are big |
+| `flat.jpg` | JPG, for one drawing only |
 
-We made the exports after opening the `.pln` again. The program then moves the view to the top left of the drawing and picks a zoom. **A DXF counts in screen dots at that zoom**, so its size isn't the size of the plan. `screen/` in the copy of this set in oldcad has what the program showed after opening each drawing.
+The program saves BMP too. We left those out, as each is more than 1 MB and shows the same as the GIF.
+
+We made the exports after opening the `.pln` again. The program then moves the view to the top left of the drawing and picks a zoom. **A DXF counts in screen dots at that zoom**, so its size isn't the size of the plan. `screen/` has what the program showed after opening each drawing.
 
 Coordinates below are in inches on the rulers of the program, with y going down. The numbers in the file are (inches + 24) x 32, except in `fine` and `metric`. The layer is "Base Layer" and the colour black, except where it says so. "Thin" is width 1.
 
 | Drawing | What is in it |
 |---|---|
-| empty | Nothing. Only a `.pln` |
+| empty | Nothing. The program made only the `.pln`, the EMF and the GIF. There is no DXF, PDF or clip file |
 | lines | Seven lines, x 100 to 300, y 50, 80 ... 230, in the seven styles: thin, medium, thick, dashes, dots, dash-dot, dash-dot-dot. Then four dashed: 100,350 to 300,450. 350,50 to 350,250. 400,250 to 400,50. 600,400 to 400,300 |
 | colours | 16 thin lines, x 50 to 200, y 20, 40 ... 320: black, maroon, green, olive, navy, purple, teal, grey, silver, red, lime, yellow, blue, fuchsia, aqua, white |
 | shapes | Rectangles 50,20 to 150,80 and 200,40 to 300,100, thin. 350,20 to 450,120 medium. 500,20 to 600,120 thick. 400,150 to 500,250 dotted. Polygons: triangle 450,300 550,300 550,380. L shape 50,150 150,150 150,200 100,200 100,250 50,250. Four corners 200,150 300,170 250,260 210,250. A star of 32 points round 400,420, radii 40 and 60 |
@@ -36,10 +38,10 @@ Coordinates below are in inches on the rulers of the program, with y going down.
 | figures | Figures of the program, placed by their middle. Sofa 100,100. Love seat 250,100. Sofa turned 45 degrees 400,100, and 90 degrees 550,100. Sink 100,250. Sofa at 121 percent 250,250. Stack, a plumbing symbol, 400,250. Window, 2 feet, 500,250. Washer and dryer 600,250. Sofa in blue 100,380 |
 | hide | Lines 50,100 to 350,100 and 50,150 to 350,150. Hidden areas 100,80 to 200,170 and 250,80 to 350,170, the second made with Clone. A line drawn afterwards, 50,120 to 350,130, which shows on top. Rectangle 50,250 to 150,300 and two clones of it, at 200,250 and 300,320 |
 | layers | Line 50,20 to 250,20 on Base Layer. Line 50,50 to 250,50 on "Second". Rectangle 50,100 to 150,200 on "TenLetters". Each layer is a layer in the DXF |
-| metric | A metric plan. In mm in the file: line 3100,1850 to 8100,1850. Dimension 3100,3100 to 8100,3100. Standard wall 3100,5600 to 8100,5600. Rectangle 3100,8100 to 5600,10600 |
+| metric | A metric plan, exported with the program in metric mode. A dot in the DXF is 25 mm. In mm in the file: line 3100,1850 to 8100,1850. Dimension 3100,3100 to 8100,3100. Standard wall 3100,5600 to 8100,5600. Rectangle 3100,8100 to 5600,10600 |
 | fine | At a zoom of 1/32 inch for each dot. In 1/32 inch in the file: line 112,94 to 115,94. Line 112,144 to 213,151. Standard wall 112,194 to 412,194 |
 | autodraw | From the Auto Draw menu. Line from 100,50, 10 feet 6 at 30 degrees up. Walled area from 100,150, 14 feet 6 by 8 feet. Stairs with 5 steps of 10 inches, 3 feet wide, corner 400,300. Arrow at 600,250. French doors 500,100 to 560,100 and on. Plot from 100,420: north 45 degrees east for 10 feet, then east for 15 feet, with texts |
 | picture | The picture `test.bmp`, 64 x 48, at 68,76 to 132,124. The drawing holds only its path, `C:\plans\test.bmp` |
 | test.bmp | Four coloured fields with a black border. We made it ourselves |
-| edits | Ellipse, centre 100,100, radii 50 and 30, turned 30 degrees clockwise. Rectangle 300,50 to 400,100 turned 30 degrees, which made it a polygon. Rectangle 300,200 to 400,250 that got a hatching afterwards, which made it a filled polygon |
+| edits | Ellipse, centre 100,100, radii 50 and 30, turned 30 degrees clockwise. Rectangle 300,50 to 400,100 turned 30 degrees, which made it a polygon. Rectangle 300,200 to 400,250 that got an olive crossed hatching afterwards, which made it a filled polygon |
 | flat | The practice piece, a studio flat of 30 by 20 feet from 60,80. Walls, tiled bathroom, two doors, two windows, five figures, two dimensions, the title "Studio" |
