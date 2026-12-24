@@ -247,6 +247,10 @@ class Studio(Hand):
         if s.on(name)!=want: s.aid(name); time.sleep(.3)
     def at(s,*pts):
         """types positions, for example '100\\\\50' """
+        if 'OPPOSITE' in prompt():      # a box is being stretched, and there is no pointer to look for
+            s.go(8,8); time.sleep(.3)
+            for q in pts: s.type(q+'\n'); time.sleep(.5)
+            return
         s.calm(); p=where()
         if not p or p[1]<64 or p[0]>900: s.go(-150,20); s.move(700,400)      # on a button the program takes no letters
         else: s.go(-14,9); time.sleep(.3)
@@ -303,7 +307,7 @@ class Studio(Hand):
     def open(s,name=None,new=None,project='0Learn'):
         """Edit drawing: an old one, or a new one with this name"""
         s.tasks('Edit drawing'); s.until('DRAWING PROJECTS'); s.pick(project)
-        try: s.until('DRAWINGS',4)
+        try: s.until('DRAWINGS',9)
         except Problem: s.field('Drawing'); s.until('DRAWINGS')
         s.pick(name or 'New',scroll=bool(name))
         if new: time.sleep(.4); s.type(new+'\n')

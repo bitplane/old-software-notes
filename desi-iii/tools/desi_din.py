@@ -2,7 +2,7 @@
 """desi_din.py FILE [-l] - lists what a DESI-III binary drawing file holds (.din and .bin).
 Works only from what saved files show; see format.md. Run it with python3 -I."""
 import sys, struct, math
-REC = {b'V05': 180, b'V08': 180, b'V03': 170}
+REC = {b'V05': 180, b'V07': 180, b'V08': 180, b'V03': 170}
 KIND = {1:'line',2:'text',3:'symbol',4:'polygon',5:'polygon (side)',6:'arc',7:'sector',8:'segment',9:'ellipse arc',10:'ellipse sector',
         11:'ellipse segment',12:'rectangle',14:'dimension, text in the middle',15:'dimension, text at the left',16:'dimension, text at the right',
         17:'angle dimension',23:'curve',24:'curve, more points',25:'hatched area',26:'end of area',27:'chain',28:'end of chain'}
@@ -26,7 +26,7 @@ class Item:
         elif t in range(14, 23):
             w = g('i', 106)[0]
             d.update(reference=s.p[0], a=s.p[1], b=s.p[2], text=text(r[42:82]), arrow=w & 7, rounding=w >> 6 & 7, gap=w >> 16 & 7, place=w >> 19 & 3,
-                     size=w >> 21 & 1, inside=w >> 22 & 1, direction=w >> 24 & 3, ext=w >> 26 & 3, level=w >> 28)
+                     inside=w >> 21 & 1, size=w >> 22 & 1, direction=w >> 24 & 3, ext=w >> 26 & 3, level=w >> 28)
         elif t == 23: d.update(points=[g('2f', o) for o in range(42, 106, 8)], closed=g('h', 126)[0], n=g('h', 128)[0], between=g('h', 130)[0])
         elif t == 24: d.update(points=[g('2f', 106)]+[g('2f', o) for o in range(42, 106, 8)])      # the 9th point comes last in the record
         if t in range(4, 13) or t in (23, 25, 26):

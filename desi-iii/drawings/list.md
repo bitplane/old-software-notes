@@ -20,6 +20,16 @@ Unless a line says otherwise: sheet A2, 594 x 420 mm, unit 1 mm, scale 1/1, grid
 | TEXTS | 33 texts, listed below |
 | PART | a symbol: rectangle of four lines 0,0 to 20,10, and a circle 5,5 radius 3 |
 | PLACED | PART nine times: at 50,50; 100,50 twice the size; 200,50 turned 90 degrees; 250,50; 330,50; 430,50 at 2.5 and turned 30 degrees; 250,100 mirrored in X; 330,100 mirrored in Y; 410,100 in both. The `.DIN` holds PART as well |
+| DIMS2 | a circle, two lines and six more dimensions, listed below |
+| CHAIN | L of lines 50,50 100,50 and 110,60 110,110 with a fillet: arc, centre 100,60, radius 10, from -90 to 0 degrees. The L's 150,50 210,50 210,110 and 250,50 310,50 310,110. Lines 50,200 110,200 110,260 170,260, and an open chain of the same three. A closed chain 310,200 310,260 250,200, made "with deletion", so its three lines are only in the chain |
+| TURN | a line 200,200 to 300,200 and a line 300,200 to 290,210. Ten copies of the first, turned by 30 degrees each round 200,200. The centre creeps by 0.001 with each copy, which is how the program does it |
+| UNITS | sheet A3 upright, 297 x 420 mm. Unit 1 cm, scale 1/2, grid 5 x 2, origin at 50,25 mm. Typed in cm: 0,0 to 20,10 and -4,0 to 0,0 on layer 1, and 0,0 to 0,10 on layer 2, which is called "Walls" and is active. The file has millimetres on the paper: 50,25 to 150,75; 30,25 to 50,25; 50,25 to 50,75 |
+| WHEEL2 | the practice piece, a cart wheel. Middle 300,210. Circles of radius 150, 135, 30 and 12 in width 6, the smallest filled "Full" in width 4. A spoke of two lines in width 4, 329.5,215 to 434.8,214 and 329.5,205 to 434.8,206, and eleven copies of it, turned by 30 degrees each. `CART WHEEL` at 300,20, size 3, zone 5. A dimension from 150,210 to 450,210, level +7, 300 |
+| OLD572 | from **version 5.72**, so `V07` and `V06`. Sheet A3, 420 x 297. Lines 50,50 to 110,50 and 110,50 to 110,90 |
+
+There is no empty drawing. The program doesn't store one.
+
+`plots/` has the program's own plots of some of them, as HPGL with 40 units to the millimetre. `PU` and `PD` give the places, and `SP` the pen. Wide lines are made of several strokes. The plot of UNITS is turned on its side, as the sheet is upright, and has only layer 2, which was the only one marked for plotting.
 
 ## DIMS
 
@@ -38,6 +48,17 @@ Unless a line says otherwise: sheet A2, 594 x 420 mm, unit 1 mm, scale 1/1, grid
 | 450,50 to 500,80 | arrow | open arrow, no text |
 
 The others have filled arrows, the number above the line, size 2.5/1.8 and a gap of 20 mm.
+
+## DIMS2
+
+Text of size 3.5/2.5 and no gap, unless it says otherwise.
+
+- A circle at 300,100, radius 30. Lines 400,50 to 460,50 and 400,50 to 440,90.
+- 50,50 to 110,50: linear, points at the ends, number above the line, size 2.5/1.8.
+- 50,150 to 110,150: linear, filled arrows, number inside the line.
+- 50,250 to 110,250: linear, filled arrows, number above the line.
+- The circle's radius, R30, and its diameter, φ60.
+- The angle between the two lines, 45 degrees.
 
 ## TEXTS
 

@@ -5,6 +5,8 @@ Copies of the scripts that worked DESI-III. They are for reference and won't run
 | File | What it does |
 |---|---|
 | `desi_din.py FILE [-l]` | reads a `.din` or `.bin` drawing file and lists what's in it. This one runs anywhere |
+| `plt2png.py FILE.PLT OUT.png` | draws a plot file of the program |
+| `check_plot.py NAME.DIN NAME.PLT` | measures how far the reader's lines and arcs are from the plotted ones |
 | `pair.py ASC DIN` | finds each number of the text export in the binary export of the same drawings |
 | `studio.py` | reads the program's screen and moves its mouse: menus, lists, typed positions, exports |
 | `p`, `pp`, `bg`, `r`, `pull`, `fresh` | run a script in the emulator, fetch pictures and files, restart the PC |
