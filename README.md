@@ -27,7 +27,7 @@ Each program that `oldcad` supports gets all five:
 | [PC-Draft-CAD 3](pc-draft-cad/) | no, layout known | made, not in oldcad yet | yes | blacksmith's workshop, being made | being recorded |
 | [ST-CAD 1.63](st-cad/) | no, layout known | yes | yes | oil lantern, being planned | being planned |
 | [GammaCAD 3.00](gammacad/) | no, layout known | yes | yes | steam locomotive | made, not uploaded |
-| [CadStd Lite](cadstd-lite/) | no, layout known | made, not in oldcad yet | yes | bicycle, being made | being recorded |
+| [CadStd Lite](cadstd-lite/) | no, layout known | yes | yes | bicycle | made, not uploaded |
 | [CAD Vantage 1.00](cad-vantage/) | no, layout known | made, not in oldcad yet | yes | pocket compass, being made | being recorded |
 | Home Plan Pro 5 (`home-plan-pro/`) | no, layout partly known | being made | being written | | |
 | DesignCAD trial, EasyCAD, MegaCAD or VariCAD, whichever qualifies | layouts partly known | being checked | | | |
