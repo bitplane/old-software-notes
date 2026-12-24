@@ -39,7 +39,7 @@ Each program that `oldcad` supports gets all five:
 | [OCAD 6](ocad/) | no, layout known | yes | yes | water pipes on a farm | being recorded |
 | [SURFCAM 6.1 demo](surfcam/) | no, layout known | yes, by its converter; the demo's own files are scrambled | yes | ventilator cowl | made, not uploaded |
 | [IntroCAD 2.0](introcad/) | no, layout known | yes | yes | plan of a bedroom | being recorded |
-| VariCAD 9 trial | no, layout known | being learned, files stay private | | | |
+| [VariCAD 9 trial](varicad/) | no, layout known | yes, but they stay private | yes | hand crank, being planned | being planned |
 | CC-SURVeyor 4 | no, layout known | being learned | | | |
 | Rad CAD | no, layout known | being learned | | | |
 | CADRE 1.02 | no, layout known | being learned | | | |
