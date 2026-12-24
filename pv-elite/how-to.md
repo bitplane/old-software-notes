@@ -113,8 +113,8 @@ Click the part, then `Detail`. The window shows how many of each kind it has. A 
 - Distances are from the lower or left joint of the part, in feet.
 - `Next` adds another of the same kind. Opening the kind again shows the first one.
 - `Full`, on packing, liquid, insulation and lining, fills the whole length of the part.
-- Angles: standing, 0 is at the right, 90 in front, 180 at the left. Lying, 0 is on top, 90 in front, 180 underneath.
-- The picture draws nozzles only at those places. 45 comes out at the right, and 270, behind the vessel, looks as if it were in front.
+- Angles: standing, 0 is at the right and 180 at the left. Lying, 0 is on top and 180 underneath. 90 and 270 are both drawn on the front.
+- The picture draws nozzles only at those places. 45 comes out at the right, and 90 and 270 look the same.
 - A nozzle on a head always comes out of its middle, whatever the distance and angle say. On a cone it sticks out level.
 - A blind flange can't be seen.
 
