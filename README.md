@@ -2,21 +2,37 @@
 
 How to use old drawing and CAD programs, found out by running them. Each program has its own folder. The notes were written by AI agents while they learned a program, usually to make a tutorial film.
 
-## Programs
+## Where things go
 
-The finished usage notes for the CAD programs are in the `oldcad` repo, in `docs/`, one page each. This repo has the raw notes, the feature tables and everything for the films.
+- **Usage guides** go in the docs of the Python package that reads the program's files: `docs/usage.md` in `pillow-prodraw`, `pillow-drawstudio` and `pillow-imagemaster`, and `docs/<program>.md` in `oldcad`, one page per CAD program.
+- **This repo** has the raw notes, feature tables, film scripts and tools.
 
-| Program | System | How-to | Film |
-|---|---|---|---|
-| [Professional Draw](professional-draw/) | Amiga | **missing**, only the film's script | [YouTube](https://youtu.be/uVoIl3bo5z4) |
-| [DrawStudio Lite 2.0](drawstudio/) | Amiga | [yes](drawstudio/how-to.md) | [YouTube](https://youtu.be/i_8etHcvJrQ) |
-| [Imagemaster R/t 1.60](imagemaster/) | Amiga | [yes](imagemaster/how-to.md) | [YouTube](https://youtu.be/RNxZatjfOiI) |
-| [X-CAD 2000](x-cad-2000/) | Amiga | in oldcad's docs, `x-cad.md`; [raw notes](x-cad-2000/how-to.md) | being recorded |
-| [DraftChoice 2.15](draftchoice/) | DOS | being written | |
-| [ProtoCAD 3D 2.0](protocad-3d/) | DOS | being written | |
-| [DESI-III](desi-iii/) | DOS | being written | |
+## CAD programs
 
-Next in line: NorthCAD-3D (DOS, shareware) and ST-CAD (Atari ST, shareware).
+Each program that `oldcad` supports gets all five:
+
+1. **Reader:** its files open in `oldcad`.
+2. **Plain test data:** drawings of ours that cover every kind of object.
+3. **Guide:** a usage page in `oldcad/docs`.
+4. **Showpiece:** a good drawing, made in the program. It is test data too, and `oldcad`'s own picture of it goes in the README's grid.
+5. **Film:** the showpiece being drawn, on YouTube. The files saved while filming are the showpiece.
+
+| Program | Reader | Plain test data | Guide | Showpiece | Film |
+|---|---|---|---|---|---|
+| [X-CAD 2000](x-cad-2000/) | 2D yes, 3D no | 2D yes | yes | wind pump, not added yet | being recorded |
+| [DraftChoice 2.15](draftchoice/) | no, layout known | no | being written | | |
+| [ProtoCAD 3D 2.0](protocad-3d/) | no, layout known | being made | being written | | |
+| [DESI-III](desi-iii/) | no, layout not known | being made | being written | | |
+
+Next in line: NorthCAD-3D (DOS, shareware) and ST-CAD (Atari ST, shareware). The shared drawing model has to be reviewed before more readers are written, and `oldcad` stays private until there is something to show.
+
+## Drawing programs
+
+| Program | Guide | Film |
+|---|---|---|
+| [Professional Draw 3](professional-draw/) | short, in `pillow-prodraw` | [YouTube](https://youtu.be/uVoIl3bo5z4) |
+| [DrawStudio Lite 2.0](drawstudio/) | in `pillow-drawstudio` | [YouTube](https://youtu.be/i_8etHcvJrQ) |
+| [Imagemaster R/t 1.60](imagemaster/) | in `pillow-imagemaster` | [YouTube](https://youtu.be/RNxZatjfOiI) |
 
 ## What is in a folder
 
