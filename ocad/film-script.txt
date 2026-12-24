@@ -1,0 +1,41 @@
+# chapter|id|line|extra seconds
+The job|a1|A farm is getting new water pipes. The trenches are still open. Once they're filled in, nobody can tell where a pipe runs, or which valve shuts off what. So it goes on a map while you can still see it.|0
+The job|a2|This is OCAD six, a map program for Windows. The company that made it gave the full version away for free.|0
+Setting up|b1|File, New asks for a set of symbols. There's one for city maps, and one for tourists. I'll take the empty one, and make what I need.|0
+Setting up|b2|Under Options, Scales, make it one to a thousand. Then a millimeter on the paper is a meter on the ground, and there's nothing to figure.|0
+Setting up|b3|You can't type a length in this program. You go by the numbers at the bottom. They count millimeters from the middle of the sheet, so here they're meters. And there's a grid line every ten.|0
+Colors|c1|Symbol, Colors. You mix each one from cyan, magenta, yellow and black. This blue is for the water.|0
+Colors|c2|The list is the order that things get painted in. The bottom one goes on first, and the top one covers all the rest. Pipes lie deeper than anything else, so I put the water at the bottom.|0
+Symbols|d1|You don't pick a line and a color here. You pick a symbol, and it knows how to look. So make those first. A road is a double line, three and a half wide, with a fill and an edge on each side.|0
+Symbols|d2|The pipe is a blue line, broken up in dashes. Two long, and point six between them.|0
+Symbols|d3|A building is an area, with slanted lines across it.|0
+Symbols|d4|A valve is a point. It has a drawing board of its own. Two triangles, nose to nose, the way they do it on a plumbing plan.|0
+Symbols|d4b|Then you paint a little picture, so you can find it again.|0
+Symbols|d5|The rest are made the same way. A narrow road for the track, grass, a fence, trees, and words.|0
+The land|e1|Now the land. The lane is a curve. Press on a point, and pull the way the road goes. Do that at every bend, and the curve runs through them all.|0
+The land|e2|Click an empty spot, and it's finished. The track to the yard starts out in the middle of the lane.|0
+The land|e3|And it looks wrong. Its edges run right into the lane. That's because the last thing you draw lies on top, until you ask for a redraw. Now it goes by the list of colors, and the two roads open into each other.|.6
+The land|e4|The yard is straight. Drag from corner to corner. You don't have to close it.|0
+The land|e5|A house has square corners, and there's a tool for that. Watch the numbers while you drag. Twelve meters across, and seven back.|0
+The land|e6|An area doesn't have an outline. Click the symbol for one, then this button, and it goes around the edge. The barn and the sheds go the same way.|0
+The land|e7|Then the pond, the pasture, and a fence along the top of it. The pasture has tufts of grass, set in rows. You draw one tuft, and give the spacing.|0
+The land|e8|The pasture needs a gateway to the lane. Zoom in for that. Click the lane, take the scissors, and drag along the edge for four meters. The road stays, and so does the other side.|0
+The land|e9|The footpath is freehand. Click once, let go of the button, and move. Click again where it ends. If you hold the button down, you get a straight line.|0
+The land|e10|Trees are points. One click for each.|0
+The pipes|f1|Now the water. Measure in the field from the corner of a building to the trench, and count off the same here. The main lies under the lane, all the way along.|0
+The pipes|f2|One pipe comes in under the track, and goes across the yard to the barn. A branch goes up to the house. Another one goes down between the sheds, to the trough in the pasture.|0
+The pipes|f3|Press on the pipe and drag along it, and the valve turns to match. Where the pipe goes straight up the sheet, one click will do.|0
+The pipes|f4|Then the faucets, and a number for every valve. A number is only words. Click, type it, and pick the arrow when you're done.|0
+The pipes|f5|That looks finished. Now, redraw it.|1
+Under the ground|g1|Most of the pipe is gone. It's under the lane, the track, the yard and the grass, just like I said it was. That's how it is out there, and it's no help to somebody with a shovel.|.6
+Under the ground|g2|Go back to the colors. Pick the water, and press Move up, until it's over the grass, the yard and the road.|0
+Under the ground|g3|Now you can see every pipe on the place, and I didn't touch the drawing.|1.6
+Under the ground|g4|It's a little thin, though. Don't fix the lines. Fix the symbol. Make it point six wide, and every pipe on the map is point six.|0
+Finishing it|h1|The main gets its name along the lane. Draw the curve first. Then it asks for the words.|0
+Finishing it|h2|The other names go in the same way as the numbers.|0
+Finishing it|h3|The key is what it's all for. One shuts everything. Two is the house, and three's the barn. Four is the shed and the trough. Five is the trough by itself, for when the pasture's empty.|0
+Finishing it|h4|The north arrow is a point, too. The scale bar is ten meters long. Print the map at any size, and you can still measure from it. The frame goes from corner to corner.|0
+Finishing it|h5|The grid is only on the screen. Switch it off, and that's the map.|1.2
+Finishing it|h6|Save it. To hand it to somebody, go to Print, and take E P S file. The map's small, so make the print scale two fifty, and it comes out four times as big. That file has everything on the map in it.|0
+Finishing it|h7|Export makes a D, X, F file for other programs. It leaves out the frame, and any words that run along a line.|0
+Finishing it|h8|They can fill in the trenches now. When something leaks, you'll know which valve to shut, and where to dig.|1.6
