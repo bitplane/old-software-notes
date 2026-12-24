@@ -22,7 +22,7 @@
 | Moving one corner | 3 | yes | Ctrl |
 | Moving a face | 3 | yes | |
 | Reshape | 3 | yes | |
-| Rotate by hand, or by a typed angle | 4 | yes | |
+| Rotate by hand, or by a typed angle | 4 | care | Object Info forgets the true size when the file is closed |
 | Trim | 4 | care | ends must be inside the face |
 | Wallify | 4 | yes | a block becomes four walls |
 | Fit upward | 4 | yes | a post grew to meet the block above |
@@ -34,7 +34,7 @@
 | Groups, inside each other, with names | 2 | yes | |
 | Phases: move to, hide, lock, new | 3 | care | click Apply |
 | Colours | 4 | yes | |
-| Materials with textures | 5 | care | show only in Lights & Textures |
+| Materials with textures | 5 | care | show only in Lights & Textures. One piece at a time |
 | Lamps | | | the blocks look white. We didn't study their light |
 | Plan and elevations | 3 | yes | |
 | Wire frame | 3 | yes | |

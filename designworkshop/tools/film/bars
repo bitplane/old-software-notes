@@ -1,0 +1,3 @@
+#!/bin/bash
+# bars COLS NAME... - the bar at the bottom and the middle of each picture, side by side, as shots/v.png
+cd $HOME/tmp/designworkshop-film/shots; c=$1; shift; q=(); mkdir -p b; for n in "$@"; do convert \( $n.png -crop 540x20+0+738 +repage \) \( $n.png -crop 540x300+180+120 +repage \) -append b/$n.png; q+=(-label $n b/$n.png); done; montage "${q[@]}" -tile ${c}x -geometry 480x+3+3 PNG8:v.png

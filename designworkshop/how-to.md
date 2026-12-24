@@ -21,7 +21,7 @@ The set-up offers Typical US (feet), Typical Metric, Typical Japanese and Custom
 - Wine 11, boxed in without a network, on a hidden screen of 1024x768, inside a Wine desktop of that size.
 - **It needs a printer.** Without one it stops at the start. We added a plain PostScript printer to Wine.
 - **It needs few fonts.** With all the fonts of the machine it crashed at the start ("DWApplication.cpp 1192"). With 29 it runs.
-- **Start it twice.** After the first start in a new Wine session, the Object Info window and the bar at the bottom had no labels and no numbers, for over an hour. After we closed the program and started it again in the same session, they were all there, and they stayed. We saw this once.
+- **Start it twice.** After the first start in a new Wine session, the Object Info window and the bar at the bottom had no labels and no numbers, for over an hour. After we closed the program and started it again in the same session, they were all there, and they stayed. It was the same every time. If the Wine session ends in between, it's a first start again.
 - The window manager must not use Alt with the mouse, because the program does.
 - Help opens nothing under Wine.
 - `tools/emulator` has the scripts for the machine that runs it. `dw` starts it, `again` starts it a second time, `m` works the mouse and keys, `nap` and `wake` freeze it between jobs. `tools/lib.sh` and `lib2.sh` turn feet into clicks, with `cam.py`. `dwread.py` reads the drawings.
@@ -67,7 +67,9 @@ Typing is the way to get exact places. Tab goes to the next box, Return takes th
 
 This worked for blocks, rectangles, circles, arcs and walls. With the line tool it adds a corner in the middle, so draw lines with the mouse or as a polyline.
 
-**Typed numbers don't work while a handle is dragged.** Use the half-foot steps and read the bar.
+**Typed numbers don't work while a handle is dragged.** Use the steps of the pointer and read the bar. The steps are half a foot at first. Layout > Preferences > Dimensions changes them, and has feet and inches too.
+
+- A block that starts above eye level needs the pointer above the horizon before you type. Otherwise nothing gets made.
 
 ## 5. Drawing
 
@@ -97,7 +99,8 @@ Click something with the arrow to select it. The filled squares are its corners 
 | Move one corner | hold Ctrl and drag it |
 | Move a face | Faces tool: click the face, then drag |
 | Reshape a pulled-up shape | Reshape tool: drag the middle of any edge |
-| Turn | type the angle in Object Info, or drag with the Rotate tool |
+| Turn | type the angle in Object Info, or drag with the Rotate tool. It turns half a degree for each pixel sideways. Choose the plane first: plan, south or east. Press on the piece, because a press on empty ground drops the selection |
+| Slope the top of a wall | point at the middle of its short top edge, space, hold Alt and drag up |
 | Cut in two | Trim tool: drag a line over a face. Both halves stay |
 | Turn a block into four walls | Edit > Wallify, with a thickness |
 | Stretch something to the next thing | Arrange > Fit Object > Upward, and so on |
@@ -110,11 +113,15 @@ Click something with the arrow to select it. The filled squares are its corners 
 
 **Press space to jump to a handle.** Point near it, press space, and the crosshair sits on it. It works on the handles of what is selected.
 
+**On thin pieces, read the bar after the space.** The middle of the end of a 2-inch wall is 1 inch from both corners. With steps of 2 inches, space always took a corner, and dragging a corner up lifts the whole top. With steps of 1 inch it found the middle. Near the height of the eye, one pixel is several inches, so it also depends on where the wall stands in the view. We got this wrong in a whole recording, because the flat top didn't show from the front.
+
 ## 7. Phases, colours and materials
 
 - Phases are its layers. A new model has 22, such as Roofs, Glazing and People. Layout > Show Phases opens the list. The tick is the phase for new things, the second column locks, and the third hides. **Click Apply afterwards,** or nothing happens. Things on a hidden phase are left out of the DXF and 3DMF.
 - Double-click the colour square to choose a colour. It goes to what is selected, and to everything drawn later.
 - A material comes from the list in Object Info. There are 157: bricks, roofs, floors, glass, paint, plants, and lamps. A block with a lamp as its material is a light **[read only]**. We saw it turn white.
+- In the list of materials, a letter jumps to a name and shuts the list. After that, the arrow keys move the piece. Open the list again and click.
+- **A material goes to one selected piece only.** With several selected, the box shows its name, but the file had none for them. New pieces take the last material that was chosen.
 - Materials show only in Lights & Textures. The other views show the colour.
 
 ## 8. Looking at it
@@ -151,6 +158,8 @@ Arrange > Sun & Shading Settings has the latitude, date and hour of the sun.
 
 We saved a drawing, closed the program, started it again and opened the drawing.
 
+**Turned pieces lose their true length in Object Info once the file has been closed.** Before that, a brace of 8'4" at 22.5 degrees shows its length, and its angle as 337.50. After opening the file again it shows 7'11" by 3'8" and an angle of 0, which is the size of the box round it. We saved it again and compared the two files. All corners and all `UVW` lines, which hold the turn, were the same. Only the path at the top changed, and each `Name:` got a space after it. So nothing is lost in the file, and a reader can measure the length between two corners.
+
 ## 10. Traps
 
 - **Notes and pencil lines aren't saved.** They're only on the screen.
@@ -159,16 +168,20 @@ We saved a drawing, closed the program, started it again and opened the drawing.
 - Press Alt before the mouse button, not after. Otherwise the thing moves sideways a little first.
 - A drag that misses a handle moves the whole thing.
 - An opening begins where the mouse is after its first small move, half a foot or a foot from where you pressed. Read the bar.
+- With steps of 1 inch, an opening whose first small move goes up starts an inch higher. A first move sideways starts it at the right height.
+- **An opening takes no typed height** in Object Info. The old number comes back. Dragging it works.
+- Object Info shows one size for a group. Read the pieces first.
+- To look out from inside, set the look point first and the eye second.
 - A trim line must start and end inside the face. From edge to edge it did nothing.
 - The centre of a circular copy is taken at the height of the crosshair, so it can land a few feet off. Type a `z` of 0 first.
 - A mitred copy needs its centre in line with the block, east-west or north-south. Otherwise nothing happens.
 - After the first look round in Lights & Textures, closing it asks to save.
 - A file that's opened while windows are maximised is drawn in a corner of the window. Restore the window and maximise it again.
 - Clicking a corner in an elevation takes the whole side of a block, and not only the top edge.
-- Importing its own DXF brought in the names of the layers and no objects. We tried two.
+- Importing its own DXF brought in the names of the layers and no objects. We tried three. Importing its own PICT brought in nothing.
 - The program once ended by itself, between two of our tests. We don't know why, and nothing was lost.
 - The crosshair leaves lines behind on the screen. A change of view clears them.
 
 ## 11. Not tried
 
-Printing, backgrounds, PICT import, Merge File, saved walks, the sun study, working orientations, moving the cut planes, Align, projection lines, Purge Materials, the eyedropper and the eraser. We didn't try the metric set-up or the Macintosh versions either.
+Printing, backgrounds, Merge File, saved walks, the sun study, working orientations, moving the cut planes, Align, projection lines, Purge Materials, the eyedropper and the eraser. We didn't try the metric set-up or the Macintosh versions either.

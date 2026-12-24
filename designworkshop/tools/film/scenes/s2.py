@@ -1,0 +1,13 @@
+# the bench, the walls, the steps and the roof. Follows s1 at once
+exec(open(D+'/scenes/inc.py').read()); record('s2'); wait(.3)
+mark('e1'); key('ctrl+r'); wait(1.0); mark('e1.1'); click(875,436,after=.5); B((12,40,64),(72,12,2)); none(); B((12,40,48),(2,12,16)); row(3,35,0,0); shot('s_e1')
+mark('e2'); x('keydown shift'); time.sleep(.2); click(*P3((40,46,66)),after=.4); x('keyup shift'); wait(.3); shot('s_e2'); mark('e2.1'); key('ctrl+g'); wait(.8); shot('s_e2b'); none()
+mark('d1'); click(875,412,after=.5); B((0,6,48),(96,2,78)); none(); shot('s_d1')
+mark('d2'); B((94,8,48),(2,56,78)); mark('d2.1'); lift((95,64,126),8,mk='d2.2',at=(524,199)); shot('s_d2')
+mark('d3'); row(2,-94,0,0); none(); shot('s_d3')
+mark('d4'); click(*P3((96,52,80)),after=.5); mark('d4.1'); cut((96,40,48),(96,10,120),(0,-4,0)); x('mouseup 1'); wait(.5); shot('s_d4'); tool(*ARROW); none()
+mark('d5'); B((0,64,48),(96,2,86)); mark('d5.1'); cut((12,66,83),(84,66,96),(4,0,4)); shot('s_d5a'); x('mouseup 1'); wait(.7); shot('s_d5'); tool(*ARROW); none()
+mark('f1'); click(998,482,after=.5); shot('s_f0'); click(875,484,after=.6); shot('s_f0b'); mark('f1.1'); B((136,10,6),(10,30,2)); mark('f1.2'); row(5,-10,0,8); none(); shot('s_f1')
+mark('f2'); B((94,8,17),(54,2,10)); turn((121,10,22),75); row(2,0,32,0); none(); mark('f2b'); B((136,42,0),(4,4,46)); none(); B((98,42,0),(4,4,76)); none(); B((92,42,58),(58,4,4)); turn((121,46,60),75); none(); shot('s_f2')
+mark('g1'); click(875,472,after=.5); shot('s_g0'); B((-12,-6,130),(120,84,2)); mark('g1.1'); turn((48,78,131),15,EAST); mark('g1.2'); click(990,270,after=.5); key('s'); wait(.8); shot('s_g1m'); none(); shot('s_g1')
+end('s2')

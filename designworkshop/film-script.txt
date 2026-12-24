@@ -1,0 +1,47 @@
+# chapter|id|line|extra seconds
+The job|a1|Some volunteers are going to build a blind. That's a hut on posts, where you can watch birds and they can't see you. They need to know what lumber to buy, and how long to cut each piece.|0
+The job|a2|This is DesignWorkshop Lite, for Windows, from the year two thousand. It's free. You build with solid blocks, so every piece of lumber gets to be a block.|0
+Setting up|b1|It starts out in feet and decimals. Nobody cuts a board that way. Under Layout, Preferences, Dimensions, you can have feet and inches.|0
+Setting up|b2|Leave off the decimals. Let the pointer go one inch at a time. And put a line on the floor every two feet.|0
+Setting up|b3|The eye tool says where you stand, and the one beside it says where you look. Press X, and type how far east, how far south, and how high.|0
+Setting up|b4|The pointer has depth, too. Move the mouse, and it slides along the floor. Hold down Alt, and it goes straight up.|0
+The frame|c1|These are phases. Each one is a part of the job that you can put away later. The frame goes in Structure.|0
+The frame|c2|A post is six inches by six. Take the block tool, press X, and type the place. Hold the button down and move a little. Then press E, and type the size. Ten foot six.|0
+The frame|c2m|The last box says what it's made of. Press W, open the list, and take a light, rough wood. Everything you draw from here on is wood, too.|0
+The frame|c3|Duplicate Linear makes a row. Say how many, and count the one you've got. Then how far apart. Seven foot six, to the east.|0
+The frame|c4|The front posts are eight inches longer, so the rain will run off the back.|0
+The frame|c5|Two beams go across. Then the joists, two feet apart. Type one, and ask for four.|0
+The frame|c6|It needs braces, or it'll sway. Lay one in level. Then pick the plane that stands up and faces south, and the turning tool, and drag sideways. The angle's in the bar down below, and it counts the other way around. Three thirty-seven and a half means twenty-two and a half up.|0
+The frame|c7|The one in back is a copy. The ones on the sides run the other way, so they turn on the plane that faces east.|0
+The frame|c8|The floor goes on top of the joists. That puts it four feet off the ground.|0
+The bench|e1|Control R fills in the sides. The bench goes in now, before the walls hide it. The seat's a foot and a half up, on three legs.|0
+The bench|e2|The legs are still picked from the copying. Hold Shift, and click the seat, too. Control G makes them a group, so nobody moves the seat without the legs.|0
+The walls|d1|The walls get a phase of their own. The back one is six foot six.|0
+The walls|d2|The side has to slope like the roof. Point at the middle of the top edge, and press the space bar. The pointer jumps right to it. Now hold Alt first, and then the button, and pull it up eight inches.|0
+The walls|d3|Another one just like it goes on the other side.|0
+The walls|d4|The Opening tool cuts through whatever you've picked. Drag from corner to corner. That's the doorway.|0
+The walls|d5|The front wall gets the opening that you look out of. It's six feet long and a foot high. I'll start it three feet off the floor.|0
+Steps and roof|f1|Next, the steps. The phase for those is called Vertical Circulation. That's an architect for you. One step gets typed, and four are copies, each one ten inches in and eight inches up.|0
+Steps and roof|f2|Two boards carry them. Lay one in level, and turn it until the bar says thirty-seven and a half. Then copy it to the far side.|0
+Steps and roof|f2b|Two posts hold the handrail. One's taller, because it stands by the door. The rail gets the same turn as the boards, so it runs even with the steps.|0
+Steps and roof|g1|The roof is one block, ten feet by seven. It turns the same way the braces did. Seven and a half degrees. Give it shingles while it's still picked.|0
+From the bench|h1|Now, is that opening at the right height? Sit on the bench, and your eyes are about thirty inches above the seat. That comes to four feet off the floor. So that's where I'll put the eye.|0
+From the bench|h2|And it's wrong. The top of the opening is level with your eyes. You'd see plenty of ground, and not one bird in the air.|0
+From the bench|h3|It has to come up. I tried typing a new height in Object Info, and it won't take it for an opening. Dragging works. Six inches will do.|0
+From the bench|h4|Sit down again. Now it's half sky and half ground.|0
+The lumber|i1|Now for the lumber. This program can't write a size on the drawing. You have to pick a piece, and read it in Object Info. So put away the roof and the walls.|0
+The lumber|i2|A front post. Six by six, and eleven foot two. The beams are four by six, and eight feet. A joist is two by six, and five feet.|0
+The lumber|i2b|The steps are two foot six. The boards under them, four foot six. And the handrail, four foot ten.|0
+The lumber|i3|Here's a brace. Eight foot four. It's on a slope, and you still get the real length of the board.|0
+The lumber|i3b|The bench is a group now, so you only get the size of the whole thing. Read the pieces before you group them.|0
+The lumber|i4|The rest you read the same way. And write it all down today. When you open the file again, it forgets about slopes. Then that same brace says seven eleven, and you'd cut it short.|0
+The lumber|i5|One more thing. A two by six from the yard is really an inch and a half by five and a half. The lengths stay the same.|0
+How it looks|j1|Now bring back the rest.|0
+How it looks|j2|The wood and the shingles don't show here. Control and the equals sign opens Lights and Textures, and there they are. The up arrow walks you closer.|0
+How it looks|j3|Shadows are in the other window. Control, Alt, and R.|0
+How it looks|j4|This one's only lines, and it leaves out whatever's behind something else.|0
+How it looks|j5|Drag with the eye tool, and you go around it. From the steps, you can see in past the bench and out the front.|0
+Keeping it|k1|Then save it. The free one won't save more than a hundred solids. This is thirty-four.|0
+Keeping it|k2|It doesn't save notes or pencil lines, either. So don't keep your cut list in there.|0
+Keeping it|k3|Export 3D writes a D X F for other programs. That's always in inches, whatever you've been working in.|0
+Keeping it|k4|So the volunteers know what to buy, and how long to cut it. And when they sit down, they'll see the birds.|1

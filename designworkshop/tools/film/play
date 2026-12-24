@@ -1,0 +1,4 @@
+#!/bin/bash
+# play SCENE.py [film] - send the scripts to the emulator machine, wake the program, play a scene there, freeze it again, and fetch the pictures. Run it in the background when it's long
+cd $HOME/tmp/designworkshop-film; ./r true; O="-o ClearAllForwardings=yes -o ControlPath=$PWD/work/ssh.sock"
+rsync -q -a -e "ssh $O" dw.py scenes tools EMU_HOST:tmp/designworkshop-film/; ./r "wake; nice python3 dw.py scenes/$1 $2; nap"; rsync -q -a -e "ssh $O" EMU_HOST:tmp/designworkshop-film/shots/ shots/

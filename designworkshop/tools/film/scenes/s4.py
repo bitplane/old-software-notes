@@ -1,0 +1,12 @@
+# the views, saving and the DXF. Follows s3; the drawing has been saved as blind.dw in between, off camera
+exec(open(D+'/scenes/inc.py').read()); record('s4'); wait(.4)
+mark('j2'); wait(.6); mark('j2.1'); key('ctrl+equal'); wait(3.5); shot('s_j2a'); mark('j2.2'); key('Up'); wait(.9); shot('s_j2b'); key('Up'); wait(1.2); shot('s_j2c')
+mark('('); key('ctrl+w'); wait(1.5); key('Return'); wait(1.5); key('Home','shift+End'); typ('c:\\drawings\\view4.3dmf'); wait(.2); key('Return'); wait(3); shot('s_j2d'); mark(')')
+mark('j3'); tool(*ARROW); none(); mark('j3.1'); key('ctrl+alt+r'); wait(5); shot('s_j3')
+mark('j4'); key('ctrl+y'); wait(.7); key('shift+ctrl+r'); wait(1.6); shot('s_j4')
+mark('j5'); key('ctrl+r'); wait(1); shot('s_j5a'); mark('j5.1'); tool(*EYE); move(400,450); x('mousedown 1'); time.sleep(.2); move(500,450,1.6); move(600,450,1.6); move(618,450,.4); wait(.2); x('mouseup 1'); wait(1); shot('s_j5b'); tool(*ARROW)
+mark('('); eye((192,216,84)); tool(*ARROW); look((78,36,66)); tool(*ARROW); none(); mark(')')
+mark('k1'); wait(.4); mark('k1.1'); key('ctrl+s'); wait(1.5); shot('s_k1'); mark('k2'); wait(1)
+mark('k3'); click(33,41,after=.5); move(80,299,.5); click(80,299,after=.6); move(290,299,.4); wait(1); shot('s_k3'); mark('('); key('Escape','Escape','Escape'); wait(.4); none(); mark(')')
+mark('k4'); key('ctrl+alt+r'); wait(5); shot('s_k4'); wait(1)
+end('s4')

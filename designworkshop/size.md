@@ -65,3 +65,7 @@ These are our judgement, from one practice piece.
 - Typed sizes run by quickly in the bar at the bottom. Say them.
 - The first start in Wine, where Object Info is blank. Start it twice.
 - The box for notes, which hides behind the window. Leave notes out.
+
+## The film
+
+It's 6:42 long and builds a bird blind of 34 solids. The hand work took about 6 minutes, without the parts that were cut out. `film-script.txt` has the words, `film-steps.md` the steps and their times, and `drawings/blind.dw` is the drawing.
