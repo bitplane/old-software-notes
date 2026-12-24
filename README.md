@@ -25,7 +25,7 @@ Each program that `oldcad` supports gets all five:
 | [DESI-III](desi-iii/) | no, layout known | being made | being written | | |
 | [NorthCAD-3D](northcad-3d/) | no, layout known | yes | yes | sailing boat | [YouTube](https://youtu.be/gBHtIS_sZrs) |
 | [PC-Draft-CAD 3](pc-draft-cad/) | no, layout known | yes | yes | blacksmith's workshop | [YouTube](https://youtu.be/_kP7sEDUva4) |
-| [ST-CAD 1.63](st-cad/) | no, layout known | yes | yes | oil lantern, being made | being recorded |
+| [ST-CAD 1.63](st-cad/) | no, layout known | yes | yes | oil lantern | made, not uploaded |
 | [GammaCAD 3.00](gammacad/) | no, layout known | yes | yes | steam locomotive | [YouTube](https://youtu.be/6FanjAWBDG0) |
 | [CadStd Lite](cadstd-lite/) | no, layout known | yes | yes | bicycle | [YouTube](https://youtu.be/dpI_GclaTEE) |
 | [CAD Vantage 1.00](cad-vantage/) | no, layout known | yes | yes | pocket compass | [YouTube](https://youtu.be/XdqcH1w8A2Q) |
