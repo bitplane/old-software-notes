@@ -31,7 +31,7 @@
 | Group, UnGroup | Part | 5 | 4 | yes | one level only |
 | Part Save, Save As | Part | ~14 | 4 | yes | Save itself wasn't tried |
 | Part Open | Part | ~12 | 4 | care | misses the grid by 0.01 |
-| ReDraw Now, Auto | Options | 2 | 1 | yes | |
+| ReDraw Now, Auto | Options | 2 | 1 | care | Auto redraws after Erase, but not after Move |
 | Zoom | Options | 6 | 4 | yes | in only |
 | FullPict | Options | 2 | 3 | care | the rulers cover its edge |
 | Slide | Options | ~5 | 2 | yes | |
