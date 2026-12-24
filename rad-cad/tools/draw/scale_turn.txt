@@ -1,0 +1,5 @@
+L=((60,60),(140,60),(140,80),(80,80),(80,160),(60,160))      # an L, 80 wide and 100 high, its long arm to the right at the top
+s.poly('Closed',*L); s.poly('Closed',*[(x+300,y) for x,y in L]); s.scale('Uniform',(100,110),(180,210)); s.scale('Diff',(400,110),(420,210)); shot('scaled'); s.save('scaled'); s.clear()
+for i,a in enumerate('XYZ'):
+    s.poly('Closed',*[(x+180*i,y+100) for x,y in L]); s.turn(a,(100+180*i,210),(100+180*i,210),30); print(a,s.prompt())
+shot('turned'); s.save('turned'); s.clear()

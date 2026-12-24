@@ -1,0 +1,16 @@
+# axes: upright, level, slanting; drawn both ways round
+P=((120,60),(140,100),(100,140))
+s.poly('Open',*P); print(s.spin((120,100),(80,60),(80,140),3))
+s.poly('Open',(260,100),(300,60),(340,80)); print(s.spin((300,80),(260,130),(340,130),3))
+s.poly('Open',(260,300),(300,260),(340,280)); print(s.spin((300,280),(340,330),(260,330),3))
+s.poly('Open',(480,100),(520,80),(540,120)); print(s.spin((510,100),(450,150),(570,210),3))
+shot('axes'); s.save('axes'); s.clear()
+# what can be spun: a line, a closed outline, a circle, a paint stroke is an open outline, a point group, one point, a finished 3D shape
+s.lines((100,60),(140,120)); print('line',s.spin((120,90),(80,60),(80,120),4))
+s.poly('Closed',(260,60),(300,60),(280,120)); print('closed',s.spin((280,90),(230,60),(230,120),4))
+s.circle(3,(440,90),20); print('circle',s.spin((440,90),(390,60),(390,120),4))
+s.points('Object',(100,250),(130,280),(110,330)); print('points',s.spin((115,290),(70,250),(70,330),4))
+s.points('Separate',(300,300)); print('point',s.spin((300,300),(260,280),(260,320),4))
+s.poly('Open',(490,260),(520,280),(500,330)); s.spin((505,285),(470,260),(470,330),6)
+s.begin('Objects','3-D'); s.at((470,300)); time.sleep(.5); s.at((560,260),(560,330)); time.sleep(.5); s.click(195,65+8*6); s.move(620,440); s.waitdone(); s.shut()
+s.save('spinkind'); s.clear()

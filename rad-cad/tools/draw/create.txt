@@ -1,0 +1,11 @@
+for row,(c,r,f) in enumerate([((60,80),40,None),((180,80),40,None),((300,80),40,None),((420,80),40,None),((80,220),60,None),((240,220),60,None),((420,240),90,(440,260))]): s.circle(row,c,r,f)
+shot('circles'); s.save('circles'); s.clear()
+s.box('Box',(80,80),(120,120)); s.box('Box',(200,100),(230,130),(400,120)); s.box('Rect',(120,240),(200,270)); s.box('Rect',(300,300),(320,380),(500,320)); shot('boxes'); s.save('boxes'); s.clear()
+def stroke(P):
+    s.to(*P[0]); s.press(); time.sleep(.3)
+    for q in P[1:]: s.move(*q,.25)
+    time.sleep(.2); s.press(); time.sleep(.5)
+for i,n in enumerate(('No','1 in 5','1 in 10','1 in 20')):
+    s.menu('Create','Paint'); time.sleep(.3); s.click(60,42+8*i); time.sleep(.4); y=60+90*i; print(s.prompt()); stroke([(60,y),(200,y+50),(360,y),(420,y+60)]); s.finish()
+shot('paint'); s.save('paint'); s.clear()
+s.points('Separate',(60,60),(100,80),(200,60)); s.points('Object Group',(300,100),(340,140),(420,120),(440,200)); shot('points'); s.save('points'); s.clear()

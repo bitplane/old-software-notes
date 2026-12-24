@@ -1,0 +1,5 @@
+# the same small lopsided profile spun with every step, axis upright, 10 to 30 to its left
+P=lambda x,y:((x+40,y),(x+20,y+30),(x+30,y+70),(x+10,y+110))
+for i in range(8):
+    x=30+145*(i%4)+40; y=60+190*(i//4); s.poly('Open',*P(x,y)); print(i,s.spin((x+25,y+55),(x,y),(x,y+110),i))
+shot('steps'); s.save('steps'); s.clear()

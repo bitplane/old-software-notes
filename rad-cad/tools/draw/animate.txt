@@ -1,0 +1,8 @@
+s.start()
+F=((60,60),(140,60),(140,100),(70,100),(70,180),(60,180))      # a flag, lopsided both ways
+s.poly('Closed',*F); s.lines((60,220),(200,220)); s.lines((400,60),(480,60))
+for x,y in ((240,60),(60,260),(240,260),(420,260)): s.poly('Closed',*[(a+x-60,b+y-60) for a,b in F])
+s.shift((280,120),(300,150)); s.turn('Z',(100,320),(60,380),20); s.turn('Y',(280,320),(240,320),60); s.scale('Diff',(460,320),(480,400)); s.save('animate'); shot('b')
+s.menu('Objects','Animate'); time.sleep(.5); s.move(620,s.H-40); print(s.cycles(6)); f=s.film(1.2,keep=16); print(f)
+for i in range(12): shot(f'film{i}') if 0 else print(f'film{i}',file=open(D+'/shots/new.txt','a'))
+s.press(); time.sleep(.5); s.shut(); shot('end')

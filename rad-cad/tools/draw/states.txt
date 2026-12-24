@@ -1,0 +1,8 @@
+L=((60,60),(140,60),(140,80),(80,80),(80,160),(60,160))
+s.clear(); s.poly('Closed',*L); s.shift((100,110),(300,250)); s.undo((90,70)); s.save('undone'); 
+s.undo((90,70)); s.turn('Z',(300,250),(260,200),-12.5); s.save('twochg'); shot('twochg')
+s.cleanup('UNDO'); print('cleanup',s.prompt()); s.save('cleaned'); s.clear()
+s.lines((40,60),(140,90),(40,120),(200,120),(240,60),(240,200)); s.erase((120,120)); s.save('erased'); s.load('POLYGONS','Merge'); shot('merged'); s.save('merged'); s.clear()
+s.box('Box',(200,200),(280,280)); s.poly('Closed',(180,180),(220,180),(200,230)); s.circle(2,(200,200),50); s.begin('Misc','Num')
+for p in ((200,200),(260,260),(240,200),(195,185)): s.at(p); time.sleep(.4); print(p,s.prompt()); s.press(); time.sleep(.3)
+s.finish(); s.save('overlap'); s.clear()
