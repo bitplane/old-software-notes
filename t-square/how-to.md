@@ -135,6 +135,7 @@ Set the repeats back to 0 and the scale to 1 afterwards. There's no undo, only F
 - Arc to Arc fillets need clicks close to where the arc will end.
 - Erasing leaves dots in the lines it crossed. DISPLAY > Redraw Sheet mends the picture.
 - Window 1:N takes only mouse clicks, and right click doesn't leave it.
+- Dimension arrows drawn in a colour come back white when the drawing is opened again. For a film, show it without reopening, or draw dimensions in pen 1.
 - Now and then a click on a menu isn't noticed. Look at the last line of the screen before going on.
 - The printers and the plotter didn't work here. "Cannot reopen vector buffer file" came for the printer, set to a port or to a file. Plot Drawing came back at once.
 
