@@ -1,0 +1,2 @@
+#!/bin/bash
+cd $HOME/tmp/hullform-learn; rsync -q -e "ssh -o ClearAllForwardings=yes -o ControlPath=$PWD/work/ssh.sock" hf.conf boot.sh hf.py v3.py v6.py hulls.py font.b85 hidden-display.sh EMU_HOST:tmp/hullform-learn/

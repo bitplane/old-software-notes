@@ -1,0 +1,3 @@
+#!/bin/bash
+# down - stops the PC on the emulator machine
+cd $HOME/tmp/hullform-learn; ./r "[ -s pids ] && { read _ u < pids; kill -CONT \$u; touch stop; sleep 4; }; cat pids"

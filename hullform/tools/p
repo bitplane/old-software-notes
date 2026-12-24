@@ -1,0 +1,18 @@
+#!/bin/bash
+# p < python - runs python on the emulator machine with s = the Hand (PC awake), then fetches one sheet of the pictures taken with shot('x') as work/v.png. T=seconds allowed, SPEED, COLS
+exec 9>work/.lock; flock 9
+cd $HOME/tmp/hullform-learn; { cat <<'P'
+import os; from hf import *; from v3 import *; from v6 import *; from hulls import *
+awake(1); s=globals()[os.environ.get("V","V3")](speed=float(os.environ.get("SPEED","4")))
+s.loose()
+try:
+P
+sed 's/^/    /'; cat <<'P'
+    pass
+except Problem as e: print('PROBLEM',e); shot('problem')
+finally: s.close(); awake(0); sheet(int(os.environ.get('COLS','2')))
+P
+} > work/run.py
+rsync -q -e "ssh -o ClearAllForwardings=yes -o ControlPath=$PWD/work/ssh.sock" hf.py v3.py v6.py hulls.py work/run.py EMU_HOST:tmp/hullform-learn/
+./r "V=${V:-V3} COLS=${COLS:-2} SPEED=${SPEED:-4} timeout ${T:-110} python3 -u run.py; c=\$?; read _ u < pids; kill -STOP \$u; exit \$c"; rc=$?
+rsync -q -e "ssh -o ClearAllForwardings=yes -o ControlPath=$PWD/work/ssh.sock" EMU_HOST:tmp/hullform-learn/shots/v.png work/v.png; exit $rc

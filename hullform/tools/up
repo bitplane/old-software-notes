@@ -1,0 +1,4 @@
+#!/bin/bash
+# up FOLDER [DOS command] - (re)starts the PC on the emulator machine with C: = FOLDER, for example: up c3 hullform
+cd $HOME/tmp/hullform-learn; F=$1; shift; ./put
+./r "[ -s pids ] && { read _ u < pids; [ -n \"\$u\" ] && kill -CONT \$u; touch stop; sleep 4; }; rm -f pos.txt; (AUTO='$*' CYCLES=${CYCLES:-25000} setsid nohup ./boot.sh $F ${T:-14400} > live.log 2>&1 < /dev/null &); sleep ${BOOT:-6}; cat live.log pids"
