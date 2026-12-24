@@ -38,7 +38,7 @@ Each program that `oldcad` supports gets all five:
 | [T-Square 2.3 SS](t-square/) | no, layout known | yes | yes | belt drive, being planned | being planned |
 | [OCAD 6](ocad/) | no, layout known | yes | yes | water pipes on a farm | being recorded |
 | [SURFCAM 6.1 demo](surfcam/) | no, layout known | yes, by its converter; the demo's own files are scrambled | yes | ventilator cowl | made, not uploaded |
-| [IntroCAD 2.0](introcad/) | no, layout known | yes | yes | plan of a bedroom, being planned | being planned |
+| [IntroCAD 2.0](introcad/) | no, layout known | yes | yes | plan of a bedroom | being recorded |
 | VariCAD 9 trial | no, layout known | being learned, files stay private | | | |
 | CC-SURVeyor 4 | no, layout known | being learned | | | |
 | Rad CAD | no, layout known | being learned | | | |
