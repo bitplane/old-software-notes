@@ -38,7 +38,7 @@
 | Move an end, move, cut, meet | F7 O, J, V, X | O, J, V, X | ~3 | 4 | yes | two lines made to meet looks best |
 | Delete, bring back | F7 D, S | U, Alt-U | 1 | 3 | yes | |
 | Quick move | | Q | 6 | 1 | care | clear each field, and Enter in each |
-| Grid and snap | F6 G, F6 S | | ~4 | 3 | care | doesn't hold dimension points or object origins |
+| Grid and snap | F6 G, F6 S | | ~4 | 3 | care | doesn't hold dimension points or object origins, but Alt-S puts the cursor on the grid once, also while a dimension is being pulled |
 | Shift for level and upright | | Shift | 0 | 2 | yes | |
 | Zoom, pan, all, 10 views | F5 | W, Z, P, Shift-F1.. | ~3 | 3 | care | the zoom number works the opposite way to the manual |
 | Full-screen cross | | K | 1 | 2 | yes | |
@@ -64,6 +64,6 @@
 | Messages and pauses in macros | read about only |
 | Sideways printing, paper sizes, print modes | the choices were seen, not used |
 | Saving a font (F4 F S) | |
-| Suspend key S, element before (Alt-G), snap once (Alt-S) | |
+| Suspend key S, element before (Alt-G) | |
 | Very large drawings | the largest one tried was the program's own house, 6 KB |
 | CGA, Hercules, Super VGA | only plain VGA was used |

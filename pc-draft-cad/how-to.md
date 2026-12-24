@@ -83,7 +83,7 @@ Most drawing goes: put the cursor at the start, press the key, move to the end, 
   - In feet and inches there are three fields. The last, for 16ths, holds two characters, so -13 becomes -1. Decimal inches (F6 U D, precision 4) has one field and no such trouble, and is quicker.
 - A new program start has the base point at (16000, 13300). It is saved with each view. `Alt-B` moves it.
 - **Opening a menu moves the cursor to the nearest pixel.** At the first view, that is up to 2 units off. For exact places use the single keys, a closer view, or multiples of 4 units.
-- **Snap** (F6 S) puts each point on the nearest grid dot, and the grid (F6 G) starts from the base point. With a grid of 12 pixels, a whole plan was drawn by mouse with nothing typed. The cursor itself still moves freely. **Snap doesn't work for everything:** the origins of new objects and copies, and the points of dimensions, stayed where the mouse was, so a wall of 120 was measured as 119.5. Type those with `Q`.
+- **Snap** (F6 S) puts each point on the nearest grid dot. The dots are at whole multiples of the spacing from 0,0, not from the base point. With a grid of 12 pixels, a whole plan was drawn by mouse with nothing typed. The cursor itself still moves freely. **Snap doesn't work for everything:** the origins of new objects and copies, and the points of dimensions, stayed where the mouse was, so a wall of 120 was measured as 119.5. Press **Alt-S** first: it puts the cursor on the grid once, also while a dimension is being pulled. With it at both ends the figures came out exact. Or type the place with `Q`.
 - **Shift**, held down while a line is pulled, keeps it level or upright.
 
 ## 6. Drawing
@@ -103,7 +103,7 @@ Most drawing goes: put the cursor at the start, press the key, move to the end, 
 | Text | place, `T`, words, Enter, angle, Enter, size, Enter | size 1 is about 5 inches at the first scale. Turns go anticlockwise |
 | Dimension from two places | first place, `D`, `H` or `V`, `C`, second place, Enter, place for the line, Enter, size, Enter | the figure writes itself |
 | Dimension of a line | choose the line, put the cursor **where the dimension goes**, `D` `H` `E`, size, Enter | the manual has this in another order |
-| Pattern | corner, `Alt-F`, corner, Enter, choose the pattern, Enter | needs a library or an object. `LIB\PATTERN1.LIB` has 14 patterns |
+| Pattern | corner, `Alt-F`, corner, Enter, choose the pattern, Enter | needs a library or an object. `LIB\PATTERN1.LIB` has 14 patterns. The names run down two rows and then on to the right: Right goes to the next column, Down to the other row |
 
 **Double line ends** (`pictures/double-line-ends.png`): 0 both lines stop at the end, 1 the first line runs on and the second stops short, 2 the other way round, 3 both stop short. "Over" and "short" are half the gap. With them, corners of walls meet neatly. The first line is the one on the left as you look from the first end to the second. For an exactly upright line, 1 and 2 change places. The program keeps every double line from left to right, and doesn't swap the two numbers if you drew it the other way.
 
@@ -183,7 +183,9 @@ F5 V asks for a view's number, but counts from 0: 3 gave view 4.
 
 In metric, one scale unit is **10 cm**: at scale 0.125, 200 units are 2.50 m.
 
-The settings are kept in `DRAFT3.CFG`, not in the drawing. So the same drawing can show its dimensions in feet or in metres.
+The windows for the grid, line width and gap have a field each for feet, inches and parts. They stay open after the last one, until Escape.
+
+The settings are kept in `DRAFT3.CFG`, not in the drawing. So the same drawing can show its dimensions in feet or in metres. The file is written on leaving the program, and holds the colours, and whether snap is on. The next F6 S then turns snap **off**. Keep a copy of the first `DRAFT3.CFG` to get back to the start.
 
 ## 12. Files (F4)
 
@@ -223,7 +225,7 @@ F8 O sets it up, F8 P prints. A separate small program does the work:
 - Layers that are off aren't printed.
 - GEM Draw needs `GEM--DRV.EXE`, which only came with the registered version, so it couldn't be tried. The DXF reader is the same.
 
-**Cost report,** F8 C: put names and prices in `OBJCOST.DAT`, a text file with an object's name on one line and its price on the next. It counts how often each object was placed, and writes a list with totals to F8 O D. It worked at once, and is a nice surprise in such a small program.
+**Cost report,** F8 C: put names and prices in `OBJCOST.DAT`, a text file with an object's name on one line and its price on the next. It counts how often each object was placed, and writes a list with totals to F8 O D. At the DOS prompt, `OBJCOST DWG\NAME.DWG` shows the same list on the screen. Copies that only decorate the sheet are counted too. It worked at once, and is a nice surprise in such a small program.
 
 ## 14. Recorded keys (macros)
 
