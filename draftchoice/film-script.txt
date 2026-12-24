@@ -1,0 +1,35 @@
+# chapter|id|line|extra seconds of picture after it
+Opening|a1|There's an old wagon standing in the grass here, and it throws the only shade for miles. I ate my dinner in it. The least I can do is draw the thing.|0
+Opening|a2|I'm using Draft Choice, a DOS program from nineteen ninety four. This copy's only for trying out, and it says so every time it starts. Press C to go on.|0
+Opening|a3|Every command has a letter in red. Press the red letters, or click the little pictures down the side. Comes to the same thing.|0
+The sheet|b1|File, New. Letter paper. Set the units to feet and inches, then three feet of wagon to one inch of paper.|0
+The sheet|b2|From here on you give it the real sizes. It does the shrinking.|0
+The sheet|b3|Turn on the grid, and the snap, at a quarter of a foot. Now your corners meet, even with an unsteady hand.|0
+The sheet|b4|I set my layers up ahead of time. Wood, canvas, wheels, grass, each with a color. Pick one, and what you draw goes there.|0
+The wagon|c1|The box comes first. Choose a hatch with level lines, and that'll do for planks. Click four corners, then C closes it.|0
+The wagon|c2|The canvas is the same command, set to a curve. Click along the top, and it bends to suit. A solid fill makes it cloth.|0
+The wagon|c3|Leave the bottom open. The fill runs straight across, and the line stays flat.|0
+The wagon|c4|Three thin lines for the bows. When you know the spot, you can type it. Across, a comma, then up.|0
+The wheels|d1|Zoom in for the wheels. Image, Window, and two corners.|0
+The wheels|d2|Circle. Click the middle, then type R and the radius. Two and a quarter feet. That's a wheel up to your chest.|0
+The wheels|d3|Then a hub, and one spoke.|0
+The wheels|d4|Edit, Array, circular. Eleven copies, around the hub. That's all the spokes, and you only had to draw one.|0
+The wheels|d5|Image, All brings back the whole sheet. The front wheel's smaller, so it can swing under the box when she turns. Copy the big one forward, and scale it to point eight.|0
+The wheels|d6|A tape is a line with some width to it. Three inches makes a good pole. Run one out front, and one back to the other axle.|0
+The wheels|d7|It leaves a little cross every place you click. Image, Update sweeps them off.|0
+The barrel|e1|There's a water barrel on the side. Six corners, a solid fill, and two hoops.|0
+The ground|f1|The ground is one long strip, with a slanting hatch.|0
+The ground|f2|Now a flower, up close. One petal, and the array carries it round. Then a stem.|0
+The ground|f3|Symbol, Make. Put a window around it, name it, and click where the stem meets the dirt.|0
+The ground|f4|After that it works like a stamp. Say how big, and click.|0
+The ground|f5|Grass is one tuft, and the array again, for twenty two of them. This time tell it to follow a path, and pick the top of the ground.|0
+From behind|g1|Now go around back. The box is narrow from here, and the canvas stands up in an arch.|0
+From behind|g1b|There's a hole in the end, to let the air through. Solid gray won't show on the white, because the colors mix. A dotted fill will.|0
+From behind|g2|You see the wheels edge on. Draw one thin box, and copy it across.|0
+The sizes|h1|Measure, Dimension. Click one end, then the other. Eleven feet. If you drew it wrong, here's where you find out.|0
+The sizes|h2|Five and a half across the wheels, and ten and a half to the top. You could stand up in there.|0
+The sizes|h3|A leader points at a thing, so you can say what it is.|0
+The sizes|h4|The big letters are a second font. Next time you start up, load it again before you open the drawing, or there won't be a title.|0
+Saving|i1|Put the grid away, and save it. Do that before you go to File, New, or File, Load. Neither one asks. The sheet just goes, and your work with it.|0
+Saving|i2|And if you mean to send a drawing to some other program, don't put a thick outline on a box. It can stop halfway, and never come back.|0
+Saving|i3|The shade's gone around to the far side of the wagon now. I believe I'll go and sit with it.|2
