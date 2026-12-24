@@ -19,12 +19,18 @@ Each program that `oldcad` supports gets all five:
 
 | Program | Reader | Plain test data | Guide | Showpiece | Film |
 |---|---|---|---|---|---|
-| [X-CAD 2000](x-cad-2000/) | 2D yes, 3D no | 2D yes | yes | wind pump, not added yet | being recorded |
+| [X-CAD 2000](x-cad-2000/) | 2D yes, 3D no | yes, 3D model not read yet | yes | wind pump | made, not uploaded |
 | [DraftChoice 2.15](draftchoice/) | no, layout known | no | being written | | |
 | [ProtoCAD 3D 2.0](protocad-3d/) | no, layout known | being made | being written | | |
 | [DESI-III](desi-iii/) | no, layout not known | being made | being written | | |
+| NorthCAD-3D (`northcad-3d/`) | no, layout not known | being made | being written | | |
+| PC-Draft-CAD 3 (`pc-draft-cad/`) | no, layout known | being made | being written | | |
+| ST-CAD (`st-cad/`) | no, layout known | being made | being written | | |
+| GammaCAD (`gammacad/`) | no, layout not known | being made | being written | | |
+| CadStd Lite (`cadstd-lite/`) | no, layout not known | being made | being written | | |
+| CAD Vantage 1.00 (`cad-vantage/`) | no, layout not known | being made | being written | | |
 
-Next in line: NorthCAD-3D (DOS, shareware) and ST-CAD (Atari ST, shareware). The shared drawing model has to be reviewed before more readers are written, and `oldcad` stays private until there is something to show.
+Next in line: the demos of DynaCADD and Aegis Draw (Amiga, neither can save), Generic CADD and DesignCAD (DOS). The shared drawing model has to be reviewed before more readers are written, and `oldcad` stays private until there is something to show.
 
 ## Drawing programs
 
