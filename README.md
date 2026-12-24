@@ -20,7 +20,7 @@ Each program that `oldcad` supports gets all five:
 | Program | Reader | Plain test data | Guide | Showpiece | Film |
 |---|---|---|---|---|---|
 | [X-CAD 2000](x-cad-2000/) | 2D yes, 3D no | yes, 3D model not read yet | yes | wind pump | [YouTube](https://youtu.be/cnmJWEe4sgk) |
-| [DraftChoice 2.15](draftchoice/) | no, layout known | made, not in oldcad yet | yes | covered wagon | [YouTube](https://youtu.be/uxTnX42DiwM) |
+| [DraftChoice 2.15](draftchoice/) | no, layout known | yes | yes | covered wagon | [YouTube](https://youtu.be/uxTnX42DiwM) |
 | [ProtoCAD 3D 2.0](protocad-3d/) | no, layout known | made, not in oldcad yet | yes | chess pieces, being made | being recorded |
 | [DESI-III](desi-iii/) | no, layout known | being made | being written | | |
 | [NorthCAD-3D](northcad-3d/) | no, layout known | yes | yes | sailing boat | [YouTube](https://youtu.be/gBHtIS_sZrs) |
