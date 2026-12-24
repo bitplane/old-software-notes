@@ -290,7 +290,9 @@ Group copies, turns and scales many objects at once. To make a wheel with twelve
 
 With exactly the same place as the origin, or without Translate, nothing is copied. The hair doesn't show, but it's in the file.
 
-Choose One area even for a single object. One item doesn't ask for the origin, and turns the copies round the object's own point.
+To turn copies round a point, choose One area even for a single object. One item doesn't ask for the origin, and turns the copies round the object's own point. To put one copy somewhere else, One item is the safer choice: click the object, tick Translate and Copy, and type the new place of the marked point. The copy goes to the active layer. An area sometimes missed the object inside it, or took the one beside it, and we don't know why.
+
+While an area is being stretched, stay on the sheet. When its corner ran off to the edge, neither button ended it, and the program had to be started again.
 
 When shapes with fills lie on top of each other, the copies can come out in the other order, with the top one below. Draw them side by side, or copy the lower one first.
 
