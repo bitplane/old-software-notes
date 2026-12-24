@@ -1,0 +1,3 @@
+#!/bin/bash
+# b CMD - runs on EMU_HOST in the work folder
+ssh -o ClearAllForwardings=yes EMU_HOST "cd ~/tmp/cadstd-lite-learn; $*"

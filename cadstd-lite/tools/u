@@ -1,0 +1,5 @@
+#!/bin/bash
+# u CMDS... - ui.py on EMU_HOST, then fetches the shots it named
+q=(); s=(); for a in "$@"; do q+=("$(printf %q "$a")"); [[ $a == shot* ]] && { set -- $a; s+=($2); }; done
+ssh -o ClearAllForwardings=yes EMU_HOST "cd ~/tmp/cadstd-lite-learn; python3 ui.py ${q[*]}"
+for n in "${s[@]}"; do scp -q -o ClearAllForwardings=yes EMU_HOST:tmp/cadstd-lite-learn/shots/$n.png ~/tmp/cadstd-lite-learn/shots/; done
