@@ -2,7 +2,7 @@
 
 ## In short
 
-**One film of about 4 and a half minutes**, showing nearly everything. It's the smallest of the CAD programs so far: one drawing tool and about 25 commands.
+**One film of about 4 and a half minutes**, showing nearly everything. It's the smallest of the CAD programs so far: one drawing tool and 27 commands.
 
 ## Counts
 

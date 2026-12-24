@@ -21,7 +21,7 @@ DOSBox-X with a plain VGA PC does it: `machine=svga_s3`, 486, `cycles=fixed 2500
 2. Copy the `.N3D` files into the drawings folder. **NORTHCAD.N3D must be there**, as new drawings start as a copy of it.
 3. Start `NORTHCAD` from its own folder.
 4. **File Directory Configuration**, and type the drawings folder, 2 to 40 letters. It comes set to `B:`.
-5. **Graphics Mode Configuration**, and VGA. It comes set to something smaller.
+5. **Graphics Mode Configuration**, and VGA.
 6. **Save Current Configuration**, Yes. This goes into NORTHCAD.CFG.
 
 | Mode | Screen | Colours |
@@ -197,7 +197,7 @@ Both were drawn in the 3D view, 30 degrees round and 20 up, by cursor keys alone
 | Shed | 26 | 37 | 339 | 114 | 4.4 |
 | Mast | 33 | 45 | 559 | 167 | 5.1 |
 
-The program is never slow: a redraw is instant at the speed of a 486. All the time goes into moving the cursor. 10 to 12 keys go into each point.
+The program is never slow: a redraw of drawings this size is instant at the speed of a 486. All the time goes into moving the cursor. 9 to 12 keys go into each point.
 
 ## 11. The scripts
 
