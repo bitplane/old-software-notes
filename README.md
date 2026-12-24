@@ -34,7 +34,7 @@ Each program that `oldcad` supports gets all five:
 | [ArCon+ 5.04](arcon/) | no, layout mostly known | yes | yes | bakery with a flat above | [YouTube](https://youtu.be/wrbU9-x54cY) |
 | [DesignWorkshop Lite 1.8](designworkshop/) | no, layout known | yes | yes | bird-watching hide on stilts | being recorded |
 | [CADKEY Light 7](cadkey-light/) | no, layout known | yes | yes | bearing stand | [YouTube](https://youtu.be/Iavknt5-ZH4) |
-| [Hullform 3.28A](hullform/) | no, layout known | yes | yes | rowing boat, being planned | being planned |
+| [Hullform 3.28A](hullform/) | no, layout known | yes | yes | rowing boat | being recorded |
 | T-Square | no, layout known | being checked | | | |
 
 Next in line: the demos of Generic CADD 6 (DOS), DynaCADD and Aegis Draw (Amiga). None of them can save, so they'd give a guide and a film, but no test data. The DesignCAD 2-D demo is only a slide show, and the ProCAD+ demo can't save. The shared drawing model has to be reviewed before more readers are written, and `oldcad` stays private until there is something to show.
