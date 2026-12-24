@@ -1,0 +1,27 @@
+# chapter|id|line|extra seconds of picture after it
+Opening|a1|There's a little boat tied up at the landing, with her sails still set. I'd like to get her down before somebody takes her out.|0
+Opening|a2|This is NorthCAD three D, for DOS, from nineteen ninety one. It draws straight lines. That's all it draws, so you want something with corners.|0
+Opening|a3|There's no mouse. Up and down pick from the list, and Return does it. For a new drawing, press F one and give it a name.|0
+Opening|b1|First, stand where you can see two sides and the top. X Y Z, V P. Right six times, up twice, and Return.|0
+Hull|c1|Now, Lines. You can't type in where a corner goes. You count steps. F nine sets the size of a step, and two hundred will do.|0
+Hull|c2|The cursor stays on one flat sheet at a time. This one goes across and up. Press D, and it's across and away. D again, away and up. The long white lines show you which.|0
+Hull|c3|Watch X, Y and Z, down at the right. Trust them before your eye. There's the point of the bow. Return.|0
+Hull|c4|Every Return is a corner, and the next line starts from there. Down the far side, across the stern, and home up the near one.|0
+Hull|c5|The bottom's the same shape, only smaller, and lower down. Finish it by running up to the bow. Then Escape lets go of the line.|0
+Joining up|d1|Now the short ones, from the top edge to the bottom. F four looks from the side. Get close, press the period, and it jumps to the nearest corner.|0
+Joining up|d2|Nearest to look at, that is. From the side, one corner hides right behind another, and it took the far one. F two takes you back, and there's your mistake.|0
+Joining up|d3|Erase line. It puts dots on the one it means. If that's the wrong one, the space bar moves it along. When it's right, press Return.|0
+Joining up|d4|So do it from here, where no two corners line up. Three steps, period, Return. There's six, and now she's a hull.|0
+Rigging|e1|New color, yellow. The mast stands on the bottom, ahead of the middle, and goes up twenty steps.|0
+Rigging|e2|The boom's swung out over the side. F five looks straight down, and you can press it with the line still in your hand.|0
+Rigging|f1|A sail's three corners. F four again, so you can see how tall it is. Up the mast, then down and back.|0
+Rigging|f2|Same line, still not let go. F five, and three steps out to meet the boom. Return, and then close it up.|0
+Rigging|f3|The little one in front goes the same way.|0
+Rigging|g1|A seat across the middle. A rudder off the back, and a stick to steer her by.|0
+Colors|h1|She never had pink sails. Colors, foreground, number four. Right goes through the colors one at a time, and the boat changes while you look. Red's about it.|0
+Colors|h2|Then the background. Eleven's blue, and she's got some water under her.|0
+Saving|i1|Save it now. When you go to leave, all it asks is whether you're going. It won't tell you that you never saved.|0
+All round|j1|View menu, plan view. That's from above, from the front, from the side, and the way you drew her, all at once.|0
+All round|j2|It doesn't hide the far side, and far things don't get any smaller. An open boat can stand that. A house would be a tangle.|0
+All round|j3|Go once around her. While you're turning you only see three sticks, marked front, top and right. Press Return, and the boat comes back.|0
+All round|j4|Thirty eight lines, and every one of them straight. Here comes a fellow down the path with the oars. I got her just in time.|1
