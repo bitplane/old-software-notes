@@ -1,0 +1,3 @@
+#!/bin/bash
+# mm COLS NAME... - joins pictures on EMU_HOST into shots/mm.png and fetches it
+c=$1; shift; ssh -o ClearAllForwardings=yes EMU_HOST "cd ~/tmp/st-cad-learn/shots; montage $(printf '%s.png ' "$@") -tile ${c}x -geometry +4+4 -background '#335' mm.png"; scp -q -o ClearAllForwardings=yes EMU_HOST:tmp/st-cad-learn/shots/mm.png ~/tmp/st-cad-learn/shots/

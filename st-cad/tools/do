@@ -1,0 +1,4 @@
+#!/bin/bash
+# do PICTURE... < script - on the laptop: sends stc.py, runs the script on EMU_HOST and fetches the named pictures
+cd ~/tmp/st-cad-learn; scp -q -o ClearAllForwardings=yes tools/*.py EMU_HOST:tmp/st-cad-learn/tools/; ssh -o ClearAllForwardings=yes EMU_HOST 'cd ~/tmp/st-cad-learn/tools; ./go'
+for i in "$@"; do scp -q -o ClearAllForwardings=yes EMU_HOST:tmp/st-cad-learn/shots/$i.png shots/; done
