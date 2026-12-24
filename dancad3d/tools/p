@@ -1,0 +1,21 @@
+#!/bin/bash
+# p < python - runs python on EMU_HOST with s = the hand (PC awake), then fetches the pictures taken with shot('x') as one sheet work/v.png. T=seconds allowed, SPEED=how fast the hand moves, COLS
+cd $HOME/tmp/dancad3d-learn; exec 9>work/.lock; flock -n 9 || { echo "another run is still going"; exit 9; }
+{ cat <<'P'
+import sys,time,math,os; sys.path.insert(0,os.path.expanduser('~/tmp/dancad3d-learn'))
+from dclib import *
+awake(1); s=DC(speed=float(os.environ.get("SPEED","3")))
+open(D+'/shots/new.txt','w').close()
+def shot(n,box=None): im=grab(); im=im.crop((0,0,720,400) if np.asarray(im)[:,644:].any() else (0,0,640,350)); (im.crop(box) if box else im).save(f'{D}/shots/{n}.png'); print(n,file=open(D+'/shots/new.txt','a'))
+try:
+P
+sed 's/^/    /'; cat <<'P'
+    pass
+except Problem as e: print('PROBLEM',e); shot('problem')
+finally: s.close(); awake(0)
+P
+} > work/run.py
+S="ssh -o ClearAllForwardings=yes -o ControlMaster=auto -o ControlPersist=300 -o ControlPath=$PWD/work/ssh.sock"
+rsync -q -e "$S" dclib.py sheet.py work/run.py EMU_HOST:tmp/dancad3d-learn/
+$S EMU_HOST 9>&- "cd tmp/dancad3d-learn && LIST='$LIST' SPEED=${SPEED:-3} timeout ${T:-110} python3 -u run.py; python3 -I sheet.py ${COLS:-2}"; rc=$?
+rsync -q -e "$S" EMU_HOST:tmp/dancad3d-learn/shots/v.png work/v.png; exit $rc

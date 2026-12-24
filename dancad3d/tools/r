@@ -1,0 +1,3 @@
+#!/bin/bash
+# r COMMAND... - runs a command on EMU_HOST in ~/tmp/dancad3d-learn
+exec ssh -o ClearAllForwardings=yes -o ControlMaster=auto -o ControlPersist=300 -o ControlPath=$HOME/tmp/dancad3d-learn/work/ssh.sock EMU_HOST "cd ~/tmp/dancad3d-learn && $*"
