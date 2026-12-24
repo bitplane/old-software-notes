@@ -1,0 +1,10 @@
+#!/bin/bash
+# dd NAME... - shows which header words differ between each saved drawing and the one before it
+cd $HOME/tmp/northcad-3d-learn; for n; do rsync -q -e "ssh -o ClearAllForwardings=yes -o ControlPath=$PWD/work/ssh.sock" $EMU_HOST:tmp/northcad-3d-learn/c/NC/DRAWINGS/$n.N3D nd/; done; python3 -I - "$@" <<'P'
+import sys,os; sys.path.insert(0,os.path.expanduser('~/tmp/northcad-3d-learn/tools'))
+from n3dlist import load
+p=None
+for n in sys.argv[1:]:
+    d=load(f'nd/{n}.N3D'); d['rest']=d['b'][d['rest']:]; d.pop('b')
+    print(n,'' if p is None else {k:(p[k],d[k]) for k in d if d[k]!=p[k] and k!="rest"}); p=d
+P

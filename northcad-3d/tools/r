@@ -1,0 +1,3 @@
+#!/bin/bash
+# r COMMAND... - runs a command on the emulator machine in ~/tmp/northcad-3d-learn with the hidden display set up
+exec ssh -o ClearAllForwardings=yes -o ControlMaster=auto -o ControlPath=$HOME/tmp/northcad-3d-learn/work/ssh.sock -o ControlPersist=600 $EMU_HOST "cd ~/tmp/northcad-3d-learn && . ./hidden-display.sh && export DISPLAY=:191 && $*"

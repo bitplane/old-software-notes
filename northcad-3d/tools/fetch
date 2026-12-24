@@ -1,0 +1,3 @@
+#!/bin/bash
+# fetch NAME... - copies drawings from the PC to nd/ and lists them
+cd $HOME/tmp/northcad-3d-learn; for n; do rsync -q -e "ssh -o ClearAllForwardings=yes -o ControlPath=$PWD/work/ssh.sock" $EMU_HOST:tmp/northcad-3d-learn/c/NC/DRAWINGS/$n.N3D nd/; done; python3 -I tools/n3dlist.py $(for n; do echo nd/$n.N3D; done)
