@@ -52,7 +52,7 @@
 | Move to another layer | `A L` | 8.7 | 4 | yes | flowers turned red |
 | Edit points of a joined line | `A O` | ~8 | 2 | care | Double spoils closed boxes |
 | Change units of a dimension | `A U` | ~6 | 2 | yes | |
-| Align | `A G` | ~8 | 2 | care | the letter O is not OK |
+| Align | `A A` | ~8 | 2 | care | the letter O is not OK |
 
 ## Looks
 
