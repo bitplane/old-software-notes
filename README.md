@@ -23,7 +23,7 @@ Each program that `oldcad` supports gets all five:
 | [DraftChoice 2.15](draftchoice/) | no, layout known | made, not in oldcad yet | yes | covered wagon, being planned | being planned |
 | [ProtoCAD 3D 2.0](protocad-3d/) | no, layout known | being made | being written | | |
 | [DESI-III](desi-iii/) | no, layout not known | being made | being written | | |
-| [NorthCAD-3D](northcad-3d/) | no, layout known | made, not in oldcad yet | yes | sailing boat, being planned | being planned |
+| [NorthCAD-3D](northcad-3d/) | no, layout known | made, not in oldcad yet | yes | sailing boat, being made | being recorded |
 | PC-Draft-CAD 3 (`pc-draft-cad/`) | no, layout known | being made | being written | | |
 | ST-CAD (`st-cad/`) | no, layout known | being made | being written | | |
 | [GammaCAD 3.00](gammacad/) | no, layout known | made, not in oldcad yet | yes | steam locomotive, being planned | being planned |
