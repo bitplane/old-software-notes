@@ -21,7 +21,7 @@ Each program that `oldcad` supports gets all five:
 |---|---|---|---|---|---|
 | [X-CAD 2000](x-cad-2000/) | 2D yes, 3D no | yes, 3D model not read yet | yes | wind pump | made, not uploaded |
 | [DraftChoice 2.15](draftchoice/) | no, layout known | made, not in oldcad yet | yes | covered wagon, being made | being recorded |
-| [ProtoCAD 3D 2.0](protocad-3d/) | no, layout known | being made | being written | | |
+| [ProtoCAD 3D 2.0](protocad-3d/) | no, layout known | made, not in oldcad yet | yes | chess pieces, being planned | being planned |
 | [DESI-III](desi-iii/) | no, layout not known | being made | being written | | |
 | [NorthCAD-3D](northcad-3d/) | no, layout known | yes | yes | sailing boat | made, not uploaded |
 | [PC-Draft-CAD 3](pc-draft-cad/) | no, layout known | made, not in oldcad yet | yes | blacksmith's workshop, being made | being recorded |
