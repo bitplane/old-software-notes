@@ -1,0 +1,3 @@
+#!/bin/bash
+# g NAME... - copies files from C:\PROTOCAD on the PC to drawings/ here
+cd $HOME/tmp/protocad-learn; exec rsync -q -e "ssh -o ClearAllForwardings=yes -o ControlPath=$PWD/work/ssh.sock" $(printf 'EMU_HOST:tmp/protocad-learn/c/PROTOCAD/%s ' "$@") drawings/

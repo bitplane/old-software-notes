@@ -1,0 +1,5 @@
+#!/bin/bash
+# start - restarts the PC with ProtoCAD running in VGA mode, opening notice closed
+cd $HOME/tmp/protocad-learn; ./up 'date 06/15/1994;cd \protocad;pc3d /EV' >/dev/null; NOSHEET=1 ./p <<'P'
+s.key('Return'); time.sleep(1.5)
+P

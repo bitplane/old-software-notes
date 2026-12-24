@@ -1,0 +1,4 @@
+#!/bin/bash
+# bg SECONDS < python - as p, for long jobs: waits up to SECONDS here
+cd $HOME/tmp/protocad-learn; cat > work/bg.in; (T=${1:-300} ./p < work/bg.in > work/bg.log 2>&1; echo "exit $?" >> work/bg.log) &
+sleep 2; for i in $(seq 110); do flock -n work/.lock true && break; sleep 1; done; cat work/bg.log

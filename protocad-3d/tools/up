@@ -1,0 +1,4 @@
+#!/bin/bash
+# up [DOS command] - (re)starts the PC on the emulator machine and gives it a command to start with, for example: up proto.bat
+cd $HOME/tmp/protocad-learn; rsync -q -e "ssh -o ClearAllForwardings=yes -o ControlPath=$PWD/work/ssh.sock" pc.conf boot.sh EMU_HOST:tmp/protocad-learn/
+./r "[ -s pids ] && { read _ u < pids; [ -n \"\$u\" ] && kill -CONT \$u; touch stop; sleep 3; }; rm -f pos.txt; (AUTO='$*' CYCLES=${CYCLES:-25000} setsid nohup ./boot.sh ${T:-14400} > live.log 2>&1 < /dev/null &); sleep ${BOOT:-7}; cat live.log pids"

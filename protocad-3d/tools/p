@@ -1,0 +1,22 @@
+#!/bin/bash
+# p < python - runs python on the emulator machine with s = the hand (PC awake), then puts the pictures taken with shot('x') side by side and fetches the sheet as work/v.png. COLS, SCALE, T=seconds allowed, SPEED=how fast the hand moves
+cd $HOME/tmp/protocad-learn; exec 9>work/.lock; flock -n 9 || { echo "another run is still going"; exit 9; }
+{ cat <<'P'
+import sys,time,math,os; sys.path.insert(0,os.path.expanduser('~/tmp/protocad-learn'))
+from pc3d import *
+awake(1); s=Pc3d(speed=float(os.environ.get("SPEED","3")))
+open(D+'/shots/new.txt','w').close()
+def shot(n,box=None): im=grab(); (im.crop(box) if box else im).save(f'{D}/shots/{n}.png'); print(n+'.png',file=open(D+'/shots/new.txt','a'))
+s.esc(2)
+try:
+P
+sed 's/^/    /'; cat <<'P'
+    pass
+except Problem as e: print('PROBLEM',e); shot('problem')
+finally: s.close(); awake(0)
+P
+} > work/run.py
+S="-o ClearAllForwardings=yes -o ControlPath=$PWD/work/ssh.sock"
+./r true; rsync -q -e "ssh $S" pc3d.py practice.py hand.py sheet.py work/run.py EMU_HOST:tmp/protocad-learn/
+./r "SPEED=${SPEED:-3} timeout ${T:-110} python3 -u run.py"; rc=$?
+[ -n "$NOSHEET" ] || { ./r "[ -s shots/new.txt ] && python3 -I sheet.py ${COLS:-2} ${SCALE:-1} \$(cat shots/new.txt)" && rsync -q -e "ssh $S" EMU_HOST:tmp/protocad-learn/shots/v.png work/; }; exit $rc
