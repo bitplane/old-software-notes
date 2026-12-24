@@ -1,0 +1,5 @@
+#!/bin/bash
+# g2 COLS SCALE NAMES -- WORDS... - (laptop) like g, then put the named pictures on one sheet a.png
+c=$1; s=$2; shift 2; n=(); while [ "$1" != -- ]; do n+=("$1"); shift; done; shift
+q=$(printf '%q ' "$@"); ssh EMU_HOST "cd tmp/cadre-learn; export PATH=\$PWD/tools:\$PATH; wake; m $q; nap; cd shots; montage $(printf '%s.png ' "${n[@]}") -resize $s +dither -colors 128 -tile ${c}x -geometry +0+0 PNG8:a.png" 2>&1 | grep -v 'bind\|forward\|channel_setup'
+rsync -a EMU_HOST:tmp/cadre-learn/shots/a.png ~/tmp/cadre-learn/shots/ 2>/dev/null

@@ -1,0 +1,65 @@
+# CADRE's files, from our own test models
+
+The questions of `cadre-model.md` in the formats notes, tried out in CADRE 1.02 with models that we typed ourselves (`tests/data/cadre` in oldcad). "Checked" means that the file was saved by the program, matched what was typed, and that a separate frame program written for this (`tools/fecheck.py`) gave the same movements as the program, to about one part in ten million.
+
+## Which way is up, and how a beam is turned
+
+**No axis is up by itself.** All three are alike for the sums, and there is no gravity: a load has a direction because you type it as X, Y or Z. In the picture, before you turn it, **X runs to the right and Y runs up**, so a load of -Y bends a beam down on the screen. Z comes towards you, right-handed. The program's own samples also have Y up.
+
+**The third point.** Checked with four equal beams that differ only in their third point (`TURNED`), each with the same load of 300 N down on its end:
+
+| Third point, seen from the beam (along X) | Down | Sideways, Z | What it shows |
+|---|---|---|---|
+| straight up, +Y | 0.6614 | 0 | EIz is the one that resists bending in the plane of the three points |
+| +Z | 1.4881 | 0 | turned by 90 degrees, EIy does |
+| up, leaning 30 degrees towards +Z | 0.8681 | +0.3580 | the beam gives way towards its weak side |
+| up, leaning 30 degrees towards -Z | 0.8681 | -0.3580 | the mirror image, so the sign is settled |
+
+So: x runs from the first node to the second. z = x × (third point - first node), y = z × x. y lies in the plane of the three points, on the side of the third point. How far away the third point is makes no difference. Any node can be the third point, also one of the structure's own (`LOADS6`, `SPACE`).
+
+**Watch the names.** `EIz` is about the beam's own z axis. A bar that stands 60 high and 40 wide, with its third point straight above it, needs the big number (40 × 60³ / 12) in EIz, not in EIy.
+
+## Units
+
+None are named in the file, and the program never asks. It only multiplies, so any set works that belongs together. Checked in N and mm, and in pounds and inches (`INCHES`). Turning is in radians. Frequencies are in cycles per second if the masses fit: tonnes for N and mm, kg for N and m, and lb·s²/in for pounds and inches.
+
+## Changes for the page
+
+1. **The results end in `.DTA`**, not `.DT`. `.DT_` is only the packed name on the disk.
+2. **The 7th number of `[Size]` is the number of values in the second line of a beam**: 4 if all beams are straight, 8 if there is a pinned or tapered one. The program's own report calls it "Properties per Element". With 8, straight beams are padded with four zeros. The 6th was always 3 in our files, and is 0 in two of the samples. It isn't known. *(guess: nodes per element)*
+3. **`[Size]` has two lines in our files, not three**: the counts, and one line of 32 zeros. The samples were made by an older version: `0,0` and a line of 30 zeros. A reader should look for the next line in brackets.
+4. **Type 2 is the tapered beam** (`TAPER`). Its eight values are AE, EIy, EIz and JG at the first node, then the same four at the second. They run in a straight line in between, and the bending is right for that: 1.0690 against 1.0690 worked out by integration.
+5. **Type 3, the last four values** are about y and z at the first node, then y and z at the second, as the page has it. Checked with one pin at a time (`PINS`). **Values between 0 and 1 are allowed**: f means a spring of K = 2 EI / L × f / (1 - f) between the joint and the beam's end.
+6. **A definition isn't in quotes**: name, type, then 4 or 8 values. For a straight beam there are four empty places after its four values (`,,,,`). A name can't hold a comma, as far as we could see. *(not tried)*
+7. **A support can also be a movement.** A number other than 0 and `1E-90` pushes the node there: `-5` sinks it 5 mm, and 0.002 in the last place turns it by 0.002 radians (`SETTLE`).
+8. **Node numbers can have decimals and any order** (`IDENTS`).
+9. The title is in quotes. The program refuses quotes and commas in it, but **it can hold a line break**: Return in the title box is saved as one, and the file opens again (`TURNED`). So don't read the title as one line.
+10. **Nodes are sorted by number when the file is saved**, and the ones that no beam is joined to come last, marked 1. That is mostly the third points, but also a loose node (`EDITED`, node 101). The mark means "not joined", not "third point". Beams keep the order in which they were typed. When the screen editor splits one, the first part keeps its place and the second goes to the end.
+11. **`[SIC]` can't be trusted.** It holds the last such file the program made in that session, or `NoSIC`. In `OFFSETM.FEM` it says `vibrate.sic`, which belongs to another model.
+
+## A vibration model
+
+`[Operation]` is 3. `[Loads]` then holds a mark, 1 or 0, for each of the six directions that may move, and `[Inertia]` the masses:
+
+    node, mass, Ix, Iy, Iz, x, y, z
+
+x, y, z is the centre of the mass, as a place in the model and not as a distance from the node. In `OFFSETM` it is 950, -120, 680 for a node at 800, 0, 600. The moments of inertia are about that centre. Checked: all 8 frequencies are the same as ours, and so are the shapes. They were not with the centre put at the node. A mass only counts in the directions with a 1.
+
+## Results, `.DTA`
+
+Plain text, one value per line, or several with commas. There are no names in it, so it can only be read together with its `.FEM`. The nodes come in the order of the `.FEM`, without the ones at the end that no beam is joined to.
+
+- **Loads:** `6 x nodes, 1`, then six values for each node: X, Y, Z, and the turning about them. No forces are saved. The program works those out again.
+- **Vibration:** `6 x nodes, 3`. Then the number of modes, of directions marked, of nodes with a mass, and 0. Then for each mode its frequency in cycles per second and one value for each marked direction. After that, for each of the six directions of every node, one value for each mode. The size of a shape means nothing by itself.
+
+Results of a vibration without supports look the same (`VIBFREE`).
+
+## `.SIC`
+
+How much each marked direction moves for a load of 1 in another. First their number n, then the upper half of the table: n values for the first, n - 1 for the second, and so on. The program writes it by itself next to the model, before it works out a vibration.
+
+## Checked, but not explained
+
+- One of the program's own samples, a bridge with pinned joints, moves 9% differently in our sums. Its joints aren't held against turning, so the answer isn't well defined. All of our own models agree.
+- Two of its vibration samples, `MESH` and `TUNEFORK`, didn't come out the same as ours. That may be our reading of the older files.
+- The 6th number of `[Size]`, the line of 32 zeros, and the two zeros in the line of a beam aren't known. They never changed.

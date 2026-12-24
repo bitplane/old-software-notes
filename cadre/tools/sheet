@@ -1,0 +1,3 @@
+#!/bin/bash
+# sheet OUT COLS NAMES... - (EMU_HOST) put several pictures side by side, to look at them in one go
+cd $HOME/tmp/cadre-learn/shots; o=$1; c=$2; shift 2; montage "${@/%/.png}" -tile ${c}x -geometry +4+4 PNG8:$o.png

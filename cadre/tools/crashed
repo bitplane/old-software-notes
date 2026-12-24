@@ -1,0 +1,4 @@
+#!/bin/bash
+# crashed - (EMU_HOST) true if Wine shows its crash window or the program is gone
+export DISPLAY=:401; xdotool search --onlyvisible --name "Program Error|Wine Debugger" >/dev/null 2>&1 && exit 0
+xdotool search --onlyvisible --name "CADRE" >/dev/null 2>&1 && exit 1; exit 0

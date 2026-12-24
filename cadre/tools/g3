@@ -1,0 +1,4 @@
+#!/bin/bash
+# g3 COLS SCALE NAMES -- MODEL WORDS - like g2, but opens a model first
+C=$1; S=$2; shift 2; N=(); while [ "$1" != -- ]; do N+=("$1"); shift; done; shift; M=$1; shift; D=~/tmp/cadre-learn
+rsync -a $D/tools EMU_HOST:tmp/cadre-learn/ 2>/dev/null; ssh EMU_HOST "PATH=\$HOME/tmp/cadre-learn/tools:\$PATH; wake; openm $M" 2>&1 | grep -v 'bind\|forward\|channel_setup'; $D/tools/g2 $C $S "${N[@]}" -- "$@"

@@ -1,0 +1,5 @@
+#!/bin/bash
+# T NAME [STOP] - (laptop) type models/NAME.json into CADRE and fetch what it saved
+D=~/tmp/cadre-learn; rsync -a $D/tools $D/models EMU_HOST:tmp/cadre-learn/ 2>/dev/null
+ssh EMU_HOST "cd tmp/cadre-learn; export PATH=\$PWD/tools:\$PATH; wake; typein.py models/$1.json $2; nap" 2>&1 | grep -v 'bind\|forward\|channel_setup'
+rsync -a EMU_HOST:tmp/cadre-learn/shots $D/ 2>/dev/null; rsync -a EMU_HOST:tmp/cadre-learn/box/pfx/drive_c/work/ $D/work/ 2>/dev/null

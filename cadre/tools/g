@@ -1,0 +1,4 @@
+#!/bin/bash
+# g WORDS... - (laptop) run m WORDS on EMU_HOST, take a picture named by the last shot: word, fetch pictures
+ssh EMU_HOST 'cd tmp/cadre-learn; export PATH=$PWD/tools:$PATH; wake; m '"$(printf '%q ' "$@")"'; nap' 2>&1 | grep -v 'bind\|forward\|channel_setup'
+rsync -a EMU_HOST:tmp/cadre-learn/shots ~/tmp/cadre-learn/ 2>/dev/null

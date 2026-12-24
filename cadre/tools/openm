@@ -1,0 +1,8 @@
+#!/bin/bash
+# openm NAME [no] - (EMU_HOST) open c:\work\NAME.FEM. no: answer No to "save results?" first. The folder is only typed the first time after a start
+export PATH=$HOME/tmp/cadre-learn/tools:$PATH; cd $HOME/tmp/cadre-learn; W=box/pfx/drive_c/work
+n=$(ls $W | grep -i '\.fem$' | LC_ALL=C sort -f | grep -n -i "^$1.fem$" | cut -d: -f1); [ -n "$n" ] || { echo "no $1"; exit 1; }
+m k:ctrl+o w:1 settle; [ "$2" = no ] && m k:n w:1 settle
+[ -e inwork ] || { m 400,243 k:Home k:shift+End k:Delete 't:c:\work\*.fem' 585,243 w:.8 settle; touch inwork; }
+r=$n; d=(); while [ $r -gt 20 ]; do r=$((r-1)); d+=(k:Down); done
+m 300,$((299+13*r)) w:.4 "${d[@]}" w:.2 585,243 w:1.2 settle k:Return w:.8 settle

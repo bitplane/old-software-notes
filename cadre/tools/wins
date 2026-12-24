@@ -1,0 +1,4 @@
+#!/bin/bash
+# wins - list the program's windows, also hidden ones, and what its threads do
+export DISPLAY=:401; for w in $(xdotool search --name "." 2>/dev/null); do echo "$w $(xdotool getwindowname $w) $(xwininfo -id $w | grep -E "Absolute|Width|Height|Map" | sed 's/.*://' | tr -s " \n" " ")"; done | grep -v IME
+for p in $($HOME/tmp/cadre-learn/tools/mine); do grep -q winevdm /proc/$p/cmdline && { ps -L -o pid,lwp,stat,time,wchan:30 -p $p; timeout 2 strace -f -p $p 2>&1 | head -${1:-12}; }; done

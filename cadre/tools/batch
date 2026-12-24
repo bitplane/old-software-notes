@@ -1,0 +1,3 @@
+#!/bin/bash
+# batch NAMES... - (laptop) type several models, stop at the first that does not save
+for n in "$@"; do echo "== $n"; ~/tmp/cadre-learn/tools/T $n | tee /tmp/cadre-batch.txt | grep -v 'nodes\|elements\|bounds\|loads'; [ "$(grep -c "^.[A-Z]* saved" /tmp/cadre-batch.txt)" = 2 ] || { echo STOPPED; break; }; done
