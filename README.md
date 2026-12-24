@@ -29,7 +29,7 @@ Each program that `oldcad` supports gets all five:
 | [GammaCAD 3.00](gammacad/) | no, layout known | yes | yes | steam locomotive | [YouTube](https://youtu.be/6FanjAWBDG0) |
 | [CadStd Lite](cadstd-lite/) | no, layout known | yes | yes | bicycle | [YouTube](https://youtu.be/dpI_GclaTEE) |
 | [CAD Vantage 1.00](cad-vantage/) | no, layout known | yes | yes | pocket compass | [YouTube](https://youtu.be/XdqcH1w8A2Q) |
-| [Home Plan Pro 5.2.19](home-plan-pro/) | no, layout known | yes | yes | small cabin, being made | being recorded |
+| [Home Plan Pro 5.2.19](home-plan-pro/) | no, layout known | yes | yes | small cabin | made, not uploaded |
 | [DesignCAD 3D MAX 12](designcad/) | no, layout mostly known | yes | yes | harbour light, being planned | being planned |
 | [ArCon+ 5.04](https://discmaster.textfiles.com/browse/13390) | no, layout partly known | being made | being written | | |
 
