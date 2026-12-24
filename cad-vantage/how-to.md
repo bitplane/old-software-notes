@@ -18,7 +18,7 @@ Wine only, no Windows. The scripts are in `tools/`.
 | Trouble | What it needs |
 |---|---|
 | Edit > Select ends the program (EXCEPTION_FLT_UNDERFLOW) as soon as some shape lies outside the box | Wine's `win87em.dll16` lets one kind of maths fault through that it has no answer to. `tools/fix-wine-win87em.py` makes a private copy of Wine's file with two constants changed. CAD Vantage isn't changed |
-| The Save As window sometimes never shows, and the program hangs | Wine 11.0 (built only for 64-bit systems) did this after 7 to 35 windows in four tests of 40 or 100. WineHQ's 32-bit Wine 9.0, unpacked into the work folder, did 100 without a hang. Use that |
+| The Save As window sometimes never shows, and the program hangs | Wine 11.0 (built only for 64-bit systems) did this after 7, 8, 10, 11 and 35 windows in five tests. WineHQ's 32-bit Wine 9.0, unpacked into the work folder, did 100 without a hang. Use that. It had the changed `win87em.dll16` from the start, so I don't know if it needs it |
 | Wine 9 finds no fonts | it needs 32-bit freetype, fontconfig and a few X libraries. They were unpacked into the work folder too, from Ubuntu's packages |
 | It should never touch the real desktop, the network or the home folder | `tools/env.sh` runs it in a `bwrap` box on hidden display :241 |
 

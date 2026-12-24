@@ -7,12 +7,12 @@
 | Menu | Commands | Must | Worth | Leave |
 |---|---|---|---|---|
 | File | 6 | 2 | 0 | 4 |
-| Edit | 12 | 5 | 4 | 3 |
+| Edit | 11 | 5 | 4 | 2 |
 | Draw | 5 | 4 | 1 | 0 |
 | View | 6 | 2 | 1 | 3 |
 | Options | 16 | 5 | 4 | 7 |
 | Help | 2 | 0 | 0 | 2 |
-| **Total** | **47** | **18** | **10** | **19** |
+| **Total** | **46** | **18** | **10** | **18** |
 
 **Must show:** line, arc, circle, text. Select, copy, paste, rotate, undo. Line colour, width, font, snap, typed coordinates. Zoom extents, redraw. Open or new, save.
 
