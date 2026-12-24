@@ -50,7 +50,7 @@ x, y, z is the centre of the mass, as a place in the model and not as a distance
 Plain text, one value per line, or several with commas. There are no names in it, so it can only be read together with its `.FEM`. The nodes come in the order of the `.FEM`, without the ones at the end that no beam is joined to.
 
 - **Loads:** `6 x nodes, 1`, then six values for each node: X, Y, Z, and the turning about them. No forces are saved. The program works those out again.
-- **Vibration:** `6 x nodes, 3`. Then the number of modes, of directions marked, of nodes with a mass, and 0. Then for each mode its frequency in cycles per second and one value for each marked direction. After that, for each of the six directions of every node, one value for each mode. The size of a shape means nothing by itself.
+- **Vibration:** `6 x nodes, 3`. Then the number of modes, of directions marked, of nodes with a mass, and of ways in which the model floats freely (0 when its supports were used). Then for each mode its frequency in cycles per second and one value for each marked direction. After that, for each of the six directions of every node, one value for each mode. The size of a shape means nothing by itself.
 
 Results of a vibration without supports look the same (`VIBFREE`).
 
@@ -58,8 +58,14 @@ Results of a vibration without supports look the same (`VIBFREE`).
 
 How much each marked direction moves for a load of 1 in another. First their number n, then the upper half of the table: n values for the first, n - 1 for the second, and so on. The program writes it by itself next to the model, before it works out a vibration.
 
-## Checked, but not explained
+## The program's own samples
 
-- One of the program's own samples, a bridge with pinned joints, moves 9% differently in our sums. Its joints aren't held against turning, so the answer isn't well defined. All of our own models agree.
-- Two of its vibration samples, `MESH` and `TUNEFORK`, didn't come out the same as ours. That may be our reading of the older files.
-- The 6th number of `[Size]`, the line of 32 zeros, and the two zeros in the line of a beam aren't known. They never changed.
+All 6 of its bending samples and all 22 of our models agree with our own sums. An earlier version of this page said that `BRIDGE` was 9% off. That was our mistake: its pinned joints turn freely, and our solver took the rounding noise of those turns for stiffness. Now it agrees to 3 parts in 100 million.
+
+The fourth number on the second line of a vibration `.DTA` says in how many ways the model floats freely. It is 0 when the supports were used. `TUNEFORK` has 3: it was solved floating, and with that all its frequencies agree (440.006 cycles per second for the first). `RING` and `AIRPLANE` agree in the same way, to about 1%.
+
+`MESH` doesn't agree: only some of its frequencies are the same. `SAMPLES.TXT` says that this model is there to show the trouble that the program has with equal frequencies. So **don't trust the vibrations of a model that swings equally fast in two ways,** such as a square post, without checking them.
+
+## Not known
+
+- The 6th number of `[Size]`, the line of 32 zeros, and the two zeros in the line of a beam. They never changed.

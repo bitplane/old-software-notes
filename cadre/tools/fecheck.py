@@ -1,6 +1,7 @@
 #!/usr/bin/python3
 # fecheck.py FILE.FEM... - read a CADRE model, calculate it again with an ordinary frame program written for this, and compare with the results in FILE.DTA
 import sys,numpy as np,os
+FREF=1.0   # for models that float freely: a frequency near the lowest, so that the sums stay exact
 def read(p):
     L=open(p,encoding='cp1252').read().replace('\r','').split('\n'); S={};k=None
     for l in L:
@@ -52,7 +53,7 @@ def solve(M):
             if r[1+i]!=0: j=6*(int(r[0])-1)+i; fix[j]=True; u[j]=0 if abs(r[1+i])<1e-80 else r[1+i]
     a=~fix; b=f[a]-K[np.ix_(a,fix)]@u[fix]; A=K[np.ix_(a,a)]
     if np.any(np.diag(A)==0): print('  note: a joint can turn freely, so its rotation is any value; 0 used here')
-    s=np.sqrt(np.where(np.diag(A)>0,np.diag(A),1)); u[a]=np.linalg.lstsq(A/np.outer(s,s),b/s,rcond=1e-13)[0]/s; return n,u,K@u-f,EL
+    s=np.sqrt(np.where(np.diag(A)>0,np.diag(A),1)); u[a]=np.linalg.lstsq(A/np.outer(s,s),b/s,rcond=1e-10)[0]/s; return n,u,K@u-f,EL   # rcond not smaller: joints that turn freely leave noise of 1e-12
 def masses(M,keep=None):
     n=M['size'][0]; Q=np.zeros((6*n,6*n)); I=M['inertia']; dof=[]
     for r,g in zip(M['loads'],I):
@@ -67,13 +68,13 @@ def modes(M,free=False):
     n,K,EL=assemble(M); fix=np.zeros(6*n,bool)
     if free:    # nothing held: condense to the ticked directions, leave out the modes at zero
         Q,d=masses(M); o=[i for i in range(6*n) if i not in set(d)]; s=np.sqrt(np.diag(K)); A=K/np.outer(s,s); d=np.array(d)
-        C=A[np.ix_(d,d)]-A[np.ix_(d,o)]@np.linalg.pinv(A[np.ix_(o,o)],rcond=1e-13)@A[np.ix_(o,d)]; C=C*np.outer(s[d],s[d]); m=Q[np.ix_(d,d)]
-        w,U=np.linalg.eigh(m); k=w>1e-14*w.max(); w=np.where(k,w,1e-9*w.max())
-        T=U/np.sqrt(w); w,V=np.linalg.eigh(T.T@C@T); V=T@V; k=w>1e-10*w.max(); f=np.sqrt(w[k])/2/np.pi; return f,V[:,k],list(d),list(d)
+        C=A[np.ix_(d,d)]-A[np.ix_(d,o)]@np.linalg.pinv(A[np.ix_(o,o)],rcond=1e-10)@A[np.ix_(o,d)]; C=C*np.outer(s[d],s[d]); m=Q[np.ix_(d,d)]
+        g=(2*np.pi*FREF)**2; W,V=np.linalg.eig(np.linalg.solve(C+g*m,m)); k=(abs(W)>1e-14*abs(W).max()); W=W.real[k]; V=V.real[:,k]; l=1/W-g; o=np.argsort(l); l=l[o]; V=V[:,o]; k=l>1e-5*g
+        return np.sqrt(l[k])/2/np.pi,V[:,k],list(d),list(d)
     for r in M['bounds']:
         for i in range(6): fix[6*(int(r[0])-1)+i]|=r[1+i]!=0
     Q,dof=masses(M); d=[q for q in dof if not fix[q]]; a=np.where(~fix)[0]; A=K[np.ix_(a,a)]
-    s=np.sqrt(np.where(np.diag(A)>0,np.diag(A),1)); S=np.linalg.pinv(A/np.outer(s,s),rcond=1e-13)/np.outer(s,s)
+    s=np.sqrt(np.where(np.diag(A)>0,np.diag(A),1)); S=np.linalg.pinv(A/np.outer(s,s),rcond=1e-10)/np.outer(s,s)
     ix=[list(a).index(q) for q in d]; W,V=np.linalg.eig(S[np.ix_(ix,ix)]@Q[np.ix_(d,d)]); W=W.real; o=np.argsort(-W); W=W[o]; V=V.real[:,o]
     f=[1/np.sqrt(w)/2/np.pi if w>1e-300 else float('inf') for w in W]; return f,V,d,dof
 if __name__=='__main__':
@@ -83,7 +84,8 @@ if __name__=='__main__':
         if p[0]=='-': continue
         M=read(p)
         if M['op']!=1: 
-            f,V,d,dof=modes(M,'-free' in sys.argv); q=p[:-4]+'.DTA'; R=[[float(z) for z in l.split(',')] for l in open(q).read().split('\n') if l.strip()] if os.path.exists(q) else None
+            q=p[:-4]+'.DTA'; R=[[float(z) for z in l.split(',')] for l in open(q).read().split('\n') if l.strip()] if os.path.exists(q) else None
+            fl=bool(R and len(R[1])>3 and R[1][3]) or '-free' in sys.argv; FREF=R[2][0] if R else 1.0; f,V,d,dof=modes(M,fl); print('floating freely' if fl else 'with its supports')
             print(os.path.basename(p),'is a vibration model,',len(dof),'directions ticked,',len(d),'of them free')
             for i in range(min(int(R[1][0]) if R else 6,8)):
                 c=np.array([R[2+i][1+dof.index(z)] for z in d]) if R else None
