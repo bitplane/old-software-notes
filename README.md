@@ -41,7 +41,7 @@ Each program that `oldcad` supports gets all five:
 | [IntroCAD 2.0](introcad/) | no, layout known | yes | yes | plan of a bedroom | made, not uploaded |
 | [VariCAD 9 trial](varicad/) | no, layout known | yes, but they stay private | yes | hand crank, being planned | being planned |
 | CC-SURVeyor 4 | no, layout known | being learned | | | |
-| [Rad CAD 1.01](rad-cad/) | no, layout known | yes | yes | hand pump that moves | being recorded |
+| [Rad CAD 1.01](rad-cad/) | no, layout known | yes | yes | hand pump that moves | made, not uploaded |
 | CADRE 1.02 | no, layout known | being learned | | | |
 | PV Elite demo | no, layout known | being learned | | | |
 | DANCAD3D 2.5G | no, layout known in part | being learned | | | |
