@@ -1,0 +1,8 @@
+#!/bin/bash
+# go - start VariCAD on :371 and click through the trial notice
+cd $HOME/tmp/varicad-learn; export DISPLAY=:371; [ "$(tools/mine)" ] && { echo running; exit 1; }
+xdotool mousemove 720 480; BOOT=5 tools/start "C:\\Program Files (x86)\\VariCAD\\bin\\varicad.exe"
+w() { for i in $(seq 60); do xwininfo -root -tree | grep -q "\"$1\"" && return 0; sleep .5; done; echo "no window $1"; return 1; }
+tools/m "wait:Trial version" w:1.5 "in:Trial version:268,136" w:3
+xwininfo -root -tree | grep '"VariCAD "' && tools/m up w:1 "in:VariCAD :108,72" w:3
+tools/m up

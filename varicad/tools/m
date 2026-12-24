@@ -1,0 +1,35 @@
+#!/bin/bash
+# m WORDS... - small mouse and key language for VariCAD on :371
+# "x,y" click; "r:x,y" right click; "mid:x,y" middle; "d:x,y" double; "m:x,y" move; "t:text"; "k:key"; "w:secs"; "drag:x,y:x,y";
+# "c:CMD" type a command in the command box; "up" raise and repaint dialogs; "F:a,b,c" fill fields with Tab between; "shot:name"
+export DISPLAY=:371 LC_ALL=C.UTF-8
+L() { xwininfo -root -tree | grep '("varicad.exe" "varicad.exe")' | grep -v -E 'Default IME|Trial 9|1x1'; }
+raise() { L | grep -v 'has no name' | awk '{print $1}' | tac | while read w; do xdotool windowraise $w; done
+ L | grep 'has no name' | awk '{print $1}' | while read w; do xwininfo -id $w | grep -q IsViewable && xdotool windowraise $w; done; }
+for a in "$@"; do case $a in
+ up) raise;;
+ c:*) xdotool mousemove 130 924; sleep .1; xdotool click 1; sleep .15; xdotool key End shift+Home; sleep .05; xdotool type --delay 25 -- "${a#c:}"; sleep .1; xdotool key Return; sleep .7;;
+ r:*) c=${a#r:}; xdotool mousemove ${c/,/ }; sleep .15; xdotool click 3;;
+ mid:*) c=${a#mid:}; xdotool mousemove ${c/,/ }; sleep .15; xdotool click 2;;
+ d:*) c=${a#d:}; xdotool mousemove ${c/,/ }; sleep .1; xdotool click --repeat 2 --delay 80 1;;
+ m:*) c=${a#m:}; xdotool mousemove ${c/,/ };;
+ F:*) IFS=, read -ra q <<<"${a#F:}"; for v in "${q[@]}"; do [ -n "$v" ] && { xdotool key Home shift+End; sleep .05; xdotool type --delay 25 -- "$v"; }; xdotool key Tab; sleep .12; done;;
+ drag:*) IFS=: read _ p q <<<"$a"; xdotool mousemove ${p/,/ }; sleep .15; xdotool mousedown 1; sleep .15; xdotool mousemove ${q/,/ }; sleep .2; xdotool mouseup 1;;
+ t:*) xdotool type --delay 30 -- "${a#t:}";;
+ k:*) xdotool key ${a#k:};;
+ w:*) sleep ${a#w:};;
+ at:*) xdotool mousemove 500 700; sleep .15; xdotool key k; sleep .8; IFS=, read -ra q <<<"${a#at:}"; for i in 0 1 2; do xdotool key Home shift+End; sleep .05; xdotool type --delay 25 -- "${q[i]}"; [ $i -lt 2 ] && xdotool key Tab; sleep .1; done; xdotool key Return; sleep .6;;
+ z:*) c=${a#z:}; import -display :371 -window root -crop ${c%%:*} +repage +dither -colors 200 PNG8:$HOME/tmp/varicad-learn/shots/${c#*:}.png;;
+ in:*) IFS=: read _ T c <<<"$a"; g=$(xwininfo -root -tree | grep -F "\"$T" | grep varicad | head -1 | grep -oE '[+]-?[0-9]+[+]-?[0-9]+$' | tr '+' ' '); [ "$g" ] || { echo "no window $T" >&2; exit 1; }; set -- $g; xdotool mousemove $(($1+${c%,*})) $(($2+${c#*,})); sleep .2; xdotool click 1;;
+ wait:*) for i in $(seq 60); do xwininfo -root -tree | grep varicad | grep -qF "\"${a#wait:}" && break; sleep .5; done; sleep .5;;
+ wins) xwininfo -root -tree | grep '("varicad.exe" "varicad.exe")' | grep -v -E 'Default IME|1x1|Trial 9' | sed 's/^ *//';;
+ p3:*|h3:*) IFS=, read X Y Z <<<"${a#?3:}"; read sx sy < <(awk -v x=$X -v y=$Y -v z=$Z -v k=${K:-1} 'BEGIN{printf "%d %d", 720.5+k*(2.233*x+1.562*z)+.5, 502.3+k*(-.531*x+.757*z-2.555*y)+.5}'); xdotool mousemove $((sx-3)) $((sy-3)); sleep .1; xdotool mousemove $sx $sy; sleep .5; [ ${a:0:1} = p ] && { xdotool click 1; sleep .5; };;
+ rot:*) IFS=: read _ kk v <<<"$a"; xdotool mousemove 500 700; sleep .1; xdotool key $kk; sleep .8; xdotool key End shift+Home; sleep .05; xdotool type --delay 25 -- "$v"; sleep .1; xdotool key Return; sleep .6;;
+ ins) xdotool mousemove 500 700; sleep .2; xdotool key Return; sleep 1.3;;
+ z2) export K=2; xdotool mousemove 361 298; sleep .1; xdotool click 1; sleep .3; xdotool mousemove 1079 706; sleep .2; xdotool click 1; sleep 1;;
+ q:*) xdotool mousemove 1000 700; sleep .15; xdotool key k; sleep .7; IFS=, read -ra q <<<"${a#q:}"; xdotool key Home shift+End; sleep .05; xdotool type --delay 25 -- "${q[0]}"; xdotool key Tab; sleep .1; xdotool key Home shift+End; sleep .05; xdotool type --delay 25 -- "${q[1]}"; sleep .1; xdotool key Return; sleep .5;;
+ s2:*) IFS=, read X Y <<<"${a#s2:}"; read sx sy < <(awk -v x=$X -v y=$Y 'BEGIN{printf "%d %d", 145.3+2.7253*x+.5, 908.3-2.7253*y+.5}'); xdotool mousemove $((sx-3)) $((sy-3)); sleep .1; xdotool mousemove $sx $sy; sleep .35; xdotool click 1; sleep .4;;
+ endk) xwininfo -root -tree | grep -q '"Values Input"' && "$0" "in:Values Input:80,118";;
+ shot:*) import -display :371 -window root +dither -colors 200 PNG8:$HOME/tmp/varicad-learn/shots/${a#shot:}.png;;
+ *,*) xdotool mousemove ${a/,/ }; sleep .15; xdotool click 1;;
+ *) echo "what is $a?" >&2; exit 1;; esac; sleep .2; done
