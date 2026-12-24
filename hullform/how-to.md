@@ -95,7 +95,7 @@ Checked: a box of 4 x 1 m with 0.2 m in the water gives 0.800 m³ and 820.1 kg. 
 
 ## Output
 
-- Section offsets and waterline offsets, as text, to a file or `PRN`. Waterline offsets print a stray number after the last question and wait: press Return, then give the name.
+- Section offsets and waterline offsets, as text, to a file or `PRN`. With feet as the unit, the section offsets come out in feet and inches. Waterline offsets print a stray number after the last question and wait: press Return, then give the name.
 - For plots, pick the device under Graphics Setup and give a file as the port, by 11. **The name can only have 12 letters**, folder included. `OURS\DING1-3V.PLT` became `DING1-3` without a word. Tried: HP plotter, Tektronix (once, with an error message, but it wrote the file), Epson, IBM, C. Itoh.
 - Go back to 4 (VGA) afterwards, or the next picture goes to the file as well.
 - No DXF.
