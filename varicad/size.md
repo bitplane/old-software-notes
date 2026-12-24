@@ -35,7 +35,7 @@ The program answers at once for parts of this size.
 
 Each has a reason to need a drawing. Taken: a bearing stand, a pulley, a bearing cover.
 
-1. **Hand crank of a well winch.** The old one has snapped, and a workshop is to make a new one from the drawing. Hub, arm, boss, turned handle, a hole with a keyway. We built most of it, it looks good, and it shows nearly every tool. Our first choice.
+1. **Hand crank of a well winch.** The old one has snapped, and a workshop is to make a new one from the drawing. Hub, arm, boss, turned handle, a hole with a keyway. **Filmed**, 6 minutes 36.
 2. **Soft jaw for a bench vice.** Pairs of them are to be milled, so the drawing needs tolerances. Block, two holes with recesses for the screws, a groove, bevelled edges, section through a hole, bolts from the list. The simplest.
 3. **Body of a small water pump.** The casting has frost cracks, and a foundry wants a new pattern. Turned body, flange with a ring of holes made by linked copies, pipe stub, section with hatching. The section looks best here.
 4. **Housing for a pair of gears.** A mixer runs again once its broken housing is replaced. The gear tool gives the distance between the shafts, then a box with two bores for bearings from the list. The longest. It would take the full 8 minutes.

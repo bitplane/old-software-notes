@@ -99,3 +99,26 @@ We opened 13 of them again: cut-box-cylinder, add-box-cylinder, hole-plain, roun
 | spring | 4635 | 4797 |
 
 The differences come from the flat facets that it calculates with. Nobody has opened the STEP, IGES, DXF or DWG files in another program.
+
+## The crank of the film
+
+`wellcrank` (`.dwb`, `.stp`, `.dxf`) is the drawing of the film, saved at the end of the filmed run. There is no IGES or DWG of it, because Save As crashes once the file has a name. The maker's nut is in it. x goes right, y up, z towards the viewer, zero at the back of the hub on its axis.
+
+| Piece | Made with |
+|---|---|
+| hub | cylinder d 60, l 50, later 60, from 0,0,0 along z |
+| boss | cylinder d 40, l 30, from -200,0,10 along z |
+| arm | outline, z 17 to 33 (first 17 to 27). First the outline 0,20 -200,15 -200,-15 0,-20. Then the end at the hub replaced by curves of radius 20 that touch the slanted lines and a circle of 30 round 0,0, and an upright line at x -18.6 |
+| shaft hole | hole d 25, l 100, l1 5, chamfer a 2, at 0,0,0 along z, so the bevel is at the back |
+| grip hole | hole d 10.5, l 50, l1 5, recess l2 10, d2 26, at -200,0,10 along z |
+| key slot | box z 15.8 (along x), x 80 (along z), y 8, at 15.8,0,35, turned so that it fills x 0 to 15.8, y -4 to 4, z -5 to 75 |
+| rounded edges | the four long edges of the arm, r 3, with the curve at the hub |
+| grip | separate, colour 8. Half outline by distance along z and radius: 0,7.5 0,13 2,15 50,18 98,15 100,13 100,7.5. From z 40.5 |
+| pin | separate, colour 1. The same way: 0,0 0,5 29,5 29,7 130,7 130,12 136,12 136,0. From z 11 |
+| nut | separate, colour 7. DIN 934, M10, from z 12. The shape is the maker's |
+
+The crank itself is colour 9. A section named `cut` with a box z 300, x 200, y 60 takes away y above 0 from the crank and the grip. It's switched off on the solid side.
+
+Flat side: front view with the axis of the hub at 330,228 and the section from the top at 330,172, both on the list for updates. Hatching at 45 degrees, 2 apart, and 135 degrees, 4 apart. Dimensions 200, 60 (length), 25 with +0.02 and 0, 60 (diameter), 16, 28.3, 100, 8, 40, 30, 10 and 17. Five lines of text from 175,79, height 7.
+
+It came back whole when we opened it again. The STEP file has four solids, the DXF file none.

@@ -10,7 +10,7 @@
 | Cylinder | `cyl` | 10 | 3 | yes | lies along X |
 | Cone, pyramid, pipe, cone pipe | `con` `tpy` `pip` `cpi` | ~9 | 2 | yes | |
 | Pipe bend, solid bend | `pel` `elw` | ~9 | 3 | yes | |
-| Turn an outline | `rso` | 25 with drawing it | 5 | yes | open outline: its ends are the axis |
+| Turn an outline | `rso` | 25 with drawing it | 5 | yes | open outline: its ends are the axis. Closed: give two points |
 | Turn part of the way | `rsop` | ~20 | 4 | yes | |
 | Pull an outline up | `eso` | ~20 | 5 | yes | with holes in it |
 | Square to circle | `prc` | ~20 | 4 | yes | asks for two outlines and two points |
@@ -18,13 +18,14 @@
 | Coil, similar outlines | `prr` `pyr` | | 3 | untried | we opened the window of `pyr` |
 | Hole with chamfer or recess | `hol` | 14 | 5 | care | starts in the direction of the last solid |
 | Mill, groove | `mil` `grv` | ~10 | 4 | yes | |
-| Rounded and bevelled edge | `rn3` `ch3` | 9 | 5 | care | three edges at one corner: one after the other |
+| Rounded and bevelled edge | `rn3` `ch3` | 9 | 5 | care | one run of edges at a time. Leaves a small notch at a cylinder |
 | Join | `add` | 7 | 3 | care | pick a point where only one solid has a line |
 | Cut, and cut but keep the cutter | `cut` `cuts` | 7 | 5 | yes | the cutter first |
 | Move, turn, copy | `stc` | 10 | 4 | yes | linked copy with `*` |
 | Colour of a solid | `cs3` | 8 | 3 | yes | colour first, then the solid |
 | Mirror, scale | `mirr3` `rsso` | | 3 | untried | |
-| Change a solid's sizes | `mso` | | 5 | untried | worth trying before a film |
+| Change a solid's sizes or outline | `mso` | 8 for a size, 50 for an outline | 5 | yes | also inside a joined and bored solid. Drops rounded edges of that piece |
+| Undo | `und` | 2 | 1 | yes | solids too |
 | Smoothness of round shapes | `3dc` | | 2 | untried | window seen |
 | Smooth rendering | `srd` | 3 | 3 | yes | adds perspective |
 | Section | `sec` | ~35 | 5 | care | needs a box as a tool |
@@ -32,10 +33,11 @@
 | Mass, surface, moment of inertia | `vol` `sar` `min` | | 2 | untried | |
 | Do parts collide | `asch` | | 4 | untried | |
 | View to the flat side | `32e` | 11 a view | 5 | yes | also keeps a list for updates |
-| Update the views | `32en` | | 4 | untried | |
+| Update the views | `32en` | 8 | 4 | care | outlines only, not hatching or dimensions |
+| Turn the view with the mouse | Ctrl+Shift+drag | 3 | 5 | yes | |
 | Hatch a section by one click | `hse` | 4 | 5 | yes | |
 | Unfold sheet metal | `sde` | ~12 | 5 | yes | zero marks and numbered pointers come with it |
-| Bolts, nuts, washers, pins, rings, steel profiles | `@din_scr` and so on | ~10 | 5 | yes | we used one bolt |
+| Bolts, nuts, washers, pins, rings, steel profiles | `@din_scr` and so on | ~10 | 5 | yes | we used one bolt and one nut |
 | SKF bearings | `@skf` | ~12 | 5 | yes | gives the load too |
 | Spur gears | `fdc` | ~15 | 3 | care | sizes and a flat half section, no teeth |
 | Springs, bolts, belts, chains, shafts: sums | `csp` `bcc` `vbe` `rlc` `ben` | | 2 | untried | |

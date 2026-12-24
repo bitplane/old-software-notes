@@ -1,0 +1,44 @@
+# chapter|id|line|extra seconds
+The job|a1|The hand crank of a well winch has snapped, right where the arm meets the hub. A workshop can make a new one, but they need a drawing.|0
+The job|a2|The old arm was ten millimeters thick, and it met the hub in a sharp inside corner. That's where a crack starts. So I'll draw it the way it was, and then fix the corner.|0
+The job|a3|This is VariCAD nine, for Windows, from two thousand four. It's the maker's trial, and it's good for fifteen days.|0
+Two sides|b1|There are two sides to it. Two D is a flat sheet, and three D is for solids. These buttons switch over.|0
+Two sides|b2|The commands are the buttons along the top. You can also type a short name in the box at the bottom. Under that, the program says what it wants next.|0
+Hub and arm|c1|C Y L makes a cylinder. Sixty across and fifty long, for the hub.|0
+Hub and arm|c2|It comes in lying on its side. K types the place, and V turns it. Minus ninety, and the end faces you. Return puts it down.|0
+Hub and arm|c3|The next one is for the other end, two hundred away. It's turned already, because a new solid comes in the way the last one went.|0
+Hub and arm|c4|The arm is an outline, so it goes on the flat side. I type the points, so the sizes come out right. Forty wide at the hub, thirty at the far end.|0
+Hub and arm|c5|E S O pulls an outline up into a solid. Ten thick, like the old one. Click it, press Return, and give the point to hold it by.|0
+Hub and arm|c6|Here's where that habit gets you. The arm came in turned, too, and it's sticking out the back. So turn it ninety the other way.|0
+Hub and arm|c7|Add makes them one piece. Click one, then the other, and click on a line. In the middle of a face, it can't find anything.|0
+Holes|d1|The hole window draws the kind you pick. It can have a bevel, a step, or a pointed end. The shaft gets one with a bevel, so it goes in easily.|0
+Holes|d2|Twenty-five across, and a hundred long. The hub is only fifty, but a cutter can stick out as far as you like.|0
+Holes|d3|The one for the grip has a step at the back. It's twenty-six across and ten deep, so a nut can sit down inside it.|0
+Holes|d4|A key keeps the crank from slipping on the shaft, and it needs a slot. That's a plain box. For Cut, click the cutter first, then the part. Put the slot on the side away from the arm.|0
+The corner|e1|That's the old crank, and there's the corner that broke. M S O goes back into any piece of it, even now that it's joined and cut.|0
+The corner|e2|Click the arm, and you get the outline back. Draw the hub in as a circle. Then round the corner between the two, top and bottom, with a radius of twenty.|0
+The corner|e3|Take out the circle, and the old end. Then draw a new end inside the hub. The outline has to be closed, or the program won't take it.|0
+The corner|e4|When you finish, it asks for the thickness again. It was ten. Make it sixteen.|0
+The corner|e5|Click the new end, so it counts, and press Return. The program joins it and bores it all over again. Now the arm runs into the hub in a curve, and it's more than half again as thick.|0
+The edges|f1|Your hand goes past those long edges, so round them off. R N 3, the straight part, the curve, and a radius of three.|0
+The edges|f2|If you pick two edges that don't touch, it won't do it. So it's one run at a time, and it leaves a small notch where they meet the hub.|0
+The grip|g1|The grip is wood, so it gets turned on a lathe. Draw half of it, from the hole out to the edge. It's thirty-six across in the middle, and thirty at the ends. R S O spins that around a line, and the hole comes with it.|0
+The grip|g2|The pin is made the same way, and it has a shoulder. The nut pulls the shoulder up tight against the arm. The grip is a millimeter shorter than the pin, so it can still turn.|0
+The grip|g3|The nut is out of the program's own list, so that shape is the maker's. It's an M ten.|0
+The grip|g4|C S 3 colors each piece. Blue for the crank, brown for the wood, gray for the pin. It's only so you can tell them apart. Hold Control and Shift, and drag, and you can look at the back. There's the nut, down in its step.|0
+Flat views|h1|The workshop needs it flat. Look from the front, and thirty-two E puts that view on the sheet, as lines. Keep it on the list, because that's how it gets updated later.|0
+Flat views|h2|For the inside, cut it open. A big box covers the half that goes away. S E C, Add, and a name. Then the box is the tool.|0
+Flat views|h3|Now pick what gets cut. Leave out the pin and the nut. On a drawing, those stay whole.|0
+Flat views|h4|There's the inside. Look down on it from the top, and send that over, too. Give it the same place from left to right, and it lines up under the first one.|0
+Flat views|h5|Hatching is one click on the edge of the cut. The grip is another piece, so its lines slant the other way.|0
+A longer hub|i1|Now, the shaft is sixty long, and this hub only uses fifty of it. A longer hub is easier on the key. So it's M S O again, and sixty.|0
+A longer hub|i2|The hole and the slot still go clear through. That's what the long cutters were for.|0
+A longer hub|i3|The sheet doesn't follow by itself. Thirty-two E N brings the outlines up to date. The hatching stays the way it was, so take that off, and click again.|0
+The sizes|j1|Sizes don't follow, either. That's why they go on last. H D I is for level ones. Two points, and then a place for the number.|0
+The sizes|j2|D D I is for circles. The shaft is twenty-five, so this hole gets a tolerance. Any smaller, and the crank won't go on. If it's much bigger, it rocks.|0
+The sizes|j3|While the number is still on the pointer, there's a button for that at the top. Plus two hundredths, and zero.|0
+The sizes|j4|The others go on the same way. The slot is measured from the far side of the hole, because that's how you'd check it with a caliper. The arm sits seventeen from the back of the hub.|0
+The sizes|j5|Some things are quicker to write than to measure. What it's made of, how wide the arm is, and the radius in the corner.|0
+Saving|k1|STEP takes the solids, and nothing off the sheet. D X F takes the sheet, and none of the solids. The program's own file has both.|0
+Saving|k2|Write out those two first, and save last. When I did it the other way around, the program quit on me.|0
+Saving|k3|The sheet has what the workshop needs for the crank, and the solids have the pin and the grip. The arm is sixteen thick now, and the corner that broke is a curve.|1.5
