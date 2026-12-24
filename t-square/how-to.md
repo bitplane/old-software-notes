@@ -51,9 +51,9 @@ Moving the cross up off the top of the screen brings the menu bar down while a c
 
 | Key | Gives |
 |---|---|
-| X, Y, then a number and Return | position from the origin. The point is set after both |
-| the same with + or - | from the last point |
-| L, A | length and angle from the last point |
+| X, Y, then a number and Return | the cross goes to that position from the origin. Then D sets the point |
+| the same with + or - | the same, from the last point |
+| L, A | length and angle from the last point, then D |
 | D | sets the point where the cross is, like a click |
 | C | cursor step |
 | arrow keys | move the cross one step |
@@ -73,7 +73,7 @@ Picking an object: click on it. It gets a small X or it flashes, and some comman
 |---|---|
 | Lines | LINES > 2 points, point after point, right click to start another |
 | Rectangle | LINES > Rectangle, two corners |
-| Circle | CIRCLES > Circle: centre, then a point on it. With typed numbers give `+20` and `+0` |
+| Circle | CIRCLES > Circle: centre, then a point on it. With typed numbers give the centre, then a place on the edge |
 | Part of a circle | CIRCLES > Part Circ: centre, start, end. Anticlockwise |
 | Arc | ARCS > Arcs: both ends, then a point between |
 | Curve | LINES > CURVE: points, right click. It becomes short lines |
