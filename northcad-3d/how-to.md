@@ -101,7 +101,7 @@ Smaller and Larger do it. .99, .95, .75, .50 or Specify (.1 to .99) set how much
 | Key | Does | Where |
 |---|---|---|
 | F1 | two pages of help. Return turns the page, Escape leaves | everywhere |
-| F2 | back to your own 3D view, and its plane | everywhere |
+| F2 | back to your own 3D view. The plane went back to Front-Back each time, whatever it was before | everywhere |
 | F3, F4 | left view, right view | everywhere |
 | F5, F6 | top view, front view | everywhere |
 | F7 | nothing. It's for perspective in version 8 | |
