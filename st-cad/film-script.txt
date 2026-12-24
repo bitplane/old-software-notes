@@ -1,0 +1,40 @@
+# chapter|id|line|extra seconds
+The job|a1|The cap on this old oil lantern has rusted through. A tin shop can make another, but they'll want a drawing with the sizes on it.|0
+The job|a2|This is S T CAD, for the Atari S T, from the year two thousand. It's a German program. I'll give you their word for a thing, and then ours.|0
+The job|a3|It's shareware. If you haven't got a key, you get two hundred objects to a drawing, and every line is one object. That's enough for a lantern.|0
+The sheet|b1|Datei is the file menu, and Neu makes a new sheet. Say OK. That dashed line is the edge of the paper.|0
+The sheet|b2|Now Optionen, the drawing settings. The first thing is to turn off the line group, or the colors go missing. Then Maßstab, that's the scale. One to two. From here on, you give it real sizes.|0
+The sheet|b3|Next, the drawing aids. Fang means catch. Set it to five millimeters, and every click gets caught on an even five.|0
+Half a lantern|c1|The cap has to suit the lantern, so all of it goes in. Left and right are the same, so we draw the right side. Return brings up the tools. Take the construction line, press X, and type where it goes.|0
+Half a lantern|c2|Linienzug is one line after another. This is the tank, where the oil is. The right button lets go.|0
+Half a lantern|c3|A tank has round shoulders. The second box is for changing things. Runden rounds a corner. L is the radius. Then touch one line, and the other.|0
+Half a lantern|c4|Once more at the bottom, with a smaller one.|0
+Half a lantern|c5|The tubes bring fresh air down to the flame. They're part of the frame, too. Run them right into the tank, too long, and round them off at the top.|0
+Half a lantern|c6|Trimmen cuts them back. Click the piece you mean to keep, and then the edge it stops at.|0
+Half a lantern|c7|Next comes the burner, and a plate for the glass to stand on.|0
+Half a lantern|c8|Bogen is an arc. For the glass, take the one with three points. The two ends first, and then how far out it swells.|0
+Half a lantern|c9|A collar on the glass, then the chimney, and the rim of the cap.|0
+The other half|d1|To mark things, hold Alt and press M. Fenster is a window. It takes only what's all the way inside. The right button says that's enough.|0
+The other half|d2|Alt and S is Spiegeln, to mirror. Click the middle line. It asks if the first half should go. Nein.|0
+The other half|d3|What you marked stays marked, so let go of it. Then rub out the middle line. It's done its work.|0
+The flame|e1|Put a flame in, to show what the holes are for. The fourth box fills things in. Pick Gelb, for yellow. Those squares are how strong it is, eight of them. A filled shape has four corners, so the glow takes two.|0
+The flame|e2|Weak goes near the glass. Then a stronger one, closer to the wick.|0
+The flame|e3|The flame's red, with a yellow heart. For a point at the top, click the last corner twice.|0
+The flame|e4|A bit of black, to hold the wick. Then Control and A gets you up close. Pick two corners. That's what the strengths are, just more dots or less. Zoom Seite, and there's the whole sheet again.|0
+Cap and handle|f1|The heat gets out through holes in the chimney. Draw one, and mark it. Then Alt and X makes a row. Four more, ten millimeters apart.|0
+Cap and handle|f2|A round top, and that's the cap from the side. The wire handle is the same arc again. A black grip to carry it by, and a little wheel at the side, to turn the wick up.|0
+From above|g1|From the side you can't see how the holes go in the cap. So draw it from above, too. Konzentrisch means they all share a middle. Click once, and type each radius after that.|0
+From above|g2|One hole, and mark it. Alt and R is Rotieren. Click the middle. Type a zero for the angle, and it asks how many go in a full circle. Twelve.|0
+From above|g3|One air tube. It's Alt and R again, with a hundred and eighty for the angle, and one copy. That makes the pair. Then the handle, straight across.|0
+Hatching|h1|The tank's tin, and it stays. Hatching sets it off. Half of it came out of the mirror as one lump, so Alt and A breaks that up. Mark the tank, then Alt and K. The rest isn't lost. It only steps aside.|0
+Hatching|h2|Alt and F is Schraffieren, to hatch. It finds the edges by itself. Keep the lines well apart. Each one counts against your two hundred.|0
+Sizes|i1|The sizes get their own layer. Neu makes it. Give it a name, and a color, and make it the one in use.|0
+Sizes|i2|A ring through the holes isn't part of the cap, so it goes in with the sizes. The third box is Maße, for sizes. Click the ring, type a zero to keep the figure level, and pick a place for it. Sixty.|0
+Sizes|i3|The rim is seventy. The round part's fifty, the same as the chimney.|0
+Sizes|i4|Then the height, from the side. The top, the bottom, and where to write it. Thirty.|0
+Sizes|i5|Letters go in last. On my machine, once there's writing on the sheet, it's hard to click on anything else. The shop needs to know how many holes, and how big.|0
+Keeping it|j1|Datei again, and Info. That's what you've used, and that's what's left. More than half gone, for one lantern.|0
+Keeping it|j2|Sichern saves it. Don't put that off. Twice I closed a drawing I'd changed, didn't save, and began another. Both times the whole program fell over.|0
+Keeping it|j3|The layer lets you put the sizes away. Pick it, then Aus, for off. It warns you that it's the one in use. That's fine. Ein brings them back, and the shop will want them.|0
+Keeping it|j4|So there's the cap from two sides, every size it needs, and the lantern it has to sit on.|0
+Keeping it|j5|The shop can make it from that.|1

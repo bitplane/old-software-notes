@@ -235,3 +235,11 @@ Anzeigereihenfolge puts an object in front or behind. Objekthelligkeit changes t
 - "Text in Vektorgrafik" says that it needs NVDI 5.
 
 We couldn't check how these look with the real NVDI.
+
+## 10. Found while filming the lantern
+
+- Come up to a menu's title from below. A pointer that sweeps along the menu bar opens other menus, and a strip of them can stay on the sheet until the next redraw (Space).
+- "Move the figure of a dimension" moves it only along the dimension line. It can't be set beside the line.
+- For an upright dimension, click the free end first. A first click on a corner of a rectangle once took the whole line, and the size came out as 0.
+- A mirrored half comes out as one group. Break it up (Alt A) before a window goes round a part of it, or the whole half gets marked.
+- Six millimetre holes on a ring: draw one, mark it, Alt R, click the middle, angle 0, number 12.
