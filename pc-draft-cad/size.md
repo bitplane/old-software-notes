@@ -30,8 +30,8 @@ Two practice pieces at normal hand speed, mouse and single keys:
 
 | Piece | Steps | Time | Per step |
 |---|---|---|---|
-| Shed plan | 17 | 79 s | 4.6 s |
-| Rosette | 18 | 81 s | 4.5 s |
+| Shed plan | 17 | about 79 s | 4.6 s |
+| Rosette | 18 | 82 s | 4.6 s |
 
 The program answers at once, so there is no waiting to cut. A typed position (`Q`) takes about 6 seconds, twice as long as pointing with the snap on, and shows nothing. **Use grid and snap on film.**
 

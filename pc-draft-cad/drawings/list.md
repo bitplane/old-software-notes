@@ -58,6 +58,6 @@ Each one is there as:
 
 Drawn at hand speed with the mouse.
 
-**SHED** - plan of a small shed, scale 0.125, 120 x 84 inches: double walls with neat corners, a door, a bench, 4 pots (one object, 4 copies), a path filled with slabs, two dimensions, two texts.
+**SHED** - plan of a small shed, scale 0.125, 120 x 84 inches, lines of width 8: double walls with neat corners, a door, a bench, 4 pots (one object, 4 copies), a path filled with slabs, two dimensions, two texts. The width reads 119.5, because the snap didn't work on the dimension's points.
 
 **ROSE** - a rosette: one petal (two bent curves and a line) in 8 turned copies, one stamen in 8, two thick circles.

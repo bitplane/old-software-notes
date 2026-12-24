@@ -83,7 +83,7 @@ Most drawing goes: put the cursor at the start, press the key, move to the end, 
   - In feet and inches there are three fields. The last, for 16ths, holds two characters, so -13 becomes -1. Decimal inches (F6 U D, precision 4) has one field and no such trouble, and is quicker.
 - A new program start has the base point at (16000, 13300). It is saved with each view. `Alt-B` moves it.
 - **Opening a menu moves the cursor to the nearest pixel.** At the first view, that is up to 2 units off. For exact places use the single keys, a closer view, or multiples of 4 units.
-- **Snap** (F6 S) puts each point on the nearest grid dot, and the grid (F6 G) starts from the base point. With a grid of 12 pixels, a whole plan was drawn by mouse with nothing typed. Snap works on drawing points; the cursor itself still moves freely.
+- **Snap** (F6 S) puts each point on the nearest grid dot, and the grid (F6 G) starts from the base point. With a grid of 12 pixels, a whole plan was drawn by mouse with nothing typed. The cursor itself still moves freely. **Snap doesn't work for everything:** the origins of new objects and copies, and the points of dimensions, stayed where the mouse was, so a wall of 120 was measured as 119.5. Type those with `Q`.
 - **Shift**, held down while a line is pulled, keeps it level or upright.
 
 ## 6. Drawing

@@ -38,7 +38,7 @@
 | Move an end, move, cut, meet | F7 O, J, V, X | O, J, V, X | ~3 | 4 | yes | two lines made to meet looks best |
 | Delete, bring back | F7 D, S | U, Alt-U | 1 | 3 | yes | |
 | Quick move | | Q | 6 | 1 | care | clear each field, and Enter in each |
-| Grid and snap | F6 G, F6 S | | ~4 | 3 | yes | |
+| Grid and snap | F6 G, F6 S | | ~4 | 3 | care | doesn't hold dimension points or object origins |
 | Shift for level and upright | | Shift | 0 | 2 | yes | |
 | Zoom, pan, all, 10 views | F5 | W, Z, P, Shift-F1.. | ~3 | 3 | care | the zoom number works the opposite way to the manual |
 | Full-screen cross | | K | 1 | 2 | yes | |
