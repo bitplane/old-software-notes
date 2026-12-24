@@ -1,3 +1,16 @@
+"""studio.py - works DraftChoice 2.15 in DOSBox-X on the hidden display :161, with visible mouse movement and typing at a person's speed, and reads the program's own letters from the screen.
+
+    from studio import *
+    s=Studio(speed=1)          speed 1 is a person, 6 is quick
+    awake(1)                   wakes the PC; awake(0) freezes it
+    s.start()                  past the reminder of the unregistered copy, once after starting DC
+    s.new(); s.keys('db'); s.pt(20,20); s.pt(80,60); s.home()        Draw, Box, two corners by mouse, back to the main menu
+    s.menu('Draw','Line'); s.xy('20,80','r50,0'); s.home()           the same way with the menus and typed positions
+    s.layer(2,'WALLS',6); s.fill('BRICK'); s.hatch('Slash'); s.style('DASHED','t'); s.say(20,150,'WORDS'); s.file('fs','NAME'); s.plot('HP7470','NAME.PLT')
+
+Positions are in drawing units, by s.view (A4 at 1:1, or set it for another scale). Not ready means Problem is raised.
+python3 studio.py test       checks it all on a PC that has just started DC; ends with 0 if it passed
+"""
 import base64,ctypes,math,os,random,sys,time,zlib
 import numpy as np
 from PIL import Image
@@ -24,7 +37,7 @@ SHIFTED=dict(zip('~!@#$%^&*()_+{}|:"<>?',"`1234567890-=[]\\;',./"))
 NAMES={' ':'space','`':'grave','-':'minus','=':'equal','[':'bracketleft',']':'bracketright','\\':'backslash',';':'semicolon',"'":'apostrophe',',':'comma','.':'period','/':'slash','\n':'Return','\b':'BackSpace'}
 def code(name): return X.XKeysymToKeycode(dpy(),X.XStringToKeysym(NAMES.get(name,name).encode()))
 class Problem(Exception): pass
-FONT='''c-n1LyNcs56ctmb5+S7ulWIS})gTss$y8!k#1tx01sB4k+G;<_q)=t1OclaZu9m@7ND-91_v#Vt?i`4nqa)q7%wz|UQZoE8W&qz<1#4}v=>b$a?+>GM{HOOW9$^PBglvuRNEGZ-yWMG;rXA20plf?V%9bFdK#p$$tfwueyWczWI3ndRL{F?<d>mjQu>X*Pd*U2|YxTI_(=x>We!g605AoABrFt1LB%Na{+WU|>?>f%Ye$h0You&X0Z^-osxZR4bv_|f;{gCV-l08sd(dpkXK$N1d<CZz&2dDEKYprz)RpU9;A^i{<Dl1aX*}i!6m-rcQ8b|WKR?5Osz%Y>CZ~~me=M8yh%mGt87}FuYT5AZ_UMW9gUf=ru?bVo2bFKAKoj-eHz9UCJK9D=|*U191zlqZzV1B3`GkWTK^g1J7bVT;&KR-h_9*aFc&zEpMzh@5fNScSStn$-2J{Q&F**UR#=$Pc3b*+@h{ThbhrH<D>;A(D_S{Hsi9s}4+9HdxumM)y38yM|DWqx7r4r%_nwt)2gIDTxEYF3;-kuC~4N;jJQ8uxoEzgX^taOu9X4=79@d+f3fH5kW~UxSV;+<>${=^^V-?;m<uN_`PK+zs`e`kw6D-Ol9t;#jJxo}6<AxgoGFv>zuR_h0=pFNohb0WbrZpW=j?D!$U6qT>uK%U|({%_iy)UmZW3-!|#|8X9rKZahCXS)U?GJ#tSorwItb77nwBb6M&14G`CB{G3e_eov|YE6jAe#pf!2_hfl77L~Y*aygyq*8Tz2bgPy'''
+FONT=open(D+'/font.b85').read()      # the letter shapes of the PC's 8x16 screen font, for reading the screen. Made by showing all 256 characters in the emulator and photographing them
 _F=None
 def chars(im=None,box=(0,0,640,470)):
     """every letter of the program's own lettering in the box, in any colour: [(y,x,letter,colour)]"""
@@ -171,16 +184,19 @@ class Studio(Hand):
         """File, New with the keyboard: metric sheet, size a to d or e for none, so many drawing units on so many millimetres of paper"""
         s.home(); s.keys('fnu'); s.key(unit); time.sleep(.2); s.key('x'); time.sleep(.2); s.type(decimals+'\n'); time.sleep(.2); s.key('o'); time.sleep(.4)
         s.key('s'); time.sleep(.2); s.key(size); time.sleep(.2); s.key('w'); time.sleep(.2); s.type(dwg+'\n'); time.sleep(.2); s.key('p'); time.sleep(.2); s.type(paper+'\n'); time.sleep(.2); s.key('o'); time.sleep(.8)
-    def choose(s,name,box,arrows):
+    def choose(s,name,box,arrows,way=1):
         """finds a name in a list, scrolling with the arrows at x,(top y,bottom y), and clicks it"""
-        x,ys=arrows; way=1; old=None
-        for go in range(80):
-            s.still(); L=words(None,box); w=[t for t in L if t[0].split()[0]==name.split()[0] and t[0].startswith(name)]
+        x,ys=arrows; old=None; same=0
+        for go in range(200):
+            s.still(); L=words(None,box)
+            if [t[0] for t in L]==old: time.sleep(.5); L=words(None,box)      # perhaps only slow
+            w=[t for t in L if t[0].split()[0]==name.split()[0] and t[0].startswith(name)]
             if go==0 and name.isdigit() and L and L[0][0]>name: way=0
             if w: s.click(w[0][1]+12,w[0][2]+8); return
-            if [t[0] for t in L]==old:                 # it doesn't scroll any further this way
+            same=same+1 if [t[0] for t in L]==old else 0
+            if same>=3:                 # it doesn't scroll any further this way
                 if way==0: break
-                way=0
+                way=0; same=0
             old=[t[0] for t in L]
             if math.hypot(s.x-x,s.y-ys[way])>3: s.move(x,ys[way]); s.pause()
             s.press()
@@ -268,6 +284,35 @@ class Studio(Hand):
         for k in(arrow,kind):
             if k: s.key(k); time.sleep(.15)
         s.key('y'); time.sleep(.3); s.home()
+    def start(s):
+        """cold start: waits for the reminder window of the unregistered copy and presses C (Continue)"""
+        t0=time.time()
+        while not any('UNREGISTERED' in l for l in text()):
+            if time.time()-t0>40: raise Problem('the program did not start: '+str(text()[:3]))
+            time.sleep(.5)
+        s.pause(); s.key('c'); time.sleep(1.2); s.home()
     def aspect(s,value='1'):
         """File, Config, Default: ASPECT 1 makes circles round on square pixels; ends with Image All so that it shows"""
         s.home(); s.keys('fcd'); time.sleep(.3); s.key('a'); time.sleep(.2); s.type(value+'\n'); time.sleep(.2); s.key('o'); time.sleep(.3); s.home(); s.keys('ia'); s.still(); s.home()
+def test():
+    """for a PC that has just started DC: past the reminder, empty A4 sheet, one box, one circle and a word with mouse and keys, then checks that they are there. Saves nothing. Returns the number of things that failed"""
+    s=Studio(speed=2); bad=0
+    def check(name,ok): nonlocal bad; bad+=not ok; print('ok  ' if ok else 'FAIL',name,flush=True)
+    def ink(x0,y0,x1,y1):
+        a,b=s.at(x0,y1); c,d=s.at(x1,y0); im=np.asarray(grab().crop((int(a),int(b),int(c),int(d)))).astype(int); return int((abs(im-im[0,0]).sum(2)>60).sum())
+    try:
+        s.start(); check('main menu after Continue',s.ready())
+        s.new(); s.keys('ot'); time.sleep(.3); s.key('Escape'); s.home(); check('new sheet',ink(20,20,260,180)<900)
+        for name,keys,pts,area in(('box','db',((40,60),(100,120)),(38,58,60,125)),('circle','dcp',((160,90),(190,90)),(125,58,195,125))):
+            n=ink(*area); s.keys(keys,.25); [s.pt(*p) for p in pts]; s.home(); s.move(560,440); s.still(.3); check(name,ink(*area)>n+60)
+        n=ink(38,140,120,160); s.say(40,145,'SHED'); s.still(.3); check('text',ink(38,140,120,160)>n+30)
+        grab().save(D+'/shots/test.png')
+    except Problem as e: check('no trouble on the way: '+str(e),False); grab().save(D+'/shots/test.png')
+    finally: s.close()
+    return bad
+if __name__=='__main__':
+    if sys.argv[1:]!=['test']: print(__doc__); sys.exit(2)
+    awake(1)
+    try: n=test()
+    finally: awake(0)
+    print('test',f'failed: {n}' if n else 'passed'); sys.exit(1 if n else 0)

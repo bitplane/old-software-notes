@@ -15,5 +15,5 @@ except Problem as e: print('PROBLEM',e); shot('problem')
 finally: s.close(); awake(0)
 P
 } > work/run/run.py
-rsync -q -e "ssh -o ClearAllForwardings=yes -o ControlPath=$PWD/work/ssh.sock" testsheet.py studio.py work/run/run.py work/run/sheet.py $EMU_HOST:tmp/draftchoice-learn/
+rsync -q -e "ssh -o ClearAllForwardings=yes -o ControlPath=$PWD/work/ssh.sock" font.b85 shed.py timing.py testsheet.py studio.py work/run/run.py work/run/sheet.py $EMU_HOST:tmp/draftchoice-learn/
 ./r "SPEED=${SPEED:-3} timeout ${T:-110} python3 -u run.py"; rc=$?; exit $rc

@@ -12,7 +12,7 @@ DraftChoice (the program writes it DRAFT Choice) is a flat, 2D drawing program f
 
 It is **shareware**, copyright 1988-1994 Trius. `LICENSE.DOC` allows use for a trial of up to 30 days. After that the user must buy a registered copy or stop, but may keep copies and pass them on. The papers allow handing out the evaluation copy in the US and Canada only. The licence forbids taking the program apart. The manual may not be handed out in print.
 
-The unregistered program is complete as far as I could see. It reminds you in one way: at every start a window says "UNREGISTERED COPY!" and how many times this copy has been used. `READ.ME` says printed output carries an "Unregistered" watermark. The plotter (HPGL) and PostScript files I made had none. Dot-matrix and laser output was not tried.
+The unregistered program is complete as far as I could see. It reminds you in one way: at every start a window says "UNREGISTERED COPY!" and how many times this copy has been used. `READ.ME` says printed output carries an "Unregistered" watermark. The plotter (HPGL) and PostScript files I made had none. The Epson printer output could not be judged: see the traps.
 
 ## 2. Setting up
 
@@ -40,7 +40,7 @@ It lands in `C:\DC215`. Start it with `cd \dc215` and `dc`.
 
 ## 3. The screen
 
-Grey drawing area on black. From top to bottom (`pictures/screen.png`):
+Grey drawing area on black. From top to bottom (`pictures/practice-shed.png`):
 
 - **Menu line** (y 6): File 38, Draw 86, Edit 134, Alter 186, Image 243, Option 302, Symbol 366, Measure 434, Leader 502, and the drawing's name at the right. During a command the prompt stands here instead.
 - **Button strip** (y 31): LAYER 20, layer name 85, layer colour 148, then I 178, O 197, S 216, A 235, coordinates 262, calculator 287, grid 311, Pk 341, Wn 364, + 387, − 410, undo 441, perpendicular 463, arc direction 486, buffer 509, zoom in 533, zoom out 555, ALL 579, last view 602, help 624.
@@ -83,6 +83,10 @@ Three ways, and they mix freely:
 
 Answers come fast. Nearly everything I tried took under 0.3 seconds.
 
+**Drawing to scale.** File, New asks how many drawing units go on how much paper. With Dwg Units 20 and Paper 1, everything is typed and measured in real millimetres and the sheet is 1:20. The practice shed was drawn this way, and its dimensions read 2000 MM and 1700 MM by themselves. A4 then holds 5400 x 3800 mm. Text and arrows are in real sizes too: 100 mm high letters come out 5 mm on paper.
+
+**Grid and snap** (Option, Grid) make mouse clicks exact. X and Y are the dots, H and V the snap. With snap at 50 mm every click in the shed landed on a round number.
+
 ## 5. The commands
 
 There are 86 items in nine menus, plus sub-menus and set-up windows. Pictures: `pictures/menu-*.png`, and `pictures/window-*.png` for the windows. **[R]** marks what was only read or only opened.
@@ -92,7 +96,7 @@ New, Load, Save, Xtract (export), Import, Plot, Erase (deletes a file), Config, 
 
 - **Saving:** F, S, F, type the name, Enter, O. If the name exists it asks "Replace File?", answer Y.
 - **Xtract:** DCH (part of a drawing: choose objects and a reference point), PIC, BSAVE, SYMBOLS, PCX, FONT, WPG, VALUE. **There is no DXF.** PIC, WPG, VALUE and SYMBOLS ask nothing; PCX asks whether to reverse black and white; BSAVE asks for a window.
-- **Import:** DCH **[R]**, PIC, ASCII, VALUE, HPGL, SYMBOL, PCX, SPCX, FONTS, WPG.
+- **Import:** DCH, PIC, ASCII, VALUE, HPGL, SYMBOL, PCX, SPCX, FONTS, WPG.
 - **Plot** to a file: choose the device in the list (HP7470 for HPGL, or Postscript), Output Port File, **click the name field**, type the name, OK, Go. Both gave good files.
 - **Config:** Printer (53 kinds), Colors **[R]**, Output, Serial **[R]**, Default, Save.
 
@@ -110,10 +114,10 @@ New, Load, Save, Xtract (export), Import, Plot, Erase (deletes a file), Config, 
 | Param | formulas in t. `9*COS(2*t)*COS(t)` and `9*COS(2*t)*SIN(t)` with 72 steps draw a four-petal flower |
 
 ### Edit
-Copy (repeats until Esc), Move, Erase (asks; Y), Scale, Rotate **[R, only opened]**, Xtend, Array (Linear, Circular, Volume, Path), Mirror (flip or make a second one), Trim, Break (line and circle), Offset.
+Copy (repeats until Esc), Move, Erase (asks; Y), Scale, Rotate (angle, then the centre; + turns counter-clockwise), Xtend, Array (Linear, Circular, Volume, Path), Mirror (flip or make a second one), Trim, Break (line and circle), Offset.
 
 ### Alter
-Text, Style, Fill, Hatch, Units **[R]**, Corner (fillet, chamfer, meet), Explode, Rubber, Warp, Complex (Modify, Double, Join, Control), Tween, Align, Layer.
+Text, Style, Fill, Hatch, Units (gives a dimension another unit: 50.80 MM became 2.00 IN), Corner (fillet, chamfer, meet), Explode, Rubber, Warp, Complex (Modify, Double, Join, Control), Tween, Align, Layer.
 
 **The order is not the same everywhere:** Fill and Hatch ask for the pattern first and the objects second. Style and Layer ask for the objects first.
 
@@ -132,9 +136,10 @@ Grid, Toggle, Attach, Fill, Hatch, Style, Units, Macro, Refs, Layer.
 - **Refs:** six kinds of reference mark.
 
 ### Symbol
-Use, Make, Delete **[R]**, Explode, Reset **[R]**, Font **[R]**, Animate.
+Use, Make, Delete **[R, only opened]**, Explode, Reset **[R, only opened: it asks "Discard symbol library?"]**, Font **[R]**, Animate.
 
 - **Make:** choose the objects, end with Esc, give the reference point and a name of up to 8 letters.
+- A symbol takes the layer and the colour of the place where it is used, not of its parts. Alter, Layer moves it to another.
 - **Use:** shows a list with small pictures; choose one, set scale and angle, place it. Repeats.
 - Symbols are saved in the drawing. A library is a `.SYM` file, written by Xtract, SYMBOLS.
 - **Animate** plays symbols one after another as frames.
@@ -157,7 +162,12 @@ Line, Slant, Horizontal, Vertical, Balloon, Flexlead: click the tip, then the en
    - **To get rid of it:** Edit, Erase, window, with a typed window that covers only the stray line, then Y, then Image, All. Windows of `1E20,-900` to `1E35,900`, and once `-1,0.0001` to `1,0.0004`, caught it.
    - Save before using Angle. Check with Image, All afterwards.
 4. **Balloons are not saved.** They show on the screen, but are gone after Save and Load.
-5. **New** keeps the layer names but resets their colours, and clears the symbols.
+5. **Boxes with a thick outline can hang File, Xtract, PIC and the HPGL plot**, for good. The status line stops (31% and 44% in my drawings), no key helps, and only restarting the PC does.
+   - A Thick box did it at both sizes I tried (40x20 and 17x13 mm), the first alone on an empty sheet. A Fat box did it at 17x13 and not at 40x20. With both small boxes erased, everything exported.
+   - PostScript stopped with a Thick box, and with a box of width None. Without all three it wrote its file in 27 seconds.
+   - Thick lines, circles and open shapes were fine. So were WPG, VALUE, PCX, BSAVE and SYMBOLS with the boxes in the drawing.
+   - Draw such a frame as four Thick lines, and save before exporting.
+6. **New** keeps the layer names but resets their colours, and clears the symbols.
 
 ## 7. Other traps
 
@@ -182,12 +192,23 @@ Line, Slant, Horizontal, Vertical, Balloon, Flexlead: click the tip, then the en
 
 **Files**
 - Plot, Output Port: F only sets the button. Click the name field at (330,246) before typing, or it says "Creation Error". Enter in this window can switch on Clip Window.
+- **Epson printing on a metric sheet gives nothing.** The Plot window says "190.00 = 7.48 MM", which looks like a mix-up of inches and millimetres. Four files for the Epson FX80, portrait, landscape and both sizes, held 15 dots each. So the watermark could not be seen. HPGL and PostScript came out full size.
+- The device list starts in the middle. HP7470 is the first of 53, Postscript the last.
+- Exports write over an old file without asking. (WPG was seen to do it.)
+- VALUE writes only lines and corner points, in metres. Circles, arcs and text are left out. PIC and WPG keep text as text. HPGL uses one pen for everything.
+- Import DCH keeps real sizes, takes the present sheet's layer colours, and **Undo does not take it back**.
 - Import ASCII only lists `*.PRN` and a few others.
 - Import SPCX of a 16-colour screen picture gives garbage. A two-colour PCX works, and becomes an object that can be scaled.
 - Import PCX is only a picture behind the drawing. The next redraw removes it.
 - Import WPG comes in tiny, at the lower left corner.
 
 **Looks**
+- Esc during a redraw stops it, and the objects not yet drawn are missing from the screen. They are not lost: Image, Update brings them back.
+- **Text in font 2 is not shown after a Load**, until the font is brought in again: File, Import, FONTS, Secondary, `NFONT.FOT`. The text is still in the file. A plot made without the font leaves it out.
+- Line width None is meant to be invisible in print. On the screen the box is drawn with very fat sides after loading.
+- An imported SPCX picture changed colour from one redraw to the next (yellow, red, magenta, green), whatever its own layer was.
+- Query, Object names hatches wrongly: a box with Horiz hatching is called Cross.
+- A see-through or solid fill over a hatch shows the hatch in mixed colours. The shed's door looks like boards because of this.
 - After choosing or exporting, dotted bits stay on the screen until Image, Update.
 - After the Symbol window the layer's colour box turns white. The drawing is not harmed.
 - The Snap and Grid buttons do not light up when set in the Grid window.
@@ -199,8 +220,9 @@ Warp (a shape bent into an envelope), Array Volume and Circular, Rubber, the sym
 
 ## 9. Driving it by script
 
-`tools/studio.py` moves the pointer and types like a person, and reads the program's letters from the screen to know where it is. `tools/testsheet.py` draws one of every kind of object with it. The other files start the emulator on a hidden display (`boot.sh`, `up`), run a script (`p`, `pp`) and fetch pictures (`get`).
+`tools/studio.py` moves the pointer and types like a person, and reads the program's letters from the screen to know where it is. `tools/testsheet.py` draws one of every kind of object with it, and `tools/shed.py` the practice drawing. `python3 studio.py test` checks the driver from a cold start. `tools/dchlist.py` lists what is in a saved drawing. The other files start the emulator on a hidden display (`boot.sh`, `up`), run a script (`p`, `pp`) and fetch pictures (`get`).
 
 - Function keys must be sent as raw key codes. `xdotool` sent F-keys as Alt plus the key.
 - Let the screen settle before reading a button's state. Read too early, F4 was pressed the wrong way.
 - Freeze the emulator with SIGSTOP between scripts. It carries on after SIGCONT.
+- `studio.py` needs a file `font.b85` with the shapes of the PC's screen letters. It is not in this repo. To make one, show all 256 characters in the emulator, photograph them and pack the 8x16 bitmaps with zlib and base85.

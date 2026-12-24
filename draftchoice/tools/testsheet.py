@@ -9,7 +9,7 @@ HATCHES=['Horiz','Vert','Cross','Slash','SlashR','Parq1','Flemish','Plus','Diam'
 FILLS=['SOLID','BRICK','BW25%','CHECK','WAVES','DIAMOND','HNYCB']
 def P(x,y): return f'{round(x,2):g},{round(y,2):g}'
 class Sheet:
-    def __init__(k,s): k.s=s; k.layer=(1,'OBJECTS',10); k.style='SOLID'; k.width='Slim'; k.fill='none'
+    def __init__(k,s): k.s=s; k.layer=(1,'OBJECTS',10); k.style='SOLID'; k.width='Slim'; k.fill='none'; k.done={tuple(o['at']) for o in map(json.loads,open(D+'/objects.jsonl')) if o['kind']=='label'}
     def note(k,kind,label,**how):
         with open(D+'/objects.jsonl','a') as f: f.write(json.dumps(dict(kind=kind,label=label,layer=k.layer[0],layer_name=k.layer[1],colour=k.layer[2],line_style=k.style,line_width=k.width,fill=k.fill,**how))+'\n')
     def on(k,n): k.layer=LAYERS[n-1]; k.s.layer(n)
@@ -176,7 +176,12 @@ def tidy(k):
     for l in open(D+'/objects.jsonl'):
         o=json.loads(l); d[o['label'],o['layer'],o['kind']]=o
     open(D+'/objects.jsonl','w').write(''.join(json.dumps(o)+'\n' for o in d.values())); print(len(d),'objects')
-def label(k,x,y,t): k.s.say(round(x,2),round(y,2),t); k.note('label',f'label of {t}',at=[round(x,2),round(y,2)],text=t,height=k.size[0],width=k.size[1])
+def label(k,x,y,t):
+    s=k.s; x,y=round(x,2),round(y,2)
+    if (x,y) in k.done: return
+    s.home()
+    for c in 'dtp': s.key(c); time.sleep(.22)
+    s.type(f'{x},{y}\n'); time.sleep(.3); s.type(t+'\n'); time.sleep(.3); s.key('Escape'); time.sleep(.25); s.key('Escape'); time.sleep(.1); k.done.add((x,y)); k.note('label',f'label of {t}',at=[round(x,2),round(y,2)],text=t,height=k.size[0],width=k.size[1])
 def labels(k,rows,names):
     s=k.s; k.on(9); k.size=(2.5,2); s.text_setup(2.5,2,0,1,'l','1')
     for r in rows:
