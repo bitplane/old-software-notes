@@ -1,0 +1,36 @@
+#!/bin/bash
+# m WORDS... - small mouse and key language: "x,y" click; "r:x,y" right click; "d:x,y" double; "m:x,y" move; "t:text"; "k:key"; "w:secs"; "drag:x,y:x,y"; "shot:name"
+export DISPLAY=:351
+for a in "$@"; do case $a in
+ r:*) c=${a#r:}; xdotool mousemove ${c/,/ }; sleep .1; xdotool click 3;;
+ d:*) c=${a#d:}; xdotool mousemove ${c/,/ }; sleep .1; xdotool click --repeat 2 --delay 80 1;;
+ fly:*) IFS=: read _ y p <<<"$a"; xdotool mousemove 20 $y; sleep .15; xdotool mousedown 1; for i in 3 6 9; do xdotool mousemove $((20+i)) $((y+i)); sleep .1; done; sleep .5; xdotool mousemove ${p/,/ }; sleep .4; xdotool mouseup 1; sleep .4;;
+ new) xdotool key Escape; sleep .3; xdotool key f; sleep .4; xdotool key n; sleep .8; xdotool key Return; sleep .8; xdotool key Escape; sleep .4;;
+ save:*) W=$HOME/tmp/surfcam-learn/box/pfx/drive_c/work; [ -f "$W/${a#save:}.dem" ] && mv -f "$W/${a#save:}.dem" "$HOME/tmp/surfcam-learn/old/"; xdotool key Escape; sleep .3; xdotool key f; sleep .4; xdotool key s; sleep 1.2; xdotool search --onlyvisible --name "^Save As" >/dev/null || { echo "no save dialog" >&2; exit 1; }; xdotool key ctrl+a; xdotool type --delay 20 -- 'c:\work\'"${a#save:}"; sleep .2; xdotool key Return; sleep 1.2; xdotool key Escape; sleep .2;;
+ cdl:*|dxf:*) f=${a%%:*}; xdotool key Escape; sleep .3; xdotool key f; sleep .4; xdotool key ${f:0:1}; sleep .4; xdotool key w; sleep 1.2; xdotool key ctrl+a; xdotool type --delay 20 -- 'c:\work\'"${a#*:}"; sleep .2; xdotool key Return; sleep 1.2; xdotool key a; sleep 1.2;;
+ get:*) xdotool key Escape; sleep .3; xdotool key f; sleep .4; xdotool key g; sleep 1; xdotool search --onlyvisible --name "^Open" >/dev/null || { xdotool key Return; sleep 1; }; xdotool search --onlyvisible --name "^Open" >/dev/null || { echo "no open dialog" >&2; exit 1; }; xdotool key ctrl+a; xdotool type --delay 20 -- "${a#get:}"; sleep .2; xdotool key Return; sleep ${GW:-1.5};;
+ view:*) xdotool key Escape; sleep .3; xdotool mousemove 45 632; sleep .1; xdotool click 1; sleep .5; xdotool type -- "${a#view:}"; sleep .1; xdotool key Return; sleep .6;;
+ cview:*) xdotool key Escape; sleep .3; xdotool mousemove 45 652; sleep .1; xdotool click 1; sleep .5; xdotool type -- "${a#cview:}"; sleep .1; xdotool key Return; sleep .6;;
+ lay:*) xdotool mousemove 45 672; sleep .1; xdotool click 1; sleep .5; xdotool type -- "${a#lay:}"; sleep .1; xdotool key Return; sleep .6;;
+ col:*) xdotool mousemove 45 616; sleep .1; xdotool click 1; sleep .5; xdotool mousemove 224 $((169+${a#col:}*23)); sleep .1; xdotool click 1; sleep .5;;
+ pk:*) IFS=, read X Y <<<"${a#pk:}"; read x y <<<$(awk -v X=$X -v Y=$Y 'BEGIN{printf "%d %d",123.5+102.4*X+.5,691-102.4*Y+.5}'); xdotool mousemove $x $y; sleep .15; xdotool click 1; sleep .35;;
+ P:*) xdotool key k; sleep .5; IFS=, read -ra q <<<"${a#P:}"; for ((i=0;i<${#q[@]};i++)); do ((i)) && { xdotool key Tab; sleep .06; }; xdotool type --delay 12 -- "${q[i]}"; done; sleep .1; xdotool key Return; sleep .3;;
+ g:*) xdotool key Escape; sleep .25; c=${a#g:}; for ((i=0;i<${#c};i++)); do xdotool key ${c:i:1}; sleep .3; done;;
+ st:*) import -display :351 -window root -crop 560x14+4+756 +repage PNG8:$HOME/tmp/surfcam-learn/shots/${a#st:}.png;;
+ h:*) c=${a#h:}; xdotool mousemove ${c/,/ }; sleep .3; xdotool mousedown 1; sleep .25; xdotool mouseup 1;;
+ hr:*) c=${a#hr:}; xdotool mousemove ${c/,/ }; sleep .3; xdotool mousedown 3; sleep .25; xdotool mouseup 3;;
+ dn:*) c=${a#dn:}; xdotool mousemove ${c/,/ }; sleep .1; xdotool mousedown 1;;
+ up:*) c=${a#up:}; xdotool mousemove ${c/,/ }; sleep .3; xdotool mouseup 1;;
+ n:*) IFS=, read -ra q <<<"${a#n:}"; for ((i=0;i<${#q[@]};i++)); do ((i)) && { xdotool key Tab; sleep .08; }; xdotool type --delay 15 -- "${q[i]}"; done; sleep .1; xdotool key Return; sleep .3;;
+ F:*) IFS=, read -ra q <<<"${a#F:}"; for v in "${q[@]}"; do [ -n "$v" ] && { xdotool key Home shift+End; sleep .05; xdotool type --delay 20 -- "$v"; }; xdotool key Tab; sleep .12; done;;
+ m:*) c=${a#m:}; xdotool mousemove ${c/,/ };;
+ drag:*) IFS=: read _ p q <<<"$a"; xdotool mousemove ${p/,/ }; sleep .1; xdotool mousedown 1; sleep .1; xdotool mousemove ${q/,/ }; sleep .15; xdotool mouseup 1;;
+ p:*) IFS=, read x y <<<"${a#p:}"; xdotool mousemove ${PT:-300 400}; sleep .1; xdotool click 3; sleep .45; xdotool type --delay 20 -- "$x"; xdotool key Tab; xdotool type --delay 20 -- "$y"; sleep .1; xdotool key Return; sleep .15;;
+ a:*) c=${a#a:}; xdotool key alt+${c:0:1}; sleep .25; for ((i=1;i<${#c};i++)); do xdotool key ${c:i:1}; sleep .2; done;;
+ v:*) xdotool key ctrl+a; xdotool type --delay 20 -- "${a#v:}"; xdotool key Return;;
+ t:*) xdotool type --delay 25 -- "${a#t:}";;
+ k:*) xdotool key ${a#k:};;
+ w:*) sleep ${a#w:};;
+ shot:*) import -display :351 -window root +dither -colors 200 PNG8:$HOME/tmp/surfcam-learn/shots/${a#shot:}.png;;
+ *,*) xdotool mousemove ${a/,/ }; sleep .1; xdotool click 1;;
+ *) echo "what is $a?" >&2; exit 1;; esac; sleep .2; done
