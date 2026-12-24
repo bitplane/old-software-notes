@@ -1,0 +1,6 @@
+#!/usr/bin/python3 -I
+# mm X,Y - map millimetres to a place on the screen. Z: pixels for a mm (12.5 at 4X). O: map place in the middle of the window
+import sys,os
+z=float(os.environ.get("Z","12.5")); ox,oy=map(float,os.environ.get("O","0,0").split(","))
+x,y=map(float,sys.argv[1].split(","))
+print(round(444+(x-ox)*z), round(431.5-(y-oy)*z-0.01))

@@ -1,0 +1,3 @@
+#!/bin/bash
+# se WORDS... - o in the symbol editor at 32X (100 dots for a mm, middle at 417,445)
+Z=100 O=0.27,0.135 ~/tmp/ocad-learn/o "$@"

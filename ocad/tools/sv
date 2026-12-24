@@ -1,0 +1,3 @@
+#!/bin/bash
+# sv NAME [WORDS] - do the words, then save the map as C:\work\NAME.ocd
+cd ~/tmp/ocad-learn; n=$1; shift; ./o "$@" k:alt+f k:a "win:Save As" w:.3 k:Home k:shift+End "t:c:\\work\\$n.ocd" k:Return yes w:.6

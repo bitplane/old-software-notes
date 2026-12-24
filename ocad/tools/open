@@ -1,0 +1,3 @@
+#!/bin/bash
+# open NAME PICTURE - open one of our maps from C:\work, unselected and redrawn, and take a picture
+cd ~/tmp/ocad-learn; N=$2 ./o "ask:ctrl+o:Open" "win:Open" w:.4 k:Home k:shift+End "t:c:\\work\\$1.ocd" k:Return w:1 k:alt+v k:r w:.6

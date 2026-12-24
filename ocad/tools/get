@@ -1,0 +1,3 @@
+#!/bin/bash
+# get - fetch the saved maps from the Wine box into work/
+rsync -q -a "$EMU_HOST:tmp/ocad-learn/box/pfx/drive_c/work/" ~/tmp/ocad-learn/work/ 2>/dev/null; ls -la ~/tmp/ocad-learn/work | tail -n +4

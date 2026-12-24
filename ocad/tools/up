@@ -1,0 +1,6 @@
+#!/bin/bash
+# up - start the hidden display and a small window manager
+cd $HOME/tmp/ocad-learn; export PATH=$HOME/tmp/ocad-learn/tools:$PATH; . tools/hidden-display.sh
+[ -S /tmp/.X11-unix/X341 ] || { nice setsid Xvfb :341 -screen 0 ${GEO:-1450x1000}x24 -nolisten tcp </dev/null >xvfb.log 2>&1 & echo $! > xvfb.pid; }
+hidden_ready 341 || exit 1
+[ -f wm.pid ] && kill -0 $(cat wm.pid) 2>/dev/null || { DISPLAY=:341 nice setsid openbox --sm-disable </dev/null >wm.log 2>&1 & echo $! > wm.pid; }

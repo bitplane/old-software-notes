@@ -1,0 +1,5 @@
+#!/bin/bash
+# start EXE [ARGS] - start a program in a Wine desktop on the hidden display, only once at a time
+cd $HOME/tmp/ocad-learn; export PATH=$HOME/tmp/ocad-learn/tools:$PATH; up
+setsid sand /opt/wine-stable/bin/wine explorer /desktop=cad,1024x768 "$@" </dev/null >wine.log 2>&1 &
+for i in $(seq 60); do DISPLAY=:341 xdotool search --onlyvisible --name "${WAITFOR:-Wine Desktop}" >/dev/null 2>&1 && break; sleep .5; done; settle 20

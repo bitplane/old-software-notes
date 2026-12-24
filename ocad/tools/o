@@ -1,0 +1,5 @@
+#!/bin/bash
+# o WORDS... - on the laptop: do mouse and key words on the machine with the emulator, wait until the screen is still, fetch a picture. C=WxH+X+Y crops it. N=name
+n=${N:-a}; q=; [ $# -gt 0 ] && q=$(printf "%q " "$@")
+ssh "$EMU_HOST" "cd ~/tmp/ocad-learn; export PATH=\$PWD/tools:\$PATH; export Z=${Z:-12.5} O=${O:-0,0}; m $q; r=\$?; settle 15; shot $n ${C:-1026x792+0+0}; exit \$r" 2> >(grep -v 'bind\|channel_setup' >&2)
+r=$?; rsync -q $EMU_HOST:tmp/ocad-learn/shots/$n.png ~/tmp/ocad-learn/shots/ 2>/dev/null; exit $r

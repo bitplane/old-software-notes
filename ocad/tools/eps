@@ -1,0 +1,3 @@
+#!/bin/bash
+# eps MAP... - open each map and print it to MAP.eps, with a picture MAP-s.png of the redrawn screen. SC: map scale, for the print scale
+cd ~/tmp/ocad-learn; for i in "$@"; do ./open $i $i-s; N=x ./o w:.6 k:ctrl+p w:.5 "win:Print" w:.4 299,301 299,463 d:470,531 k:Home k:shift+End t:${SC:-10000} w:.2 693,287 "win:Print EPS" w:.4 k:Home k:shift+End "t:c:\\work\\$i.eps" k:Return yes w:.8; done

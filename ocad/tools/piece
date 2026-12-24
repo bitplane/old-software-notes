@@ -1,0 +1,5 @@
+#!/bin/bash
+# piece - draw the practice piece at hand speed on the machine with the emulator, with the seconds for each step
+cd ~/tmp/ocad-learn; python3 -I piece.py > piece.txt; rsync -q piece.txt $EMU_HOST:tmp/ocad-learn/tools/ 2>/dev/null
+ssh "$EMU_HOST" 'cd ~/tmp/ocad-learn; export PATH=$PWD/tools:$PATH Z=12.5 O=0,-1.04 PACE=${PACE:-.6} WAIT=.03 STEP=3; n=; W=(); s=$(date +%s.%N); run() { [ "$n" ] && { a=$(date +%s.%N); m "${W[@]}" </dev/null; b=$(date +%s.%N); printf "%-14s %5.1f\n" "$n" $(echo "$b-$a" | bc); }; W=(); }; while IFS= read -r l; do case "$l" in \#*) run; n=${l#\#};; *) W+=("$l");; esac; done < tools/piece.txt; run; settle 10; shot piece 1026x792+0+0' 2>/dev/null
+rsync -q $EMU_HOST:tmp/ocad-learn/shots/piece.png shots/ 2>/dev/null

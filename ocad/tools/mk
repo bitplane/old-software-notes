@@ -1,0 +1,3 @@
+#!/bin/bash
+# mk NAMES... - make these symbols in the program, then a picture
+mapfile -t W < <(python3 -I ~/tmp/ocad-learn/syms.py "$@"); ~/tmp/ocad-learn/o "${W[@]}"

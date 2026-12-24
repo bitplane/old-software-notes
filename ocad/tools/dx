@@ -1,0 +1,4 @@
+#!/bin/bash
+# dx MAP gis|mm - open a map and export it as DXF: MAP-gis.dxf or MAP-mm.dxf
+cd ~/tmp/ocad-learn; ./open $1 x; [ $2 = mm ] && B=365,473 || B=365,434
+N=x ./o k:alt+f k:e k:Return "win:Export DXF" w:.3 $B "set:495,347:$1-$2.dxf" w:.2 630,401 w:1

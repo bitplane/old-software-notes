@@ -1,0 +1,4 @@
+#!/bin/bash
+# t NAME - new map with our symbols, draw the plan of that name from draw.py, save it, picture without the grid
+cd ~/tmp/ocad-learn; mapfile -t W < <(python3 -I draw.py "$1") || exit 1
+N=$1-g ./o fresh "win:New Map" w:.4 k:o k:o k:o w:.2 k:Return w:.8 "${W[@]}" 509,81 k:alt+f k:a "win:Save As" w:.3 k:Home k:shift+End "t:c:\\work\\$1.ocd" k:Return yes w:.6
