@@ -77,7 +77,7 @@ The object records of V03 are laid out like the others, without the last ten byt
 |---|---|---|
 | 0 | i32 | 1 |
 | 4, 8 | 2 i32 | record before, record after |
-| 12 | u32 | layer, as a bit. 0 in a deleted record: skip it |
+| 12 | u32 | layer, as a bit |
 | 16 | i16 | kind |
 | 18 | i16 | line width 1 to 10, which is also the colour |
 | 20 | i16 | pattern 1 to 16: 7 to 16 are the ten special ones |
@@ -88,7 +88,7 @@ The object records of V03 are laid out like the others, without the last ten byt
 | 32 | i16 | **font: 0 roman, 1 oblique** |
 | 34 | i16 | hatching: angle + 1000 x mode |
 | 36 | i16 | width of the hatching lines, 0 or less for no hatching |
-| 38 | f32 | distance of the hatching lines. **"Full", a solid fill, is a distance of 0.2** |
+| 38 | f32 | distance of the hatching lines. **"Full", a solid fill, is stored as the width of the line less 0.05 mm**: 0.2 with 0.25 mm, 0.3 with 0.35 and 0.45 with 0.5. Seen with those three widths |
 | 42 | | depends on the kind |
 | 110 | f32 | **shift of the hatching** in a hatched shape, as a part of the distance |
 | 110, 118, 126 | 3 points | P1 to P3 |
@@ -150,6 +150,7 @@ Not explained: of the sample `SPECIAL_LINES`, 25 dimensions have a text that isn
 - Header 2132: i32, the number of the active layer. 2 in UNITS, and 1 elsewhere.
 - Header 166: i16, how many times the drawing was changed. Header 168, 172: last opened. 176, 180: last plotted.
 - Dimension bit 9 is always 1 in V08, and may be the font. Bit 23 is set on the second dimension of a coordinate series.
+- A layer mask of 0 may mark a deleted record. No record in any of our files or the samples has it, so this is only an idea, and an earlier version of this page was wrong to call it checked.
 - The last ten bytes of the record.
 
 ## Differences from the format page
@@ -158,7 +159,7 @@ Not explained: of the sample `SPECIAL_LINES`, 25 dimensions have a text that isn
 - V07 isn't on the page. It has the layout of V08 with the short name of V05.
 - The page calls the box in the header unreliable. It was right in all our drawings.
 - The text export of 5.72 is `DESI-III-ASC-V06`, and that of 6.03 is `DESI-III-ASC-V08`.
-- Text angle and font, hatching shift, solid fill, and the meaning of a layer mask of 0 are missing there.
+- Text angle and font, hatching shift and solid fill are missing there.
 - Arrow types: the page has the four of the manual. V08 has six.
 - The V03 header can be filled in from the table above.
 - In the text form, version 6.03 writes the sector of an ellipse, kind 10, as number 11 with the name `ESEG`.
