@@ -123,9 +123,9 @@ X goes right, Y goes up and Z goes **away from you** in the front view. All comm
 Edit and Surf commands first ask which objects you mean.
 
 - **Window:** two corners. It takes an object if any of its corner points is inside, even if the rest is outside.
-- **Pick:** a small box. Put it on a line and click.
+- **Pick:** a small box. Put it on a line and click. It must touch the line to within 2 or 3 screen dots. Wait until the top line says "Found 1 object(s)" before you press Esc. A big piece fades first, and that takes a second or two.
 - **F4** switches between them. The prompt says which is on: "Place WINDOW around object(s)" or "Put PICK box on top of object".
-- A window also takes big objects behind the one you want, if one of their corners is in it. We turned a whole wheel into a ball that way, with a window meant for a knob. Draw new outlines in an empty place and Move the result, or use Pick.
+- A window also takes big objects behind the one you want, if one of their corners is in it. We turned a whole wheel into a ball that way, with a window meant for a knob. Draw new outlines in an empty place and Move the result, or use Pick. A finished piece in front of the outline is caught in the same way.
 - Repeat as often as needed, then Esc or the right button. The chosen objects disappear or go dim until the command is done.
 
 **Traps.** Don't click the Pk/Wn button while choosing, as the click counts as a corner. After File, New the button can show the wrong one; believe the prompt. Clicking the middle of an object does nothing. It needs a corner point in the window or a line under the box.
@@ -143,9 +143,9 @@ Edit and Surf commands first ask which objects you mean.
 | Array | E A | linear: number, start, spacing. Circular: number, angle, centre, then a second point |
 | Trim | E T | pick the cutting line, Esc, then touch the part to cut off |
 | Flip | E F | the place of an upright mirror line, then FLIP or MIRROR |
-| Layer Move | E L | click the layer in the list, OK |
+| Layer Move | E L | click the layer in the list, and that does it. **Trap:** the program cuts that layer's name to its first letter. Type the name again under LAYER |
 
-- **There is no undo.** Save before you erase or scale, under a new name each time.
+- **There is no undo.** Save before you erase or scale, under a new name each time. File, Load doesn't ask about the drawing on the screen. It just goes.
 - **Array:** press L or C for linear or circular. Total is the number of **new** copies. For a circle the angle fills itself in, so Total 5 gives 60 degrees and six places in all. The distance from the centre to the second point is added for every copy. Give `r0,0,0` for a flat ring and `r0,0,20` for a rising spiral.
 - **Trim** cuts lines only, and only when all of them are flat in the front view with the same Z. Joined lines have to go through Explode first **[read only]**.
 - **Mirror** makes a mirrored copy, Flip turns the original over.
@@ -181,6 +181,8 @@ This is the best part of the program.
 
 **Trap: too many holes.** Xtrude makes one group of many small faces, and every round hole adds 36. A wheel with seven holes made a group of 290. Shading a drawing with that group lost the other objects, drew garbage, or stopped the program for good. Groups up to 270 were fine. The cure: Surf, Objects, Fragment on the group, then shade. It worked at once. Holes from polygons with fewer sides help too.
 
+**Trap: several shapes in one Xtrude.** Six touching squares on two layers, extruded together, came out as one group with a single top and a single bottom. Both lids were on the current layer, so all six squares were shaded in one colour. The sides kept their own layers. Extrude the shapes of each colour separately, with that layer current.
+
 ![the practice wheel, fragmented and shaded](pictures/practice-wheel-shaded.png)
 
 ![revolve, plate with holes, twist, sweep and skin](pictures/surfaces-wire.png) ![the same, shaded](pictures/surfaces-shaded.png)
@@ -191,7 +193,7 @@ This is the best part of the program.
 
 There are 32 layers, each with a name of up to 12 letters, a colour, Visible and Protect. An object has the colour of its layer. There are no line styles or widths.
 
-- **To draw on a layer:** LAYER button, click its row in the list, O. Typing the number under ID only scrolls the list to it, so click the row as well.
+- **To draw on a layer:** LAYER button, click its row in the list, O. Typing the number under ID only scrolls the list to it, so click the row as well. The list opens at the current layer, and Page Up goes back towards the first.
 - **Name:** N, type, Return. It turns into capitals.
 - **Visible** hides the layer. **Trap:** Edit commands still change and erase objects on a hidden layer. Turn on Protect as well.
 - **Colour:** click the colour box in the button strip and drag the three sliders. LOCK moves them together.
@@ -200,7 +202,7 @@ There are 32 layers, each with a name of up to 12 letters, a colour, Visible and
 ## 11. Looking at it (View, Image)
 
 - **Flat views** are the buttons or Shift/Alt with F1 to F3.
-- **Iso** and **Persp** look along the angles in the number fields: Y turns round the upright axis (45), R is how far up you look from (30), T tilts the picture, V is the lens angle and D the distance, as a multiple of the drawing's size. Click a field, type, Return.
+- **Iso** and **Persp** look along the angles in the number fields: Y turns round the upright axis (45), R is how far up you look from (30), T tilts the picture, V is the lens angle and D the distance, as a multiple of the drawing's size. Click a field, type, Return. **Trap:** with V 60 and D 1.5 the program stopped while drawing five solid pieces, and only a restart helped. V 45 and D 2 were fine.
 - **The ball:** drag on it to turn the view.
 - **View, Observer** sets the place you look from as X, Y and Z, and works out Y, R and D.
 - **View, Center View** puts a point you click in the middle.
