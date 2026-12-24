@@ -8,7 +8,7 @@ T-Square is a flat drafting program for MS-DOS by HIT Systems in England, first 
 
 ## 1. Terms and limits
 
-- The discs may be copied and passed on freely. Registering cost £25 plus VAT and postage, for the latest shareware copy, a printed manual and a year of help by phone. The full version cost £99 and came with a dongle. The notes were valid until July 1991.
+- The discs may be copied and passed on freely. Registering cost £25 plus VAT and postage, for the latest shareware copy, a printed manual and a year of help by phone. The full version cost £99 and came with a dongle. The page with these prices says "valid till July 1991".
 - **It saves, and it exports DXF and HPGL.** A line was drawn and saved, the program was closed and started again, and the line was there.
 - Half the drawing space. DB Left says 3445 units, where the full version has 6945. A line takes one unit.
 - A notice at the start says that it runs without a dongle. It comes back about every ten minutes, also in the middle of a command. We measured 664, 620 and 693 seconds. Any key puts it away, and the command goes on.
@@ -17,7 +17,7 @@ T-Square is a flat drafting program for MS-DOS by HIT Systems in England, first 
 ## 2. Setting up in DOSBox-X
 
 1. Mount the four discs as A: and an empty folder as C: with `-freesize 20`. With more free space, INSTALL.EXE thinks there's none.
-2. Set the date. The notes say July 1991 at the latest, and we used 15 March 1991. DOSBox-X wants `date 03/15/1991` with slashes.
+2. Leave the date alone. We first set it to March 1991, because the page about registering says "valid till July 1991". That's only about the offer. A fresh copy started on 24 December 2026 did everything the same: it drew, saved, wrote DXF and HPGL, had the same space, and showed the same notice, the second time after 582 seconds.
 3. On C: type `A:INSTALL`, then `TSQUARE`. The user number is 1 and the password is TSQUARE, as the notes on the disc say.
 4. The mouse must be locked to the window. The arrow moves one dot for one dot of mouse movement.
 5. A speed of 25000 cycles was fast enough for everything.

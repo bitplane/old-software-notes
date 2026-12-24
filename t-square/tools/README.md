@@ -4,7 +4,7 @@ Scripts that ran T-Square 2.3 SS on a hidden display and read its files. `EMU_HO
 
 | Script | What it does |
 |---|---|
-| `up`, `boot.sh`, `ts.conf` | start DOSBox-X on hidden display :321 at 640x480, with a date in March 1991 |
+| `up`, `boot.sh`, `ts.conf` | start DOSBox-X on hidden display :321 at 640x480 |
 | `start.sh` | starts the PC and T-Square, and gets past the notice |
 | `r` | runs a command on the other machine |
 | `p`, `pp` | give Python lines to the running program. `s` is the program. `pp` also joins the pictures taken into one. Both freeze the PC afterwards |
