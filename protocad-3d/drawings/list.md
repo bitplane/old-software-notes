@@ -20,6 +20,6 @@ Layer names are the program's own (`1-Layer` and so on) except where given. Colo
 | PATCH | A patch on layer 6 between four joined lines of three points: 370,200,0 420,220,40 470,200,0. 470,200,0 490,250,40 470,300,0. 470,300,0 420,280,-30 370,300,0. 370,300,0 350,250,0 370,200,0 |
 | SETTINGS | One line on layer 1, 10,20,30 to 110,120,130. Settings changed: unit inch with 2 decimals, grid 20 25 30, snap 2 3 4, grid, snap and attach on, light at 400 600 -800, yaw 60, up angle 20, tilt 5, lens 30, distance 3. Only `.PCF` |
 | WHEEL | The practice piece. Layer 1 WHEEL: a disc at 200,220 radius 120 with a hole of radius 20 in the middle and six of radius 25 at 70 from it, pulled 25 deep, all in one group of 290. Layer 5 HUB: a tube with 24 sides at 200,220, radius 34, wall 12, from Z -20 to 45. Layer 4 KNOB: a profile turned round x 410. Shading it stops the program. Only `.PCF` |
-| WHEELF | WHEEL after Fragment took the big group apart. Shades well. Only `.PCF` |
+| WHEELF | WHEEL after Fragment took the big group apart. Shades well. Only `.PCF`, as exporting either wheel stops the program |
 
 The program leaves text, Bezier curves and splines out of a DXF, so TEXT.DXF is empty and SHAPES.DXF and SURFACES.DXF lack them. In the `.DXF` files, lines, outlines and meshes are on layer 0 with the layer's number as the colour number. Faces with holes (HOLES, SURFACES) become 3DFACE triangles with no layer or colour. Hidden layers are in them too. The `.POV` files have no lines and no text.

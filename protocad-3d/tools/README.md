@@ -9,3 +9,5 @@ Copies for reference. `EMU_HOST` stands for the machine the emulator ran on.
 - `practice.py`: draws and exports every drawing in `../drawings`
 - `sheet.py`: puts pictures side by side
 - `pcf.py`: lists a `.PCF` file
+- `film.py`: the film's drawing, one function per line of `../film-script.txt`. `take.py` runs it and records the hidden screen
+- `check.py`: lists the size of every piece in a `.PCF` file

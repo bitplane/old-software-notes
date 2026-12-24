@@ -1,7 +1,7 @@
 import base64,ctypes,math,os,random,sys,time,zlib
 import numpy as np
 from PIL import Image
-D=os.path.expanduser('~/tmp/protocad-learn')
+D=os.path.expanduser('~/FILM_FOLDER')
 class XImage(ctypes.Structure): _fields_=[(n,ctypes.c_int) for n in('width','height','xoffset','format')]+[('data',ctypes.POINTER(ctypes.c_char))]+[(n,ctypes.c_int) for n in('byte_order','bitmap_unit','bitmap_bit_order','bitmap_pad','depth','bytes_per_line','bits_per_pixel')]
 X=ctypes.CDLL('libX11.so.6'); T=ctypes.CDLL('libXtst.so.6'); P=ctypes.c_void_p
 X.XOpenDisplay.restype=P; X.XDefaultRootWindow.restype=ctypes.c_ulong; X.XDefaultRootWindow.argtypes=[P]
@@ -24,7 +24,42 @@ SHIFTED=dict(zip('~!@#$%^&*()_+{}|:"<>?',"`1234567890-=[]\\;',./"))
 NAMES={' ':'space','`':'grave','-':'minus','=':'equal','[':'bracketleft',']':'bracketright','\\':'backslash',';':'semicolon',"'":'apostrophe',',':'comma','.':'period','/':'slash','\n':'Return','\b':'BackSpace'}
 def code(name): return X.XKeysymToKeycode(dpy(),X.XStringToKeysym(NAMES.get(name,name).encode()))
 class Problem(Exception): pass
-# the parts that read the program's lettering off the screen are left out here, as they hold a copy of a font
+FONT='''c-n1LyNcs56ctmb5+S7ulWIS})gTss$y8!k#1tx01sB4k+G;<_q)=t1OclaZu9m@7ND-91_v#Vt?i`4nqa)q7%wz|UQZoE8W&qz<1#4}v=>b$a?+>GM{HOOW9$^PBglvuRNEGZ-yWMG;rXA20plf?V%9bFdK#p$$tfwueyWczWI3ndRL{F?<d>mjQu>X*Pd*U2|YxTI_(=x>We!g605AoABrFt1LB%Na{+WU|>?>f%Ye$h0You&X0Z^-osxZR4bv_|f;{gCV-l08sd(dpkXK$N1d<CZz&2dDEKYprz)RpU9;A^i{<Dl1aX*}i!6m-rcQ8b|WKR?5Osz%Y>CZ~~me=M8yh%mGt87}FuYT5AZ_UMW9gUf=ru?bVo2bFKAKoj-eHz9UCJK9D=|*U191zlqZzV1B3`GkWTK^g1J7bVT;&KR-h_9*aFc&zEpMzh@5fNScSStn$-2J{Q&F**UR#=$Pc3b*+@h{ThbhrH<D>;A(D_S{Hsi9s}4+9HdxumM)y38yM|DWqx7r4r%_nwt)2gIDTxEYF3;-kuC~4N;jJQ8uxoEzgX^taOu9X4=79@d+f3fH5kW~UxSV;+<>${=^^V-?;m<uN_`PK+zs`e`kw6D-Ol9t;#jJxo}6<AxgoGFv>zuR_h0=pFNohb0WbrZpW=j?D!$U6qT>uK%U|({%_iy)UmZW3-!|#|8X9rKZahCXS)U?GJ#tSorwItb77nwBb6M&14G`CB{G3e_eov|YE6jAe#pf!2_hfl77L~Y*aygyq*8Tz2bgPy'''
+_F=None
+def chars(im=None,box=(0,0,640,470)):
+    """every letter of the program's own lettering in the box, in any colour: [(y,x,letter,colour)]"""
+    global _F
+    if _F is None: q=zlib.decompress(base64.b85decode(FONT)); _F={(int.from_bytes(q[i*16:i*16+8],'big'),int.from_bytes(q[i*16+8:i*16+16],'big')):chr(33+i) for i in range(94)}
+    a=np.asarray((im or grab()).crop(box)).astype(np.uint32); p=a[...,0]<<16|a[...,1]<<8|a[...,2]; out=[]; K=np.array(sorted({k[0] for k in _F}),np.uint64)
+    for col in np.unique(p):
+        m=(p==col).astype(np.uint64); h,w=m.shape; row=np.zeros((h,w-7),np.uint64)
+        for i in range(8): row|=m[:,i:w-7+i]<<np.uint64(7-i)
+        k=np.zeros((h-7,w-7),np.uint64)
+        for r in range(8): k|=row[r:h-7+r]<<np.uint64(8*(7-r))
+        for y,x in np.argwhere(np.isin(k[:-8],K)):
+            c=_F.get((int(k[y,x]),int(k[y+8,x])))
+            if c: out.append((box[1]+int(y),box[0]+int(x),c,'%06x'%int(col)))
+    return sorted(out)
+def words(im=None,box=(0,0,640,470)):
+    """the same as pieces of text: [(text,x,y)], x,y the top left of the first letter; two spaces or more divide pieces"""
+    L={}; out=[]
+    for y,x,c,_ in chars(im,box): L.setdefault(y,[]).append((x,c))
+    for y,cs in L.items():
+        while cs:
+            run=[cs[0]]
+            for c in cs[1:]:
+                if c[0]-run[-1][0] in(8,16): run.append(c)
+            t='';lx=run[0][0]-8
+            for q,c in run: t+=' '*((q-lx)//8-1)+c; lx=q
+            cs=[c for c in cs if c not in run]
+            if any(c.isalnum() for c in t): out.append((t.strip('_ '),run[0][0],y))
+    return sorted(out,key=lambda t:(t[2],t[1]))
+def text(im=None,box=(0,0,640,470)):
+    """the same as whole lines"""
+    L={}
+    for t,x,y in words(im,box): L.setdefault(y,[]).append(t)
+    return ['  '.join(L[y]) for y in sorted(L)]
+ARROW='KK KWK KWWK KWWWK KWWWWK KWWWWWK KWWWWWWK KWWWWWWWK KWWWWWWWWK KWWWWWKKKKK KWWKWWK KWKKKWWK KK..KWWK .....KWWK .....KWWK ......KK'.split()
 def arrow(im=None):
     """where the tip of the arrow is, or None if there is no arrow"""
     a=np.asarray(im or grab()).astype(int).sum(2); w=np.pad(a>740,20); k=np.pad(a<30,20); m=np.ones((480,640),bool)

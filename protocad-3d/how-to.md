@@ -179,7 +179,7 @@ This is the best part of the program.
 
 **A plate with real holes.** Draw a box and circles inside it. Surf, Objects, Bind around all of it. Then Xtrude it. The holes go right through and show in the shaded picture. This works very well.
 
-**Trap: too many holes.** Xtrude makes one group of many small faces, and every round hole adds 36. A wheel with seven holes made a group of 290. Shading a drawing with that group lost the other objects, drew garbage, or stopped the program for good. Groups up to 270 were fine. The cure: Surf, Objects, Fragment on the group, then shade. It worked at once. Holes from polygons with fewer sides help too.
+**Trap: too many holes.** Xtrude makes one group of many small faces, and every round hole adds 36. A wheel with seven holes made a group of 290. Shading a drawing with that group lost the other objects, drew garbage, or stopped the program for good. Groups up to 270 were fine. The cure: Surf, Objects, Fragment on the group, then shade. It worked at once. Holes from polygons with fewer sides help too. Fragment doesn't help with exports, see section 13.
 
 **Trap: several shapes in one Xtrude.** Six touching squares on two layers, extruded together, came out as one group with a single top and a single bottom. Both lids were on the current layer, so all six squares were shaded in one colour. The sides kept their own layers. Extrude the shapes of each colour separately, with that layer current.
 
@@ -253,9 +253,10 @@ The file window: F, type the name, Return, O. Saving over an old file asks first
 | Config | F C | printer, output, colours, defaults |
 | Get Info | F G | counts, memory, last drawing time |
 
-- **DXF** numbers are a tenth of what the program shows. Lines go out as 3DLINE, faces with holes as 3DFACE triangles and the rest as POLYLINE. Text, Bezier curves and splines are **left out** without a word. Everything is on layer 0 with the layer's number as its colour number, except the triangles, which have no layer or colour at all. Objects on hidden layers go out too. A DXF that goes out and comes back lies on its side, as import takes Z as up.
+- **DXF** numbers are a tenth of what the program shows. Lines go out as 3DLINE, faces with holes as 3DFACE triangles and the rest as POLYLINE. Text, Bezier curves and splines are **left out** without a word. Everything is on layer 0 with the layer's number as its colour number, except the triangles, which have no layer or colour at all. In our chess drawing the seven flat rings under the collars were left out of the DXF, but not of the POV file. In other drawings such faces came through. We don't know why. Objects on hidden layers go out too. A DXF that goes out and comes back lies on its side, as import takes Z as up.
 - **HPGL file:** File, Config, Printer: click HP7470, which also closes the window. Then Config, Save Config, or the next File, New goes back to the old printer. Config, Output: 5, type a file name, O. Then Plot, Go, O, O. It draws the view on the screen, text included.
 - **Printers:** 16 kinds are listed. We printed to a file with the Epson FX80 choice and it wrote graphics for that printer. We had no paper to check it on.
+- **Trap: the wheel can't be exported.** Xtract stopped the program for good, as DXF and as POV, with `drawings/WHEEL.PCF` and also with `drawings/WHEELF.PCF`, where the big group had been taken apart. A plate with two holes was fine.
 - **Trap:** after Xtract, the drawing has the export's name.
 - **Trap: units.** The units are mm, m, inch and feet, with up to 3 decimals (Fix). File, New with OK always goes back to the saved unit, whatever you choose there. Cancel keeps the choice and the drawing. To make it stick: File, New, choose the unit, Cancel, then Config, Save Config. The unit is only a label. No number changes with it.
 

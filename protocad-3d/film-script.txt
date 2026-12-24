@@ -1,0 +1,46 @@
+# chapter|id|line|extra seconds of picture after it
+Opening|a1|One rook is missing from this chess set. A wood turner can make another, but he'll need true sizes to cut it by. So I'll measure the one that's left, and draw it in the round.|0
+Opening|a2|This is ProtoCAD three D, for DOS, from nineteen ninety four. It's shareware, and it opens with a notice. Press Return.|0
+Setting up|b1|File, New, is where you pick the units. Take millimeters, to one decimal. Now, OK pays no heed to what you picked. Cancel's the one that keeps it. Then save the configuration, so it stays that way.|0
+Setting up|b2|Option, Grid. Steps of one millimeter, each way. F six shows the grid, and F nine holds the mouse to the steps.|0
+Setting up|b3|The two sides go on two layers. Click where it says Layer, choose a row, and type a name for it.|0
+Setting up|b4|Each layer has its own color. Click the color, and drag the red, green and blue. White is all three, all the way up. The red I want a little darker.|0
+The rook|c1|Image, Window, then two corners. That gets you in close.|0
+The rook|c2|For a thing that's turned, you only draw the edge, from the middle out to one side. Draw, Complex. The first point I type. Across, up, and away from you.|0
+The rook|c3|The rest I click. The bottom line shows where you are. Wide at the foot, in for the neck, out for the cup, and down inside it.|0
+The rook|c4|Surf, Revolve. Put a window round the line. Divide is the steps it takes going around. Thirty five steps gives thirty six flat sides, and that's round enough to look at.|0
+The rook|c5|Then two points, on the line it turns about.|0
+The rook|d1|The top has notches. Shift and F three looks straight down on it. I'll draw one of the blocks between them, four millimeters by six.|0
+The rook|d2|Xtrude pushes a flat shape out straight. Pick the block, and take it up six.|0
+The rook|d3|Edit, Array, Circular. Total is how many more you want, not how many there'll be. Say five, and it works out the angle, sixty degrees.|0
+The rook|d4|It turns them about the middle. Then R, and three zeros, so they don't climb as they go.|0
+The rook|d5|Shift and F four stands you off at the corner. There's the rook.|0
+The rook|d6|Save it now. This program has no undo, so I save after every piece.|0
+Its neighbors|e1|A new rook has to look right beside the others, so they go in too. The pawn's first, on the red layer.|0
+Its neighbors|e2|It's the same kind of line, up to the collar.|0
+Its neighbors|e3|The ball's an arc. The middle, where it starts, and where it ends, going with the clock. Click that last one. When I typed it, I got no arc at all.|0
+Its neighbors|e4|Surf, Objects, Join makes one line out of the two.|0
+Its neighbors|e5|Then Revolve, the same as before.|0
+Its neighbors|f1|The bishop stands farther back. Shift and F two looks from the right, so I can draw him right where he belongs.|0
+Its neighbors|f2|He's got a long neck, a head like a bud, and a little ball on top.|0
+Its neighbors|f3|Join, and Revolve.|0
+Its neighbors|g1|There's no need to draw another pawn. Edit, Copy, and pick it. A piece this size takes a second to mark, so wait until it says found. Then type from where, to where.|0
+Its neighbors|g7|Layer Move puts the copy on the other side. It also cuts that layer's name down to one letter, so I type it in again.|0
+The king|g2|The king's the tallest. Same kind of line, with the pawn standing in front of him.|0
+The king|g3|Save it before you turn it.|0
+The king|g4|Here's why. A window takes whatever has a corner in it, near or far. It took the pawn too, and spun that around the king.|0
+The king|g5|So, File, Load, and go back to the one you saved. It won't ask first. What's on the screen is just gone.|0
+The king|g6|F four changes the window to a pick. Touch the line, up where the pawn doesn't reach, and nothing else comes along.|0
+The king|h1|His cross isn't round, so it can't be turned. Draw it flat.|0
+The king|h2|Then Xtrude it, two millimeters thick. The knight isn't round either. That's a job for a carver, so I've left him out.|0
+The board|i1|Two more layers, for the squares. Dark brown.|0
+The board|i2|And a light one.|0
+The board|i3|Look down from above again. Squares are fifty millimeters, and the three dark ones go first. Type one corner, then R, fifty, zero, fifty. R means from the last point.|0
+The board|i4|Pick all three, and Xtrude them down, six millimeters. Do one color at a time. I tried all six together, and they came out under one lid, all the one color.|0
+The board|i5|Then the three light ones, the same way. They fit tight against the dark ones, because every corner was typed.|0
+Looking it over|i6|From the front, you can check the sizes. Point at a corner, and read it off the bottom line. Thirty two across the foot, and fifty three high.|0
+Looking it over|j1|Shift and F four, then Image, All. You're looking through everything now, and it's hard to tell the front from the back.|0
+Looking it over|j2|Alt and F four makes the far things smaller. Y walks you around the board, and R tips it. Go easy. I came in too close with a wide view, and it stopped for good.|0
+Looking it over|j3|To hide the back lines, set the facets to black and the edges to white. Then Render, Shade Drawing.|0
+Looking it over|j4|Now set the facets to one side, and shade it in two hundred and fifty six colors. Save first. Near three hundred faces in one group can stop it. Surf, Objects, Fragment takes a group apart, and that cures it. These are small enough.|0
+Looking it over|j5|The turner's got his sizes, and he can see what the new one has to stand beside.|1

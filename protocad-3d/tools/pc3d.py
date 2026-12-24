@@ -9,6 +9,11 @@ def grab(w=None,h=None):
     if w is None: w,h=size()
     return _grab(w,h)
 class Pc3d(Hand): pass
+def words(im=None,box=(0,0,640,480)): return hand.words(im or grab(),box)
+def text(im=None,box=(0,0,640,480)):
+    L={}
+    for t,x,y in words(im,box): L.setdefault(y,[]).append(t)
+    return ['  '.join(L[y]) for y in sorted(L)]
 def keys(s,k,wait=.35):
     """menus with the keyboard: one letter each, for example 'fi' is File, Import"""
     for c in k: s.key(c); time.sleep(wait)
@@ -102,3 +107,30 @@ def xy(s,*at,wait=.3):
     for a in at:
         s.type(a); time.sleep(.1); s.key('Return'); time.sleep(wait); _n[0]^=1; s.move(300+6*_n[0],200); time.sleep(.1)
 Pc3d.xy=xy
+FIELD=dict(Y=252,R=270,T=288,V=306,D=324)
+def cam(s,**k):
+    """types numbers into the fields of the view panel"""
+    for a,v in k.items(): s.click(605,FIELD[a]); time.sleep(.25); s.type(f'{v}\n'); time.sleep(.35)
+Pc3d.cam=cam
+def settle(s,quiet=.5,limit=25):
+    """waits until the picture has stopped changing"""
+    t=time.time(); a=grab().tobytes(); q=time.time()
+    while time.time()-t<limit and time.time()-q<quiet:
+        time.sleep(.12); b=grab().tobytes()
+        if b!=a: a=b; q=time.time()
+    return time.time()-t
+def cam(s,**k):
+    """types numbers into the fields of the view panel"""
+    for a,v in k.items(): s.click(605,FIELD[a]); time.sleep(.3); s.type(f'{v}\n'); s.settle()
+def iso(s): s.key('Shift_L+F4'); s.settle(); s.keys('ia'); s.settle(); s.esc(1)
+def persp(s): s.key('Alt_L+F4'); s.settle(); s.keys('ia'); s.settle(); s.esc(1)
+def front(s): s.key('Shift_L+F1'); s.settle(); s.esc(1)
+for f in (settle,cam,iso,persp,front): setattr(Pc3d,f.__name__,f)
+def readout():
+    """the numbers on the bottom line"""
+    import re
+    t=' '.join(w[0] for w in words(None,(0,462,532,480))); return [float(x) for x in re.findall(r'-?\d+\.\d+',t)],t
+def zoom(s,x0,y0,x1,y1,at):
+    """Image, Window in a flat view, by two clicks. at(x,y) gives the screen place now; afterwards, use fit()"""
+    s.keys('iw'); a=at(x0,y0); s.click(a[0],a[1]-35); time.sleep(.3); b=at(x1,y1); s.click(b[0],b[1]-35); s.settle()
+Pc3d.zoom=zoom
