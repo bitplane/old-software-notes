@@ -1,0 +1,4 @@
+#!/bin/bash
+# v WORDS... - like m on the emulator machine, then fetch a picture of the screen as shots/v.png (CROP=WxH+X+Y to cut)
+cd $HOME/tmp/home-plan-pro-learn; q=(); for a in "$@"; do q+=("$(printf %q "$a")"); done
+timeout ${T:-100} ./r "wake; m ${q[*]} w:.4; shot v $CROP; nap"; rsync -q -e "ssh -o ClearAllForwardings=yes -o ControlPath=$PWD/work/ssh.sock" EMU_HOST:tmp/home-plan-pro-learn/shots/v.png shots/

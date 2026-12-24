@@ -1,0 +1,3 @@
+#!/bin/bash
+# see NAME WORDS... - run mouse words, save as NAME.pln (unless NAME is -), fetch it, print its records, picture in shots/v.png
+cd $HOME/tmp/home-plan-pro-learn; n=$1; shift; s=(); [ $n != - ] && s=(save:$n.pln); T=${T:-110} ./v "$@" "${s[@]}"; [ $n = - ] || { cp shots/v.png shots/$n.png; ./pull; python3 -I tools/plnhex.py plans/$n.pln | tail -n +${FROM:-1} | cut -c1-${WIDE:-260}; }

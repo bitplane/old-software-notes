@@ -1,0 +1,3 @@
+#!/bin/bash
+# pull - fetch the plans saved so far
+rsync -a -e "ssh -o ClearAllForwardings=yes -o ControlPath=$HOME/tmp/home-plan-pro-learn/work/ssh.sock" EMU_HOST:tmp/home-plan-pro-learn/box/pfx/drive_c/plans/ $HOME/tmp/home-plan-pro-learn/plans/

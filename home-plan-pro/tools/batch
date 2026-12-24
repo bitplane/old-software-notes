@@ -1,0 +1,7 @@
+#!/bin/bash
+# batch - exports every plan to every format, one after the other
+cd ~/tmp/home-plan-pro-learn; set -f
+for n in colours shapes circles curves walls openings text fasttext dims fills patterns figures hide metric fine autodraw picture edits flat layers; do
+ l=; [ $n = layers ] && l=yes; [ $n = metric ] && ./v k:Escape >/dev/null
+ T=230 PACE=.12 ./see - $(./expo $n $l); cp shots/v.png work/after-$n.png; echo "$n $?"
+done

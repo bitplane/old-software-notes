@@ -1,0 +1,4 @@
+#!/bin/bash
+# hp [PLAN] - starts Home Plan Pro in a Wine desktop on the hidden display
+cd $HOME/tmp/home-plan-pro-learn; up; setsid sand /opt/wine-stable/bin/wine explorer /desktop=hpp,1024x768 'c:\hpp\hpp.exe' "$@" </dev/null >wine.log 2>&1 &
+sleep ${BOOT:-8}

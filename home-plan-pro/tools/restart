@@ -1,0 +1,3 @@
+#!/bin/bash
+# restart - stop Home Plan Pro if it runs, start it, pass the evaluation notice, open a new plan and maximise the window
+cd $HOME/tmp/home-plan-pro-learn; timeout 100 ./r 'wake; stop; hp >/dev/null 2>&1; m 511,527 w:4 571,343 w:2 668,409 w:2 947,216 w:1; nap'
