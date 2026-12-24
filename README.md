@@ -33,7 +33,7 @@ Each program that `oldcad` supports gets all five:
 | [DesignCAD 3D MAX 12](designcad/) | no, layout mostly known | yes | yes | light tower | made, not uploaded |
 | [ArCon+ 5.04](arcon/) | no, layout mostly known | yes | yes | bakery with a flat above | made, not uploaded |
 | [DesignWorkshop Lite 1.8](designworkshop/) | no, layout known | yes | yes | bird-watching hide on stilts, being planned | being planned |
-| [CADKEY Light 7](cadkey-light/) | no, layout known | yes | yes | bearing stand, being planned | being planned |
+| [CADKEY Light 7](cadkey-light/) | no, layout known | yes | yes | bearing stand | being recorded |
 | Hullform | no, layout known | being checked | | | |
 | T-Square | no, layout known | being checked | | | |
 
