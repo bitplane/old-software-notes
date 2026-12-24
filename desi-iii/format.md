@@ -88,7 +88,7 @@ The object records of V03 are laid out like the others, without the last ten byt
 | 32 | i16 | **font: 0 roman, 1 oblique** |
 | 34 | i16 | hatching: angle + 1000 x mode |
 | 36 | i16 | width of the hatching lines, 0 or less for no hatching |
-| 38 | f32 | distance of the hatching lines. **"Full", a solid fill, is stored as the width of the line less 0.05 mm**: 0.2 with 0.25 mm, 0.3 with 0.35 and 0.45 with 0.5. Seen with those three widths |
+| 38 | f32 | distance of the hatching lines. **"Full", a solid fill, is stored as the width of the line less 0.05 mm**: 0.2 with 0.25 mm, 0.3 with 0.35, 0.45 with 0.5, 0.65 with 0.7 and 1.35 with 1.4. Seen with those five widths |
 | 42 | | depends on the kind |
 | 110 | f32 | **shift of the hatching** in a hatched shape, as a part of the distance |
 | 110, 118, 126 | 3 points | P1 to P3 |
