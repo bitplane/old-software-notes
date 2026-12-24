@@ -1,0 +1,106 @@
+# scenes of the film, in the order of recording. s1 starts right after the program does
+== s0
+(|k:Escape view:1 cview:0 col:15 m:1020,100
+== s1
+start|w:.6
+b1|M:45,190,1 M:45,560,2.2
+b1.1|w:1.5
+b1.2|G:.07 g:o w:3
+b2|m:45,632 w:1.6 45,632 w:.9
+b2.1|M:250,190,.6 w:.5 M:250,330,1.6 w:.5
+b2.2|k:Escape k:Escape m:45,652 w:1.5
+b3|25,254 w:.6 k:m w:.7 t:LINES k:Tab t:1 w:.6 k:Return w:.7
+b3.1|k:m w:.35 t:FORMER k:Tab t:2 w:.2 k:Return w:.35 k:m w:.35 t:LIP k:Tab t:3 w:.2 k:Return w:.35 k:m w:.35 t:OTHER_HALF k:Tab t:4 w:.2 k:Return w:.35 k:m w:.35 t:SIZES k:Tab t:5 w:.3 k:Return w:.8
+c1|lay:1 col:12
+c1.1|g:csnp w:.6 450,195 w:.5 510,216 w:.9 k:Return w:.4
+c2|G:.14 P:0,0,0 G:.08 w:.2 P:0,3,0 w:.2
+c2.1|P:0,6,0 P:2.34,11.66,0 P:8,14,0 P:13,14,0 k:d w:.5 k:Escape g:df w:.8
+c2b|w:1
+== s2
+c3|k:Escape col:15 g:csnp w:.6 450,195 w:.6 510,195 w:1.1 k:Return w:.4 P:0,0,0 P:0,3,0 P:0,6,0
+c3.1|P:2.34,11.66,0 P:8,14,0 P:13,14,0 k:d w:1
+c4|k:Escape g:l w:.6 410,263 w:1 k:Escape m:1020,100
+e1|view:2 w:.5 col:11
+e1.1|g:ca k:r w:.4 t:3 k:Tab t:0 k:Tab t:180 w:.6 k:Return w:.4 P:0,0,0 w:.4 k:Escape g:df w:.6
+e2|g:ca k:r w:.4 k:Return w:.4 P:0,6,0 w:.5 k:Escape w:.3
+e3|view:5 w:.4
+e3.1|g:ca k:r w:.4 t:4 k:Tab t:0 k:Tab t:180 w:.5 k:Return w:.4 P:8,14,0 w:.4 k:Escape g:df w:.4 g:ca k:r w:.4 t:7 k:Tab t:0 k:Tab t:180 w:.5 k:Return w:.4 P:13,14,0 w:.4 k:Escape g:df w:.5 m:1020,100
+e5|view:7 g:df w:1 m:1020,100
+== s3
+(|I:0.32205,204,507
+f1|lay:2 col:14 g:cud w:.7
+f1.1|k:s w:.6 i:2.34,11.66,0 w:.8
+f1.2|w:.5
+f2|i:-2.6,0,1.5 w:.8
+f2.1|k:c w:.6 i:-2.6,0,1.5 w:.6
+f2.2|i:-2.6,6,1.5 w:.4 k:c w:.4 i:-2.6,6,1.5 w:.4 i:8,17.46,2 w:.4 k:c w:.4 i:8,17.46,2 w:.4 i:13,20.06,3.5 w:.4 k:c w:.4 i:13,20.06,3.5 w:.5
+f4|k:d w:1.6 k:Escape m:1020,100
+g1|g:dso w:.8
+g1.1|387,154 w:.4 423,173 w:.6 387,174 w:.4 423,193 w:.8 k:Return w:.5
+g2|k:Escape g:dsvd w:.6 k:h w:2.2 m:1020,100
+== s4
+h1|k:Escape g:dd w:.5
+h1.1|lay:1 col:12 g:cle P:-4,1,0 P:4,2,0 w:.7
+h1.2|cview:1 w:.6
+h2|k:Escape g:cs 40,334 w:.8
+h2.1|k:Return w:.5 i:3,4,0 w:.8 i:4,2,0 w:1.2
+h3|k:Escape k:Escape lay:2 col:14 g:cu k:m w:.6
+h3.1|i:3,4,0 w:.8 k:s w:.4 i:0,1.5,3 w:.9
+h4|im:0,8,3 w:.5 i:0,8,3 w:1.2
+h4.1|k:d w:1.6 k:Escape g:dd w:.4 m:1020,100
+== s5
+i1|lay:3 col:15
+i1.1|g:cc k:r w:.4 t:.5 w:.5 k:Return w:.4 P:13,21,0 w:.7
+i2|k:Escape g:cur w:.4 k:2 w:.4 P:8,14,0 P:13,14,0 w:.4 k:s w:.4 i:13.35,21.35,0 w:.7
+i2.1|k:Tab w:.2 t:180 w:.8 k:Return w:1.2 k:Escape m:1020,100
+j1|k:Escape
+j1.1|g:as w:.5 k:i w:.6 t:1 k:Tab t:1 w:.7 k:Return w:.8 k:d w:.5 k:Escape
+j2|lay:4 cview:2
+j2.1|g:tm w:.5 k:v w:.5 P:0,0,0 P:10,0,0 w:.6
+j3|398,513 w:.6 443,532 w:.9 k:Return w:1 k:Escape
+j4|g:df w:.5 g:dsvd w:.6 k:h w:2.5 m:1020,100
+== s6
+r2|k:Escape view:1 g:df w:.4 g:dsvd w:.6 k:h w:2.5 m:1020,100
+r3|k:Escape view:5 g:df w:.4 g:dsvd w:.6 k:h w:2.5 m:1020,100
+r1|k:Escape view:1 g:df w:.4 g:dr w:.6 k:Left w:.3 k:Left w:.3 k:Left w:.3 k:Left w:.3 k:Left w:.3 k:Left w:.5
+r1.1|k:Escape g:df g:dsvd w:.6 k:h w:2.5 m:1020,100
+== s7
+(|k:Escape view:1 cview:1 g:df w:.6
+s0|lay:5 col:15
+s0.1|g:cx w:.4 k:s w:.6 423,267 w:.6 R:400,417:.8 w:.9 k:Return w:.4 k:Return w:.5
+s1|k:Escape g:cxl w:.5 P:-3,3,0 P:3,3,0 P:0,-1,0 w:.8
+s1.1|k:Escape g:df w:1 m:1020,100
+s2|g:cxl w:.4 P:13,7,0 P:13,21,0 P:17,14,0 w:.8 k:Escape g:df w:.8 m:1020,100
+== s8
+n1|w:.6
+n1.1|g:as w:.5 k:i w:.5 t:3 k:Tab t:5 w:.6 k:Return w:.6 k:d w:.5 k:Escape view:7 g:df w:.8 m:1020,100
+(|I:0.33223,177.6,509.7
+n2|w:3.5
+n2.1|col:12 g:eu k:s w:.6 i:3,4,0 w:1.4 k:Escape m:1020,100 w:.6
+== s8c
+n3|g:n k:n w:.5 k:3 w:.7 40,127 w:.5 i:3,4,0 w:.8
+n3.1|440,179 w:.7 t:10 w:.7 k:Return w:.8
+n4|m:466,334 w:1.5
+n4.1|R:466,334:.02 w:1
+== s8b
+(|k:Escape k:Escape g:od w:.5 d:518,278 t:1 w:.3 k:Return w:.4 k:Escape
+== s9
+n5|w:.4 k:Return w:1 k:Return m:1020,100 w:14
+== s9b
+(|k:Escape w:.5 k:Escape w:1 k:Escape
+== s10
+(|k:Escape k:Escape g:od w:.5 d:518,278 t:0 w:.3 k:Return w:.4 k:Escape view:7 g:df w:.5 col:12 I:0.33223,177.6,509.7 g:n k:n w:.5 k:3 w:.6 40,127 w:.5 i:3,4,0 w:.8 440,179 w:.8 t:10 w:.4 k:Return w:.7 R:466,334:.02 w:.8 k:Return w:1
+== s11
+n5b|w:.3 k:Return m:1020,100 w:14
+n6|k:Escape view:2 g:df w:2 m:1020,100
+== s12
+(|k:Escape view:7 g:df w:.6 m:1020,100
+z1|w:.6 g:fd w:.8
+(|k:w w:1.4 k:ctrl+a t:c:\work\no k:Return w:.7
+z1.1|w:1.5
+(|shot:dxf k:Return w:.8 k:Escape k:Escape k:Escape
+z2|w:.5
+z2.1|g:as w:.5 k:v w:.5 t:2 k:Tab t:4 w:.6 k:Return w:.7 k:d w:.5 k:Escape
+z3|view:1 g:df w:.4 g:dr w:.6 k:Left w:.25 k:Left w:.25 k:Left w:.25 k:Left w:.25 k:Left w:.25 k:Left w:.5
+z3.1|k:Escape g:df g:dsvd w:.6 k:h w:2.5 m:1020,100
+z3.2|w:3

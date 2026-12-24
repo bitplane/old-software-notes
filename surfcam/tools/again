@@ -1,0 +1,5 @@
+#!/bin/bash
+# again - leave the program by its own Exit without saving, and start it afresh
+cd ~/tmp/surfcam-film; export PATH=$PWD/tools:$PATH DISPLAY=:351
+m k:Escape k:Escape k:Escape k:x w:1 468,314 w:.5 490,336 w:.5 k:Return w:3
+ls box/pfx/drive_c/SURFCAM/surf61w/dsn0.tmp 2>&1 | grep -v "No such"; stop; BOOT=14 start 'C:\SURFCAM\surf61w\SURFWIN.EXE'; m k:Return w:1

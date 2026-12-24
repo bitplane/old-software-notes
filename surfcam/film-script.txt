@@ -1,0 +1,47 @@
+# chapter|id|line|extra seconds
+The job|a1|The copper cowl on a ship's ventilator is dented past saving. A coppersmith can beat out a new one, but that takes a wooden former to beat it over.|0
+The job|a2|A flat drawing doesn't tell you enough here. There isn't a flat spot on it, and past the bend it never stays the same width. So it gets drawn as surfaces, because those are what a milling machine can follow.|0
+The job|a3|This is SURFCAM six point one, for Windows, from nineteen ninety-six. It's the maker's own demo. It draws everything, but it won't write a file that another program can read.|0
+Setting up|b1|The commands are buttons down the left side. The underlined letter does the same from the keyboard, and Escape backs out. Under Options, it says inches.|0
+Setting up|b2|Watch the box at the bottom. The view is where you look from. One is the top, two is the front, five is the right side, and seven's from a corner. The C view is the plane you draw on. At zero, it goes wherever the view goes.|0
+Setting up|b3|Layers let you put things away later. Make takes a name and a number. One for the lines, one for the former, and more for the lip, the other half, and the sizes.|0
+The middle line|c1|A mill cuts from above. So the cowl lies on its side, and I only draw the upper half. It starts with a line through the middle of the pipe.|0
+The middle line|c2|Press K, and type each point. X, Tab, Y, Tab, Z, Return. Six inches straight, around the bend, and out to the mouth.|0
+The middle line|c2b|It didn't go through them. The box was on Control Points, and those only pull at the curve. So it cuts the corner.|0
+The middle line|c3|Set the box to Interpolate, and give it the same six points. The program remembers what you picked last, so read that box each time. The white one goes through every one of them.|0
+The middle line|c4|Now get rid of the red one. Delete is the only thing here with an undo, so save before you try something.|0
+Four arches|e1|The arches give it its size. An arc stands in the plane you draw on, so look from the front, and the plane comes along. A radius of three inches, from zero to a hundred and eighty degrees.|0
+Four arches|e2|There's another one six inches farther on. The pipe is the same all that way.|0
+Four arches|e3|After the bend, the pipe runs the other way. So those get drawn from the right side. A radius of four at the end of the bend, and seven at the mouth.|0
+Four arches|e5|From the corner, you can see all four, standing along the line.|0
+The skin|f1|Drive Curve runs a surface along a line. First click the line. The menu has to be on Single. I had it on Chain once, and the same clicks gave me a twisted pipe.|0
+The skin|f2|Click an arch, and it wants to know where that goes on the line. Its center is on the line, so press Center, and click the arch again. Then the other three.|0
+The skin|f4|Done makes the surface. It shows up as a net.|0
+The skin|g1|Shading fills it in. The first time, open Options. Set the sort to Full, and the shading to Smooth, or you get flat spots.|0
+The skin|g2|Select, Visible, Done, and Shade. It's one piece now. A straight pipe up to the bend, and then it opens out.|0
+The slanted foot|h1|The deck isn't level. It climbs one inch in every eight, so the foot gets cut on a slant. This red line is about to be pushed straight onto the pipe, and the drawing plane says which way is straight. I want straight down, so that's plane one, the top.|0
+The slanted foot|h2|The cut has to lie on the surface itself. Under Spline, there's Project. Click the surface, then the line, and it lands on the pipe.|0
+The slanted foot|h3|Composite does the trimming. Click the surface, and the curve that's on it. Now it asks which side to use.|0
+The slanted foot|h4|Click the side you want to keep. That's the long one. Done, and the stub's gone.|0
+The lip|i1|The mouth has a rolled lip, an inch thick. The smith rolls that by hand, so it's only here to show the size. Draw the end of it on the rim, as a circle.|0
+The lip|i2|Revolution carries it around a line through the middle of the mouth. Two points give the line. Half a turn, for half a cowl.|0
+The other half|j1|The other half is a mirror copy. It copies whatever you can see, so put the lines away. Layers, Set, Invisible, from one to one.|0
+The other half|j2|Mirror wants two points on the mirror line, and that has to be seen from the front. So the plane is two.|0
+The other half|j3|Send the copy to the current layer, or it lands in with the first half.|0
+The other half|j4|And that's all of it. The former gets made in two halves, too, and they meet along that seam.|0
+Looking it over|r2|From the top, it's the side view of the real one. There's the slant on the foot.|0
+Looking it over|r3|From the right, you look straight in at the mouth.|0
+Looking it over|r1|Rotate works with the arrow keys. It only turns the net, so shade it again when you like what you see.|0
+Two sizes|s0|The sizes come out a fifth of an inch high. On a part this big, you couldn't read them. In Style, under Text, make it eight tenths.|0
+Two sizes|s1|Linear takes the two ends, and then the place for the number. The pipe is six inches across. The copper goes over the former, so these are the sizes of the inside.|0
+Two sizes|s2|Put the number off to the side, and it measures up and down. Fourteen, to the middle of the lip.|0
+The cutter|n1|Now for the mill. It cuts one half at a time, and no lip. So put away layers three to five.|0
+The cutter|n2|See the little arrow on the rim. The cutter goes on that side, and right now that's the inside. Edit, Surfaces, Side turns it out.|0
+The cutter|n3|N C, three axis, Cut, and the surface. Number ten is an inch across, with a round end. A big round end leaves lower ridges than a small one.|0
+The cutter|n4|Scallop is how high those ridges can be. It's set to a thousandth. This is wood, and it'll get sanded, so two hundredths will do. That's less than a quarter of the passes.|0
+The cutter|n5|There it goes, slowed down so you can watch it. It follows the outside from the mouth to the foot, steps over, and comes back.|4
+The cutter|n5b|Without the slowing, the screen shows the whole half in under a second. The passes are about a quarter inch apart.|0
+The cutter|n6|From the front, the track runs half an inch below the middle line. So the wood has to sit up on a block, or the cutter runs into the table.|0
+What you can keep|z1|Ask this demo for a D X F, and it turns you down. It doesn't keep the cutter's track, either.|0
+What you can keep|z2|It'll save the drawing, but only the demo and the teaching version can open that.|0
+What you can keep|z3|So this won't run the mill. But the shape is settled, and it can be cut. Six points, four arches, and a slant. Draw those again in the full program, and its job is to write that track out for the mill. Then the coppersmith gets a former.|1.5

@@ -96,13 +96,24 @@ Keyboard: `K`, x, Tab, y, Tab, z, Return. Commas don't work.
 
 Display, Shade, Select, Visible, Done, Shade. In Options, set Sort type to Full and Shade type to Smooth. Quick, the default, gets crossing surfaces wrong and shows facets. The settings last until the program ends. Redraw takes the shading away.
 
+## Turning, mirroring, layers
+
+- **Rotate:** Display, Rotate, then the arrow keys. Only the net turns. Then Esc and shade it again. The view number becomes 0.
+- **Mirror:** works in the plane of cview. For a copy across z = 0, cview 2 and two points on the x axis, such as 0,0,0 and 10,0,0. Then "Copy to layer" on current, or it stays on the layers of the original.
+- **Project:** pushes the curve straight at the plane of cview.
+- **Hiding layers:** Layers, Set, Invisible, first and last number, Return, Done. Visible works the same way. A click on a name in the list renames the layer.
+- **Text of sizes:** Text/Dim, Style, Text, Text height. 0.2 is too small for a part of 15 inches.
+
 ## Milling
 
 NC, NC mode, 3 axis, Cut. Click a surface, choose the tool from the library, Return, then a page of speeds, Return. The cutter is drawn as a wire ball that runs over the surface and leaves its path.
 
-- The cutter works on the side that the arrow points to. On the scoop that was the outside.
-- Options, Display, "Tool animation wait" slows the cutter. 0 is over in a second or two. At 9 it was slow enough to follow.
-- "Scallop value" sets how fine the lines are.
+- The cutter works on the side that the arrow points to. On the scoop that was the outside, on the cowl the inside. Edit, Surfaces, Side and a click on the surface turn it round. The arrow is small, so zoom in on the corner to see it change.
+- Options, Display, "Tool animation wait" slows the cutter. Double-click the field and type. At 0 the cowl's half was done in a third of a second, at 1 a pass took five seconds, at 3 about fifteen. Esc stops it.
+- Set it before NC, Cut. Opening Options closes the box with the cutter.
+- "Scallop value" is the height of the ridges between the passes. With the 1 inch ball cutter, 0.02 gave passes about 0.28 apart. Clear the field first, as typed figures are added to the old ones.
+- The path stays on the screen after Redraw. Opening the part again clears it, and it isn't saved.
+- The centre of a ball cutter's path at the edge runs lower than the part, here half an inch under the middle line.
 - Planar cuts parallel lines over many surfaces *(opened, not finished)*.
 - After a restart it is back in 2 axis.
 
@@ -116,6 +127,8 @@ NC, NC mode, 3 axis, Cut. Click a surface, choose the tool from the library, Ret
 - Asking to open another part asks first whether to throw the changes away.
 - In millimetres, the start-up scale is still made for inches. Fit first.
 - The Options menu shows the unit that is set now, and its letter changes with it.
+- **Leave with Exit.** When the program is killed, it leaves `dsn0.tmp` next to itself, and the next start complains about an illegal type.
+- Delete is the only command with an undo.
 - F1 does nothing. Help > Contents works.
 
 ## A practice piece: a scoop

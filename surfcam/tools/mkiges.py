@@ -76,4 +76,4 @@ def main(o):
     g.save(o+'/surfs.igs')
     for n,ou,inn in(('tin',circle(5,4,0,3),[]),('tout',None,[circle(5,4,0,3,False)]),('tboth',rect(1,1,9,7),[circle(5,4,0,2,False)]),('tincw',circle(5,4,0,3,False),[]),('ttwo',None,[circle(3,4,0,1.5,False),circle(7,4,0,1.5,False)])):
         g=I(name=n.upper()); s=g.add(128,plane(0.,0.,10.,8.),status='00010000' ); trim(g,s,ou,inn,color=3,level=1); g.save(o+'/%s.igs'%n)
-main(sys.argv[1])
+if __name__=="__main__": main(sys.argv[1])
