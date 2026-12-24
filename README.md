@@ -28,7 +28,7 @@ Each program that `oldcad` supports gets all five:
 | [ST-CAD 1.63](st-cad/) | no, layout known | yes | yes | oil lantern, being planned | being planned |
 | [GammaCAD 3.00](gammacad/) | no, layout known | yes | yes | steam locomotive | [YouTube](https://youtu.be/6FanjAWBDG0) |
 | [CadStd Lite](cadstd-lite/) | no, layout known | yes | yes | bicycle | [YouTube](https://youtu.be/dpI_GclaTEE) |
-| [CAD Vantage 1.00](cad-vantage/) | no, layout known | made, not in oldcad yet | yes | pocket compass, being made | being recorded |
+| [CAD Vantage 1.00](cad-vantage/) | no, layout known | yes | yes | pocket compass | made, not uploaded |
 | Home Plan Pro 5 (`home-plan-pro/`) | no, layout partly known | being made | being written | | |
 | DesignCAD trial, EasyCAD, MegaCAD or VariCAD, whichever qualifies | layouts partly known | being checked | | | |
 
