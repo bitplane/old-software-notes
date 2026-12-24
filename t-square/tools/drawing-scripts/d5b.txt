@@ -1,0 +1,12 @@
+V=True
+s.home(); s.opt('LINES',q1=1,q2=1,q3=1); s.opt('CIRCLES',q1=1,q2=1,q3=1)
+s.clear(); 
+s.opt('ARCS',item='Options#2',q1=1,q2=2,q3=1,q4=20)
+for i,k in enumerate('tbl'):
+    x=20+100*i; s.line((x,20),(x,80),(x+70,80)); s.do('ARCS','Lin to Lin',(x,30),(x+60,80),(x+5,75),k,verbose=V); s.home()
+s.do('CIRCLES','Circle',(60,160),(90,160),verbose=False); s.home(); s.line((20,120),(140,120)); s.do('ARCS','Lin to Arc',(90,160),(130,120),(92,136),verbose=V); shot('la'); print(s.show()); s.home()
+s.do('CIRCLES','Circle',(220,160),(240,160),(280,160),(300,160),verbose=False); s.home(); s.do('ARCS','Arc to Arc',(220,180),(280,180),(250,167),verbose=V); shot('aa'); print(s.show()); s.home()
+s.quant('FILLETS'); shot('fl')
+s.clear()
+s.do('CIRCLES','Circle',(60,60),(80,60),(150,60),(180,60),verbose=False); s.home(); s.do('LINES','Tan to 2 Arc',(60,80),(150,90),(105,85),verbose=V); s.do('LINES','Tan to 2 Arc',(60,40),(150,30),(105,35),verbose=V); s.home()
+s.do('CIRCLES','Circle',(260,60),(280,60),verbose=False); s.home(); s.do('LINES','Tan to 1 Arc',(260,80),(340,80),verbose=V); s.home(); s.quant('TANGENTS')

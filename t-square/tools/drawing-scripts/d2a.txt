@@ -1,0 +1,10 @@
+V=False
+s.home(); s.clear()
+def TX(x,y,t,**q):
+    d=dict(q1=8,q2=4,q3=-1,q4=0,q5=0,q6=1,q7=5,q8=1); d.update(q); s.opt('TEXT',**d); s.do('TEXT','Input',(x,y),t+'\n',verbose=V); s.home()
+TX(20,20,'Font 1 Abc 123'); TX(20,40,'Font 2 Abc 123',q8=2); TX(20,60,'Font 3 Abc 123',q8=3)
+TX(20,80,'Tall 20 by 10',q1=20,q2=10); TX(20,115,'Turned 30',q4=30,q6=2); TX(120,115,'Turned 90',q4=90,q6=3)
+TX(150,20,'Slant 15',q5=15,q6=4); TX(150,40,'Slant -30',q5=-30,q6=5); TX(150,60,'Level 9',q7=9,q6=6)
+TX(200,100,'Signs !"#$%&()*+,-./:;<=>?@[]^_'); TX(200,120,'abcdefghijklmnopqrstuvwxyz',q2=2); TX(200,140,'ABCDEFGHIJKLMNOPQRSTUVWXYZ',q2=5,q8=2); TX(200,160,'X')
+TX(20,200,'THIS LINE HAS SIXTY CHARACTERS IN IT TO SEE HOW LONG IT CAN BE',q1=6,q2=3)
+s.quant('TEXT')

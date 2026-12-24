@@ -1,0 +1,7 @@
+V=True
+def Q(): s.still(); print('   =>',s.show()[:200])
+s.home(); s.plain()
+s.clear()
+s.line((20,20),(20,60)); s.do('DIMS','Datum Dims',(20,40),verbose=True); Q(); s.at((50,60)); Q(); s.at((50,80)); Q(); s.at((80,60)); Q(); s.at((80,90)); Q(); s.at((120,60)); Q(); s.at((120,100)); Q(); shot('dd'); s.home()
+s.do('DIMS','Chain Dims',(200,20),(220,20),(220,60),(240,20),(270,20),verbose=True); Q(); shot('cd'); s.home()
+s.quant('MOREDIMS')

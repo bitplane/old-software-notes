@@ -1,0 +1,4 @@
+#!/bin/bash
+# runs python in the program (see p), puts the pictures of this run side by side ON $EMU_HOST and fetches only that sheet as work/v.png
+cd $HOME/tmp/t-square-learn; ./p; rc=$?
+./r "L=\$(sed s/.png// shots/new.txt | tr '\n' ' '); echo shots: \$L; [ -z \"\$L\" ] || python3 -I sheet.py v ${COLS:-2} \$L" && ./get v.png; exit $rc

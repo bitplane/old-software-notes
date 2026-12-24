@@ -1,0 +1,10 @@
+V=True
+s.home(); s.clear(); s.opt('LINES',q1=1,q2=1,q3=1); s.opt('CIRCLES',q1=1,q2=1,q3=1)
+def LB(k,*p): s.do('TEXT',k,*p,verbose=V); s.home()
+s.opt('TEXT',q1=8,q2=4,q3=-1,q4=0,q5=0,q6=1,q7=5,q8=1)
+LB('Label',(20,20),(60,50),'Label\n'); LB('Label',(200,20),(150,60),'To the left\n'); LB('Balloon',(20,100),(60,130),'7\n'); LB('Balloon',(200,100),(150,130),'12\n')
+s.quant('LABELS'); shot('lb')
+s.clear(); s.do('LINES','CURVE',(20,20),(60,60),(100,20),(140,60),(180,20),'!F8','!F8',nth=1,verbose=V); s.home()
+s.line((20,100),(60,140),(100,100),(140,140),(180,100))
+s.line((220,20),(220,60),(280,60)); s.opt('LINES',nth=1,q1=1,q2=3,q3=1,q4=5); s.do('LINES','Parallel',(220,40),'!F8',nth=1,verbose=V); shot('pl'); s.home()
+s.quant('CURVES')

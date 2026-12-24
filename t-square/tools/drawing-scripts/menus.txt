@@ -1,0 +1,18 @@
+s.home(); seen=[]
+import collections
+cnt=collections.Counter()
+for t,m in MENUS:
+    n=cnt[t]; cnt[t]+=1
+    x0,line=s.page(t); cols=[k.start() for k in re.finditer(r'(?<!\S)'+re.escape(t.replace("'",' '))+r'(?=\s\s|$)',line)]
+    s.move(x0+8*cols[n]+12,7); time.sleep(.1); s.press(1); time.sleep(.7); s.still(.3)
+    grab().save(f'{D}/pics/menu{len(seen):02}.png'); seen.append((t,x0+8*cols[n],len(m)))
+    s.move(620,440); time.sleep(.1); s.press(3); time.sleep(.6)
+    if not s.idle(): s.key('Escape'); time.sleep(.5)
+    s.home()
+print(seen)
+print('-- numlock'); s.line((20,20),(80,20),(80,60)); s.menu('LINES','2 points'); s.at((50,40)); s.key('Num_Lock'); time.sleep(.3)
+for k in ('KP_Home','KP_7','KP_8','KP_End','KP_1'):
+    try: s.key(k)
+    except Exception as e: print(k,'none'); continue
+    s.still(.8); print(k,s.where()); shot('N'+k)
+s.key('Num_Lock'); s.home()

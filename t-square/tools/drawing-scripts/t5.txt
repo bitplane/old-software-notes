@@ -1,0 +1,10 @@
+V=True
+def Q(): s.still(.8); print('   =>',s.show()[:260])
+# every drawing of ours, opened again in the program
+s.folder('OURS','PLAIN'); s.menu('OPTIONS','Sheet Size'); s.walk(q1=3); s.home()
+for n in range(2,28):
+    s.home(); s.menu('FILE','Get Drawing'); s.still(); 
+    pass
+    s.type(f'{n}\n'); s.still(1.2); w=s.show()
+    if 'Y or N' in w or 'any key' in w: print(n,w[:150]); s.key('y'); s.still(1.2)
+    print(n,s.show()[:120]); s.home(); grab().save(f'{D}/pics/open{n}.png')

@@ -1,0 +1,18 @@
+def Q(): s.still(.8); print('   =>',s.show()[:260])
+s.home(); s.clear(); s.menu('FILE','Get DXF'); s.still(); s.type('HATCH\n'); Q(); s.type('C:\\TSQUARE\\PLOTS\n'); time.sleep(3); Q(); shot('dx2')
+for i in range(8):
+    if s.idle(): break
+    s.key('Return'); Q()
+s.home(); shot('dx3'); s.quant('FROMDXF')
+print('-- print to file'); s.menu('PRINT','Set Port'); s.walk(q1='F'); s.home(); s.menu('PRINT','HP 75dpi'); time.sleep(3); Q(); shot('pr')
+for i in range(6):
+    if s.idle(): break
+    if 'any key' in s.show(): s.key('space')
+    else: s.key('Return')
+    Q()
+s.home(); s.menu('PRINT','Set Port'); s.walk(q1='1'); s.home()
+print('-- plot'); s.menu('OUTPUT','Plot Drawing'); time.sleep(3); Q(); shot('pl')
+for i in range(6):
+    if s.idle(): break
+    print('waits'); s.key('Escape'); Q()
+s.home(); shot('pl2')

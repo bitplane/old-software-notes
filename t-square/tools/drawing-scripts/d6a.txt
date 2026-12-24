@@ -1,0 +1,11 @@
+V=True
+s.home(); s.menu('BOX_EDIT','Reset'); s.key('space'); s.still(); s.home(); s.clear(); s.opt('LINES',q1=1,q2=1,q3=1)
+def BC(a,b,o,n,cmd='Box Copy'):
+    s.do('BOX_EDIT',cmd,a,b,o,n,verbose=V); s.still(1); s.yes(); s.home()
+s.line((20,20),(50,20),(35,45),(20,20)); BC((15,15),(55,50),(20,20),(80,20))
+s.menu('BOX_EDIT','Options'); s.walk(q1=2,q2=.5,q3=0); BC((15,15),(55,50),(20,20),(140,20))
+s.menu('BOX_EDIT','Options'); s.walk(q1=-1,q2=1,q3=0); BC((15,15),(55,50),(20,20),(270,20))
+s.menu('BOX_EDIT','Options'); s.walk(q1=1,q2=1,q3=30); BC((15,15),(55,50),(20,20),(300,20))
+s.menu('BOX_EDIT','Options'); s.walk(q1=1,q2=1,q3=0); s.menu('BOX_EDIT','Lin Repeat'); s.walk(q1=4,q2=35,q3=0); s.line((20,100),(40,100),(30,120),(20,100)); BC((15,95),(45,125),(20,100),(20,100))
+s.menu('BOX_EDIT','Lin Repeat'); s.walk(q1=0); s.line((280,130),(300,130),(290,150),(280,130)); s.menu('BOX_EDIT','Rad Repeat'); s.walk(q1=7,q2=45); BC((275,125),(305,155),(250,180),(250,180))
+s.menu('BOX_EDIT','Rad Repeat'); s.walk(q1=0); shot('bx'); s.quant('COPIES')

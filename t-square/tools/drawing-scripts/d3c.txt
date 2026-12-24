@@ -1,0 +1,11 @@
+V=True
+s.home(); s.clear(); s.opt('LINES',q1=1,q2=1,q3=1); s.opt('CIRCLES',q1=1,q2=1,q3=1)
+s.clear()
+s.do('LINES','2 points',(20,20),(80,60),verbose=False); s.home(); s.do('LINES','2 points',(20,60),(80,20),verbose=False); s.home()
+s.do('NODES','Node Lin-Lin',(30,26.6667),(30,53.3333),verbose=V); s.key('n'); s.still(.6); print(s.show()); shot('n1'); s.home()
+s.do('CIRCLES','Circle',(130,40),(150,40),verbose=False); s.home(); s.line((100,45),(170,45))
+s.do('NODES','Node Lin-Arc',(130,60),(105,45),verbose=V); s.key('n'); s.still(.6); print(s.show()); s.home()
+s.do('CIRCLES','Circle',(220,40),(240,40),verbose=False); s.home(); s.do('CIRCLES','Circle',(245,40),(265,40),verbose=False); s.home()
+s.do('NODES','Node Arc-Arc',(200,40),(265,40),verbose=V); s.key('n'); s.still(.6); print(s.show()); s.home()
+
+s.quant('NODES')

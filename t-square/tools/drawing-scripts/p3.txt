@@ -1,0 +1,4 @@
+s.home(); s.folder('OURS','PLAIN'); s.menu('FILE','Get Drawing'); s.still(); s.type('26\n'); s.still(1.5); s.home(); shot('g')
+s.opt('LINES',q1=1,q2=1,q3=1); s.menu('LINES','Rectangle'); s.still(); print('mouse',s.where(),s.mouse(80,30,False),s.show()); shot('r1'); s.press(1); s.still(.5); print(s.where(),s.show(),s.mouse(340,45,False)); shot('r2'); s.press(1); s.still(); print(s.show()); s.home(); shot('r3')
+s.opt('AREAS',q1=1,q2=8,q3=4,q4=45,q5=4); s.do('AREAS','Hatch Area',(200,s.y0 if hasattr(s,'y0') else 30),'!F8',verbose=True); s.home(); shot('r4')
+s.home(); s.menu('DISPLAY','Sheet View'); s.still(); s.home(); s.quant('BELT')

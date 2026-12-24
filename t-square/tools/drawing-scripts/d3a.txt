@@ -1,0 +1,11 @@
+V=True
+s.home(); s.clear()
+def HO(t=1,p=1,w=3,a=45,l=4): s.opt('AREAS',q1=t,q2=p,q3=w,q4=a,q5=l)
+s.opt('LINES',q1=1,q2=1,q3=1); s.opt('CIRCLES',q1=1,q2=1,q3=1)
+s.do('LINES','Rectangle',(20,20),(80,60),verbose=False); s.home(); HO(1,2); s.do('AREAS','Hatch Area',(50,20),'!F8',verbose=V); s.home()
+s.do('CIRCLES','Circle',(130,40),(150,40),verbose=False); s.home(); HO(1,3,2,0); s.do('AREAS','Hatch Area','!F8',(130,60),'!F8',verbose=V); s.home()
+s.do('LINES','Rectangle',(180,20),(280,90),verbose=False); s.home(); s.do('LINES','Rectangle',(200,40),(230,70),verbose=False); s.home(); s.do('CIRCLES','Circle',(255,55),(265,55),verbose=False); s.home()
+HO(1,4,2.5,90); s.do('AREAS','Hatch Area',(230,20),'!F9',(215,40),'!F9','!F8',(255,65),'!F8',verbose=V); shot('isl'); s.home()
+s.line((20,100),(80,100),(50,150),(20,100)); HO(2,5,4,135,7); s.do('AREAS','Hatch Area',(50,100),'!F8',verbose=V); s.home()
+s.line((120,100),(180,100)); s.do('ARCS','Arcs',(180,100),(120,100),(150,130),verbose=False); s.home(); HO(1,8,.5,90); s.do('AREAS','Hatch Area',(150,100),'!F8',verbose=V); s.home(); shot('hat')
+s.quant('HATCH')

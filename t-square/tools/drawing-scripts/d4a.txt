@@ -1,0 +1,8 @@
+V=True
+# symbols of our own: GATE, and PAIR that holds two GATEs, text and a hatch
+s.home(); s.clear(); s.opt("SYM's",q1='GATE',q2=1,q3=1,q4=0,q5=2)
+def SY(name,x,y,sx=1,sy=1,a=0,l=2):
+    s.opt("SYM's",q1=name,q2=sx,q3=sy,q4=a,q5=l); s.do("SYM's",'Draw',name+'\n',(x,y),verbose=V); s.home()
+SY('GATE',20,20); SY('GATE',80,20,2,2); SY('GATE',170,20,1,3); SY('GATE',250,20,1,1,45); SY('GATE',330,60,1,1,200.5,9); SY('GATE',100,150,-1,1); SY('GATE',150,150,1,-1)
+shot('y1')
+s.quant('SYMBOLS')

@@ -1,0 +1,12 @@
+V=True
+s.home(); s.clear(); s.menu('OPTIONS','Sheet Size'); s.walk(q1=1); s.still(1); s.home(); s.opt('LINES',q1=1,q2=1,q3=1); s.do('LINES','Rectangle',(10,10),(790,570),verbose=V); s.home(); s.quant('SHEETA1')
+s.menu('OPTIONS','Sheet Size'); s.walk(q1=3); s.still(1); s.home(); s.clear()
+s.menu('OPTIONS','Datum Origin'); s.walk(q1=100,q2=50); s.line((10,10),(60,10),(60,40)); shot('or'); s.quant('ORIGIN')
+s.clear(); s.menu('OPTIONS','Datum Origin'); s.walk(q1=0,q2=0)
+# every setting its own value
+s.opt('LINES',q1=2,q2=3,q3=4,quiet=False); s.opt('LINES',nth=1,q1=2,q2=3,q3=4,q4=2.25,quiet=False); s.opt('CIRCLES',q1=3,q2=4,q3=5,quiet=False); s.opt('ARCS',item='Options#2',q1=3,q2=4,q3=5,q4=17.5,quiet=False)
+s.opt('TEXT',q1=9.5,q2=6.5,q3=11,q4=12,q5=13,q6=6,q7=7,q8=2,quiet=False)
+s.opt('DIMS',q1=5,q2='S',q3=5.5,q4=8,q5=4.5,q6=7,q7=3.5,q8=5,q9=3,q10=14,q11=4,quiet=False)
+s.opt('AREAS',q1=4,q2=2,q3=2.75,q4=33,q5=9,quiet=False); s.opt("SYM's",q1='GATE',q2=1.5,q3=2.5,q4=35,q5=10,quiet=False)
+s.menu('BOX_EDIT','Options'); s.walk(q1=3.5,q2=4.25,q3=36); s.menu('OPTIONS','Ruler Scale'); s.walk(q1=20); s.menu('OPTIONS','Cursor Step'); s.walk(q1=.125); s.menu('OPTIONS','Grid Step'); s.walk(q1=6.25,q2=7.75); s.menu('OPTIONS','Datum Origin'); s.walk(q1=160,q2=80); s.menu('OPTIONS','Set Vanish'); s.walk(q1=11,q2=22,q3=33,q4=44,q5=55); s.menu('OPTIONS','Sheet Size'); s.walk(q1=2)
+s.quant('SETTINGS')

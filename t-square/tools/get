@@ -1,0 +1,3 @@
+#!/bin/bash
+# get FILE... - copies files from $EMU_HOST's shots/ to work/
+cd $HOME/tmp/t-square-learn; exec rsync -q -e "ssh -o ClearAllForwardings=yes -o ControlPath=$PWD/work/ssh.sock" $(printf "$EMU_HOST:tmp/t-square-learn/shots/%s " "$@") work/

@@ -1,0 +1,6 @@
+V=True
+s.home(); s.opt('LINES',q1=1,q2=1,q3=1); s.opt('CIRCLES',q1=1,q2=1,q3=1)
+s.clear(); s.menu('OPTIONS','Ruler Scale'); s.walk(q1=50); s.menu('OPTIONS','Cursor Step'); s.walk(q1=100); s.line((1000,1000),(6000,1000),(6000,4000),(1000,4000),(1000,1000)); s.do('CIRCLES','Circle',(10000,3000),(12000,3000),verbose=V); s.home()
+d=dict(q1=1,q2='B',q3=5,q4=6,q5=5,q6=3,q7=3,q8=1,q9=1,q10=0,q11=2); s.opt('DIMS',**d); s.do('DIMS','Line Dims',(1000,1000),(6000,1000),(6000,500),verbose=V); s.home(); s.do('DIMS','Line Dims',(6000,1000),(6000,4000),(6800,2500),verbose=V); s.home()
+s.opt('TEXT',q1=8,q2=4,q3=-1,q4=0,q5=0,q6=2,q7=5,q8=1); s.do('TEXT','Input',(1000,5000),'Scale 1 to 50\n',verbose=V); s.home(); s.line((8000,6000),(8000,7000)); s.opt('AREAS',q1=1,q2=4,q3=2,q4=45,q5=4); s.do('AREAS','Hatch Area','!F8',(10000,5000),'!F8',verbose=V); s.home(); shot('sc'); s.quant('SCALE50')
+s.clear(); s.menu('OPTIONS','Ruler Scale'); s.walk(q1=1); s.menu('OPTIONS','Cursor Step'); s.walk(q1=1)

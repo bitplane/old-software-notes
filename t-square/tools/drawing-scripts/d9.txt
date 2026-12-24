@@ -1,0 +1,6 @@
+s.folder('OURS','PLAIN')
+s.plain()
+for l,p in ((1,1),(5,2),(12,4)):
+    s.opt('LINES',q1=1,q2=p,q3=l); s.line((20,20*l+20),(80,20*l+20)) if l<12 else s.line((120,20),(180,20))
+s.quant('LEVELS')
+s.menu('LEVELS','Set Levels'); s.still(); s.click(4*102+30,392); s.still(); shot('lv2'); s.key('Return'); s.still(); s.home(); s.menu('DISPLAY','Redraw Sheet'); s.still(); shot('lv3'); s.menu('LEVELS','Set Levels'); s.still(); s.click(530,392); s.still(); s.click(530,424); s.still(); s.home()
