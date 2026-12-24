@@ -1,0 +1,42 @@
+# chapter|id|line|extra seconds
+The job|a1|An old round window has to be made again, and the glazier can't cut glass from a photograph. What's needed is a drawing at a known scale.|0
+The job|a2|This is DESI three, a flat drawing program from Belgium, for DOS. Version six point oh three.|0
+Setting up|b1|A drawing belongs to a project, so there's one called Glass. Everything about the sheet is in this top row. The paper's A two.|0
+Setting up|a3|The buttons on the left switch things on and off. The ones on the right do the drawing. The line at the bottom tells you what it's waiting for, so keep an eye on that.|0
+Setting up|b2|The unit comes set to millimeters. Click it and make it inches.|0
+Setting up|b3|Then the scale. The window's six feet across, and at one to five it fits with room to spare. Tick New origin, and type where the middle goes. From here on, zero is the middle of the window.|0
+Setting up|b4|Try a slanted line, and it comes out level. That's Long ortho, and it's on every time you open a drawing. Click it off, and the same two points give you a slant. Undo takes them back.|0
+One petal|c1|Every width of pen has its own color. Ten is white, and the list calls it three millimeters. On the screen it's as thin as the rest. That'll do for the edges of the glass.|0
+One petal|c2|Parametric items, Curves. Ten short pieces between one point and the next makes it smooth. Then type the points, across, a backslash, and up.|0
+One petal|c2b|Keep the pointer over the sheet while you type. If it's sitting on a button, whatever you type is lost.|0
+One petal|c3|Give it the first point again, and it closes. That's one red pane. A smaller one goes under it, with a gap for the lead.|0
+One petal|c4|Hatching will fill it. Closed items, click the edge, and say yes. The color is a pen again, so red is number two. For the distance, pick Full. That's solid glass.|0
+One petal|c5|Yellow's number four.|0
+Around the middle|d1|Now you never have to draw another petal. Group, One area, and a box. It takes whatever it touches, so a narrow one will do.|0
+Around the middle|d2|The origin's the middle, zero and zero. Then tick Translate, Copy, Rotate and Repeated. Seven copies, forty five degrees apart.|0
+Around the middle|d3|It asks for a new place, and there's a catch. Give it the same place, and nothing gets copied. So go a thousandth of an inch over.|0
+Around the middle|d4|There's all eight, already filled.|0
+Around the middle|d5|A round pane goes between the petals. Blue is pen seven, and that's a wide one. Full leaves stripes on the screen with a pen that wide, so choose half a millimeter instead.|0
+Around the middle|d5b|Then the same trip around, with seven copies.|0
+Around the middle|d6|The big one in the middle is a circle, too.|0
+The border|e1|The border is made of straight pieces. It's the same curve tool, with zero pieces between the points, and that leaves the corners sharp.|0
+The border|e2|Two will do, one green and one amber.|0
+The border|e3|Eleven copies, thirty degrees apart. Eleven isn't on the list, so pick Other and type it.|0
+The border|e4|The circles go on last. A box that touches a circle takes the whole circle along, and you don't want twelve of those.|0
+The border|e5|It can leave scraps of old labels behind on the screen. Zoom, then Refresh, draws it over clean.|0
+The sizes|f1|The sizes go on a layer of their own. Pick number two, give it a name, and make it active.|0
+The sizes|f2|One petal is all the glazier needs for the shape, so bring one out to the side. Group again, but One item, and click the petal. Translate and Copy, one copy, and type where its top goes. The copy lands on the active layer.|0
+The sizes|f2b|The figures are small, so go in closer first. Zoom, Window, and two corners. This close, you can see that the solid red is really a lot of pen strokes.|0
+The sizes|f3|Dimensions, Linear. Whole inches. Where to count from, one side, the other side, and where the number goes. It measures for you, and Return takes it.|0
+The sizes|f4|Fourteen wide, and thirteen high. While it's asking about the number, keep the pointer on the sheet. It hung on me once when I didn't.|0
+The sizes|f5|And seventy two across the whole thing.|0
+The list|g1b|Text has its own sizes, one to ten, and every size has its color, same as the pens.|0
+The list|g1|For the words, there's a trap. Give it a place, and a target comes up. It's asking which side of that place the words go. Click up and to the right, and they start there.|0
+The list|g2|The list says how many of each, and what color. One, eight, eight, eight, and two times twelve. That's forty nine pieces of glass.|0
+The list|g3|With the sizes on their own layer, you can turn them off and just look at the window. Then turn them back on.|0
+Checking|h1|Now look over the border the same way. Everything black is lead, or the frame that holds it.|0
+Checking|h2|Drawing limits brings back the whole sheet.|0
+Saving|k1|There's no save button. Everything you draw is stored as you go. The Tasks button closes the drawing.|0
+Saving|k1b|From here you can plot it, to a pen plotter or to a file. A table there says which pen draws which width.|0
+Saving|k2|To send it to somebody, use Export. It won't write over a file that's already there, so give it a new name each time.|0
+Saving|k3|The glazier has one petal to cut by, and a list that says how many and what color. That's enough to get started.|1

@@ -1,7 +1,7 @@
 import json,ctypes,math,os,random,sys,time,zlib
 import numpy as np
 from PIL import Image
-D=os.path.expanduser('~/tmp/desi-learn')
+D=os.path.expanduser('~/desi-film')
 class XImage(ctypes.Structure): _fields_=[(n,ctypes.c_int) for n in('width','height','xoffset','format')]+[('data',ctypes.POINTER(ctypes.c_char))]+[(n,ctypes.c_int) for n in('byte_order','bitmap_unit','bitmap_bit_order','bitmap_pad','depth','bytes_per_line','bits_per_pixel')]
 X=ctypes.CDLL('libX11.so.6'); T=ctypes.CDLL('libXtst.so.6'); P=ctypes.c_void_p
 X.XOpenDisplay.restype=P; X.XDefaultRootWindow.restype=ctypes.c_ulong; X.XDefaultRootWindow.argtypes=[P]
@@ -119,7 +119,7 @@ class Hand:
             time.sleep(.05); p=where()
             if not p:
                 time.sleep(.2); p=where()
-                if not p: s.go(30,-60,3); continue
+                if not p: s.go(*((30,-60),(-150,150),(150,60),(-150,150))[i%4],3); continue
             dx,dy=x-p[0],y-p[1]
             if abs(dx)<=near and abs(dy)<=near: return p
             s.go(dx,dy,pace if i==0 else 2,1 if i==0 else 0); s.last=(dx,dy)
@@ -224,10 +224,10 @@ class Studio(Hand):
             if n>1 or time.time()-t>1 and not n and s.rows()[1]: return      # a list has its lit row for a pointer
             if n==0 and time.time()-t>1.5 and len(prompt())>8 and not s.menu(): s.go(-90,-60,2)      # a name tag may cover the hand
         raise Problem('no pointer: '+str(s.menu())+prompt())
-    def export(s,kind,name,which='All',project='0Learn'):
+    def export(s,kind,name,which='All',project='Glass'):
         """writes drawings of a project to a file in FILES. kind: binary, ascii"""
         s.tasks('Export'); s.pick('DESI-III '+kind); s.until('File'); s.calm(); s.press(); time.sleep(.4); s.type(name+'\n'); s.calm()
-        s.press(); s.until('DRAWING PROJECTS'); s.pick(project); s.until('DRAWINGS'); s.pick(which,scroll=True); s.calm()
+        s.press(); s.until('DRAWING PROJECTS'); s.pick(project,nth=-1,scroll=True); s.until('DRAWINGS'); s.pick(which,scroll=True); s.calm()
         for i in range(4):
             s.press()
             try: s.until('Skip',4); break
@@ -235,9 +235,9 @@ class Studio(Hand):
         time.sleep(.3); s.press_on('All'); time.sleep(1); s.gone('Skip',400); s.calm(); s.leave(('EXPORT','DESI-III TASKS')); time.sleep(.3)
         if s.menu()[:1]==['EXPORT']: s.pick('Cancel')
         s.until('DESI-III TASKS')
-    def edit(s,name,project='0Learn'):
+    def edit(s,name,project='Glass'):
         """opens a drawing, or makes it if the list of the project does not have it"""
-        s.tasks('Edit drawing'); s.until('DRAWING PROJECTS'); s.pick(project); time.sleep(.5)
+        s.tasks('Edit drawing'); s.until('DRAWING PROJECTS'); s.pick(project,nth=-1,scroll=True); time.sleep(.5)
         if 'DRAWINGS' not in s.menu(): s.field('Drawing'); s.until('DRAWINGS')
         s.pick('New'); time.sleep(.4); s.type(name+'\n'); time.sleep(.6); s.press(); s.until('POSITION')
     def on(s,name,im=None):
@@ -304,9 +304,9 @@ class Studio(Hand):
                 if t not in out: out.append(t)
             s.go(0,120,3,0); time.sleep(.2)
         return out
-    def open(s,name=None,new=None,project='0Learn'):
+    def open(s,name=None,new=None,project='Glass'):
         """Edit drawing: an old one, or a new one with this name"""
-        s.tasks('Edit drawing'); s.until('DRAWING PROJECTS'); s.pick(project)
+        s.tasks('Edit drawing'); s.until('DRAWING PROJECTS'); s.pick(project,nth=-1,scroll=True)
         try: s.until('DRAWINGS',9)
         except Problem: s.field('Drawing'); s.until('DRAWINGS')
         s.pick(name or 'New',scroll=bool(name))
@@ -366,9 +366,9 @@ class Studio(Hand):
             if run==26: break
         else: raise Problem('no line field')
         x-=12; return x+dict(pen=0,layer=47,text=-60,grid=-140,scale=-225,unit=-285,format=-345)[name]
-    def delete(s,name,project='0Learn'):
+    def delete(s,name,project='Glass'):
         """Delete drawings: this one"""
-        s.tasks('Delete drawings'); s.until('DRAWING PROJECTS'); s.pick(project,nth=-1); s.until('DRAWINGS'); time.sleep(.5)
+        s.tasks('Delete drawings'); s.until('DRAWING PROJECTS'); s.pick(project,nth=-1,scroll=True); s.until('DRAWINGS'); time.sleep(.5)
         s.pick(name,nth=-1,scroll=True); time.sleep(.6)
         for i in range(3):
             m=s.menu()

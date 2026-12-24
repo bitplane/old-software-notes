@@ -57,7 +57,7 @@ When the pointer is a pointing hand, it's asking for an object. Click near one, 
 | line | width and pattern |
 | layer | state and name of the 32 layers |
 
-Lines have ten widths, and each has its own colour on the screen. There, every line is one pixel wide whatever its width. A plot holds no widths either. It asks for pen 1 to 10 by the number of the width, and the pens in the plotter do the rest. The colours:
+Lines have ten widths, and each has its own colour on the screen. There, every line is one pixel wide whatever its width. A plot uses the table in the first plot window, which gives each of the ten widths a plotter pen, the thickness of that pen and the width to plot. As it comes, several widths share a pen. The colours:
 
 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
 |---|---|---|---|---|---|---|---|---|---|
@@ -242,7 +242,7 @@ Its arrows, text size, gap and so on are set in Tasks, DESI-III parameters, Dime
 
 ![texts](pictures/texts.png)
 
-Give the position. A star with numbers appears. Pick where the text goes from the point: 3 starts there, 5 is centred on it, 9 ends there. 11 to 19 leave a gap of 1 mm. Then type the text and press Return.
+Give the position. A target of rings and lines appears, and asks which side of the point the text goes. Click up and to the right of the middle, and it starts there. In the middle it's centred, and up and to the left it ends there. The outer ring leaves a gap of 1 mm. In the files these places are numbers: 3, 5 and 9, and 11 to 19 for the outer ring. Then type the text and press Return.
 
 `_` underlines the text. `:4\` in front of it sets the size. F10 draws a box round it *(read)*.
 
@@ -327,10 +327,12 @@ The plot windows have a bar that moves with the mouse, and no pointer.
 
 1. Choose Plot/print drawings. The table shows ten pens and the plotter, "HPGL-II ... to : FILE" at first. Move the bar down to "OK, no modifications any more" and click.
 2. Click the empty first row. Choose the project and the drawing, then Ok.
-3. The row shows the sheet and a mark for each layer that's plotted. Only the active layer was marked at first. Move the bar to OK and click.
+3. The row shows the sheet and a letter for each layer: `P` is plotted, `I` isn't. Only the active layer had a `P` at first. To plot more, move the bar sideways to LAYERS and click, then click the layers in the list, and Cancel. Then move the bar to OK and click.
 4. Type a file name such as `WHEEL.PLT`, press Return, and click Ok.
 
 The file goes to `FILES`. It's HPGL, with 40 units to the millimetre. An upright sheet is turned on its side. Printing to paper is *(not tried)*.
+
+The plot of the round window had the fills of its circles, but the closed curves came out empty. The right button doesn't close the plot windows. To get out, click OK twice without choosing a drawing.
 
 ### Macros
 
