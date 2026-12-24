@@ -5,7 +5,7 @@ We drew all of these for this purpose, in ArCon+ 5.04. There are no names in the
 | File | What it is |
 |---|---|
 | `NAME.acp` | the project, as it was saved |
-| `NAME.dxf` | DXF. A flat plan of the ground floor, with walls, openings, dimensions and texts. **Stairs and roofs aren't in it**, so 06 and 07 have none |
+| `NAME.dxf` | DXF. A flat plan of all storeys on top of each other, each on its own layer, with walls, openings, dimensions and texts. **Stairs and roofs aren't in it**, so 06 and 07 have none |
 | `NAME.wrl` | VRML 2, the finished 3D model of all storeys, without textures and library objects |
 | `NAME.hpg` | HPGL plot of the plan |
 | `measured/NAME.txt` | for drawings with library shapes, only the size of each solid in the program's VRML |
