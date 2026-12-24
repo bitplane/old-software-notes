@@ -1,0 +1,3 @@
+#!/bin/bash
+# r COMMAND... - runs a command on the emulator machine in ~/tmp/draftchoice-learn with the hidden display set up
+exec ssh -o ClearAllForwardings=yes -o ControlMaster=auto -o ControlPath=$HOME/tmp/draftchoice-learn/work/ssh.sock -o ControlPersist=600 $EMU_HOST "cd ~/tmp/draftchoice-learn && . ./hidden-display.sh && export DISPLAY=:161 && $*"
