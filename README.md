@@ -37,7 +37,7 @@ Each program that `oldcad` supports gets all five:
 | [Hullform 3.28A](hullform/) | no, layout known | yes | yes | rowing boat | made, not uploaded |
 | [T-Square 2.3 SS](t-square/) | no, layout known | yes | yes | belt drive, being planned | being planned |
 | OCAD 6 | no, layout known | being learned | | | |
-| SURFCAM 6.1 demo | no, layout known | being learned | | | |
+| [SURFCAM 6.1 demo](surfcam/) | no, layout known | yes, by its converter; the demo's own files are scrambled | yes | ventilator cowl, being planned | being planned |
 | IntroCAD 2.0 | no, layout known | being learned | | | |
 | VariCAD 9 trial | no, layout known | being learned, files stay private | | | |
 
