@@ -44,10 +44,10 @@ Hold the right button for menus. Choose a tool and it stays. The pointer says wh
 |---|---|
 | red pencil | a point |
 | black arrow with a square | two corners |
-| black arrow with ? | an object. Click within a few dots of its line |
+| black arrow with ? | an object. Click anywhere inside the box that would just hold it. A click in the empty room inside a wall counts as the wall |
 | Y ? N | left button yes, right button no |
 
-- **No goes on to the next object near the place**, in the order in which they were drawn. After the last one, the arrow with ? comes back. This is the way to pick one of several lines that touch.
+- **It offers every object whose surrounding box holds the click, in the order in which they were drawn.** No goes on to the next. After the last one, the arrow with ? comes back. A wall round a room is offered first for everything inside it. Draw big outlines last, or answer no once.
 - **The right button drops an unfinished object**, and the whole joined-up line with it. If the right button was meant for a menu, the menu choice is dropped too. So finish first, or click right once and then open the menu.
 - **No undo.** Erase asks first.
 - Only Options > ReDraw > Now shows a key, Amiga-L. We saw no other.
@@ -125,7 +125,7 @@ The file window is the program's own. Click a device, click the FILE line, type,
 - **The message windows can't be read**: light grey on beige with Kickstart 3.1. Ok is at 28,46, and No at 164,46 when quitting and at 228,50 in "Erase current drawing?". About's Ok is at 208,197. Darken colour 2 (the third) with Modify Colors before filming, or keep messages out of shot. Colour 2 is also the grid and the title bar.
 - Backspace moves back but keeps the letter in the drawing. Erase it or it shows as two letters on top of each other.
 - Text and placed parts miss the grid by 0.009 by 0.010 inch, half a dot at that zoom. Moved and cloned objects are exact.
-- Dashed circles look solid on the screen, thin or thick. On paper they're dashed.
+- Circles and arcs in long dashes look solid on the screen, because the pattern starts again at every corner. Short dashes (type 2) show. On paper the long ones came out dashed too.
 - The grid shows through the letters. Type them between grid lines, or switch the grid off at the end.
 - With the pointer lost by a few dots, a click in the file window can hit DF0: and a program file. Look before pressing Save.
 - FreeHand on a slow machine cuts corners.

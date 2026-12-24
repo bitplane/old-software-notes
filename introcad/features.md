@@ -27,7 +27,7 @@
 | 16 colours | Colors | 2 | 4 | yes | the first is invisible, the last keeps changing |
 | Modify Colors | Colors | ~10 | 4 | yes | sliders. Copy, Exch, Sprd, Undo, Reset and Find were not tried |
 | Save Colors | Colors | 2 | 1 | yes | writes to the program's disk. Only seen as a changed disk |
-| 7 line types, Thick | LineType | 2 | 4 | care | dashed circles look solid on the screen. Thick isn't plotted |
+| 7 line types, Thick | LineType | 2 | 4 | care | circles in long dashes look solid on the screen. Thick isn't plotted |
 | Group, UnGroup | Part | 5 | 4 | yes | one level only |
 | Part Save, Save As | Part | ~14 | 4 | yes | Save itself wasn't tried |
 | Part Open | Part | ~12 | 4 | care | misses the grid by 0.01 |
