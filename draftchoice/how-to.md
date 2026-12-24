@@ -204,7 +204,9 @@ Line, Slant, Horizontal, Vertical, Balloon, Flexlead: click the tip, then the en
 
 **Looks**
 - Esc during a redraw stops it, and the objects not yet drawn are missing from the screen. They are not lost: Image, Update brings them back.
-- **Text in font 2 is not shown after a Load**, until the font is brought in again: File, Import, FONTS, Secondary, `NFONT.FOT`. The text is still in the file. A plot made without the font leaves it out.
+- **Text in font 2 is not shown when you open a drawing after starting the program afresh**, until the font is brought in again: File, Import, FONTS, Secondary, `NFONT.FOT`. After File, New and then Load, the letters came out as scribble instead. A Load alone, in a session where the font is already in, keeps them. The text is always still in the file. A plot made without the font leaves it out.
+- **Fills and lines mix with the colours under them.** Solid dark grey on solid white stays white. A bitmapped fill such as BW75% does show there.
+- After a zoom, a point typed outside the view can leave the cross on the button strip, where the program takes no keys, not even Esc. A right click gets you out.
 - Line width None is meant to be invisible in print. On the screen the box is drawn with very fat sides after loading.
 - An imported SPCX picture changed colour from one redraw to the next (yellow, red, magenta, green), whatever its own layer was.
 - Query, Object names hatches wrongly: a box with Horiz hatching is called Cross.
