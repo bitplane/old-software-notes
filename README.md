@@ -40,7 +40,7 @@ Each program that `oldcad` supports gets all five:
 | [SURFCAM 6.1 demo](surfcam/) | no, layout known | yes, by its converter; the demo's own files are scrambled | yes | ventilator cowl | made, not uploaded |
 | [IntroCAD 2.0](introcad/) | no, layout known | yes | yes | plan of a bedroom | made, not uploaded |
 | [VariCAD 9 trial](varicad/) | no, layout known | yes, but they stay private | yes | hand crank of a winch | being recorded |
-| CC-SURVeyor 4 | no, layout known | being learned | | | |
+| [CC-SURVeyor 4](cc-surveyor/) | no, layout known | yes | yes | field divided by a fence, being planned | being planned |
 | [Rad CAD 1.01](rad-cad/) | no, layout known | yes | yes | hand pump that moves | made, not uploaded |
 | [CADRE 1.02](cadre/) | no, layout known | yes | yes | shaking fan arm, being planned | being planned |
 | [PV Elite demo](pv-elite/) | no, layout known | yes | yes | column of a still, being planned | being planned |
