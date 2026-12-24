@@ -2,7 +2,7 @@
 
 We drew all of these for this purpose, in CadStd Lite 3.7.9 except number 15. There are no names in them.
 
-All are on A4 sideways (297 x 210 mm), millimetres, scale 1:1, grid 10 mm, origin at the bottom left. Coordinates are in mm, X to the right and Y up. Each comes as `.cad` and, except where it says so, in every export format: `.dxf`, `.hpg` (HPGL), `.pdf`, `.ps`, `.svg` and `.dae`. The `.pdf`, `.ps` and `.svg` files hold a grey line of text from the program that names it. Exports use the program's standard choices.
+All are on A4 sideways (297 x 210 mm), millimetres, scale 1:1, grid 10 mm, origin at the bottom left. Coordinates are in mm, X to the right and Y up. Each comes as `.cad` and, except where it says so, in every export format: `.dxf`, `.hpg` (HPGL), `.pdf`, `.ps`, `.svg` and `.dae`. The `.pdf`, `.ps` and `.svg` files hold a grey line of text from the program that names it. Most of the `.dxf` files were made with Simplify on, so their words are short lines. `practice-1-flange.dxf` was made with it off, and so were 12 and 15.
 
 "Thin" is line type 2 and "thick" is line type 1.
 
@@ -21,7 +21,7 @@ All are on A4 sideways (297 x 210 mm), millimetres, scale 1:1, grid 10 mm, origi
 | 11-text-slant | The same with slanted text and slashed zeros on, and one more line at y 165 |
 | 12-one-of-each | Eleven kinds of object on their own layers. Rectangle 20,20 to 80,60, thick, layer 1. Circle 50,40 radius 12, thin, layer 2. Centre line 10,40 to 90,40, type 4, layer 7. Arc centre 130,40 radius 30 from 0 to 90 degrees, type 3, layer 3. Turned ellipse at 220,50, type 8, layer 6. Spline 20,100 50,140 80,80 110,120, thick, layer 5. Polyline 130,100 150,130 170,100 190,130, own width 2.5 mm, layer 9. Arrow 62,40 100,80 120,80 and the text HOLE, size 3, at 122,78, layer 0. Horizontal dimension 60 and vertical dimension 40, layer 0. Text ONE OF EACH, size 5, at 20,170, layer 14 |
 | 13-back-from-dxf | `12-one-of-each.dxf` opened in the program and saved again. Shows what the DXF loses. Only `.cad` |
-| 14-simplified | Drawing 12 with everything put through Simplify, 145 objects. Dashes, dimensions, arrow, spline and ellipse are now lines and arcs |
+| 14-simplified | Drawing 12 with everything put through Simplify, 145 objects. Dashes, dimensions, arrow, spline and ellipse are now lines and arcs. Saved while everything was selected, so it opens like that |
 | 15-version-5 | Drawn in 3.6.4, which writes file version 5. Only `.cad`, `.dxf` and `.hpg`. Layer 0, line type 11 with width 0.61 mm. Line 20,20 to 100,20. Circle 50,100 radius 30. Rectangle 120,20 to 180,60. Spline 120,100 150,140 180,80 210,120. Horizontal dimension of 60 under the rectangle, figure at 150,8. Text VERSION 5, size 5, at 20,170 |
 | 16 to 22 | One line from 20,20 to 60,50 each, with other settings. Only `.cad` |
 | 16-grid | Grid 5 by 7 mm |

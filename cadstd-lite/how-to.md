@@ -133,20 +133,40 @@ Home shows the whole sheet, Page Up and Page Down zoom, F3 centres, Window > Zoo
 
 - Save and Save As write `.cad`. File > Save Settings keeps units, paper and grid for new drawings.
 - Export writes DXF, HPGL, PDF, PostScript, SVG and DAE. The first two and DAE are clean. The other three have a grey line of text at the bottom.
-- "Simplify" in the Export window turns text and dashed lines into simple lines. HPGL always does it.
+- "Simplify" in the Export window turns text and dashed lines into simple lines. HPGL always does it. The window can come up with it ticked, so look before a DXF export.
+- DAE is flat, with every Z at 0. It has only loose lines and a few polygons, and no layers or words.
 - Open and Import both read DXF. Dimensions, arrows and splines come back as plain lines.
 - Print has three ways to fit the paper, and copies to several sheets. We didn't print.
 - Edit > Copy Clipboard copies a picture, a drawing or the whole window. We didn't paste the result anywhere.
 
 ## 8. Version 3.6.4
 
-We installed it in a prefix of its own and made one drawing. It works the same way, with these differences:
+We installed it in a prefix of its own, made one test drawing, and then drew the bicycle of the film in it. It works the same way, with these differences:
 
 - Only layers 0 to 7, with tick boxes in the top row to show them.
 - No Join Lines.
 - Export has only DXF and HPGL. PDF, PostScript and SVG are Pro only, and DAE isn't there.
 - Alt+D then L did not start a line. The icon did.
 - It writes file version 5. A file from 3.7.9 gives "File created by newer version of CadStd. Fileversion=6", and none of the objects load. The paper and units of that file stay for the next new drawing.
+- 3.7.9 opens its files. Saving one again changed a single byte, the file version.
+- Its DXF has no layer table and none of the settings. After reading its own DXF back, circles and arcs had lost their width, and words were short dashes. A DXF from 3.7.9, read by 3.7.9 and made without Simplify, looked the same as the drawing.
+
+What we learned while filming, all in 3.6.4:
+
+- Escape with no tool running starts the last tool again, like a right click does. It doesn't close windows either.
+- Zoom Window goes on asking for windows until a right click. It fits the width of the window you drag, not the height.
+- The snap buttons stay grey until the pointer has been over the drawing with a tool in hand.
+- For two lines that each touch two circles, right click between them. Otherwise the second is joined to the first.
+- Clicks above the drawing area are lost. Leave some room around the part you work on.
+- With the arc from its centre, the start click gives only an angle. The end click gives the radius too.
+- In Paper Settings, the (Paper) box can be empty. Type 1 there as well as the real size, or the scale goes wrong. We got 15000:1.
+- The layer you are drawing on can't be hidden: "Can't turn off the active layer". Change to another one first.
+- Save Settings keeps the paper, scale, offset and grid for the next sheet. New also keeps the zoom.
+- Undo takes back a whole array in one go. After saving, it's grey.
+- The copies from an array are purple while the tool runs, and the right click that ends it unselects them. After Include File and Move, the objects stay selected.
+- Changing the number of decimals in Dimension Settings changes all the dimensions already there.
+- Select > Vertex Win and then Move stretches: a box round the saddle and the top of the seat post moved both, and the post's other end stayed.
+- The grid list is at the bottom right. Off hides the dots.
 
 ## 9. Things that went wrong for us
 
@@ -157,6 +177,10 @@ We installed it in a prefix of its own and made one drawing. It works the same w
 - Exporting marks the drawing as changed, so New asks about saving.
 - New keeps the last layer, line type and hidden layers.
 - After an undo of more than four steps nothing happens, and there is no message.
+- **A DXF you open takes the name of a `.cad` file.** After opening `wheel.dxf`, the title says `wheel.cad`, so Save would write over the real drawing. Use Save As.
+- In 3.7.9 the window "Reading DXF file data" stays open until you press Escape or close it.
+- A file remembers which objects were selected when it was saved, and they are selected again when it's opened.
+- One DXF export in 3.7.9 gave an empty file, and we don't know why. The same export again was good. Look at the size.
 - The first click on a colour square was sometimes lost. Look at the number in the top row before drawing.
 - A click at 135,115 went to 140,120, because of the 10 mm grid. Type such places instead.
 - A Query window adds each new answer below the last. It stays open behind other windows until you close it.

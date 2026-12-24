@@ -1,0 +1,42 @@
+# chapter|id|line|extra seconds of picture after it
+Opening|a1|There's an old bicycle by the gate here, gone mostly to rust. I'd like to see how it looked when it was new.|0
+Opening|a2|This is Cad Standard Lite, for Windows, from two thousand and five. It draws flat, with lines and circles, and it keeps the real sizes.|0
+Opening|a3|Watch the line near the bottom. It says what it's waiting for, every time.|0
+Sheet|b1|Take a blank drawing. That's a letter sheet, lying on its side.|0
+Sheet|b2|A bicycle's bigger than that, so open Paper Settings. One inch on the paper stands for eight real ones.|0
+Sheet|b3|I like zero in the middle. So the corner of the sheet goes at minus forty four, minus thirty four.|0
+Sheet|b4|Now a dot for every inch. A click jumps to the nearest one. Save the settings, and the next sheet starts out the same.|0
+Wheel|c1|Tyre first, on the grey layer, with a line one inch wide. Click the middle.|0
+Wheel|c2|The edge is twelve and a half out, and there's no dot there. So type it.|0
+Wheel|c3|White for the rim and the hub. Same middle, two more circles.|0
+Wheel|c4|One thin spoke. The right button ends the line, and again ends the tool.|0
+Wheel|c5|Polar Array makes copies round a middle. Twenty three more, fifteen degrees apart. Pick the spoke, right button, then the hub.|0
+Wheel|c6|Save the wheel by itself.|0
+Two wheels|d1|Start another sheet, and use Zoom Window to come in some.|0
+Two wheels|d2|Include File brings the wheel back. Click where the hub goes, then give it an angle.|0
+Two wheels|d3|It asks for the next place right off. So there's the front one, and you never drew it.|0
+Two wheels|d4|That wheel's still picked, in purple. Use Unselect, or the next Move will take it.|0
+Frame|e1|The frame's red. Straight tubes, so plain lines. One up to the saddle, one along the top, the short one in front, and one back down.|0
+Frame|e2|Two thinner ones run back to the hub.|0
+Frame|e3|The fork bends. For that there's the B spline. It starts and stops where you say, and the clicks in between only pull on it.|0
+Frame|e4|Mudguards are arcs. Middle first, then where it starts, then where it stops.|0
+Saddle|f1|The saddle's a spline too, brought round to where it began. That's low for anybody grown.|0
+Saddle|f2|So pick Vertex Window, and put a box round the saddle. It only takes the corners inside.|0
+Saddle|f3|Then Move. The saddle goes up, and the post stretches to stay with it.|0
+Saddle|f4|Handlebars, swept back so you can sit up straight.|0
+Chain|g1|Get in close for the chain. One yellow circle for each chain wheel.|0
+Chain|g2|A chain just touches both. There's a button up top for that. Click one circle, then the other, and the line finds its own place.|0
+Chain|g3|Click near the bottoms, and you get the lower run.|0
+Chain|g4|Now a crank and a pedal. The other side's the same, half a turn round. Polar Array again.|0
+Chain|g5|But it kept the numbers from the spokes. That's a lot of pedals.|0
+Chain|g6|Undo takes them all off. It only goes back four steps, so don't wait.|0
+Chain|g7|Double click the box before you type. One copy, a hundred and eighty degrees.|0
+Figures|h1|Back to the whole sheet, and put some ground under it.|0
+Figures|h2|The figures go in green. Click one hub, then the other, then where to write it. It works out the forty two.|0
+Figures|h3|Same for the wheel. Twenty six inches, top to bottom.|0
+Figures|h4|Three decimals is more than a bicycle needs. Take them off in Dimension Settings, and every figure changes.|0
+Figures|h5|A name across the top. There's five sizes of letter, and the biggest is for titles.|0
+Figures|h6|Now an arrow, to point out the spokes. The head goes first, and the tail after. Then say how many.|0
+Finishing|i1|Save it. To see the bicycle bare, untick the green. Change to another layer first, since it won't put away the one you're on.|0
+Finishing|i2|Two wheels, a frame to hold them apart, and a chain to turn the back one.|0
+Finishing|i3|The real one won't ride again. This one looks ready to.|0
