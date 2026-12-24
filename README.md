@@ -44,7 +44,7 @@ Each program that `oldcad` supports gets all five:
 | [Rad CAD 1.01](rad-cad/) | no, layout known | yes | yes | hand pump that moves | made, not uploaded |
 | CADRE 1.02 | no, layout known | being learned | | | |
 | PV Elite demo | no, layout known | being learned | | | |
-| DANCAD3D 2.5G | no, layout known in part | being learned | | | |
+| [DANCAD3D 2.5G](dancad3d/) | no, layout known | yes | yes | gate on a slope, being planned | being planned |
 
 Next in line, all checked and able to save: Jw_cad, CAD/DRAW, FloorPlan 3D, MegaCAD, PrintCADD 3-D, TurboCAD 4, FastCAD 32, Easy Draft and MTcad. The demos of MaxonCAD, EasyCAD and Generic CADD 6 can't save, so they'd give a guide and a film, but no test data. The shared drawing model has to be reviewed before more readers are written, and `oldcad` stays private until there is something to show.
 
