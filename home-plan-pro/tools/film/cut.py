@@ -24,7 +24,7 @@ for l in ids:
     v=dur(l); t0=0. if l=='a1' else T; voice.append((l,T))
     if l in('a1','k5'): b=v+(GAP if l=='a1' else 4.5); tl.append((END,END,t0,T+b)); T+=b; continue
     a,z=SEC[l]; k=1 if l in TRUE else max(SPEED.get(l,1),(z-a)/(v+QUIET-.1)); SPEED[l]=k; n=(z-a)/k; T0=T
-    if l in AT and v-HOLD[l][1]>(AT[l]-a)/k: p=AT[l]; w=v-HOLD[l][1]; m=(p-a)/k; tl+=[(a,p,T,T+m),(p-.04,p-.04,T+m,T+w)]; T+=w; a=p; n=(z-a)/k
+    if l in AT and v-HOLD[l][1]>(AT[l]-a)/k: p=AT[l]-.3; w=v-HOLD[l][1]; m=(p-a)/k; tl+=[(a,p,T,T+m),(p-.04,p-.04,T+m,T+w)]; T+=w; a=p; n=(z-a)/k
     tl.append((a,z,T,T+n)); b=max(n,v+GAP-(T-T0))
     if b>n: tl.append((z-.03,z-.03,T+n,T+b))
     T+=b

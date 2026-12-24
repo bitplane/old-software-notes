@@ -34,13 +34,13 @@ The seconds are the length of the step in the recording, and the speed is how mu
 | i4 | Figures > Windows and Doors: door 3 feet at (588,249), windows at (522,228), (648,228), (738,222) | 27.8 | x2.3 | 5.5 | 3:24.7 |
 | i5 | Fill: post (480,192) to (486,288). Clone (558,288) (612,288) (810,288). Rectangle (498,84) (510,114). Line tool, Space twice, (462,300) (828,300) | 23.4 | x1.8 | 7.1 | 3:36.5 |
 | j1 | Layers > Add a Layer: Sizes, Return. Two clicks on the plan do nothing. Yes. Close the layer window | 11.7 | x1.2 | 9.7 | 3:49.5 |
-| j2 | Color, blue. Space back to the thin line. Dimension tool: (60,-9) (396,-9); (60,9) (264,9) (396,9); (42,312) (42,240) (42,24); (414,24) (414,150) (414,240) | 21.9 | x1.5 | 11.3 | 4:00.8 |
-| j3 | Dimensions (450,114) (450,192) and (450,300) (450,192). Esc | 4.7 | x1 | 4.3 | 4:15.4 |
-| j4 | Fast Text, a click and a word and Return each time: Kitchen, Living, Bedroom, Washroom, Porch, Front | 15.8 | x1.7 | 8.7 | 4:20.2 |
-| k1 | Layers > Make All Non-Active Layers Invisible. Then Make All Layers Visible | 6.9 | x1 | 8.4 | 4:29.5 |
-| k2 | File > Save | 3.3 | x1 | 2.9 | 4:38.3 |
-| k3 | Tools > Magnify Area: (258,144) (402,246). Ctrl+S | 7.7 | x1 | 9.0 | 4:41.7 |
-| k4 | File menu, over Print Current Plan, Save as PDF File, and Export, which opens. Esc, nothing chosen | 8.3 | x1 | 5.2 | 4:51.2 |
-| k5 | The finished plan |  |  | 7.8 | 4:59.5 |
+| j2 | Color, blue. Space back to the thin line. Dimension tool: (60,-9) (396,-9); (60,9) (264,9) (396,9); (42,312) (42,240) (42,24); (414,24) (414,150) (414,240) | 21.9 | x1.5 | 11.3 | 4:01.0 |
+| j3 | Dimensions (450,114) (450,192) and (450,300) (450,192). Esc | 4.7 | x1 | 4.3 | 4:15.6 |
+| j4 | Fast Text, a click and a word and Return each time: Kitchen, Living, Bedroom, Washroom, Porch, Front | 15.8 | x1.7 | 8.7 | 4:20.4 |
+| k1 | Layers > Make All Non-Active Layers Invisible. Then Make All Layers Visible | 6.9 | x1 | 8.4 | 4:29.7 |
+| k2 | File > Save | 3.3 | x1 | 2.9 | 4:38.7 |
+| k3 | Tools > Magnify Area: (258,144) (402,246). Ctrl+S | 7.7 | x1 | 9.0 | 4:42.1 |
+| k4 | File menu, over Print Current Plan, Save as PDF File, and Export, which opens. Esc, nothing chosen | 8.3 | x1 | 5.2 | 4:51.6 |
+| k5 | The finished plan |  |  | 7.8 | 4:59.9 |
 
-End card at 5:11.8: Home Plan Pro 5.2.19, Windows, 2010. The film is 5:15.3 long.
+End card at 5:12.1: Home Plan Pro 5.2.19, Windows, 2010. The film is 5:15.6 long.
