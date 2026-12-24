@@ -29,7 +29,7 @@
 | Detail | Film | Reliable | Drawn as |
 |---|---|---|---|
 | Nozzle | 5 | care | pipe with a flange, left, right or as rings in front. Other angles snap |
-| Nozzle on a head | 4 | care | always in the middle of the head |
+| Nozzle on a head | 4 | yes | takes an offset in inches from the middle |
 | Saddle | 5 | yes | foot with its wear plate. Lying only |
 | Legs | 4 | yes | with their real width and length |
 | Lugs | 3 | yes | boxes at the sides |

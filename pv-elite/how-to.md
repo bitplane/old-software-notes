@@ -115,7 +115,9 @@ Click the part, then `Detail`. The window shows how many of each kind it has. A 
 - `Full`, on packing, liquid, insulation and lining, fills the whole length of the part.
 - Angles: standing, 0 is at the right and 180 at the left. Lying, 0 is on top and 180 underneath. 90 and 270 are both drawn on the front.
 - The picture draws nozzles only at those places. 45 comes out at the right, and 90 and 270 look the same.
-- A nozzle on a head always comes out of its middle, whatever the distance and angle say. On a cone it sticks out level.
+- On a head, a nozzle's form asks for an "Offset from Element CenterLine" in inches instead of a distance in feet. The nozzle moves that far from the middle, to the right at 0 degrees and to the left at 180. On a cone it sticks out level.
+- A distance that lies outside the part brings up "The detail will be allocated outside the current element", and the field goes back to 0. The FROM and TO in the bottom line say where the part is, so subtract FROM from the height you want.
+- In a lower head, liquid and insulation can start in the curve, with a negative distance. `Full` fills in the right one, such as -1 ft and a height of 1.25 ft for a head of 48 inches. That also tells how deep a head is.
 - A blind flange can't be seen.
 
 ## 6. Units
