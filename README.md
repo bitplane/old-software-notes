@@ -29,9 +29,10 @@ Each program that `oldcad` supports gets all five:
 | [GammaCAD 3.00](gammacad/) | no, layout known | yes | yes | steam locomotive | made, not uploaded |
 | [CadStd Lite](cadstd-lite/) | no, layout known | made, not in oldcad yet | yes | bicycle, being made | being recorded |
 | [CAD Vantage 1.00](cad-vantage/) | no, layout known | made, not in oldcad yet | yes | pocket compass, being planned | being planned |
-| Generic CADD 6 demo, DesignCAD 2-D demo or Home Plan Pro, whichever can save | layouts partly known | being checked | | | |
+| Home Plan Pro 5 (`home-plan-pro/`) | no, layout partly known | being made | being written | | |
+| DesignCAD trial, EasyCAD, MegaCAD or VariCAD, whichever qualifies | layouts partly known | being checked | | | |
 
-Next in line: the demos of DynaCADD and Aegis Draw (Amiga, neither can save), and what's left of the three above. The shared drawing model has to be reviewed before more readers are written, and `oldcad` stays private until there is something to show.
+Next in line: the demos of Generic CADD 6 (DOS), DynaCADD and Aegis Draw (Amiga). None of them can save, so they'd give a guide and a film, but no test data. The DesignCAD 2-D demo is only a slide show, and the ProCAD+ demo can't save. The shared drawing model has to be reviewed before more readers are written, and `oldcad` stays private until there is something to show.
 
 ## Drawing programs
 
