@@ -1,0 +1,3 @@
+s.key('Return'); time.sleep(1.5); s.key('v'); time.sleep(.6); s.key('Return'); time.sleep(3); s.move(322,268); s.press(); time.sleep(1); s.move(420,200)
+go('t8'); m('a3'); s.menu('Misc','Mouse'); time.sleep(.5); s.pick('Show Mouse'); time.sleep(.4); s.shut(); s.menu('Create','Line'); time.sleep(.3); mark('roam'); s.move(440,330,.6); s.move(560,390,.25); s.move(470,350,.3); s.move(600,420,.3); s.move(520,330,.3); mark('roamed'); s.rclick(); time.sleep(.5); s.shut(); time.sleep(.3)
+end('t8'); print(s.xy())

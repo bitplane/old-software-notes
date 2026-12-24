@@ -1,0 +1,1 @@
+go('t7'); s.move(420,300); m('f2'); anim(24); m('g1'); s.move(420,330); time.sleep(4); end('t7'); shot('7')

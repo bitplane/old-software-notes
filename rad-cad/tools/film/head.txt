@@ -1,0 +1,32 @@
+EV=[]; _p=Rad.press; _k=Rad.key; _t=Rad.type
+def press(b=1): EV.append((time.time(),'click' if b==1 else 'right',round(s.x),round(s.y))); _p(s,b)
+def typ(t): EV.append((time.time(),'type',t,0)); _t(s,t)
+s.press=press; s.type=typ
+def m(n): EV.append((time.time(),'LINE',n,0))
+def mark(n): EV.append((time.time(),'MARK',n,0))
+def go(n):
+    global REC
+    if os.path.exists('rec/stop'): os.remove('rec/stop')
+    REC=subprocess.Popen(['python3','recorder.py',n]) if FILM else None; time.sleep(1.2 if FILM else 0)
+def end(n):
+    m('end'); time.sleep(.6)
+    if REC: open('rec/stop','w').close(); REC.wait()
+    t0=float(open(f'rec/{n}.t0').read()) if FILM else EV[0][0]
+    json.dump([(round(t-t0,3),*r) for t,*r in EV],open(f'rec/{n}.json' if FILM else f'marks-{n}.json','w')); L=[e for e in EV if e[1]=='LINE']; print(n,[(a[2],round(b[0]-a[0],1)) for a,b in zip(L,L[1:])])
+import subprocess
+os.chdir(D); os.makedirs('rec',exist_ok=True); FILM=os.environ.get('FILM')=='1'
+def spin(frm,a,b,row,look=None):
+    s.begin('Objects','3-D'); s.at(frm); time.sleep(.4); s.at(a,b); time.sleep(.3)
+    if look is not None: s.move(195,65+8*look); mark('look'); time.sleep(1.2)
+    s.click(195,65+8*row); s.move(620,440); s.waitdone(); s.shut()
+P=(346,120)
+def slow(n):
+    for i in range(abs(n)): s.key('F12+minus' if n>0 else 'F12+equal'); time.sleep(.12)
+def anim(secs):
+    s.menu('Objects','Animate'); s.move(632,440); mark('moving'); time.sleep(secs); t=time.time()
+    for k in range(6):
+        u=time.time(); s.press()
+        while not s.isopen() and time.time()-u<2.7: time.sleep(.05)
+        if s.isopen(): break
+    print('clicks to stop',k+1)
+    mark('stopped'); print('stopped after %.1f'%(time.time()-t)); time.sleep(.6); s.shut()

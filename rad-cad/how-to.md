@@ -34,7 +34,7 @@ Its README says "Copy the program and distribute all you wish" and that it isn't
 - **A click on a menu name is lost while another menu is open.** It only closes that one.
 - **Circle size.** The ring follows only if the pointer's y differs from the centre's. We tested it: 20 to the right and level gave 4, 20 to the right and 1 down gave 20.
 - **Box, Rectangle and Scale move the pointer themselves.** In DOSBox-X the pointer lags behind by half of each movement. Go slowly, then nudge it until the position at the bottom is right.
-- In Circle the position isn't updated while the size is set.
+- In Circle the position isn't updated while the size is set. Between commands it stands still too.
 - Typing works only for an angle or a file name. Escape doesn't cancel a file name.
 - For 3-D the step list hides the menu bar's first lines, and items are at y 65 to 121.
 
@@ -58,8 +58,8 @@ Undo acts at once. Erase asks for a second click. The others show a frame first.
 | about 700 | 1.6 | |
 | about 500 to 580 | 1.1 | 1.0 |
 
-- F12 with - lowers the speed by a sixth each time, also during Animate. F12 with = raises it.
-- One click stops it, but only after about two turns: 1.5 to 2.4 seconds at 0.9 turns a second, in eight tries. The manual says to click several times. At this speed that's bad advice, because the second click may close the menu again.
+- F12 with - lowers the speed by a sixth each time, also during Animate. F12 with = raises it, but by a smaller step: after six down and six up it was clearly slower than before.
+- One click doesn't always stop it. At first it worked in ten tries of ten, after 1.5 to 2.4 seconds at about one turn a second. Later, while filming, about half of the stops took a second click. Holding the button down didn't help either. So click, wait three seconds for the menu, and click again if it's still moving. Clicking faster can close the menu that has just come up.
 - A 3D shape of 260 points needs over half a second to redraw at that speed, so it's nearly always incomplete. See `pictures/heavy-shape-half-redrawn.png`.
 
 ## 7. Order of work for a drawing that moves
@@ -71,6 +71,13 @@ Undo acts at once. Erase asks for a second click. The others show a frame first.
 5. Save, then Animate.
 
 If a part goes wrong in step 4, use Undo on it, then Cleanup > UNDO again before the next try. Otherwise the wrong place stays as its second state.
+
+Undo on a still part leaves a second state as well. In the film the spout was scaled by mistake and put back with Undo, and Animate made it go fat and thin until Cleanup > UNDO.
+
+Two more things that the hand pump uses:
+
+- A piece can't be switched off. A flat one turned 90 degrees about X is seen from its edge, and only a short line is left.
+- For a lever that has to stay on a rod, put the lever's end as far above the level of its pin in one position as below it in the other. The end then goes straight up and down. In `handpump` it's 56 to the left of the pin and 15 above, turned 30 degrees, and the rod moves 30.
 
 ## 8. Things we didn't try
 

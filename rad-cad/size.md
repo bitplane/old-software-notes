@@ -1,6 +1,6 @@
 # Rad CAD 1.01: how big it is, and how long the film should be
 
-**One film of 3 to 3 and a half minutes, 4 at most.** It's one of the smallest programs we have. Going over 4 would mean waiting or repeating.
+**One film of 3 to 3 and a half minutes, 4 at most.** It's one of the smallest programs we have. Going over 4 would mean waiting or repeating. The finished film, a hand pump, is 4:05 long with its end card. The script and steps are in `film-script.txt` and `film-steps.md`.
 
 ## Counts
 

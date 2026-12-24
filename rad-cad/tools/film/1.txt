@@ -1,0 +1,6 @@
+s.key('Return'); time.sleep(1.5); s.key('v'); time.sleep(.6); s.key('Return'); time.sleep(3); s.move(330,330)
+go('t1'); m('a2'); time.sleep(1); s.move(322,268,.8); time.sleep(.4); s.press(); time.sleep(1); s.move(420,200); time.sleep(.5)
+m('a3'); s.menu('Misc','Mouse'); time.sleep(.5); s.pick('Show Mouse'); time.sleep(.4); s.shut(); s.move(120,90,.5); s.move(500,380,.4); s.move(300,300,.5); time.sleep(.4)
+m('b1'); s.box('Rect',(290,424),(490,446)); time.sleep(.3)
+m('b2'); s.poly('Open',(280,176),(262,182),(262,196),(270,202),(270,396),(246,408),(246,424)); time.sleep(.3)
+end('t1')

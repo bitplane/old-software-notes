@@ -1,0 +1,7 @@
+go('t6'); s.move(420,300); m('e1'); s.menu('Objects'); s.move(240,68); time.sleep(3)
+m('e2'); s.menu('Objects','Cleanup'); time.sleep(.5); s.move(234,50); time.sleep(.3); s.press(); time.sleep(1.5); print(s.prompt()); shot('freed'); s.shut(); time.sleep(.3)
+m('e3'); s.turn('Z',(480,165),P,30); time.sleep(.3)
+m('e4'); s.shift((290,280),(290,233)); mark('pin'); s.shift((290,105),(290,135)); time.sleep(.3)
+m('e5'); s.turn('X',(187,300),(186,264),90); time.sleep(.3)
+m('f1'); s.save('pump'); time.sleep(.3)
+end('t6'); shot('6')

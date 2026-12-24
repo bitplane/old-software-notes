@@ -1,0 +1,27 @@
+# chapter|id|line|extra seconds
+The job|a1|The handle of a hand pump has snapped, and a blacksmith is going to forge a new one. The old pieces give him the shape. But he never saw the pump whole, so he can't tell which way the short end has to go.|0
+The job|a2|That takes a drawing with parts that move. This is Rad CAD, for DOS, from nineteen ninety. To get in, click Go For It Dude.|0
+The job|a3|It has no inches. Under Misc, turn on the mouse coordinates, and as you draw, it gives you the pointer's place in dots. Call ten of them an inch.|0
+What stands still|b1|Start with whatever doesn't move. The platform is a rectangle. Click the middle, then a corner, then where it goes.|0
+What stands still|b2|The pump's body is round, so half of its edge is enough. Polygon, Open. Click each corner, and finish with the right button.|0
+What stands still|b3|Under Objects, three D spins that edge around a line. Click the top of the line, and the bottom. Then pick the step. Ten degrees makes thirty-six ribs. Thirty makes twelve, and that'll do.|0
+What stands still|b4|The bucket goes the same way. But seen from the side, it could just as well be solid.|0
+What stands still|b5|So tilt it. Rotate, X, click the middle of the bottom, and type fifteen. Now you look down into it. Tilt the pump just as much, so they match.|0
+What stands still|c1|The spout is flat. That's Polygon, Closed, and the program draws the last side itself.|0
+What stands still|c2|Be careful with Scale. Uniform adds as many dots to the height as to the width, so anything long gets fat. Undo puts it back, but only the last change to each piece.|0
+What stands still|c3|The bracket carries the pin that the handle turns on. A circle asks how many sides you want. Six is a bolt head, and Copy sets a second one below it. Eight will pass for a round pin.|0
+What moves|d1|Now the handle, the way it is when somebody pushes it down. The long end is low, and the short end is high.|0
+What moves|d2|The short end holds up the rod. That runs down inside the body, with a plunger at the bottom. This program never hides a line, and here that's a help.|0
+What moves|d3|A copy of the pin, scaled down, joins the two. It's as high as it is wide, so Uniform is fine.|0
+What moves|d4|When the handle goes down, the plunger comes up and lifts the water out. So the water is running. That's Paint. Click, draw it freehand, and click again.|0
+Two positions|e1|Here's how the moving works. Every piece remembers where it was before its last change, and Animate goes to and fro between the two.|0
+Two positions|e2|But the bucket remembers standing straight, and the spout remembers being fat. They'd jump along with the handle. Cleanup, Undo makes everything forget. After that, each moving piece gets one change.|0
+Two positions|e3|The handle turns on its pin. Rotate, Z, click the pin, and type thirty. The long end goes up, and the short end comes down three inches.|0
+Two positions|e4|The rod has to stay with it. Move it down thirty dots, and the small pin, too.|0
+Two positions|e5|With the handle up, no water comes. You can't switch a piece off. But turn the water ninety degrees on X, right at the spout, and you only see it from the end.|0
+Running it|f1|Save it. A name can have eight letters, and the movement is kept in the file.|0
+Running it|f2|Animate runs as fast as the computer does. This is an emulator, so I slowed it down first, or you'd only see a flicker.|0
+Running it|f3|Handle down, rod up, water. Handle up, rod down, no water. And the big pin never moves.|3
+Running it|f4|To stop it, click, and wait a second or two. If it keeps going, click again.|0
+What it's good for|g1|There's no command for sizes or words, and it doesn't print. So measure the old pieces, and write the lengths on paper.|0
+What it's good for|g2|The smith works from the paper. The screen shows him which way the bends go, and that the short end has to lift the rod three inches. Now he can forge it the right way around.|3

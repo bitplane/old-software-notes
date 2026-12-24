@@ -1,0 +1,5 @@
+go('t3'); m('c1'); s.poly('Closed',(270,218),(208,218),(188,228),(178,246),(178,264),(194,264),(194,250),(202,238),(214,234),(270,234)); time.sleep(.3)
+m('c2'); s.scale('Uniform',(200,225),(292,263)); shot('fat'); mark('fat'); time.sleep(.8); s.undo((186,240)); mark('undone'); time.sleep(.4); s.menu('Objects','Redraw'); time.sleep(1); s.shut(); time.sleep(.3)
+m('c3'); s.poly('Closed',(311,200),(334,172),(338,116),(346,111),(354,116),(354,186),(330,240),(311,250))
+mark('bolt'); s.circle(2,(322,212),5); mark('copy'); s.copy((322,212),(322,234)); mark('pin'); s.circle(3,P,6); time.sleep(.3)
+end('t3'); shot('3')
