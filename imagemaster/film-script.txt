@@ -1,0 +1,26 @@
+# chapter|id|line|extra seconds of picture after it
+Opening|a1|There's a buffalo out on the grass here, all by himself, with a storm building up behind him. He don't seem too worried. I'd like to get him down before it breaks.|0
+Opening|a2|This is Imagemaster, on the Amiga, from nineteen ninety five. It's for painting, and for changing what you've painted.|0
+Opening|a3|The panel's at the bottom. The right mouse button puts it away, so you can see your picture, and brings it back again.|0
+Sky|b1|Start with a new buffer. That's your paper.|0
+Sky|b2|Sky first. In the palette, set a dark blue and a dusty yellow, then press Spread. It mixes all the colours in between.|0
+Sky|b3|Pick a smooth fill that runs top to bottom, and fill the entire picture.|0
+Sky|b4|The clouds are airbrush. Take a big round brush, and set the blend to Peak, so it's soft at the edges.|0
+Sky|b5|Now swirl them. That's under Process, then Geometric. Turn on Unsharp Mask first, and you won't see where the swirl stops.|0
+Sky|b6|Oil Brushed makes it look like paint. If you don't care for it, press U. You only get the one undo, so make up your mind.|0
+Grass|c1|The ground is a curve. Click along the top of the hill, and use the right button for the last point. It closes itself up.|0
+Grass|c2|You might see coloured streaks while you're drawing. That's only the screen mode. They go when the shape's done.|0
+Buffalo|d1|Now him. That hump's higher than you'd think, and his head hangs low. Get that right and the rest'll follow.|0
+Buffalo|d2|He's one big curve, filled from the middle out. Move the hot spot up toward the light, and he looks round instead of flat.|0
+Buffalo|d3|Shade under his belly with the airbrush. It won't stay inside the lines, so do your shading first, and put the grass in after.|0
+Buffalo|d4|For his coat, set the draw mode to Fade Out. Every line thins away to nothing, same as hair does.|0
+Buffalo|d5|Short ones along his back, long ones for his mane and his beard. It takes a while. He ain't going anywhere.|0
+Buffalo|d6|Zoom in for the horns and the eye. One small light dot, and he's looking right at you.|0
+Buffalo|d7|Same kind of line for the grass. Put some in front of his feet, so he's standing in it, not on it.|0
+Storm|e1|There's a little water in front of him. Fill it with the colours of the sky, then use Radial Wave, and you've got ripples.|0
+Storm|e2|Now the good part. Process, Special Effects, Lightning. Draw a line from the cloud to the ground, and it does the rest.|0
+Storm|e3|This one's called Summer Storm. If you don't like the bolt, change the seed, and you'll get another.|0
+Finishing|f1|For a caption, choose a font and type it in. The words turn into your brush. Click where you want them.|0
+Finishing|f2|Save it as P M B C. That's one of their own formats, and it keeps every dot just how you left it.|0
+Finishing|f3|Here's that same file today, opened in Python with pillow image master.|0
+Finishing|f4|There's the thunder. And he still ain't moved. Reckon one of us ought to.|0

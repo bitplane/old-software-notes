@@ -1,0 +1,27 @@
+# chapter|id|line|extra seconds of picture after it
+Opening|a1|Found an old church out here by the water, sat under a big oak. Don't look like anybody's been in it for years. I'd like to get it down before the light goes.|0
+Opening|a2|This is DrawStudio Lite, on the Amiga, from nineteen ninety seven. It draws with shapes instead of dots, so you can go back and change any of it.|0
+Opening|a3|Tools are down the left, with colours, dashes and line widths underneath. Hold the right mouse button for the menus.|0
+Sky and ground|b1|Start at the back, with the sky. Take the rectangle, and drag from corner to corner.|0
+Sky and ground|b2|In Object Attributes, set the pen to none and the fill to gradient, then press Edit. You can have up to sixteen colours. I'll use four.|0
+Sky and ground|b3|Ellipses pull out from the middle, so that's the moon. The glow is a second one, with the opacity turned down.|0
+Sky and ground|b4|If your glow looks solid, open the display settings and choose a twenty four bit page buffer.|0
+Sky and ground|b5|The grass is one small picture, used as a fill and set to tile.|0
+Sky and ground|b6|That all goes on its own layer. Everything else sits on top.|0
+Church|c1|The walls are a rectangle. For the boards, draw one line, then choose Duplicate, and it'll step copies all the way down for you.|0
+Church|c2|The roof and steeple have straight sides. Take the curve tool and click once for each corner. Double click to finish, then choose Make Closed.|0
+Church|c3|Shingles are a pattern. The editor is eight squares by eight. Click the ones you want dark.|0
+Church|c4|For a pointed window, take a rectangle and convert it to Bezier. Add a point along the top, and pull it up.|0
+Church|c5|The round window is Duplicate again. One long oval, five copies, turned a hundred and fifty degrees in all. It can fade the colour as it goes, too, from red to gold.|0
+Church|c6|The weathervane is a line, with an arrow on the end.|0
+Oak|d1|Now the oak. Same curve tool, but press and drag, and the line bends. Fewer points make a better branch.|0
+Oak|d2|Draw one clump of leaves, clone it, turn it, and change the green a little. Nobody'll know.|0
+Oak|d3|The moss is freehand. That's meant to look rough.|0
+Water|e1|For the reflection, group the church, clone it, and flip it upside down. Warp has a wave in it, and a little goes a long way.|0
+Water|e2|Then lay the water over the top, nearly see-through. Now it looks wet.|0
+Water|e3|The boardwalk is one thick line. Give it dashes, and you've got planks.|0
+Water|e4|And there's an egret. It's been stood there the whole time. A few long curves, two thin legs, and don't fuss with it.|0
+Finishing|f1|For a caption, take the text tool, click, and type. It stays as text, so you can fix your spelling later.|0
+Finishing|f2|Save it, and save often. This program's been known to fall over.|0
+Finishing|f3|Here's that same file today, opened in Python with pillow draw studio.|0
+Finishing|f4|Funny. There's a light on in that window. Reckon I'll leave it be.|0

@@ -1,0 +1,18 @@
+#!/bin/bash
+# p < python - runs python on the emulator machine with s = the Studio (emulator awake), then fetches the pictures taken with shot('x'). T=seconds allowed, SPEED=how fast the mouse moves
+cd $HOME/tmp/xcad-learn; mkdir -p work/run; { cat <<'P'
+import sys,time,math,os; sys.path.insert(0,'~/tmp/xcad-learn')
+from studio import *
+awake(1); s=Studio(speed=float(os.environ.get("SPEED","2.5")))
+open(D+'/shots/new.txt','w').close()
+def shot(n,box=None): (grab().crop((OX,OY,OX+640,OY+512)) if box is None else grab().crop((OX+box[0],OY+box[1],OX+box[2],OY+box[3]))).save(f'{D}/shots/{n}.png'); print(n+'.png',file=open(D+'/shots/new.txt','a'))
+try:
+P
+sed 's/^/    /'; cat <<'P'
+    pass
+except Problem as e: print('PROBLEM',e); shot('problem')
+finally: s.close(); awake(0)
+P
+} > work/run/run.py
+rsync -q -e "ssh -o ClearAllForwardings=yes -o ControlPath=$PWD/work/ssh.sock" studio.py work/run/run.py $EMU_HOST:tmp/xcad-learn/
+./r "SPEED=${SPEED:-2.5} timeout ${T:-110} python3 -u run.py"; rc=$?; ./get new.txt; [ -s work/new.txt ] && ./get $(cat work/new.txt); exit $rc

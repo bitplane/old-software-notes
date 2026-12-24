@@ -1,0 +1,32 @@
+0:00.1  Let's draw a sunset in Professional Draw, on the Amiga.
+0:04.5  Pick the rectangle, click one corner of the sky, then click the opposite one.
+0:09.5  To colour it, go back to the arrow. Hold the right button for the menus, and choose Fill, then Gradient.
+0:16.5  The sky blends from navy to orange.
+0:19.0  The ellipse works corner to corner too. Small ones make stars.
+0:23.4  This one gets a solid yellow, picked from a list I loaded earlier.
+0:27.7  The next ones keep that colour.
+0:31.0  A bigger ellipse is the sun.
+0:33.4  Its gradient is radial, so it glows from the middle.
+0:38.7  Hills need the pen. Click for a corner. For a smooth curve, press and pull back. To close the shape, hold Control and click the first point.
+0:47.9  This gradient is linear again, from purple to pink.
+0:53.8  The nearer hills are drawn the same way,
+0:58.2  in one dark purple.
+1:00.8  The sea is another rectangle,
+1:02.9  with a gradient from orange down to deep blue.
+1:07.6  Thin ellipses, getting shorter, put sunlight on the water.
+1:13.5  Now a boat. Each sail has three corners and one curve.
+1:17.6  The first is cream,
+1:20.0  and the second is red.
+1:23.9  A thin rectangle makes the mast,
+1:27.9  and the hull keeps the same brown.
+1:31.2  An island goes in the corner,
+1:35.1  with a palm trunk growing out of it.
+1:37.8  A leaf curves out to its tip, and curves back again.
+1:42.5  Five more leaves finish the tree.
+1:49.7  Birds are open lines. Press Escape to finish one without closing it.
+1:54.9  Then choose a line colour, and a weight of two points,
+1:58.6  and set the fill to none.
+2:00.5  Two more birds, and it's done.
+2:04.9  Save it from the Project menu.
+2:07.2  Type a name, and click OK.
+2:09.9  And here's that file, opened in Python with pillow pro draw.

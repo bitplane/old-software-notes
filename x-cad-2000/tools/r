@@ -1,0 +1,3 @@
+#!/bin/bash
+# r COMMAND... - runs a command on the emulator machine in ~/tmp/xcad-learn with the hidden display set up
+exec ssh -o ClearAllForwardings=yes -o ControlMaster=auto -o ControlPath=$HOME/tmp/xcad-learn/work/ssh.sock -o ControlPersist=600 $EMU_HOST "cd ~/tmp/xcad-learn && . ./env.sh && $*"

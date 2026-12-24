@@ -1,0 +1,34 @@
+# chapter|id|line|extra seconds of picture after it
+Opening|a1|There's a wind pump by the fence back there, still lifting water. I stopped to get it down before I forget how it goes together.|0
+Opening|a2|This is X cad two thousand, on the Amiga, from nineteen ninety five. It's two programs, really. One draws flat, on a sheet. The other stands things up.|0
+Opening|a3|You tell it things in order. What to do, what to do it to, and how big. Then a colon, and then where.|0
+Wheel|b1|Start with a grid, five millimetres. Say grid on before you click, and the click goes to the nearest dot.|0
+Wheel|b2|You can do it all with the mouse. Right button for the menus. Draw, circle, radius, five, Action. Click the middle. That's the hub.|0
+Wheel|b3|Typing's quicker. Two more circles on the same middle, and there's your rims.|0
+Wheel|b4|Now a blade, narrow at the hub and wide at the tip. It's a string, which is one line with corners in it.|0
+Wheel|b5|One spoke to hold it on, and that's all the blade you have to draw.|0
+Wheel|b6|Rotate, copy, thirty degrees, eleven times. Pick the blade and the spoke, a colon, then the middle. Drew one, got twelve.|0
+Wheel|b7|Save the wheel by itself. You'll want it later.|0
+Side view|c1|From the side, a wheel's only a strip. Run a pole out behind it, with a vane on the end. That keeps the wheel looking at the wind.|0
+Tower|d1|The tower gets its own layer, in blue.|0
+Tower|d2|I only draw half. One leg, leaning in. Then the braces, leg to middle and back to the leg, right up to the top.|0
+Tower|d3|Put a footing under it, and hatch that. Click the outline, and it finds its own way round.|0
+Tower|d4|Then mirror it. Put a window round the half, and give it two points on the centre line. Now it's got both legs.|0
+Tower|d5|Two bars across. Then move, with copy on the end, stands another one under the wheel.|0
+Figures|e1|Draw the ground in. The figures go in green. Give it one end, then the other, then where to write it. It works out the number.|0
+Figures|e2|Ninety between the feet. A hundred and sixty five up. A hundred and twenty across the wheel. That's on paper. The real one's a good deal bigger.|0
+Figures|e3|Put a name on it, turn the grid off, and save it.|0
+Standing up|f1|Now the other program. No paper here. X goes across, Y goes up, and Z comes out at you.|0
+Standing up|f2|Where the first one had a colon, this one wants Return. Tip the view some, to see what's behind what.|0
+Standing up|f3|One leg, foot to top. Three numbers for each end, the same sizes as on the sheet.|0
+Standing up|f4|The braces for one side go over and back, over and back. It's a lot of typing, but only the once.|0
+Standing up|f5|A footing is a flat square. Project pulls it down ten, and it's a block.|0
+Standing up|f6|That's one corner. Rotate, copy, three more, ninety degrees apart, round a line up the middle.|0
+Standing up|g1|Now that wheel you saved. Add X cad brings it in. Tell it where the corner of the sheet goes, with the sign of Y turned round. It just wants it so.|0
+Standing up|g2|And there it is, on top, and already upright. Up on the paper is up in here.|0
+Standing up|g3|Then the pole and the tail, in red. Save that too.|0
+Turning|h1|Put the perspective on, and what's near gets bigger. Set the scale so it fits the window.|0
+Turning|h2|It won't hide what's at the back. You see clean through. That suits a thing that's mostly air.|0
+Turning|h3|You can keep a list of commands in a text file. This one turns it a degree, waits, and turns it again.|0
+Turning|h4|Four legs, a wheel, and a tail to steer it. There's not much to one.|0
+Turning|h5|Well, that's it down. Light's going, and I've a ways to go yet.|0
