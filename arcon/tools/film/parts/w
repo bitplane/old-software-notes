@@ -1,0 +1,21 @@
+#w1 make it higher
+c 181 63
+s 2
+off 2 15
+c 181 41
+s .4
+c 222 142
+s 1
+dc 620 361
+t 500
+s .3
+shot w1
+#w2 the ceiling moves
+c 786 203
+s 1
+c 799 310
+s 1.5
+shot w2
+c 677 397
+s .8
+shot w3

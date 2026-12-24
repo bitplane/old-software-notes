@@ -1,0 +1,67 @@
+#s1 the house
+c 197 63
+s 4
+c 338 63
+s 1.5
+shot s1
+s 1
+#s2 the roof comes off
+c 567 63
+s 2
+c 347 85
+s .6
+c 347 85
+s .6
+c 338 63
+s 1.5
+shot s2
+#s3 furniture
+c 1244 63
+s 1.2
+dc 415 220
+s .8
+dc 205 215
+s .8
+drag 844 220 662 570
+s 1
+shot s3
+c 50 169
+s .8
+dc 418 215
+s .8
+drag 1058 220 548 607
+s 1
+c 19 281
+c 940 420
+s .6
+c 50 169
+s .4
+c 50 169
+s .4
+c 1244 63
+s 1
+shot s4
+#s4 the wardrobe sank
+m 560 510
+s 1.5
+dc 552 495
+s 1.2
+m 520 328
+s 1.5
+shot s5
+c 358 307
+s .6
+dc 485 328
+t 0
+s .6
+shot s6
+c 894 149
+s 1
+#s5 it stands
+c 940 420
+s 1
+m 700 520
+s .6
+m 610 560
+s .5
+shot s7

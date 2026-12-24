@@ -1,0 +1,18 @@
+#v1 the first look
+c 762 338
+s .6
+c 197 63
+s 4
+shot v1
+c 1244 63
+s 1.2
+c 338 63
+s 1.5
+#v2 the hole
+m 440 330
+s .6
+m 480 380
+s .5
+m 460 340
+s 1
+shot v2

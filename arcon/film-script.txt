@@ -1,0 +1,44 @@
+# chapter|id|line|extra seconds
+The question|a1|A baker wants to live over his shop. The question is whether the shop and the flat both fit under one roof, and it's cheaper to find that out on paper than in brick.|0
+The question|a2|This is ArCon Plus, version five, for Windows, from two thousand and four. It's made for drawing houses. A new project first asks how high the floor is. Two meters eighty will do.|0
+Downstairs|b1|Walls come first. You click from corner to corner and end where you began. These are outside walls, thirty-six and a half centimeters thick. Eleven meters by eight.|0
+Downstairs|b2|Inside, seventeen and a half is plenty. One wall for the stair hall, and one between the shop and the bakehouse. It finds the rooms by itself.|0
+Downstairs|c1|Hold down the door button and you see all its kinds of door. Pick one. Then right-click the same button and give it a size. A meter wide, and two ten high.|0
+Downstairs|c2|Click on a wall, and it opens up for the door. The shop gets one, the stairs get their own, and there's one in back for the flour.|0
+Downstairs|c3|Two more go inside.|0
+Downstairs|d1|The shop window is three and a half meters wide. The last number is how far up from the floor it starts. I type sixty-one, and the plan makes it sixty.|0
+Downstairs|d2|The other windows are smaller and sit higher. The S H beside each one is its sill height.|0
+Downstairs|e1|Stairs take three clicks. The bottom, the top, and the side they widen to. It works out the steps by itself. Sixteen. All I change is the width.|0
+Oven and rooms|g1|The oven is only a block, a meter seventy high. The counter is another one, and it's a meter.|0
+Oven and rooms|g2|The chimney stands on the oven. It stops at the next ceiling, so it has to be carried on upstairs.|0
+Oven and rooms|f1|Double-click a room to give it a name. The Text page says what else gets written there. I want the floor area.|0
+Oven and rooms|f2|Twenty-seven square meters to sell in, and the same again to bake in.|0
+Oven and rooms|n1|A size takes three clicks, too. One end, the other end, and where the line goes.|0
+The flat|h1|Now a second floor. It can take over everything from below, or only the walls. The walls are all I want.|0
+The flat|h2|It takes over the names as well, and nobody bakes upstairs. So I change them.|0
+The flat|h3|One more wall makes a bath.|0
+The flat|h4|The doors stay near the middle, where the roof is high.|0
+The roof|r1|The roof takes one click on an outside wall. Both sides slope at forty-five degrees, and they start half a meter above the floor.|0
+The roof|r2|It warns me. The top of the roof comes out two meters twelve above the flat's ceiling, and the end walls may not be right.|0
+The roof|v1|This button stands the house up. The furniture catalog lies over the picture, so I put that away for now.|0
+The roof|v2|Look at the end wall. It stops short, and leaves a hole under the ridge.|0
+The roof|w1|So the flat has to be higher. In the Floor menu, take Edit Current Floor. Two eighty and two twelve make four ninety-two. I'll call it five meters.|0
+The roof|w2|The ceiling moves up, and nothing else does. Then it wants to delete doors that don't fit. They do fit. Say No.|0
+Dormers|y1|The bedroom gets dormers. Two clicks, one at each end of the front. A dormer brings its own window along.|0
+Dormers|y2|It says the front is on top of a wall. And there you have it. That window looks at the back of a wall.|0
+Dormers|y3|Click it, and press Delete.|0
+Dormers|z1|This time the front goes on the outside edge of the house, and I ask for no windows at all. Now the house wall runs up and closes the dormer.|0
+Dormers|x1|So the window goes in the wall, like any other. It asks about a window that's in the way. There isn't one. It asks that every time up here. Yes.|0
+Dormers|x2|Three more go in the end walls.|0
+Dormers|q1|The chimney has to come out above the ridge. To the next ceiling won't do that, so I type the height. Five meters sixty.|0
+Upstairs|s1|That's the whole house, with two dormers you can see out of.|0
+Upstairs|s2|One button lifts the roof off, and the arrows bring you up over it. The stairs have cut their own hole in the floor.|0
+Upstairs|s3|The furniture comes in true sizes. Drag it slowly, or it won't take. Here's a bed. The wardrobe needs a quarter turn, to stand against the wall.|0
+Upstairs|s4|But the wardrobe sank. Double-click it, and it says the feet are about a meter below the floor. Take the tick off free fall, and type zero.|0
+Upstairs|s5|Now it stands on the floor, and there's room to walk past the bed.|0
+Upstairs|t1|Now the headroom. Roof back on. Then right-click this button and say how high your eyes are. The floor's at two eighty, and a man's eyes are a meter sixty-five above it. Four forty-five.|0
+Upstairs|t2|The arrows go around to the end of the house, fifteen degrees at a time. With Walkthrough, you hold the button down and go forward. Walls don't stop you.|0
+Upstairs|t3|And here's the bedroom. It's low along the front, but you can stand up in the middle, and walk to the door without ducking.|0
+Keeping it|p1|Show All brings you back outside. Then save it.|0
+Keeping it|p2|It writes D X F for other drawing programs. That's only the flat plan, with both floors on top of each other, one layer for each. The stairs and the roof stay behind.|0
+Keeping it|p3|So they both fit, the shop below and the flat above. The attic had to be higher than I started with, and that's settled before anybody builds it.|1

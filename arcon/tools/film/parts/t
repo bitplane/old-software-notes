@@ -1,0 +1,40 @@
+#t1 headroom
+c 567 63
+s 2
+r 370 92
+s 1
+dc 535 326
+t 445
+dc 686 473
+t 0
+s .3
+shot t1
+c 801 193
+s 2
+#t2 walk in
+c 339 92
+s .7
+c 339 92
+s .7
+c 339 92
+s .7
+c 339 92
+s .7
+shot t2
+c 151 92
+s .4
+dn 1120 250
+s 2
+up 1120 250
+dn 640 146
+s 4
+up 640 146
+s .3
+shot t3
+#t3 the bedroom
+s .6
+dn 540 300
+s 2.8
+up 540 300
+s .8
+shot t4

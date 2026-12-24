@@ -1,0 +1,40 @@
+#g1 the oven
+k Escape
+c 20 307
+s .3
+c 49 146
+s .3
+m 640 600
+u 500 711
+s .3
+u 700 860
+s 1
+f ,170
+s .4
+c 436 588
+s .6
+u 500 550
+s .3
+u 800 600
+s 1
+f ,100
+s .4
+c 436 588
+s .6
+#g2 the chimney
+k Escape
+c 20 352
+s .3
+m 60 640
+r 20 352
+s 1
+f 50,50
+s .3
+shot g2
+c 793 173
+m 760 640
+s .3
+u 650 760
+s .8
+shot g3
+k Escape

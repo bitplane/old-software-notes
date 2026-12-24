@@ -1,0 +1,20 @@
+#q1 the chimney goes on up
+k Escape
+c 20 352
+s .3
+m 60 640
+r 20 352
+s 1
+f 50,50
+c 512 314
+s .3
+dc 550 314
+t 560
+s .3
+c 793 173
+m 760 660
+s .3
+u 650 760
+s .8
+shot q1
+k Escape

@@ -1,0 +1,50 @@
+#p1 back outside, save
+c 338 63
+s 1.5
+c 355 92
+s .7
+c 355 92
+s .7
+c 355 92
+s .7
+c 355 92
+s .7
+c 355 92
+s .7
+c 151 92
+s .4
+dn 640 690
+s 1.2
+up 640 690
+s .4
+c 151 92
+s .5
+shot p1
+c 67 63
+s 1.2
+shot p2
+dc 200 235
+f bakery
+s .2
+c 375 236
+s 1.5
+shot p3
+#p2 export
+c 181 63
+s 2
+c 34 41
+s .5
+shot p4
+m 83 254
+s 1.5
+shot p5
+#p3 the house once more
+k Escape
+k Escape
+k Escape
+c 197 63
+s 3
+c 121 92
+m 1000 640
+s 8
+shot p6

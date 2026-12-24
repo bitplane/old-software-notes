@@ -1,0 +1,29 @@
+#y1 dormer
+k Escape
+fly 405 66 400
+s .3
+m 640 690
+u 500 310
+s .3
+u 700 310
+s 1.2
+shot y1
+c 961 135
+s 1.5
+shot y2
+c 641 421
+s .8
+#y2 blind window
+c 197 63
+s 4
+shot y3
+#y3 take it away
+c 181 63
+s 2
+c 19 92
+u 600 400
+s .4
+shot y4
+k Delete
+s 1
+shot y5

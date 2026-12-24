@@ -111,8 +111,10 @@ Stairs, roofs, dormers, beams and blocks open a window with their sizes after th
 
 - Projects are `.acp`. Save As is `Alt+F`, `A`. Our projects were 21 to 53 KB.
 - Open with the icon at 42,63. `Alt+F`, `O` didn't work. The question whether to save the old project comes after the new one is picked. Answer it with the mouse.
-- File > Export as, from the plan: EMF, VRML, MB Exchange, HPGL, DXF, and PCF **[read only]**.
-- **The DXF is only a flat plan of the storey that's open.** It has walls, openings, dimensions and text. Roofs and stairs are missing.
+- File > Export as, from the plan: EMF, VRML, MB Exchange, HPGL, DXF and PCF. PCF asks for a folder and writes `0000.pcf`, `0001.pcf` and so on, one text file for each storey, with walls and openings in 3D.
+- **The DXF is only a flat plan, with all storeys on top of each other and a layer for each.** It has walls, openings, dimensions and text. Roofs and stairs are missing. Hiding a storey changes nothing.
+- The HPGL has only the storeys that are shown. Floor > Visible floors sets that.
+- The MB Exchange file is text, and has the plan with the roof, its timbers, the stairs and the outlines of the furniture.
 - **VRML has the whole 3D model.** Three boxes leave out textures, objects and lights, and all three are ticked at first. "Without objects" leaves out the ground too. With textures, it writes a JPG for each beside the file.
 - In the 3D view, File > Export offers DXF too. We picked it once and no file came.
 - An export counts as a change, so the program asks to save afterwards.
@@ -123,6 +125,11 @@ Stairs, roofs, dormers, beams and blocks open a window with their sizes after th
 - Close each message before the next click. Clicks elsewhere are lost without a sound.
 - Once, the plan stopped taking the mouse until a restart. We had pressed `Ctrl+N` and typed blind just before.
 - Doors in walls of 11.5 cm or less need an exact click. Turn the zoom up.
+- Furniture dragged onto an upper floor can sink through it, by about a metre in ours. Double-click it, take the tick off "Adjust height ('after free fall')" and type 0 as its height above the floor.
+- When a storey gets higher, the program asks whether to delete doors "that do not fit", though they do. Answer No.
+- Windows and doors under a roof bring a question about overlapping another one, each time. Answer Yes.
+- A dormer whose front is on the inside of an outer wall gets a window with the wall behind it. Put its front on the outer edge, set 0 windows, and place an ordinary window in the wall.
+- Type the heights in the view position window. "Define with mouse" there hung the program in Wine.
 - The title block at the lower right holds the project's name and the date. Project information has fields for an owner and an architect, which we left empty.
 - The exports remember the last folder. VRML and the others don't share it.
 - Solar cells: one click on a roof placed nothing. We didn't learn them.

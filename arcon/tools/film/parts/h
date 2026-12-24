@@ -1,0 +1,54 @@
+#h1 the flat
+c 181 41
+s .4
+c 200 90
+s 1.2
+c 610 233
+f Flat
+s .3
+shot h1
+c 563 196
+s 1
+shot h2
+c 786 221
+s 1.2
+shot h3
+#h2 its rooms
+c 19 92
+ud 720 508
+s 1
+c 600 163
+f Bedroom
+c 849 141
+s .7
+ud 720 903
+s 1
+c 600 163
+f Kitchen
+c 849 141
+s .7
+#h3 a bath
+fly 122 118 117
+c 49 146
+w 1150 900 1500 900
+s .5
+k Escape
+c 19 92
+ud 1325 990
+s 1
+shot h4
+c 600 163
+f Bath
+c 849 141
+s .7
+#h4 doors
+fly 192 67 186
+m 640 660
+s .3
+u 1150 620
+s .2
+u 1150 770
+s .2
+u 1210 900
+s .8
+shot h5

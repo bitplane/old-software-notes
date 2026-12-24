@@ -1,0 +1,26 @@
+#f1 rooms
+c 19 92
+ud 720 508
+s 1
+c 600 163
+f Shop
+shot f0
+c 494 120
+s .5
+shot f1
+c 849 141
+s .7
+#f2 the other rooms
+ud 720 903
+s 1
+c 600 163
+f Bakehouse
+c 849 141
+s .7
+ud 1290 703
+s 1
+c 600 163
+f Hall
+c 849 141
+s .7
+shot f2

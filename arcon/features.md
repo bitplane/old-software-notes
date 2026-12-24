@@ -38,7 +38,7 @@
 | Furniture from the catalogue | 5 | care | slow drag. Its places can't be typed as we worked |
 | Size and turning of furniture | 3 | yes | |
 | Save, open again after a restart | | yes | |
-| VRML, EMF, HPGL, DXF, MB | | yes | DXF is a plan without roof and stairs |
+| VRML, EMF, HPGL, DXF, MB | | yes | DXF is a plan of all storeys, without roof and stairs. MB has them |
 
 ## Opened only
 
