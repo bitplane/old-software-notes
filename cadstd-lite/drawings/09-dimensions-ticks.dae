@@ -1,0 +1,701 @@
+<?xml version="1.0" encoding="iso-8859-1" standalone="no" ?>
+<COLLADA xmlns="http://www.collada.org/2005/11/COLLADASchema" version="1.4.1">
+<asset>
+<contributor>
+<authoring_tool>CadStd 3.7.9</authoring_tool>
+</contributor>
+<unit meter="0.0254" name="inch" />
+<up_axis>Z_UP</up_axis>
+</asset>
+<library_geometries>
+<geometry id="ID1"><mesh>
+<source id="ID1-Source">
+<float_array id="ID1-Floats" count="6">
+0.7874 2.4242 0
+0.7874 3.2746 0
+</float_array>
+<technique_common><accessor count="2" source="#ID1-Floats" stride="3">
+<param name="X" type="float" /><param name="Y" type="float" /><param name="Z" type="float" />
+</accessor></technique_common>
+</source>
+<vertices id="ID1-Verts"><input semantic="POSITION" source="#ID1-Source" /></vertices>
+<lines count="1" material="MatSymbol"><input offset="0" semantic="VERTEX" source="#ID1-Verts" />
+<p>
+0 1
+</p></lines>
+</mesh></geometry>
+<geometry id="ID2"><mesh>
+<source id="ID2-Source">
+<float_array id="ID2-Floats" count="6">
+3.1496 2.4242 0
+3.1496 3.2746 0
+</float_array>
+<technique_common><accessor count="2" source="#ID2-Floats" stride="3">
+<param name="X" type="float" /><param name="Y" type="float" /><param name="Z" type="float" />
+</accessor></technique_common>
+</source>
+<vertices id="ID2-Verts"><input semantic="POSITION" source="#ID2-Source" /></vertices>
+<lines count="1" material="MatSymbol"><input offset="0" semantic="VERTEX" source="#ID2-Verts" />
+<p>
+0 1
+</p></lines>
+</mesh></geometry>
+<geometry id="ID3"><mesh>
+<source id="ID3-Source">
+<float_array id="ID3-Floats" count="6">
+1.7687 3.1496 0
+0.7874 3.1496 0
+</float_array>
+<technique_common><accessor count="2" source="#ID3-Floats" stride="3">
+<param name="X" type="float" /><param name="Y" type="float" /><param name="Z" type="float" />
+</accessor></technique_common>
+</source>
+<vertices id="ID3-Verts"><input semantic="POSITION" source="#ID3-Source" /></vertices>
+<lines count="1" material="MatSymbol"><input offset="0" semantic="VERTEX" source="#ID3-Verts" />
+<p>
+0 1
+</p></lines>
+</mesh></geometry>
+<geometry id="ID4"><mesh>
+<source id="ID4-Source">
+<float_array id="ID4-Floats" count="6">
+0.8874 3.2496 0
+0.6874 3.0496 0
+</float_array>
+<technique_common><accessor count="2" source="#ID4-Floats" stride="3">
+<param name="X" type="float" /><param name="Y" type="float" /><param name="Z" type="float" />
+</accessor></technique_common>
+</source>
+<vertices id="ID4-Verts"><input semantic="POSITION" source="#ID4-Source" /></vertices>
+<lines count="1" material="MatSymbol"><input offset="0" semantic="VERTEX" source="#ID4-Verts" />
+<p>
+0 1
+</p></lines>
+</mesh></geometry>
+<geometry id="ID5"><mesh>
+<source id="ID5-Source">
+<float_array id="ID5-Floats" count="6">
+2.1683 3.1496 0
+3.1496 3.1496 0
+</float_array>
+<technique_common><accessor count="2" source="#ID5-Floats" stride="3">
+<param name="X" type="float" /><param name="Y" type="float" /><param name="Z" type="float" />
+</accessor></technique_common>
+</source>
+<vertices id="ID5-Verts"><input semantic="POSITION" source="#ID5-Source" /></vertices>
+<lines count="1" material="MatSymbol"><input offset="0" semantic="VERTEX" source="#ID5-Verts" />
+<p>
+0 1
+</p></lines>
+</mesh></geometry>
+<geometry id="ID6"><mesh>
+<source id="ID6-Source">
+<float_array id="ID6-Floats" count="6">
+3.0496 3.0496 0
+3.2496 3.2496 0
+</float_array>
+<technique_common><accessor count="2" source="#ID6-Floats" stride="3">
+<param name="X" type="float" /><param name="Y" type="float" /><param name="Z" type="float" />
+</accessor></technique_common>
+</source>
+<vertices id="ID6-Verts"><input semantic="POSITION" source="#ID6-Source" /></vertices>
+<lines count="1" material="MatSymbol"><input offset="0" semantic="VERTEX" source="#ID6-Verts" />
+<p>
+0 1
+</p></lines>
+</mesh></geometry>
+<geometry id="ID7"><mesh>
+<source id="ID7-Source">
+<float_array id="ID7-Floats" count="6">
+1.7687 3.1496 0
+2.1683 3.1496 0
+</float_array>
+<technique_common><accessor count="2" source="#ID7-Floats" stride="3">
+<param name="X" type="float" /><param name="Y" type="float" /><param name="Z" type="float" />
+</accessor></technique_common>
+</source>
+<vertices id="ID7-Verts"><input semantic="POSITION" source="#ID7-Source" /></vertices>
+<lines count="1" material="MatSymbol"><input offset="0" semantic="VERTEX" source="#ID7-Verts" />
+<p>
+0 1
+</p></lines>
+</mesh></geometry>
+<geometry id="ID8"><mesh>
+<source id="ID8-Source">
+<float_array id="ID8-Floats" count="69">
+1.9369 3.3332 0
+1.9269 3.3447 0
+1.9089 3.3554 0
+1.8903 3.3554 0
+1.8723 3.3447 0
+1.8587 3.3253 0
+1.8515 3.3002 0
+1.8515 3.2729 0
+1.8587 3.2478 0
+1.8723 3.2284 0
+1.8903 3.2176 0
+1.9089 3.2176 0
+1.9269 3.2241 0
+1.9405 3.2349 0
+1.9477 3.2499 0
+1.9477 3.2657 0
+1.9405 3.2808 0
+1.9269 3.2923 0
+1.9089 3.2980 0
+1.8903 3.2980 0
+1.8723 3.2916 0
+1.8587 3.2808 0
+1.8537 3.2679 0
+</float_array>
+<technique_common><accessor count="23" source="#ID8-Floats" stride="3">
+<param name="X" type="float" /><param name="Y" type="float" /><param name="Z" type="float" />
+</accessor></technique_common>
+</source>
+<vertices id="ID8-Verts"><input semantic="POSITION" source="#ID8-Source" /></vertices>
+<lines count="22" material="MatSymbol"><input offset="0" semantic="VERTEX" source="#ID8-Verts" />
+<p>
+0 1
+1 2
+2 3
+3 4
+4 5
+5 6
+6 7
+7 8
+8 9
+9 10
+10 11
+11 12
+12 13
+13 14
+14 15
+15 16
+16 17
+17 18
+18 19
+19 20
+20 21
+21 22
+</p></lines>
+</mesh></geometry>
+<geometry id="ID9"><mesh>
+<source id="ID9-Source1">
+<float_array id="ID9-Float1" count="48">
+2.0783 3.3253 0
+2.0647 3.3447 0
+2.0467 3.3554 0
+2.0281 3.3554 0
+2.0101 3.3447 0
+1.9965 3.3253 0
+1.9893 3.3002 0
+1.9893 3.2729 0
+1.9965 3.2478 0
+2.0101 3.2284 0
+2.0281 3.2176 0
+2.0467 3.2176 0
+2.0647 3.2284 0
+2.0783 3.2478 0
+2.0855 3.2729 0
+2.0855 3.3002 0
+</float_array>
+<technique_common><accessor count="16" source="#ID9-Float1" stride="3">
+<param name="X" type="float" /><param name="Y" type="float" /><param name="Z" type="float" />
+</accessor></technique_common>
+</source>
+<vertices id="ID9-Verts">
+<input semantic="POSITION" source="#ID9-Source1" />
+</vertices>
+<polylist count="1" material="MatSymbol"><input offset="0" semantic="VERTEX" source="#ID9-Verts" />
+<vcount>16</vcount>
+<p>
+15
+14
+13
+12
+11
+10
+9
+8
+7
+6
+5
+4
+3
+2
+1
+0
+</p></polylist>
+</mesh></geometry>
+<geometry id="ID10"><mesh>
+<source id="ID10-Source">
+<float_array id="ID10-Floats" count="6">
+4.7864 2.3622 0
+5.6368 2.3622 0
+</float_array>
+<technique_common><accessor count="2" source="#ID10-Floats" stride="3">
+<param name="X" type="float" /><param name="Y" type="float" /><param name="Z" type="float" />
+</accessor></technique_common>
+</source>
+<vertices id="ID10-Verts"><input semantic="POSITION" source="#ID10-Source" /></vertices>
+<lines count="1" material="MatSymbol"><input offset="0" semantic="VERTEX" source="#ID10-Verts" />
+<p>
+0 1
+</p></lines>
+</mesh></geometry>
+<geometry id="ID11"><mesh>
+<source id="ID11-Source">
+<float_array id="ID11-Floats" count="6">
+4.7864 3.9370 0
+5.6368 3.9370 0
+</float_array>
+<technique_common><accessor count="2" source="#ID11-Floats" stride="3">
+<param name="X" type="float" /><param name="Y" type="float" /><param name="Z" type="float" />
+</accessor></technique_common>
+</source>
+<vertices id="ID11-Verts"><input semantic="POSITION" source="#ID11-Source" /></vertices>
+<lines count="1" material="MatSymbol"><input offset="0" semantic="VERTEX" source="#ID11-Verts" />
+<p>
+0 1
+</p></lines>
+</mesh></geometry>
+<geometry id="ID12"><mesh>
+<source id="ID12-Source">
+<float_array id="ID12-Floats" count="6">
+5.5118 2.9498 0
+5.5118 2.3622 0
+</float_array>
+<technique_common><accessor count="2" source="#ID12-Floats" stride="3">
+<param name="X" type="float" /><param name="Y" type="float" /><param name="Z" type="float" />
+</accessor></technique_common>
+</source>
+<vertices id="ID12-Verts"><input semantic="POSITION" source="#ID12-Source" /></vertices>
+<lines count="1" material="MatSymbol"><input offset="0" semantic="VERTEX" source="#ID12-Verts" />
+<p>
+0 1
+</p></lines>
+</mesh></geometry>
+<geometry id="ID13"><mesh>
+<source id="ID13-Source">
+<float_array id="ID13-Floats" count="6">
+5.4118 2.4622 0
+5.6118 2.2622 0
+</float_array>
+<technique_common><accessor count="2" source="#ID13-Floats" stride="3">
+<param name="X" type="float" /><param name="Y" type="float" /><param name="Z" type="float" />
+</accessor></technique_common>
+</source>
+<vertices id="ID13-Verts"><input semantic="POSITION" source="#ID13-Source" /></vertices>
+<lines count="1" material="MatSymbol"><input offset="0" semantic="VERTEX" source="#ID13-Verts" />
+<p>
+0 1
+</p></lines>
+</mesh></geometry>
+<geometry id="ID14"><mesh>
+<source id="ID14-Source">
+<float_array id="ID14-Floats" count="6">
+5.5118 3.3494 0
+5.5118 3.9370 0
+</float_array>
+<technique_common><accessor count="2" source="#ID14-Floats" stride="3">
+<param name="X" type="float" /><param name="Y" type="float" /><param name="Z" type="float" />
+</accessor></technique_common>
+</source>
+<vertices id="ID14-Verts"><input semantic="POSITION" source="#ID14-Source" /></vertices>
+<lines count="1" material="MatSymbol"><input offset="0" semantic="VERTEX" source="#ID14-Verts" />
+<p>
+0 1
+</p></lines>
+</mesh></geometry>
+<geometry id="ID15"><mesh>
+<source id="ID15-Source">
+<float_array id="ID15-Floats" count="6">
+5.6118 3.8370 0
+5.4118 4.0370 0
+</float_array>
+<technique_common><accessor count="2" source="#ID15-Floats" stride="3">
+<param name="X" type="float" /><param name="Y" type="float" /><param name="Z" type="float" />
+</accessor></technique_common>
+</source>
+<vertices id="ID15-Verts"><input semantic="POSITION" source="#ID15-Source" /></vertices>
+<lines count="1" material="MatSymbol"><input offset="0" semantic="VERTEX" source="#ID15-Verts" />
+<p>
+0 1
+</p></lines>
+</mesh></geometry>
+<geometry id="ID16"><mesh>
+<source id="ID16-Source">
+<float_array id="ID16-Floats" count="6">
+5.5118 2.9498 0
+5.5118 3.3494 0
+</float_array>
+<technique_common><accessor count="2" source="#ID16-Floats" stride="3">
+<param name="X" type="float" /><param name="Y" type="float" /><param name="Z" type="float" />
+</accessor></technique_common>
+</source>
+<vertices id="ID16-Verts"><input semantic="POSITION" source="#ID16-Source" /></vertices>
+<lines count="1" material="MatSymbol"><input offset="0" semantic="VERTEX" source="#ID16-Verts" />
+<p>
+0 1
+</p></lines>
+</mesh></geometry>
+<geometry id="ID17"><mesh>
+<source id="ID17-Source">
+<float_array id="ID17-Floats" count="12">
+5.4438 3.1087 0
+5.3060 3.1087 0
+5.3978 3.0326 0
+5.3978 3.1281 0
+</float_array>
+<technique_common><accessor count="4" source="#ID17-Floats" stride="3">
+<param name="X" type="float" /><param name="Y" type="float" /><param name="Z" type="float" />
+</accessor></technique_common>
+</source>
+<vertices id="ID17-Verts"><input semantic="POSITION" source="#ID17-Source" /></vertices>
+<lines count="3" material="MatSymbol"><input offset="0" semantic="VERTEX" source="#ID17-Verts" />
+<p>
+0 1
+1 2
+2 3
+</p></lines>
+</mesh></geometry>
+<geometry id="ID18"><mesh>
+<source id="ID18-Source1">
+<float_array id="ID18-Float1" count="48">
+5.3361 3.2594 0
+5.3167 3.2458 0
+5.3060 3.2278 0
+5.3060 3.2092 0
+5.3167 3.1912 0
+5.3361 3.1776 0
+5.3612 3.1704 0
+5.3885 3.1704 0
+5.4136 3.1776 0
+5.4330 3.1912 0
+5.4438 3.2092 0
+5.4438 3.2278 0
+5.4330 3.2458 0
+5.4136 3.2594 0
+5.3885 3.2666 0
+5.3612 3.2666 0
+</float_array>
+<technique_common><accessor count="16" source="#ID18-Float1" stride="3">
+<param name="X" type="float" /><param name="Y" type="float" /><param name="Z" type="float" />
+</accessor></technique_common>
+</source>
+<vertices id="ID18-Verts">
+<input semantic="POSITION" source="#ID18-Source1" />
+</vertices>
+<polylist count="1" material="MatSymbol"><input offset="0" semantic="VERTEX" source="#ID18-Verts" />
+<vcount>16</vcount>
+<p>
+15
+14
+13
+12
+11
+10
+9
+8
+7
+6
+5
+4
+3
+2
+1
+0
+</p></polylist>
+</mesh></geometry>
+<geometry id="ID19"><mesh>
+<source id="ID19-Source">
+<float_array id="ID19-Floats" count="6">
+7.0522 2.4138 0
+6.5327 3.1930 0
+</float_array>
+<technique_common><accessor count="2" source="#ID19-Floats" stride="3">
+<param name="X" type="float" /><param name="Y" type="float" /><param name="Z" type="float" />
+</accessor></technique_common>
+</source>
+<vertices id="ID19-Verts"><input semantic="POSITION" source="#ID19-Source" /></vertices>
+<lines count="1" material="MatSymbol"><input offset="0" semantic="VERTEX" source="#ID19-Verts" />
+<p>
+0 1
+</p></lines>
+</mesh></geometry>
+<geometry id="ID20"><mesh>
+<source id="ID20-Source">
+<float_array id="ID20-Floats" count="6">
+9.4144 3.9885 0
+8.8949 4.7678 0
+</float_array>
+<technique_common><accessor count="2" source="#ID20-Floats" stride="3">
+<param name="X" type="float" /><param name="Y" type="float" /><param name="Z" type="float" />
+</accessor></technique_common>
+</source>
+<vertices id="ID20-Verts"><input semantic="POSITION" source="#ID20-Source" /></vertices>
+<lines count="1" material="MatSymbol"><input offset="0" semantic="VERTEX" source="#ID20-Verts" />
+<p>
+0 1
+</p></lines>
+</mesh></geometry>
+<geometry id="ID21"><mesh>
+<source id="ID21-Source">
+<float_array id="ID21-Floats" count="6">
+7.7077 3.8262 0
+6.6020 3.0890 0
+</float_array>
+<technique_common><accessor count="2" source="#ID21-Floats" stride="3">
+<param name="X" type="float" /><param name="Y" type="float" /><param name="Z" type="float" />
+</accessor></technique_common>
+</source>
+<vertices id="ID21-Verts"><input semantic="POSITION" source="#ID21-Source" /></vertices>
+<lines count="1" material="MatSymbol"><input offset="0" semantic="VERTEX" source="#ID21-Verts" />
+<p>
+0 1
+</p></lines>
+</mesh></geometry>
+<geometry id="ID22"><mesh>
+<source id="ID22-Source">
+<float_array id="ID22-Floats" count="6">
+6.6297 3.2277 0
+6.5743 2.9503 0
+</float_array>
+<technique_common><accessor count="2" source="#ID22-Floats" stride="3">
+<param name="X" type="float" /><param name="Y" type="float" /><param name="Z" type="float" />
+</accessor></technique_common>
+</source>
+<vertices id="ID22-Verts"><input semantic="POSITION" source="#ID22-Source" /></vertices>
+<lines count="1" material="MatSymbol"><input offset="0" semantic="VERTEX" source="#ID22-Verts" />
+<p>
+0 1
+</p></lines>
+</mesh></geometry>
+<geometry id="ID23"><mesh>
+<source id="ID23-Source">
+<float_array id="ID23-Floats" count="6">
+8.0402 4.0478 0
+8.9642 4.6638 0
+</float_array>
+<technique_common><accessor count="2" source="#ID23-Floats" stride="3">
+<param name="X" type="float" /><param name="Y" type="float" /><param name="Z" type="float" />
+</accessor></technique_common>
+</source>
+<vertices id="ID23-Verts"><input semantic="POSITION" source="#ID23-Source" /></vertices>
+<lines count="1" material="MatSymbol"><input offset="0" semantic="VERTEX" source="#ID23-Verts" />
+<p>
+0 1
+</p></lines>
+</mesh></geometry>
+<geometry id="ID24"><mesh>
+<source id="ID24-Source">
+<float_array id="ID24-Floats" count="6">
+8.9365 4.5251 0
+8.9919 4.8025 0
+</float_array>
+<technique_common><accessor count="2" source="#ID24-Floats" stride="3">
+<param name="X" type="float" /><param name="Y" type="float" /><param name="Z" type="float" />
+</accessor></technique_common>
+</source>
+<vertices id="ID24-Verts"><input semantic="POSITION" source="#ID24-Source" /></vertices>
+<lines count="1" material="MatSymbol"><input offset="0" semantic="VERTEX" source="#ID24-Verts" />
+<p>
+0 1
+</p></lines>
+</mesh></geometry>
+<geometry id="ID25"><mesh>
+<source id="ID25-Source">
+<float_array id="ID25-Floats" count="6">
+7.7077 3.8262 0
+8.0402 4.0478 0
+</float_array>
+<technique_common><accessor count="2" source="#ID25-Floats" stride="3">
+<param name="X" type="float" /><param name="Y" type="float" /><param name="Z" type="float" />
+</accessor></technique_common>
+</source>
+<vertices id="ID25-Verts"><input semantic="POSITION" source="#ID25-Source" /></vertices>
+<lines count="1" material="MatSymbol"><input offset="0" semantic="VERTEX" source="#ID25-Verts" />
+<p>
+0 1
+</p></lines>
+</mesh></geometry>
+<geometry id="ID26"><mesh>
+<source id="ID26-Source">
+<float_array id="ID26-Floats" count="18">
+7.6625 4.0433 0
+7.7419 4.0963 0
+7.7473 4.0456 0
+7.7578 3.9974 0
+7.7658 3.9751 0
+7.7789 3.9554 0
+</float_array>
+<technique_common><accessor count="6" source="#ID26-Floats" stride="3">
+<param name="X" type="float" /><param name="Y" type="float" /><param name="Z" type="float" />
+</accessor></technique_common>
+</source>
+<vertices id="ID26-Verts"><input semantic="POSITION" source="#ID26-Source" /></vertices>
+<lines count="5" material="MatSymbol"><input offset="0" semantic="VERTEX" source="#ID26-Verts" />
+<p>
+0 1
+1 2
+2 3
+3 4
+4 5
+</p></lines>
+</mesh></geometry>
+<geometry id="ID27"><mesh>
+<source id="ID27-Source">
+<float_array id="ID27-Floats" count="45">
+7.8000 4.1049 0
+7.7984 4.1176 0
+7.8026 4.1308 0
+7.8112 4.1425 0
+7.8237 4.1508 0
+7.8385 4.1547 0
+7.8521 4.1535 0
+7.8633 4.1470 0
+7.8704 4.1363 0
+7.8721 4.1236 0
+7.8679 4.1105 0
+7.8444 4.0577 0
+7.8422 4.0364 0
+7.8541 4.0055 0
+7.9330 4.0581 0
+</float_array>
+<technique_common><accessor count="15" source="#ID27-Floats" stride="3">
+<param name="X" type="float" /><param name="Y" type="float" /><param name="Z" type="float" />
+</accessor></technique_common>
+</source>
+<vertices id="ID27-Verts"><input semantic="POSITION" source="#ID27-Source" /></vertices>
+<lines count="14" material="MatSymbol"><input offset="0" semantic="VERTEX" source="#ID27-Verts" />
+<p>
+0 1
+1 2
+2 3
+3 4
+4 5
+5 6
+6 7
+7 8
+8 9
+9 10
+10 11
+11 12
+12 13
+13 14
+</p></lines>
+</mesh></geometry>
+<geometry id="ID28"><mesh>
+<source id="ID28-Source">
+<float_array id="ID28-Floats" count="15">
+10.0394 2.3622 0
+10.1067 2.4705 0
+10.0599 2.4880 0
+10.0394 2.3622 0
+10.6299 3.9370 0
+</float_array>
+<technique_common><accessor count="5" source="#ID28-Floats" stride="3">
+<param name="X" type="float" /><param name="Y" type="float" /><param name="Z" type="float" />
+</accessor></technique_common>
+</source>
+<vertices id="ID28-Verts"><input semantic="POSITION" source="#ID28-Source" /></vertices>
+<lines count="4" material="MatSymbol"><input offset="0" semantic="VERTEX" source="#ID28-Verts" />
+<p>
+0 1
+1 2
+2 3
+3 4
+</p></lines>
+</mesh></geometry>
+</library_geometries>
+<library_visual_scenes><visual_scene id="SceneID"><node name="CadStd">
+<instance_geometry url="#ID1"><bind_material><technique_common><instance_material symbol="MatSymbol" target="#MaterialID">
+<bind_vertex_input semantic="UVSET0" input_semantic="TEXCOORD" input_set="0" />
+</instance_material></technique_common></bind_material></instance_geometry>
+<instance_geometry url="#ID2"><bind_material><technique_common><instance_material symbol="MatSymbol" target="#MaterialID">
+<bind_vertex_input semantic="UVSET0" input_semantic="TEXCOORD" input_set="0" />
+</instance_material></technique_common></bind_material></instance_geometry>
+<instance_geometry url="#ID3"><bind_material><technique_common><instance_material symbol="MatSymbol" target="#MaterialID">
+<bind_vertex_input semantic="UVSET0" input_semantic="TEXCOORD" input_set="0" />
+</instance_material></technique_common></bind_material></instance_geometry>
+<instance_geometry url="#ID4"><bind_material><technique_common><instance_material symbol="MatSymbol" target="#MaterialID">
+<bind_vertex_input semantic="UVSET0" input_semantic="TEXCOORD" input_set="0" />
+</instance_material></technique_common></bind_material></instance_geometry>
+<instance_geometry url="#ID5"><bind_material><technique_common><instance_material symbol="MatSymbol" target="#MaterialID">
+<bind_vertex_input semantic="UVSET0" input_semantic="TEXCOORD" input_set="0" />
+</instance_material></technique_common></bind_material></instance_geometry>
+<instance_geometry url="#ID6"><bind_material><technique_common><instance_material symbol="MatSymbol" target="#MaterialID">
+<bind_vertex_input semantic="UVSET0" input_semantic="TEXCOORD" input_set="0" />
+</instance_material></technique_common></bind_material></instance_geometry>
+<instance_geometry url="#ID7"><bind_material><technique_common><instance_material symbol="MatSymbol" target="#MaterialID">
+<bind_vertex_input semantic="UVSET0" input_semantic="TEXCOORD" input_set="0" />
+</instance_material></technique_common></bind_material></instance_geometry>
+<instance_geometry url="#ID8"><bind_material><technique_common><instance_material symbol="MatSymbol" target="#MaterialID">
+<bind_vertex_input semantic="UVSET0" input_semantic="TEXCOORD" input_set="0" />
+</instance_material></technique_common></bind_material></instance_geometry>
+<instance_geometry url="#ID9"><bind_material><technique_common><instance_material symbol="MatSymbol" target="#MaterialID">
+<bind_vertex_input semantic="UVSET0" input_semantic="TEXCOORD" input_set="0" />
+</instance_material></technique_common></bind_material></instance_geometry>
+<instance_geometry url="#ID10"><bind_material><technique_common><instance_material symbol="MatSymbol" target="#MaterialID">
+<bind_vertex_input semantic="UVSET0" input_semantic="TEXCOORD" input_set="0" />
+</instance_material></technique_common></bind_material></instance_geometry>
+<instance_geometry url="#ID11"><bind_material><technique_common><instance_material symbol="MatSymbol" target="#MaterialID">
+<bind_vertex_input semantic="UVSET0" input_semantic="TEXCOORD" input_set="0" />
+</instance_material></technique_common></bind_material></instance_geometry>
+<instance_geometry url="#ID12"><bind_material><technique_common><instance_material symbol="MatSymbol" target="#MaterialID">
+<bind_vertex_input semantic="UVSET0" input_semantic="TEXCOORD" input_set="0" />
+</instance_material></technique_common></bind_material></instance_geometry>
+<instance_geometry url="#ID13"><bind_material><technique_common><instance_material symbol="MatSymbol" target="#MaterialID">
+<bind_vertex_input semantic="UVSET0" input_semantic="TEXCOORD" input_set="0" />
+</instance_material></technique_common></bind_material></instance_geometry>
+<instance_geometry url="#ID14"><bind_material><technique_common><instance_material symbol="MatSymbol" target="#MaterialID">
+<bind_vertex_input semantic="UVSET0" input_semantic="TEXCOORD" input_set="0" />
+</instance_material></technique_common></bind_material></instance_geometry>
+<instance_geometry url="#ID15"><bind_material><technique_common><instance_material symbol="MatSymbol" target="#MaterialID">
+<bind_vertex_input semantic="UVSET0" input_semantic="TEXCOORD" input_set="0" />
+</instance_material></technique_common></bind_material></instance_geometry>
+<instance_geometry url="#ID16"><bind_material><technique_common><instance_material symbol="MatSymbol" target="#MaterialID">
+<bind_vertex_input semantic="UVSET0" input_semantic="TEXCOORD" input_set="0" />
+</instance_material></technique_common></bind_material></instance_geometry>
+<instance_geometry url="#ID17"><bind_material><technique_common><instance_material symbol="MatSymbol" target="#MaterialID">
+<bind_vertex_input semantic="UVSET0" input_semantic="TEXCOORD" input_set="0" />
+</instance_material></technique_common></bind_material></instance_geometry>
+<instance_geometry url="#ID18"><bind_material><technique_common><instance_material symbol="MatSymbol" target="#MaterialID">
+<bind_vertex_input semantic="UVSET0" input_semantic="TEXCOORD" input_set="0" />
+</instance_material></technique_common></bind_material></instance_geometry>
+<instance_geometry url="#ID19"><bind_material><technique_common><instance_material symbol="MatSymbol" target="#MaterialID">
+<bind_vertex_input semantic="UVSET0" input_semantic="TEXCOORD" input_set="0" />
+</instance_material></technique_common></bind_material></instance_geometry>
+<instance_geometry url="#ID20"><bind_material><technique_common><instance_material symbol="MatSymbol" target="#MaterialID">
+<bind_vertex_input semantic="UVSET0" input_semantic="TEXCOORD" input_set="0" />
+</instance_material></technique_common></bind_material></instance_geometry>
+<instance_geometry url="#ID21"><bind_material><technique_common><instance_material symbol="MatSymbol" target="#MaterialID">
+<bind_vertex_input semantic="UVSET0" input_semantic="TEXCOORD" input_set="0" />
+</instance_material></technique_common></bind_material></instance_geometry>
+<instance_geometry url="#ID22"><bind_material><technique_common><instance_material symbol="MatSymbol" target="#MaterialID">
+<bind_vertex_input semantic="UVSET0" input_semantic="TEXCOORD" input_set="0" />
+</instance_material></technique_common></bind_material></instance_geometry>
+<instance_geometry url="#ID23"><bind_material><technique_common><instance_material symbol="MatSymbol" target="#MaterialID">
+<bind_vertex_input semantic="UVSET0" input_semantic="TEXCOORD" input_set="0" />
+</instance_material></technique_common></bind_material></instance_geometry>
+<instance_geometry url="#ID24"><bind_material><technique_common><instance_material symbol="MatSymbol" target="#MaterialID">
+<bind_vertex_input semantic="UVSET0" input_semantic="TEXCOORD" input_set="0" />
+</instance_material></technique_common></bind_material></instance_geometry>
+<instance_geometry url="#ID25"><bind_material><technique_common><instance_material symbol="MatSymbol" target="#MaterialID">
+<bind_vertex_input semantic="UVSET0" input_semantic="TEXCOORD" input_set="0" />
+</instance_material></technique_common></bind_material></instance_geometry>
+<instance_geometry url="#ID26"><bind_material><technique_common><instance_material symbol="MatSymbol" target="#MaterialID">
+<bind_vertex_input semantic="UVSET0" input_semantic="TEXCOORD" input_set="0" />
+</instance_material></technique_common></bind_material></instance_geometry>
+<instance_geometry url="#ID27"><bind_material><technique_common><instance_material symbol="MatSymbol" target="#MaterialID">
+<bind_vertex_input semantic="UVSET0" input_semantic="TEXCOORD" input_set="0" />
+</instance_material></technique_common></bind_material></instance_geometry>
+<instance_geometry url="#ID28"><bind_material><technique_common><instance_material symbol="MatSymbol" target="#MaterialID">
+<bind_vertex_input semantic="UVSET0" input_semantic="TEXCOORD" input_set="0" />
+</instance_material></technique_common></bind_material></instance_geometry>
+</node></visual_scene></library_visual_scenes>
+<library_materials><material id="MaterialID" name="edge_color000255"><instance_effect url="#EffectID"/></material></library_materials>
+<library_effects><effect id="EffectID"><profile_COMMON><technique sid="COMMON"><constant>
+<transparent opaque="A_ONE"><color>0 0 0 1</color></transparent><transparency><float>1</float></transparency>
+</constant></technique></profile_COMMON></effect></library_effects>
+<scene><instance_visual_scene url="#SceneID" /></scene>
+</COLLADA>

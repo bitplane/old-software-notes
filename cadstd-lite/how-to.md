@@ -91,7 +91,7 @@ The last two are grey until the line has a first point. Snap can also be set to 
 | Arrow | Alt+D, A | head first, then corners, right click |
 | Text | Alt+D, T | words and size in a window, place, angle |
 | Dimension | Alt+D, D, then H, V or D | first point, second point, place for the figure |
-| Another drawing | Alt+D, I | file, place, angle |
+| Another drawing | Alt+D, I | file, place, angle. Then it asks for the next place, so one part can be put down many times. Right click ends it, and the new objects stay selected |
 
 The B-spline touches only its first and last points. The others pull it.
 
@@ -99,9 +99,9 @@ Text has five sizes, and the window has buttons for the degree, plus-minus and d
 
 Dimensions work out their own figure. One look (Settings > Dimension) goes for the whole drawing.
 
-**Line types** are Visible (thick), Thin, Hidden, Center, two Cutting planes, Phantom, two Stitches, Chain and User Defined Width. On the screen all but the last are one pixel wide. PDF shows the true widths.
+**Line types** are Visible (thick), Thin, Hidden, Center, two Cutting planes, Phantom, two Stitches, Chain and User Defined Width. With the whole A4 sheet in view, all but the last are one pixel wide. Zoom in, and the widths show. PDF shows them too.
 
-**Layers.** There are 16, with fixed colours. Click a colour square to draw on it. Click the coloured button in the top row to choose which ones show. Hidden layers stay hidden for the next new drawing.
+**Layers.** There are 16, with fixed colours. Click a colour square to draw on it, and right click one to show or hide it. The coloured button in the top row opens a window for the same. Hidden layers stay hidden for the next new drawing.
 
 ## 5. Changing
 
@@ -127,7 +127,7 @@ So there is no trimming and no rounded corner. Draw an arc by hand and place the
 
 ## 6. Looking
 
-Home shows the whole sheet, Page Up and Page Down zoom, F3 centres, Window > Zoom Window takes two points. The wheel zooms if Settings > Display has it on **[read only]**. Settings > Display also turns off the icons and the black background. Query Element gives an object's type, places, length and the running total of lengths.
+Home shows the whole sheet, Page Up and Page Down zoom, F3 centres, Window > Zoom Window takes two points. The mouse wheel zooms around the pointer, and Settings > Display can turn that off. The same window turns off the icons and the black background. Query Element gives an object's type, places, length and the running total of lengths.
 
 ## 7. Files
 
@@ -138,11 +138,25 @@ Home shows the whole sheet, Page Up and Page Down zoom, F3 centres, Window > Zoo
 - Print has three ways to fit the paper, and copies to several sheets. We didn't print.
 - Edit > Copy Clipboard copies a picture, a drawing or the whole window. We didn't paste the result anywhere.
 
-## 8. Things that went wrong for us
+## 8. Version 3.6.4
+
+We installed it in a prefix of its own and made one drawing. It works the same way, with these differences:
+
+- Only layers 0 to 7, with tick boxes in the top row to show them.
+- No Join Lines.
+- Export has only DXF and HPGL. PDF, PostScript and SVG are Pro only, and DAE isn't there.
+- Alt+D then L did not start a line. The icon did.
+- It writes file version 5. A file from 3.7.9 gives "File created by newer version of CadStd. Fileversion=6", and none of the objects load. The paper and units of that file stay for the next new drawing.
+
+## 9. Things that went wrong for us
 
 - An old selection was moved along with the new one. Unselect > All helps.
 - A plain Enter doesn't press OK in the two Array windows. Click it.
+- The Array windows remember the last numbers, and the second time typing did not change the first box. We got 5 copies instead of 7. Double-click in a box before typing.
+- A right click on a colour square hides that layer, and the file remembers it.
 - Exporting marks the drawing as changed, so New asks about saving.
 - New keeps the last layer, line type and hidden layers.
 - After an undo of more than four steps nothing happens, and there is no message.
-- A Query window stays open behind other windows until you close it.
+- The first click on a colour square was sometimes lost. Look at the number in the top row before drawing.
+- A click at 135,115 went to 140,120, because of the 10 mm grid. Type such places instead.
+- A Query window adds each new answer below the last. It stays open behind other windows until you close it.

@@ -1,0 +1,74 @@
+new
+k Home
+layer 7
+lt 3
+k alt+d l
+w 40 110 160 110
+r 400 90
+w 100 50 100 170
+r 400 90
+r 400 90
+shot p1a 1024x768+0+0
+layer 0
+lt 0
+k alt+d c
+w 100 110 150 110
+w 100 110 120 110
+layer 2
+xy 135 110 140 110
+r 400 90
+shot p1b 1024x768+0+0
+tool polar
+s .6
+shot p1c 1024x768+0+0
+t 5
+dc 560 385
+t 60
+c 454 457
+s .5
+w 135 115
+r 400 90
+w 100 110
+r 400 90
+shot p1d 1024x768+0+0
+none
+layer 0
+k alt+d r
+w 200 60 220 160
+w 220 80 240 140
+r 400 90
+layer 1
+lt 2
+k alt+d l
+w 200 90 240 90
+r 400 90
+w 200 130 240 130
+r 400 90
+r 400 90
+layer 7
+lt 3
+k alt+d l
+w 190 110 250 110
+r 400 90
+r 400 90
+shot p1e 1024x768+0+0
+layer 3
+lt 1
+k alt+d d h
+w 200 60 240 60 220 40
+r 400 90
+k alt+d d v
+w 200 60 200 160 180 110
+r 400 90
+k alt+d a
+xy 135 115 160 180 180 180
+r 400 90
+r 400 90
+layer 0
+text 3 182 178 0 6 HOLES
+text 5 20 190 0 FLANGE
+k Escape Escape
+k Home
+s .5
+shot p1f 1024x768+0+0
+save practice-1-flange

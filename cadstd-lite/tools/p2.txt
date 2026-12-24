@@ -1,0 +1,66 @@
+new
+k Home
+layer 0
+lt 0
+k alt+d c
+w 60 60 80 60
+w 180 110 230 110
+w 60 60 70 60
+w 180 110 190 110
+r 400 90
+shot p2a 1024x768+0+0
+layer 9
+lt 0
+k alt+d l
+c 666 57
+w 53 79
+w 163 157
+r 400 90
+c 666 57
+w 67 41
+w 197 63
+r 400 90
+r 400 90
+shot p2b 1024x768+0+0
+layer 2
+lt 1
+k alt+d l
+w 190 110 230 110
+r 400 90
+r 400 90
+tool polar
+s .6
+dc 557 344
+t 7
+dc 560 385
+t 45
+c 454 457
+s .5
+w 210 110
+r 400 90
+w 180 110
+r 400 90
+none
+shot p2c 1024x768+0+0
+layer 7
+lt 3
+k alt+d l
+w 60 60 180 110
+r 400 90
+r 400 90
+layer 3
+lt 1
+k alt+d d d
+c 689 57
+w 60 80
+c 689 57
+w 180 160
+w 130 60
+r 400 90
+layer 0
+text 5 20 180 0 BELT AND TWO WHEELS
+k Escape Escape
+k Home
+s .5
+shot p2d 1024x768+0+0
+save practice-2-belt

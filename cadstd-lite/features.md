@@ -24,9 +24,9 @@
 | Slanted text, slashed zero | Settings > Text | 2 | yes | for the whole drawing |
 | Horizontal, vertical, diagonal dimension | Draw, `Alt+D D H`, `V`, `D` | 5 | yes | the figure appears by itself |
 | Dimension look: text, accuracy, arrows | Settings > Dimension | 3 | yes | for the whole drawing |
-| 11 line types | top row, Settings > Line Type | 3 | yes | widths show only for the user defined type |
+| 11 line types | top row, Settings > Line Type | 3 | yes | widths show when zoomed in |
 | 16 layers with fixed colours | colour squares | 4 | yes | |
-| Show and hide layers | top row button | 4 | care | stays for the next new drawing |
+| Show and hide layers | right click on a colour square, or the top row button | 4 | care | stays for the next new drawing |
 | Typed places, absolute | X and Y boxes | 2 | yes | |
 | Typed places, from the last point | X and Y without Abs | 2 | yes | |
 | Distance and angle | Dist and Ang boxes | 3 | yes | |
@@ -48,13 +48,14 @@
 | Delete | Edit | 2 | yes | |
 | Undo and redo | `Alt+U`, `Alt+R` | 2 | care | four steps |
 | Select and unselect, seven ways each | Select, Unselect | 2 | yes | |
-| Zoom window, in, out, home, centre | Window | 3 | yes | |
+| Zoom window, in, out, home, centre, mouse wheel | Window | 3 | yes | |
+| Icons off, white background | Settings > Display | 2 | yes | |
 | Query | Window | 2 | yes | lengths add up |
 | Drawing Scale Expert | Startup Wizard | 3 | yes | |
 | Paper size, direction, scale, start | Settings > Paper | 2 | yes | |
 | Eight kinds of units | Settings > Paper | 1 | yes | |
-| Grid size and look | Settings > Grid | 2 | yes | |
-| Include another drawing | Draw > Include File | 4 | care | asked for a place and an angle. We stopped before the angle |
+| Grid size and look | Settings > Grid | 2 | yes | on or off here. Pro also has slanted (isometric) grids [read only] |
+| Include another drawing | Draw > Include File | 4 | yes | place and angle, again and again. Good as a library of parts |
 | Save, open, save settings | File | 2 | yes | |
 | Export in six formats | File > Export | 3 | yes | three with a line of text in them |
 | Read DXF | File > Open | 2 | care | dimensions, arrows and splines come back as lines |
@@ -65,7 +66,6 @@
 |---|---|
 | Print | window opened. Fit to page, keep scale, or several sheets; can write PDF |
 | Copy Clipboard | Raster, Vector, Whole Window |
-| Display settings | icons on or off, white on black or black on white, wheel zoom, cursor size |
 | Gedcom Import Helper | makes family tree charts from a family history file. Not our subject |
 | Check for Updates, Purchase, web links | the program had no network here |
 | Help | a set of pages. Needs an HTML viewer |

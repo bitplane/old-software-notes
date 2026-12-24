@@ -1,6 +1,6 @@
 # CadStd Lite test drawings
 
-We drew all of these in CadStd Lite 3.7.9 for this purpose. There are no names in them.
+We drew all of these for this purpose, in CadStd Lite 3.7.9 except number 15. There are no names in them.
 
 All are on A4 sideways (297 x 210 mm), millimetres, scale 1:1, grid 10 mm, origin at the bottom left. Coordinates are in mm, X to the right and Y up. Each comes as `.cad` and, except where it says so, in every export format: `.dxf`, `.hpg` (HPGL), `.pdf`, `.ps`, `.svg` and `.dae`. The `.pdf`, `.ps` and `.svg` files hold a grey line of text from the program that names it. Exports use the program's standard choices.
 
@@ -19,6 +19,17 @@ All are on A4 sideways (297 x 210 mm), millimetres, scale 1:1, grid 10 mm, origi
 | 09-dimensions-ticks | The same objects with settings 2, 0, 3, 0 |
 | 10-text | Text sizes 1 to 5 at x 20 and y 20, 35, 50, 70, 90. Text at 45, 90 and 180 degrees at 150,20 200,20 260,60. A line with all letters at y 120, one with signs at y 135, one with degree, plus-minus and diameter signs at y 150 |
 | 11-text-slant | The same with slanted text and slashed zeros on, and one more line at y 165 |
-| 12-one-of-each | Eleven kinds of object on their own layers. Rectangle 20,20 to 80,60, thick, layer 1. Circle 50,40 radius 12, thin, layer 2. Centre line 10,40 to 90,40, type 4, layer 7. Arc centre 130,40 radius 30 from 0 to 90 degrees, type 3, layer 3. Turned ellipse at 220,50, type 8, layer 6. Spline 20,100 50,140 80,80 110,120, thick, layer 5. Polyline 130,100 150,130 170,100 190,130, own width 2.5 mm, layer 9. Arrow 62,40 100,80 120,80 and the text HOLE, size 3, at 122,78, layer 0. Horizontal dimension 60 and vertical dimension 40, layer 0. Text ONE OF EACH, size 5 choice, at 20,170, layer 14 |
+| 12-one-of-each | Eleven kinds of object on their own layers. Rectangle 20,20 to 80,60, thick, layer 1. Circle 50,40 radius 12, thin, layer 2. Centre line 10,40 to 90,40, type 4, layer 7. Arc centre 130,40 radius 30 from 0 to 90 degrees, type 3, layer 3. Turned ellipse at 220,50, type 8, layer 6. Spline 20,100 50,140 80,80 110,120, thick, layer 5. Polyline 130,100 150,130 170,100 190,130, own width 2.5 mm, layer 9. Arrow 62,40 100,80 120,80 and the text HOLE, size 3, at 122,78, layer 0. Horizontal dimension 60 and vertical dimension 40, layer 0. Text ONE OF EACH, size 5, at 20,170, layer 14 |
 | 13-back-from-dxf | `12-one-of-each.dxf` opened in the program and saved again. Shows what the DXF loses. Only `.cad` |
 | 14-simplified | Drawing 12 with everything put through Simplify, 145 objects. Dashes, dimensions, arrow, spline and ellipse are now lines and arcs |
+| 15-version-5 | Drawn in 3.6.4, which writes file version 5. Only `.cad`, `.dxf` and `.hpg`. Layer 0, line type 11 with width 0.61 mm. Line 20,20 to 100,20. Circle 50,100 radius 30. Rectangle 120,20 to 180,60. Spline 120,100 150,140 180,80 210,120. Horizontal dimension of 60 under the rectangle, figure at 150,8. Text VERSION 5, size 5, at 20,170 |
+| 16 to 22 | One line from 20,20 to 60,50 each, with other settings. Only `.cad` |
+| 16-grid | Grid 5 by 7 mm |
+| 17-hidden-layers | Layers 3 and 5 hidden, grid 5 by 7 mm |
+| 18-upright-paper | A4 upright. The line is on layer 4, and layers 3 and 5 are hidden, here and in the next four |
+| 19-a3-half-scale | A3 sideways, scale 1:2, sheet corner at 10,20 |
+| 20-custom-paper | Paper 100 x 80 mm, scale 1:2, sheet corner at 10,20 |
+| 21-inches | Units inches |
+| 22-feet-and-inches | Units feet and inches |
+| practice-1-flange | A flange with six holes in two views, drawn at hand speed. Layers 0, 1, 2, 3 and 7, dimensions 100 and 40, an arrow and two texts |
+| practice-2-belt | Two wheels with a belt that touches both, eight spokes, a centre line and a diagonal dimension of 130. Layers 0, 2, 3, 7 and 9 |

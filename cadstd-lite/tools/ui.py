@@ -57,7 +57,8 @@ def do(cmd):
         for c in('k Escape','s .2','k alt+f e','s .8',f'c {X} 266','s .2','c 440 549','s .9','t C:\\d\\'+a[0]+'.'+a[1],'k Return','s .8'): do(c)
         yes(); time.sleep(1.8)
     elif op=='lt': do('c 183 57'); time.sleep(.3); do(f'c 120 {76+15*int(a[0])}')      # line type 0 to 10
-    elif op=='layer': do(f'c {850+20*(int(a[0])%8)} {380+20*(int(a[0])//8)}')
+    elif op=='layer':                                # twice, as the first click is sometimes lost
+        for _ in 0,1: do(f'c {850+20*(int(a[0])%8)} {380+20*(int(a[0])//8)}')
     elif op=='dimset':                               # text style 0-2, accuracy 0-5, arrow 0-3, leader arrow 0-2
         t,n,ar,le=map(int,a)
         for c in('c 229 37','c 260 58','s .6','c 693 259','s .3',f'c 480 {278+13*t}','s .3','c 677 313','s .3',f'c 649 {332+13*n}','s .3',f'c {(357,446,528,609)[ar]} 432',f'c {(401,490,580)[le]} 494','c 458 568','s .5'): do(c)
@@ -79,4 +80,9 @@ def do(cmd):
     elif op=='win': print(S.run("for i in $(xdotool search --onlyvisible --name '.*' 2>/dev/null); do echo $i $(xdotool getwindowname $i) $(xdotool getwindowgeometry --shell $i|tr '\\n' ' '); done",shell=True,capture_output=True,text=True).stdout)
     else: raise SystemExit('what is '+cmd)
 if __name__=='__main__':
-    for c in sys.argv[1:]: do(c)
+    if sys.argv[1]=='-f':                                # -f FILE: one command a line, with the time each took
+        t0=time.time()
+        for c in open(sys.argv[2]).read().splitlines():
+            t=time.time(); do(c); print(f'{t-t0:6.1f} {time.time()-t:5.1f}  {c}')
+    else:
+        for c in sys.argv[1:]: do(c)
