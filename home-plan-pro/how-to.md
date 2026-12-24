@@ -81,7 +81,7 @@ Exact sizes: **Auto Draw** has a line, dimension, circle, ellipse, rectangle, wa
 
 **Wall.** 6 inches thick at first, with framing. It lies to one side of the line that is clicked: below, when drawing from left to right. `Ctrl+W` with nothing selected opens the wall settings: thickness, eight fillings, colours, spacing of the framing.
 
-**Door.** Draws the leaf and its swing, and writes the width. How far it opens is in Preferences. It covers the wall only where the width stands.
+**Door.** Draws the leaf and its swing, and writes the width. How far it opens is in Preferences. The swing is painted white, so it covers whatever was drawn before it. Click hinge and latch along the outer line of the wall and swing the door across the wall, and the wall opens cleanly. Swing it away from the wall, and the wall stays shut behind it. Lay floor tiles before the doors.
 
 **Window.** A narrow box in light blue. Its thickness and colour are in Preferences, and changing the colour there changes the windows that are drawn already.
 
