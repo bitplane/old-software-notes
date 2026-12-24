@@ -4,6 +4,8 @@ We drew all of these in CADKEY Light 7.0.2 for DOS. Each `.PRT` was saved by the
 
 Unless it says otherwise, a part is in millimetres, on level 1, in colour 1 (green), solid, width 1, pen 1, in view 1 (from above), at depth 0. Angles are in degrees, anticlockwise. A place is x,y or x,y,z.
 
+The bearing stand from the film, STAND and STAND3D, and the filled dots, ARROWDOT, are only in oldcad, in `tests/data/cadkey`, with their sizes.
+
 The numbers are what was typed. They were compared with the bytes of the parts.
 
 ## Flat

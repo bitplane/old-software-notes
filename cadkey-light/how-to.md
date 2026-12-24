@@ -4,7 +4,7 @@ CADKEY Light 7 is the small edition of a CAD program for DOS that machine shops 
 
 - We tried everything here in the real program, except lines marked **[read only]**. Those come from its own help or menu files.
 - Places on the screen are pixels in 1024x768.
-- `features.md` has the table of commands, `size.md` the counts, times and film length, `drawings/` our drawings.
+- `features.md` has the table of commands, `size.md` the counts, times and film length, `drawings/` our drawings. `film-script.txt` and `film-steps.md` are the film's words and steps, and `tools/film/` drew and cut it.
 
 ## 1. Version and terms
 
@@ -152,6 +152,12 @@ What DXF does: circles in turned views come out right, ellipses and curves turn 
 - The iron hatch as offered is 0.125 apart, which looks solid in millimetres. We used 3 or 4.
 - After about 14 exports in one session, the program fell back to DOS while it changed to the next. The files were complete, and the same export worked after a restart. It happened once. Save first.
 - With four windows, a saved part opens again in one.
+- **A mirrored copy goes on the level that's set at the moment**, with the colour and line type of the original. Our first bearing stand had half its outline on the level for hidden lines. The window also caught small holes that were already copied round, so they were doubled without a sign of it on the screen.
+- View 8, axonometric, shows a part upside down. Use 7.
+- A window for hatching may only hold closed outlines. A loose line inside gives "Incomplete island in hatch".
+- A tangent line (1 1 4 1) wants its other end at the depth of the circle. At another depth nothing came. Clicking the right side of a circle gave the lower tangent. We mirrored the left one.
+- Tolerances: choose Limit, and turn off "Single Line +/-" to give two different values for plus and minus.
+- There's no setting for a radius or diameter sign.
 - The box for saving hides the arrow under the old crosshair until the mouse moves.
 
 ## 12. Not walked through

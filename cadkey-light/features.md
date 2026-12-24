@@ -8,7 +8,8 @@
 |---|---|---|---|---|---|
 | Line, joined-up lines | CREATE LINE | 14 for seven points | 3 | yes | typed |
 | Rectangle | LINE RECTANG | ~4 | 3 | yes | four lines |
-| Parallel, tangent, upright, at an angle | LINE | | 2 | untried | |
+| Tangent | LINE TAN/PRP TAN PT | ~4 | 2 | care | the other end at the circle's own depth. It may take the wrong side |
+| Parallel, upright, at an angle | LINE | | 2 | untried | |
 | N-gon | LINE N-GON | ~4 | 3 | yes | |
 | Arc, by centre, three points or two ends | ARC | ~5 | 3 | yes | anticlockwise |
 | Arc or circle that touches others | ARC, CIRCLE TANGENT | | 4 | untried | |
@@ -32,7 +33,8 @@
 | Hatching by material | X-HATCH | 10 | 5 | care | set the spacing |
 | Change or update dimensions | CHANGE, UPDATE | | 1 | untried | |
 | Copies pulled into a wire body | X-FORM DELTA JOIN | 6 | 5 | yes | the best moment of a film |
-| Move and copy | X-FORM DELTA, OLD-NEW | | 3 | untried | JOIN and ROTATE COPY were used |
+| Move | X-FORM DELTA MOVE | ~5 | 3 | yes | |
+| Copy | X-FORM DELTA, OLD-NEW | | 3 | untried | JOIN and ROTATE COPY were used |
 | Copies round a centre | X-FORM ROTATE COPY | 9 with its hole | 5 | care | picks the oldest object |
 | Scale | X-FORM SCALE | | 2 | untried | |
 | Mirror a copy | X-FORM MIRROR COPY | 6 | 5 | yes | |

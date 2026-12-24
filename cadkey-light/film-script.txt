@@ -1,0 +1,42 @@
+# chapter|id|line|extra seconds
+The job|a1|The bearing stand under a line shaft has cracked. A foundry can cast a new one, but they need a drawing with the sizes on it.|0
+The job|a2|A casting comes out rough. So the drawing also has to say which faces get machined after, and leave some metal there to cut away.|0
+The job|a3|This is CADKEY Light seven, for DOS, from nineteen ninety-five. It starts by asking for a part. Mine works in millimeters. I saved an empty part, so I type empty.|0
+From the front|b1|The menu's on the left, and every line of it has a function key. After a while you know the commands by number. One, one, seven, two is a rectangle. That's the edge of the sheet. Alt and A fits it to the screen.|0
+From the front|b2|Start where the shaft goes. One, three, one is a circle. Type the radius, then where the middle is. Thirty for the boss, fifteen for the bore.|0
+From the front|b5|The foot is a string of lines. The left half is enough for now.|0
+From the front|b6|The neck starts on the foot and just touches the boss. That's a tangent. Click the circle, then type the other end.|0
+From above|c1|The view from above goes right under the front, lined up with it. This is half of the foot again.|0
+From above|c2|One, six, one, one rounds a corner. Ten for the radius. Then click the two lines, near where they meet.|0
+From above|c3|Now the boss from above, the neck sticking out beside it, and a bolt hole. Every point you type leaves a little cross. Control and R clears them off.|0
+From above|c5|Four, five, two is a mirrored copy. Put a window around the left side, and mirror both views at once. It takes only what's all the way inside, so the big circles don't get doubled.|0
+From above|c4|Edges you can't see are dashed. Alt and T sets the line type, and two is hidden. Alt and X is the color. Control and L is the level, so I can tell these from the outline later.|0
+From above|c6|The oil hole sits on the middle line. It goes in after the mirror, just once.|0
+Six holes|b3|A cover goes on with six small bolts. Draw one hole, and let the program copy it around the middle. Four, three, two. Five copies, thirty degrees apart.|0
+Six holes|b4|That's wrong. Six holes sit sixty degrees apart. Alt and I takes it back. But do it before you leave the command, or there's no undo.|0
+Six holes|c7|Center lines go in last. A click takes the oldest thing near the crosshair, not the nearest. If the center lines were there first, I'd have copied one of those and no hole.|0
+Cut open|d1|The third view is a section. It's the stand sawed down the middle and seen from the side. First the foot, the neck, and the bottom of the boss.|0
+Cut open|d2|The top of the boss is in two pieces, because the oil hole goes down between them. Draw one, and mirror it.|0
+Cut open|d3|Cut metal gets hatched. Three, five, one. The spacing is set for inches. In millimeters it would fill in solid, so I type three. Then a window around the outline.|0
+Cut open|d4|It asks if the selection is complete. Return means yes. The two pieces on top go the same way, one at a time.|0
+Cut open|d5|Now the metal that gets cut away. Line type four is phantom. Three millimeters under the foot. In the bore it goes on the inside, because a hole only gets bigger. Then three on each end of the boss.|0
+The sizes|e1|Three, nine is the box for how sizes look. No decimals, and smaller letters.|0
+The sizes|e2|Three, one, one is a size that runs sideways. Type one end, the other end, and where the number goes. The program does the measuring.|0
+The sizes|e3|Three, one, two goes up and down. Fifty-five is how high the shaft sits. If that's off, it won't line up with the next stand.|0
+The sizes|e4|For a corner or a circle, click it, and say where the number goes.|0
+The sizes|e5|The bore gets a tolerance. Five hundredths over, and nothing under. Now it shows two numbers, the biggest it can be and the smallest. The shaft has to go in, and it can't rattle.|0
+The sizes|e6|What's left goes in a note. Which faces to machine, what the phantom lines are, how thick the neck is, and what size to drill the holes. F six puts it in.|0
+The sizes|e7|Save it under its own name, and the empty part stays empty. For people with some other program, five, eight writes a D X F, and a D W G.|0
+In wires|f1|The pattern maker has to picture the whole thing, so I'll draw it once in space. Open the empty part again, and lay the foot down flat.|0
+In wires|f2|Round the corners, and put in the bolt holes.|0
+In wires|f3|Four, one, three copies a shape and ties the copy to it with lines. Nothing across, nothing back, and fifteen up. From above, you can't tell. Alt and V, then seven, and there it is.|0
+In wires|f4|View two is from the front. Here you can draw standing up. The third number is how far back it goes. The boss, the bore, and the six holes, the same way as before.|0
+In wires|f5|A window around all of it, and tie it to a copy fifty farther back.|0
+In wires|f6|A round side has no edge, so nothing gets drawn there. I add two lines where it looks widest.|0
+In wires|f7|The neck is a tangent again, with a mirrored copy. Both lines are too far forward. Four, one, one moves them back fifteen. Then tie them to a copy, twenty deep.|0
+In wires|f8|That's the stand. It's only wires. The program doesn't hide the lines in back, so give each piece its own color.|0
+In wires|f9|View eight is called axonometric. It stands the thing on its head. I'll stay with seven.|0
+Four views|g1|Six, five, one splits the screen in four. From above, in space, from the front, and from the right.|0
+Four views|g2|Alt and A, then Return, fits them all. Now draw the oil hole in one window, and it's in the other three.|0
+Four views|g3|Save that one, too.|0
+Four views|g4|The pattern maker gets the shape from this, and the sizes from the sheet. The machinist knows how much to take off.|0
