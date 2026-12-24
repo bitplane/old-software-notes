@@ -83,7 +83,7 @@ Changes are made at once. There is no undo, so save first.
 
 ## Drawing
 
-Options 2 to 5 ask for sections, diagonals, buttock lines and waterlines. The bow is at the right in the plan and side view. In the end view the front half is at the right and the back half at the left. One colour.
+Options 2 to 5 ask for sections, diagonals, buttock lines and waterlines. The bow is at the left in the plan and side view. In the end view the front half is at the right and the back half at the left. One colour.
 
 Perspective has three colours: yellow for the hull lines, green for the sections, red for the waterlines. Only the top edge is on at first. 7, 8 and 9 turn lines, waterlines and sections on and off. It keeps its settings, so a second view is one number. The waterlines start at the current waterline.
 
