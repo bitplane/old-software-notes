@@ -1,0 +1,5 @@
+#!/bin/bash
+# bis NAME OPTIONS-JS - run gen/NAME.bsc one command longer each time, to find the command that gets stuck
+cd ~/tmp/designcad-learn/gen; o=${2-x.Option.SavePreview=false; x.SaveEmptyFile=true; x.SilentMode=true;}
+for n in $(grep -n '^}' $1.bsc | cut -d: -f1 | tr -d '\r'); do head -$n $1.bsc > zz.bsc; ../tools/putb zz.bsc
+echo "closeall(); var x=a.Documents.Add(); $o x.RunBasicCAD('c:\\\\work\\\\zz.bsc'); say(x.Entities.Count)" | T=16 ../tools/js | grep -q "no answer" && { echo "stuck at line $n: $(head -$n $1.bsc | grep '^>' | tail -1)"; ../tools/r - k:Return w:2 k:Return w:2; exit; }; done; echo all fine

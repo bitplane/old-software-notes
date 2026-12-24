@@ -1,0 +1,4 @@
+#!/bin/bash
+# start [FILE] - start DesignCAD 3D Max once, and note it in uses.log
+cd $HOME/tmp/designcad-learn; scripts/up; n=$(($(wc -l < uses.log 2>/dev/null || echo 0)+1)); echo "$n $(date -Is) $*" >> uses.log
+WINEDEBUG=${WINEDEBUG:-err+all} setsid scripts/sand /opt/wine-stable/bin/wine explorer /desktop=dcad,1024x768 "c:\\Program Files (x86)\\DesignCAD 3D Max\\dc3max.exe" </dev/null >wine.log 2>&1 & echo use $n

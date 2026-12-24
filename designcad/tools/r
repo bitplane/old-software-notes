@@ -1,0 +1,5 @@
+#!/bin/bash
+# r NAME WORDS... - run mouse and key words (see scripts/m) on $EMU_HOST, then take and fetch a picture; "-" as NAME takes none
+n=$1; shift; printf -v a '%q ' "$@"
+ssh $EMU_HOST "cd ~/tmp/designcad-learn; [ $# -gt 0 ] && scripts/m $a; [ $n = - ] || scripts/shot $n $C" 2>&1 | grep -v -E '^bind|channel_setup'
+[ "$n" = - ] || scp -q $EMU_HOST:tmp/designcad-learn/shots/$n.png ~/tmp/designcad-learn/shots/ 2>/dev/null

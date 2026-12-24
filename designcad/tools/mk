@@ -1,0 +1,8 @@
+#!/bin/bash
+# mk NAME... - run gen/NAME.bsc in DesignCAD in a new drawing, save it in every format (gen/NAME.js can hold pre(x) and post(x), run before and after), open the .dcd again, and take a picture of it.
+# Stops at the first one that gets no answer.
+cd ~/tmp/designcad-learn; python3 -I gen/make.py; for n in "$@"; do tools/putb gen/$n.bsc
+h=; [ -f gen/$n.js ] && h=$(sed -E "s@function (pre|post)\(@\1 = function(@" gen/$n.js)
+o=$(echo "three = pre = post = undefined; $h; closeall(); var x = make('$n'); x.Close(false, ''); a.Documents.Open('c:\\\\d\\\\$n.dcd'); ${J:-a.ActiveDocument.ActiveView.Regenerate();}" | tools/js); grep -vE ' (ok|true)$|^done|^open 0' <<<"$o"
+c=904x617+101+114; grep -q three <<<"$h" && c=
+C=$c tools/r p-$n w:1; grep -q 'no answer' <<<"$o" && { C= tools/r stuck; echo "stuck at $n"; break; }; done; true

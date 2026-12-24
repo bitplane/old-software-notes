@@ -1,15 +1,17 @@
 # Our DesignCAD drawings
 
-All made in DesignCAD 3D MAX 12.0.024 for these tests, in December 2026. Most were drawn by a macro of drawing commands, so their coordinates are exact; `walls` was drawn with the mouse. There are no names of people in them. `symbols` keeps the path `c:\d\symbol-part.dcd`.
+All made in DesignCAD 3D MAX 12.0.024 for these tests, in December 2026. Most were drawn by a macro of drawing commands, so their coordinates are exact. `walls`, `plan` and `goblet` were drawn by hand. There are no names of people in them. `symbols` keeps the path `c:\d\symbol-part.dcd`.
 
 ## Files
 
-`NAME.dcd` is the program's own format. `NAME-97.dc`, `NAME-2000.dc` and `NAME-3000.dc` are Save As for older versions; the last two are only here for some drawings. `.dc3` and `.dc2` are its text formats, in 3D and 2D. `.dxf` and `.dwg` are exports for AutoCAD 2000 (AC1015). `.igs` is there when it's small. `mixed` and `flat` also have `.wmf`, `.rib` (RenderMan) and `.wrl` (VRML).
+`NAME.dcd` is the program's own format. `NAME-97.dc`, `NAME-2000.dc` and `NAME-3000.dc` are Save As for older versions; the last two are only here for some drawings. `.dc3` and `.dc2` are its text formats, in 3D and 2D. `.dxf` and `.dwg` are exports for AutoCAD 2000 (AC1015). `.igs` is there when it's small. `mixed`, `flat`, `plan` and `goblet` also have `.wmf`, `.rib` (RenderMan) and `.wrl` (VRML). `screen/NAME.png` is what the program shows for each one.
 
 | `mixed-v0` to `-v7` | v0 | v1 | v2 | v3 | v4 | v5 | v6 | v7 |
 |---|---|---|---|---|---|---|---|---|
 | Name in the program | 2.5 | 2.6 | 9 | 10 | 11 and 12 | 13 | 14 | 2000 |
 | Mark in the file | AC1002 | AC1003 | AC1004 | AC1006 | AC1009 | AC1012 | AC1014 | AC1015 |
+
+In the screen pictures that are 904x617, X is at 15 + 8 X pixels across and Y at 603 - 8 Y down. In `double-lines.png` it's 8 X - 19 and 582 - 8 Y. The 3D ones show the whole window: front, top and side at the left, and the main view.
 
 ## Units and defaults
 
@@ -50,6 +52,12 @@ Coordinates below are drawing units, x then y (then z, towards the viewer). The 
 1. Through 5,10 15,25 25,10 35,25 45,10. Red, closed: 60,10 75,25 90,10 75,5 60,10.
 2. Blue Bezier curves: 5,40 15,60 35,60 45,40, and 55,40 60,55 70,55 75,40 80,25 90,25 (points and control points in turn).
 3. Green: a curve through 5,65 25,72 45,65, made as lines.
+
+**curves-as-lines**: each red curve is made as lines, and lies on a black one through the same points that is a true curve.
+1. Through 5,10 10,25 40,20 45,5 47,15. Closed: 60,10 75,25 90,10 75,5 60,10. Closed: 5,40 20,60 30,40 5,40.
+2. A blue Bezier curve: 60,40 65,60 85,55 95,45 (the second and third are its control points).
+
+In the file the three black ones come first, then the Bezier curve, then the red ones.
 
 **text**: Arial, 3 high, black, bottom left at the place given, unless noted.
 1. "Plain" 5,5, 2 high. "Bold red" 5,10, bold, red. "Italic" 5,16. "Bold italic Times" 5,22, Times New Roman, blue. "Vector font" 5,28, came out as Times New Roman.
@@ -96,9 +104,20 @@ Coordinates below are drawing units, x then y (then z, towards the viewer). The 
 
 **mixed**: box 5,5 to 45,30; circle 25,17 r 8, red, on layer 2; arc, centre 60,10 r 15, 0 to 90 degrees, green; ellipse 90,15, half axes 10 and 5, blue; curve through 5,40 15,50 25,40 35,50, blue; ANSI31 in 50,40 to 70,55; "Mixed" at 80,45; dimension 40.00 under the box. **preview**: the same, with a preview picture in the `.dcd`.
 
+**double-lines**: lines drawn in Double Line Mode, 2 wide. "Closed" means that the ends are joined, and "auto" that AutoTrim was on.
+1. Black, from x 5 to 35. At y 65: to the left of its points, closed, auto. At 59: in the centre. At 53: to the right.
+2. More of them, all to the left. At y 47, 41 and 35: open, closed at the start only, closed at the end only, all auto. At 29: closed, not auto. At 23: closed, not auto, filled.
+3. Red, to the left, closed, not auto: 45,65 65,65 65,50 45,50 45,58. Blue, the same: circle 85,57 r 8; arc from 45,30 to 55,40; curve through 72,30 80,40 90,30 98,40. Blue ones were saved as kinds 95, 95 and 92.
+4. Green, to the left, closed, auto: 45,15 to 95,15, crossed by 60,5 to 60,25 and met by 80,5 to 80,15. The program leaves out the parts inside the crossings, but the file has the whole lines.
+5. Green, on layer 2, centre lines (type 3), 1.5 wide, closed: 5,8 to 35,8.
+
 **walls**: a double line of width .5 round 10,10 to 70,50, with a door and a window put in it at about 30,10 and 50,50, each marked "2-6". Its coordinates are those of mouse clicks, so they're off by a little.
 
+**plan**: a small workshop, drawn with the mouse and a snap grid of 1. Outside walls 10,10 to 100,65, a wall at x 60 from 10 to 65, and one at y 40 from x 10 to 60: double lines 1.5 wide, in the centre, closed, auto. Windows 12 wide, marked "W1", at 32,65, 32,10 and 100,45. Doors 10 wide, marked "D1", at 60,26, 48,40 and 80,10. Each door and window is a group and has cut the wall into pieces. "STORE", "BENCH" and "WORKSHOP" in Arial, 3 high, at 25,51, 25,24 and 67,51. Dimensions of 90.000 and 55.000 between the corners of the walls.
+
 ## 3D
+
+Drawings here that were made after `layers` in the same sitting (`solids`, `solid-operations`, `sweep` and `surfaces`) also carry its layer names, as the program keeps them for the next new drawing.
 
 **solids**: ten solids round z -5, in 12 sides where it applies.
 1. Box 5,5,0 to 15,15,-10. Rounded box 25,5,0 to 37,17,-10, radius 2, red. Sphere 52,11 r 7, green. Half sphere on 72,5 r 7, blue. Cylinder on 92,5 r 6, 12 high.
@@ -115,3 +134,5 @@ Coordinates below are drawing units, x then y (then z, towards the viewer). The 
 **lines-3d**: the bent line 5,5,0 30,5,-10 30,25,-20 5,25,5; circle 50,15,-5 r 10, red; curve through 70,5,0 75,10,-10 80,15,0 85,20,10 90,25,0, blue; flat face 5,40,0 25,40,0 25,40,-20 5,40,-20, green; a wall from 40,35,0 to 60,50,-15; "Depth 5" at 70,40,-5, 4 high.
 
 **flat**: box 5,5,0 to 25,20,-15 and a red cylinder on 45,5,-8, r 8, 20 high. **flat-2d** is what the main view shows, saved flat, and **flat-hidden** the same without the hidden lines.
+
+**goblet**: a line 0,0 14,0 14,2 3,5 3,20 13,28 16,44 15,44 12,29 0,22, with its points typed in, and the same line turned right round the upright line at x 0 in 20 steps. The turned one has the material Brick.

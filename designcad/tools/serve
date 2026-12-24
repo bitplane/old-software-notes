@@ -1,0 +1,3 @@
+#!/bin/bash
+# serve - run serve.js beside DesignCAD, so that scripts/js can talk to it
+cd $HOME/tmp/designcad-learn; setsid scripts/sand /opt/wine-stable/bin/wine cscript //nologo "c:\\work\\serve.js" </dev/null >serve.log 2>&1 &

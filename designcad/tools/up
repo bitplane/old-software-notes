@@ -1,0 +1,7 @@
+#!/bin/bash
+# up - start the hidden display and a small window manager
+cd $HOME/tmp/designcad-learn; . scripts/hidden-display.sh
+[ -S /tmp/.X11-unix/X261 ] || { nice setsid Xvfb :261 -screen 0 1024x768x24 -nolisten tcp </dev/null >xvfb.log 2>&1 & echo $! > xvfb.pid; }
+hidden_ready 261 || exit 1
+[ -f wm.pid ] && kill -0 $(cat wm.pid) 2>/dev/null || { DISPLAY=:261 nice setsid openbox --sm-disable </dev/null >wm.log 2>&1 & echo $! > wm.pid; }
+[ -f keep.pid ] && kill -0 $(cat keep.pid) 2>/dev/null || { nice setsid python3 -I scripts/keep-pixels.py </dev/null >keep.log 2>&1 & echo $! > keep.pid; }

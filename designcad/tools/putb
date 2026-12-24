@@ -1,0 +1,3 @@
+#!/bin/bash
+# putb FILE.bsc... - copy BasicCAD programs to $EMU_HOST with Windows line ends and an empty last line
+for f in "$@"; do { sed 's/$/\r/' "$f"; printf '\r\n'; } | ssh $EMU_HOST "cat > ~/tmp/designcad-learn/box/pfx/drive_c/work/$(basename $f)" 2>/dev/null; done

@@ -1,0 +1,4 @@
+#!/bin/bash
+# dshot TITLE OUT - picture of one option box by its title (some boxes do not show on this screen)
+ssh $EMU_HOST "export DISPLAY=:261; i=\$(xdotool search --name '^$1\$'|head -1); import -window \$i png:\$HOME/tmp/designcad-learn/shots/$2.png" 2>/dev/null
+scp -q $EMU_HOST:tmp/designcad-learn/shots/$2.png ~/tmp/designcad-learn/shots/
