@@ -35,7 +35,7 @@ Each program that `oldcad` supports gets all five:
 | DesignWorkshop Lite, or RFFlow | layout of DesignWorkshop known | being checked | | | |
 | [CADKEY Light 7](cadkey-light/) | no, layout known | yes | yes | bearing stand, being planned | being planned |
 | Hullform | no, layout known | being checked | | | |
-| MetalMan | no, layout known | being checked | | | |
+| T-Square | no, layout known | being checked | | | |
 
 Next in line: the demos of Generic CADD 6 (DOS), DynaCADD and Aegis Draw (Amiga). None of them can save, so they'd give a guide and a film, but no test data. The DesignCAD 2-D demo is only a slide show, and the ProCAD+ demo can't save. The shared drawing model has to be reviewed before more readers are written, and `oldcad` stays private until there is something to show.
 
