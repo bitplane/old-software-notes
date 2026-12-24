@@ -14,3 +14,8 @@ Scripts that ran IntroCAD 2.0 on a hidden display and read its files. `EMU_HOST`
 | `cad.py` | lists the objects of a `.cad` or `.prt` file. Run it with `python3 -I` |
 | `prn2png.py`, `jx2png.py` | draw the print files as pictures, for the Epson LQ-1000 and the colour JX-80 |
 | `pp20.py` | unpacks the PowerPacker texts of the disk |
+| `film/film.py`, `film/rec.py` | the film's steps, one function for each line of `film-script.txt`. `rec.py b1 i4 ..` plays and records them all. They work in `~/tmp/introcad-film` |
+| `film/title.py` | starts the program from the Workbench and records its title picture |
+| `film/idle.py`, `film/timeline.py`, `film/cut.py` | find the waits, fit the pictures to the words, and put the film together |
+| `film/words.py`, `film/hear.py`, `film/flash.py` | check the film: a picture for each sentence, the words as a speech recogniser hears them, and the flashes in a second |
+| `film/tdata.py` | makes the drawing `text`, and the exports, prints and pictures of the film's drawings |

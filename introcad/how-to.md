@@ -124,6 +124,9 @@ The file window is the program's own. Click a device, click the FILE line, type,
 
 - **The message windows can't be read**: light grey on beige with Kickstart 3.1. Ok is at 28,46, and No at 164,46 when quitting and at 228,50 in "Erase current drawing?". About's Ok is at 208,197. Darken colour 2 (the third) with Modify Colors before filming, or keep messages out of shot. Colour 2 is also the grid and the title bar.
 - Backspace moves back but keeps the letter in the drawing. Erase it or it shows as two letters on top of each other.
+- Darken colour 3 too, which is the menus' text. We used 10,9,8 for colour 2 and 0,1,4 for colour 3.
+- The file window lists everything in the folder behind DH1:, so keep pictures and scripts out of it. It also shows today's date.
+- Part > Open remembers the last part's name, even after a drawing was saved. The name needn't be typed again.
 - Text and placed parts miss the grid by 0.009 by 0.010 inch, half a dot at that zoom. Moved and cloned objects are exact.
 - Circles and arcs in long dashes look solid on the screen, because the pattern starts again at every corner. Short dashes (type 2) show. On paper the long ones came out dashed too.
 - The grid shows through the letters. Type them between grid lines, or switch the grid off at the end.

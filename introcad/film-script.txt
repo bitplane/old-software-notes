@@ -1,0 +1,26 @@
+# chapter|id|line|extra seconds
+The job|a1|This bedroom is eleven feet by eight. It has to take a bed, a wardrobe and a desk, and the door still has to open. Moving lines on a screen is easier than moving a wardrobe.|0
+The job|a2|This is IntroCAD, for the Amiga, from nineteen eighty-eight. A few years later a magazine gave it away on its cover disk. It has seven menus, and you do nearly everything with the mouse.|0
+The sheet|b1|The rulers show inches on the paper. Let one inch be two feet of the room. Zoom in a little. Then pick Grid Mesh, Finer, until it says a quarter of an inch. That's six inches of floor.|0
+The sheet|b2|Snap to Grid puts every click on the nearest crossing. Show X Y puts your position along the bottom. The rulers sit on top of the sheet, so put them away.|0
+Walls|c1|Pick Thick, then Line. Click the corners, and double click to stop. Nothing in here will cut a line for you, so leave the gaps for the door and the window as you draw.|0
+Walls|c2|If you miss a corner, the right button drops the whole line, and you start it over. Once it's finished, there's no undo. All you can do is erase it.|0
+Walls|c3|The window's a thin box, in blue. The door is two foot six, in red, drawn standing open. Arc shows where it swings. Click the hinge, then the latch, then bring it around.|0
+Furniture|d1|Now a bed, three and a half feet by six and a half, with a pillow. Under Part, pick Group, and draw a box around the whole bed. From then on it's one piece.|0
+Furniture|d2|The desk goes by the window, and the circle is a lamp. Group the chair. Under Part, Save As keeps it, so you can use it again. The program's own disk is full, so put it on one of yours.|0
+Furniture|d3|The wardrobe is four feet by two. Its doors need two feet in front of them, so that space goes in too, with a dashed line. Group them both.|0
+Furniture|d4|Edit, Move, and click it. The pointer asks a question about whatever's lit up. First that's the wall, because the wall reaches around the whole room. The right button is no. Then it's the wardrobe, and the left button is yes. Put it against the wall. Moving leaves gaps in the lines. ReDraw, Now, fills them in.|0
+It doesn't fit|e1|That won't do. The door hits the wardrobe, and the chair's in the way, too. Two feet of desk, four of wardrobe, and two and a half of door make eight and a half, and that wall is eight.|0
+It doesn't fit|e2|With no undo, save it now, or you can't get back to this.|0
+Try again|e3|Rotate, ninety degrees. Click the wardrobe, say yes, and it turns to the left. The space for its doors turns with it.|0
+Try again|e4|Move it beside the door. Now add up the long wall. Six inches, the door, six more, four feet of wardrobe, and three and a half of bed. That's eleven, and so is the wall.|0
+Try again|f1|There's room for another chair. Part, Open, and it hangs from the pointer by one corner. It lands a hair off the grid. Snap, No Distort, puts it right. Then turn it around.|0
+The sizes|g1|There are no layers, so you can't hide the sizes later. Save a copy now, without them.|0
+The sizes|g2|There's no command for dimensions, either. Draw a line, put a tick at each end, and group it.|0
+The sizes|g3|For the other wall, clone it, and turn it. Then Size, Free, and pull the end out to the corner. Arrowheads would stretch. Ticks stay as they are.|0
+The sizes|h1|For words, pick Cursor, click where they start, and type. Return goes down a line. Backspace goes back, but it leaves the letter there, and you have to erase it.|0
+The sizes|h2|Text Size wants a box as big as one letter. Then type the title. Turn off the grid, and you can see what you've got.|0
+Keeping it|i1|Save it under a new name, and the copy without the sizes stays as it was.|0
+Keeping it|i2|The arrow to A Draw writes it for another program, Aegis Draw. Be careful here. It offers the name you just used, and that would write over your drawing. Change it first.|0
+Keeping it|i3|Print, one to one, gives you a true half inch to the foot. It goes to a printer, or into a file.|0
+Keeping it|i4|So it all fits, and the door clears the wardrobe by six inches. The furniture can go straight to its place, and nobody has to move it twice.|1

@@ -58,7 +58,7 @@ Longer than 5 minutes would repeat itself. The step times are measured, the rest
 
 ## Ideas for subjects
 
-Each needs a drawing for a reason that no film has used. None is recorded yet.
+Each needs a drawing for a reason that no film has used. The bedroom plan (3) is the film we made. It's 4:56 long. See `film-script.txt` and `film-steps.md`.
 
 1. **A birdhouse** for a school class to saw: front, side and the list of boards, at half size. The practice piece shows that it works.
 2. **A kite**: somebody sews the sail and somebody else cuts the sticks, so both need the same sizes. Few lines, bright colours, and Point and Rotate Variable make the shape.
@@ -66,4 +66,4 @@ Each needs a drawing for a reason that no film has used. None is recorded yet.
 4. **A wall shelf** for an alcove, for the shop that cuts boards to size: Clone for the shelves, one dimension cloned, a dashed line for the wall.
 5. **A toy box or a stool in isometric**, so that a helper sees how the boards go together. Shows the isometric grid, which few small programs have.
 
-Our choice is the bedroom plan (3) or the birdhouse (1). For the birdhouse, the bird-watching hide of an earlier film is close by in subject.
+For the birdhouse, the bird-watching hide of an earlier film is close by in subject.
