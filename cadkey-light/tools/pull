@@ -1,0 +1,3 @@
+#!/bin/bash
+# pull - fetches everything that CADKEY saved in our test folders to work/f/
+cd $HOME/tmp/cadkey-learn; for d in prt ptn dxf dwg cdl; do rsync -q -a --include='*.PRT' --include='*.PTN' --include='*.DXF' --include='*.DWG' --include='*.CDL' --include='*.PLT' --include='*.NOT' --exclude='*' -e "ssh -o ClearAllForwardings=yes -o ControlPath=$PWD/work/ssh.sock" EMU_HOST:tmp/cadkey-learn/c/$d/ work/f/ 2>/dev/null; done; ls -la work/f

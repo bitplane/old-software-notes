@@ -1,0 +1,25 @@
+#!/bin/bash
+# p < python - runs python on the emulator machine with s = the hand (PC awake), then fetches the pictures taken with shot('x'), joined as work/v.png. T=seconds allowed, SPEED, COLS
+cd $HOME/tmp/cadkey-learn; mkdir -p work/run; { cat <<'P'
+import sys,time,math,os; sys.path.insert(0,'/home/USER/tmp/cadkey-learn')
+from ck import *
+awake(1); s=globals().get('Studio',Hand)(speed=float(os.environ.get("SPEED","4")))
+open(D+'/shots/new.txt','w').close()
+def shot(n,box=None): im=grab(); (im.crop(box) if box else im).save(f'{D}/shots/{n}.png'); print(n+'.png',file=open(D+'/shots/new.txt','a'))
+try:
+P
+sed 's/^/    /'; cat <<'P'
+    pass
+except Problem as e: print('PROBLEM',e); shot('problem')
+finally: s.close(); awake(0)
+P
+} > work/run/run.py
+cat > work/run/sheet.py <<'P'
+import sys; from PIL import Image
+c,*n=sys.argv[1:]; c=int(c); I=[Image.open(f'shots/{x}.png').convert('RGB') for x in n]
+w=max(i.width for i in I)+4; h=max(i.height for i in I)+4; S=Image.new('RGB',(w*min(c,len(I)),h*-(-len(I)//c)),(255,0,255))
+for k,i in enumerate(I): S.paste(i,(k%c*w+2,k//c*h+2))
+S.save('shots/v.png')
+P
+E=(-e "ssh -o ClearAllForwardings=yes -o ControlPath=$PWD/work/ssh.sock"); rsync -q "${E[@]}" $(ls *.py) work/run/run.py work/run/sheet.py EMU_HOST:tmp/cadkey-learn/
+./r "SPEED=${SPEED:-4} timeout -s INT ${T:-170} python3 -u run.py; L=\$(sed s/.png// shots/new.txt | tr '\n' ' '); [ -z \"\$L\" ] || python3 -I sheet.py ${COLS:-2} \$L"; ./r 'test -s shots/new.txt' && ./get v.png
