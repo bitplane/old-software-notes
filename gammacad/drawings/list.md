@@ -29,5 +29,8 @@ coordinate box.
 | defaults | automation | each thing set for new objects given its own value: line colour 1,2,3, type 3, width .05; Arial, text colour 4,5,6, height .35, width 1.5, angle 30, orientation 45, top centre; point colour 7,8,9, circle, .25; fill colour 10,11,12, cross; arrow .15; offset .12. Text "Set" at 1,5 |
 | gate | by hand | the practice piece, with the grid snap at .25. Two posts 1,2 to 1.5,7 and 6.5,2 to 7,7, hatched `/`. Rails 1.75,2.5 to 6.25,3 and 1.75,5 to 6.25,5.5. Nine bars, .25 wide, 2.25 to 6 high. Arc from 6.25,6.5 round 4,5 to 1.75,6.5. Ground .5,2 to 7.5,2. Two dimensions of 5.00, title. The page is A4 |
 
+The film's engine and wheel, `steam-engine.gc1` and `wheel.sym`, are in `oldcad`'s `tests/data/gammacad`, with pictures of what the program shows for all of these.
+
 - `gate.gc1` was saved after a DXF export, so its texts carry extra DXF records.
 - The DXF of `fills` has only the outlines, and that of `bitmap` is empty. The program leaves fills and bitmaps out of DXF.
+- `dimensions` and `gate` have our own arrow head, a plain triangle, put in with Modify > Redefine symbol. The program's `D_ARROW` isn't in them.

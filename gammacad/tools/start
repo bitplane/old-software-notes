@@ -1,0 +1,6 @@
+#!/bin/bash
+# start [FILE] - start GammaCAD PRO once, and write the start in uses.log (the licence allows 40 uses)
+cd $HOME/tmp/gammacad-learn; n=$(($(wc -l < uses.log 2>/dev/null || echo 0)+1)); [ $n -le 36 ] || { echo "too many uses"; exit 1; }
+scripts/up; echo "$n $(date -Is) $*" >> uses.log
+cp scripts/launch.bat box/pfx/drive_c/launch.bat
+WINEDEBUG=${WINEDEBUG:-err+all} setsid scripts/sand /opt/wine-stable/bin/wine explorer /desktop=gcad,1024x768 cmd /c "c:\\launch.bat $1" </dev/null >wine.log 2>&1 & echo $! > wine.pid; echo use $n

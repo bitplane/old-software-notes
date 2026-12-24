@@ -25,7 +25,7 @@ It ran in Wine 11 on a hidden display. Four things needed care.
 | Clicks land a few pixels off | run it in a Wine desktop of its own: `explorer /desktop=gcad,1024x768` |
 | Ctrl+Z, Ctrl+R and Delete often do nothing | use the menu. Ctrl+L, Ctrl+U and the Alt letters worked. I don't know if real Windows does this |
 
-The font box is empty in Wine. Typing a name in it didn't give a font that I could check. Fonts set through automation worked.
+The font box has empty lists in Wine, and a name typed there is dropped. `tools/fix-wine-comdlg32.py` makes a private copy of Wine's own `comdlg32.dll` that puts this right. Then type the start of a name, and the box finds it. Fonts set through automation always worked.
 
 `tools/serve` starts the program, and `tools/up` starts the display first. Click Evaluate, then answer No if it asks to show the welcome next time.
 

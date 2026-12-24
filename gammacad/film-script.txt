@@ -1,0 +1,36 @@
+# chapter|id|line|extra seconds of picture after it
+Opening|a1|There's a little old steam engine on the siding here, stone cold, and nobody about. Engines don't often hold this still. I'll draw one while I've got the chance.|0
+Opening|a2|This is Gamma cad Pro, on Windows ninety five. It's from nineteen ninety six.|0
+Opening|a3|It went out on trial, so it counts down the times you've started it. Press Evaluate, and get to work.|0
+Opening|a4|Down the right side it tells you where you are, which layer you're on, and what your lines and fills will look like.|0
+Wheel|b1|Four wheels, so I'll draw one and use it four times. Set the grid to a quarter, show the dots, and turn on the grid snap.|0
+Wheel|b2|Zoom window wants two corners, and you're in close.|0
+Wheel|b3|A circle is the middle, then the edge. This edge falls between the dots, so I press the right button, and type where it goes.|0
+Wheel|b4|Offset draws the rim. On a circle, a minus sign takes you inward.|0
+Wheel|b5|Red for the spokes, and a wider line. Two go straight along the dots. The slanted one I type.|0
+Wheel|b6|To pick that one up, clicking on it won't do. Drag a box. It takes everything the box touches, so keep it small.|0
+Wheel|b7|Mirror it over a line up the middle. It asks if you want the old one deleted. Say no.|0
+Wheel|b8|Put on a hub. Then set the base point, there at the middle. That's the spot you'll be holding it by later.|0
+Wheel|b9|Save it as a symbol, not a document. Now you've got a wheel you can use anywhere.|0
+Track|c1|New sheet, turned sideways, and zoom page to see all of it. Give the track its own layer, then the engine, the trim, and the notes. Whichever's current is where your lines go.|0
+Track|c2|The stone bed is a closed polyline. Click the corners, stop, and it joins the ends up. Then fill it with a hatch.|0
+Track|c3|One sleeper, in solid brown. Box it, copy it, and that's two. Copy the two for four, and the four for eight.|0
+Track|c4|Lay the rail along the top.|0
+Engine|d1|Change to the engine layer. Whatever you fill last sits in front, so start at the back.|0
+Engine|d2|Buffers take the knocks, and both ends have them. I draw the front one, and mirror it to the rear.|0
+Engine|d3|Red frame. Black footplate above it. The cylinder hangs down low, by the front wheel.|0
+Engine|d4|Now get that wheel. Insert symbol, click where the middle goes, then right button, and type the size. Three quarters for the big pair, a half for the small. Even the lines get thinner to match.|0
+Engine|d5|You can't fill a circle, but you can fill an ellipse. So that's how you get a dome. The brass I mixed myself, out of red, green, and blue.|0
+Engine|d6|The boiler goes in front of the dome, and hides the bottom of it. The water tank hangs on the side.|0
+Engine|d7|Smokebox and chimney are black, the way soot leaves them. The cap's brass.|0
+Engine|d8|The cab is one more polyline, with a little peak to hold the roof up.|0
+Engine|d9|Mind the roof. An arc only turns one way, against the clock. So start at the right end, then the middle, then the left.|0
+Trim|e1|It wants a window, and a cream line on the tank. But a click there picks up the green behind. So change to the trim layer, and lock the engine.|0
+Trim|e2|There, now the driver can see out. The line on the tank starts as a box too.|0
+Trim|e3|Explode breaks that into four plain lines. Then Fillet rounds the corners off. Give it a radius, and touch the two sides.|0
+Trim|e4|One heavy bar ties the big wheels together, so they push as a pair. A thin one runs back from the cylinder.|0
+Notes|f1|Dimensions next. Click one end, the other end, and where you want it. It does the measuring.|0
+Notes|f2|For a title, choose a font first. The one it starts with pays no mind to the height you set. Arial does.|0
+Notes|f3|Hide the dots, and save it as a document this time.|0
+Notes|f4|Under File there's D X F export too, if some other program needs to read it.|0
+Notes|f5|That's the engine, buffer to buffer. All it's short of is a fire.|0

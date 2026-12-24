@@ -1,0 +1,12 @@
+# the wheel: starts from an empty upright sheet, View > Zoom page
+exec(open(D+'/scenes/loco1.py').read()); view(48,735,58.3); record('s1')
+mark('b1'); setgrid()
+mark('b2'); menu('View',57); at(2,2.5); at(6,5.5,after=.6); view(-393.7,1287.8,216.3)
+mark('b3'); circle(); width(0.1); at(4,4); exact(4.95,4); esc(1); wait(.4)
+mark('b4'); menu('Modify',108); click(*px(4.95,4),after=.7); typ('-0.15'); wait(.3); key('Return',after=.5); esc(1); shot('w1')
+mark('b5'); line(); colour(RED); width(0.08); at(4,3.25); at(4,4.75); esc(1); line(); at(3.25,4); at(4.75,4); esc(1); wait(.3); line(); exact(3.47,3.47); exact(4.53,4.53); esc(1); wait(.3); shot('w2')
+mark('b6'); click(*px(4.3,4.3)); wait(.7); snap('none'); drag(*px(4.27,4.42),*px(4.42,4.27)); wait(.4); shot('w3')
+mark('b7'); menu('Edit',322); snap('grid'); at(4,5.25); at(4,2.75,after=.9); shot('w4'); click(513,418,after=.6); menu('Edit',134); shot('w5')
+mark('b8'); circle(); width(0.2); at(4,4); exact(4.1,4); esc(1); wait(.4); menu('Options',74,430,74,after=.5); at(4,4); wait(.4); shot('w6')
+mark('b9'); saveas('wheel',True); shot('w7')
+end('s1')
