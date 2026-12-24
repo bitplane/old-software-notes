@@ -15,6 +15,10 @@ with the pointer.
 - just is the text's position: 0 left, 6 centre, 2 right, plus 0 top, 24 baseline, 8 bottom, in hexadecimal.
 - view is left, bottom, right, top.
 
+## compass.dwg
+
+The pocket compass from the film. Its 202 objects are listed in oldcad, in `tests/data/cad-vantage/list.md`, and `../film-steps.md` says how it was drawn. `../film-picture.png` shows it.
+
 ## 01-empty.dwg
 
 A new drawing, saved at once.

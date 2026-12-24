@@ -1,0 +1,41 @@
+# chapter|id|line|extra seconds of picture after it
+Opening|a1|The fog's so thick I can't see my own boots. So I've sat down on a rock, and I'll draw the one thing I can see. That's my compass.|0
+Opening|a2|This is Cad Vantage, for Windows, from nineteen ninety two. It's shareware, and it opens with a notice. Find the letter it wants, and type it in. It's a different one each time.|0
+Opening|a3|The white part's your paper. Zero's in the bottom left corner, and the panel on the right says where you're pointing.|0
+Dial|b1|Options, Plot Scale, first thing. That's how many units go to an inch of paper. Make it twenty. At a hundred, the lettering comes out enormous.|0
+Dial|b2|Everything on a compass goes round the middle, so I start there. A point, at fifty, forty two. Press the right button, and you can type it.|0
+Dial|b3|Then Element Snap, Point. From now on, a click anywhere close lands right on it.|0
+Dial|b4|One small mark, where north's going to be.|0
+Dial|b5|Control E, and a box round it. Grey means it's picked.|0
+Dial|b6|Now three steps. Copy, and click the middle. Rotate, click the middle, five degrees. Paste, and click the middle.|0
+Dial|b7|One stays put, and the grey one moves along. Do that until you've got six.|0
+Dial|b8|Put a heavier one over the first. That'll mark off every thirty.|0
+Dial|b9|Box the whole bunch, and go round thirty. Box it again, and go round sixty.|0
+Dial|b10|They're coming a dozen at a time now. Four more, and you're back at north.|0
+Case|c1|The case is brass, and there's no way to fill a shape in here. But you can say how wide a line is. So this is only a circle, with a line eight units wide.|0
+Case|c2|Brown goes down first. Then orange, a little narrower, and it leaves a brown edge on both sides.|0
+Case|c3|Pale yellow, for the shine. An arc is one end, the centre, then the other end, going against the clock. Take them the other way about, and you get all the rest of the circle instead.|0
+Case|c4|Wide lines have round ends. So one short one makes the stem, and a circle on top is the ring for the chain.|0
+Case|c5|Those specks aren't in the drawing. They're only on the glass. View, Redraw, and that wipes it.|0
+Star|d1|The star's finer work. View, Zoom Window, and two corners.|0
+Star|d2|Three wide lines, all from the one tip, spread out at the bottom. That's the dark half of a point.|0
+Star|d3|Two thin ones for the light half.|0
+Star|d4|Copy that point, turn it forty five, and then Edit, Scale. Anything under one makes it smaller. Paste, and the big one's back, with a little one beside it.|0
+Star|d5|Box the pair. Then it's the same three steps as the dial, ninety degrees at a time. North, west, south, east.|0
+Star|d6|Zoom Previous takes you back out.|0
+Letters|e1|For the letters, choose a font. Times New Roman, bold, thirty point. Have them centred, and they'll sit square on the spot you click.|0
+Letters|e2|There's north. That's a good time to save.|0
+Letters|e3|Now west, laid over at ninety degrees. Well, that's no letter of mine. Every time you save, it forgets the font.|0
+Letters|e4|Control Z takes it off. Choose your font over again, and carry on.|0
+Letters|e5|That's better. South is a hundred and eighty, so it's upside down. East leans the other way, and that's minus ninety.|0
+Needle|f1|I'll make the needle off to the side, where there's nothing in the way. Five red lines from one tip, close enough to touch.|0
+Needle|f2|Copy it, turn it half way round, and paste. Now it's got two ends.|0
+Needle|f3|The bottom end's still picked. Edit, Change, Line Color, blue. That goes for every line you've got picked, all at one time.|0
+Needle|f4|A needle doesn't care where you've painted the N. Box both ends, and turn it some. Minus goes with the clock.|0
+Needle|f5|Cut it, and take hold of it by the middle. Paste it on the other middle, and the snap puts it dead centre.|0
+Needle|f6|A tiny circle with a wide line closes up solid. That's the pin.|0
+Needle|f7|A point needn't be a plus, either. Make it an X, and you've got a screw head.|0
+Chain|g1|The chain's all one link. Box it, and copy it.|0
+Chain|g2|Then it's Control V, and click, all the way down. You needn't be careful. A chain never hangs straight anyhow.|0
+Chain|g3|Save it again. It's got a name now, so Control S is all it takes.|0
+Chain|h1|Well, the fog's as thick as it was. But red's north, and the road's north of here. That's all I need to know.|0

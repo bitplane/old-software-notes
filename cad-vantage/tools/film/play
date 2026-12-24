@@ -1,0 +1,3 @@
+#!/bin/bash
+# play SCENE.py [film] - send the scripts to EMU_HOST and play a scene there; then fetch the pictures named after it
+cd ~/tmp/cad-vantage-film; O="-o ClearAllForwardings=yes"; rsync -q -a -e "ssh $O" vf.py env.sh app.sh stop.sh scenes EMU_HOST:tmp/cad-vantage-film/; ssh $O EMU_HOST "cd ~/tmp/cad-vantage-film; nice python3 vf.py scenes/$1 $2"; shift 2; for n in "$@"; do scp $O -q EMU_HOST:tmp/cad-vantage-film/shots/$n.png shots/; done

@@ -1,0 +1,3 @@
+#!/bin/bash
+# r COMMAND - run a command in the film's folder on EMU_HOST
+ssh -o ClearAllForwardings=yes EMU_HOST "cd ~/tmp/cad-vantage-film; export DISPLAY=:241; $*"

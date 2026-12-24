@@ -1,0 +1,3 @@
+#!/bin/bash
+# start - starts the program afresh and fetches the letter its notice asks for
+cd ~/tmp/cad-vantage-film; ./r 'bash ~/tmp/cad-vantage-learn/tools/boot.sh >/dev/null 2>&1; bash stop.sh; rm -f ~/tmp/cad-vantage-learn/box/pfx9/drive_c/draw/compass.dwg; bash app.sh; sleep 3; import -window root PNG8:shots/now.png'; scp -o ClearAllForwardings=yes -q EMU_HOST:tmp/cad-vantage-film/shots/now.png shots/; convert shots/now.png -crop 270x35+30+450 +repage shots/letter.png

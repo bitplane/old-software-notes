@@ -53,6 +53,10 @@ Small window: x on the screen is 5 + 4.84 X, and y is 532 - 4.83 Y. Full screen 
 ## 5. Traps met while practising
 
 - **The font is forgotten after every save.** The text then says font -1 in the file and is drawn in the System font. Seen many times, with Save As and Ctrl+S.
+- **Ctrl+S does nothing until the drawing has a name.** Save is grey in the File menu then. While a text was being placed, what I typed next went into the drawing as text. Use File > Save As the first time.
+- Save As doesn't add `.dwg`. The name `compass` made a file without an ending.
+- The snap reaches the same few pixels at any zoom. Clicks about 7 pixels from the point missed it, and clicks 2 or 3 pixels away didn't. My star was turned round the wrong middle by .8 units until I clicked closer.
+- Don't let a box take the point that you snap to. It moves with the rest, and the next snap finds it in the new place.
 - Text at the first plot scale (100) fills the sheet. Set 10 to 25 first.
 - The arc wants start, centre, end, and goes anticlockwise. My first waves came out as three quarters of a circle. For a dip, start at the left. For a hump, start at the right.
 - The Select box took the end of the hull along with the waves, because it takes whatever it crosses. Keep parts apart, or zoom in first.
@@ -73,6 +77,8 @@ Small window: x on the screen is 5 + 4.84 X, and y is 532 - 4.83 Y. Full screen 
 | `practice-boat` | the pointer only, with one End snap to close the hull. Two waves copied four times | 52 seconds to draw |
 
 `pictures/clock-steps.png` shows the clock growing.
+
+The film's piece is a pocket compass: `film-script.txt`, `film-steps.md`, `film-picture.png`, and its scripts in `tools/film/`. It's 202 objects and took 324 seconds to draw at hand speed. A point in the middle with Point snap makes each turned copy about 4.5 seconds instead of 10.8. Doing 5 degrees until there are six marks, then 30 once, then 60 five times, makes a dial of 84 marks in 11 turns.
 
 ## 7. Not tried
 
