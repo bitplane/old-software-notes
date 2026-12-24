@@ -1,7 +1,7 @@
 # dump.py FILE.. : lists the 11-byte records after the header
 import sys,struct
 for f in sys.argv[1:]:
-    b=open(f,'rb').read(); i=b.find(b'\x09EndOfHead')+10; print(f'== {f} version {b[7]} header {i} records {(len(b)-i)/11}')
+    b=open(f,'rb').read(); i=0x7bc; print(f'== {f} version {b[7]} header {i} records {(len(b)-i)/11}')
     for k in range(i,len(b),11):
         r=b[k:k+11]
         if len(r)<11: print('  rest',r.hex(' ')); break

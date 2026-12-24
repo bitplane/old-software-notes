@@ -5,8 +5,14 @@ import os,subprocess as S,sys,time
 os.environ['DISPLAY']=':231'
 D=os.path.expanduser('~/tmp/cadstd-lite-learn')
 def x(*a): S.run(['xdotool',*map(str,a)],check=True)
+PACE='PACE' in os.environ                              # with PACE=1, about the speed of a person
+P=[640,480]
 def move(X,Y):
-    x('mousemove',X,Y); time.sleep(.06)
+    X=int(X); Y=int(Y)
+    if PACE:
+        n=max(1,int(18*min(1,(abs(X-P[0])+abs(Y-P[1]))/400)))
+        for i in range(1,n): f=(1-__import__('math').cos(3.14159*i/n))/2; x('mousemove',round(P[0]+(X-P[0])*f),round(P[1]+(Y-P[1])*f)); time.sleep(.03)
+    P[:]=X,Y; x('mousemove',X,Y); time.sleep(.06)
 def yes():                                           # answers the question about writing over a file
     if S.run(['xdotool','search','--onlyvisible','--name','Warning'],capture_output=True).stdout: do('k y'); time.sleep(.6)
 def do(cmd):
@@ -14,15 +20,15 @@ def do(cmd):
     if op in('c','r','dc'):
         move(int(a[0])-1,a[1]); move(a[0],a[1]); b=3 if op=='r' else 1
         for _ in range(2 if op=='dc' else 1): x('mousedown',b); time.sleep(.05); x('mouseup',b); time.sleep(.05)
-        time.sleep(.2)
+        time.sleep(.6 if PACE else .2)
     elif op=='m': move(int(a[0])-1,a[1]); move(a[0],a[1])
     elif op=='drag':
         move(a[0],a[1]); x('mousedown',1); time.sleep(.1)
         for i in range(1,11): move(int(a[0])+(int(a[2])-int(a[0]))*i//10,int(a[1])+(int(a[3])-int(a[1]))*i//10)
         x('mouseup',1); time.sleep(.2)
     elif op=='k':
-        for k in a: x('key','--delay',30,k); time.sleep(.12)
-    elif op=='t': x('type','--delay',25,rest); time.sleep(.15)
+        for k in a: x('key','--delay',30,k); time.sleep(.4 if PACE else .12)
+    elif op=='t': x('type','--delay',130 if PACE else 25,rest); time.sleep(.4 if PACE else .15)
     elif op=='xy':                                   # a place, typed in the X and Y boxes
         for i in range(0,len(a),2):
             do('dc 60 717'); do('t '+a[i]); do('k Return'); do('t '+a[i+1]); do('k Return'); time.sleep(.1)
@@ -43,7 +49,9 @@ def do(cmd):
             if os.path.exists(f) and os.path.getmtime(f)>t0-2: return
         print('NOT SAVED',a[0])
     elif op=='open':
-        for c in('k Escape','s .2','k alt+f o','s .8','t '+rest,'k Return','s .8'): do(c)
+        do('k Escape Escape'); time.sleep(.3); do('k alt+f o'); time.sleep(.9)
+        if S.run(['xdotool','search','--onlyvisible','--name','Confirm'],capture_output=True).stdout: do('k n'); time.sleep(.9)
+        for c in('t '+rest,'k Return','s .9'): do(c)
     elif op=='export':                               # export NAME EXT, with the type's button at its place
         X=dict(dxf=287,hpg=365,pdf=443,ps=521,svg=599,dae=677)[a[1]]
         for c in('k Escape','s .2','k alt+f e','s .8',f'c {X} 266','s .2','c 440 549','s .9','t C:\\d\\'+a[0]+'.'+a[1],'k Return','s .8'): do(c)

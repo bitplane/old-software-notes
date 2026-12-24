@@ -1,6 +1,6 @@
 # hdr.py A B.. : where the headers of drawings differ from the first one
 import sys,struct
-F=[open(f,'rb').read() for f in sys.argv[1:]]; H=[b[:b.find(b'\x09EndOfHead')+10] for b in F]
+F=[open(f,'rb').read() for f in sys.argv[1:]]; H=[b[:0x7bc] for b in F]
 for f,h in zip(sys.argv[1:],H): 
     d=[i for i in range(min(len(h),len(H[0]))) if h[i]!=H[0][i]]; runs=[]
     for i in d:
