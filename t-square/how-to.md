@@ -128,6 +128,7 @@ Set the repeats back to 0 and the scale to 1 afterwards. There's no undo, only F
 
 - **The pen, line type and level are shared between menus.** The pen set for dimensions is also the pen of the next line. Check before each new group.
 - SYM's > Options starts with a scale of 15 by 10. Set it to 1 and 1.
+- Settings are kept when you quit, and opening a drawing brings back the ones that were saved with it. We saw it with the symbol scale and the height of dimension text. So look at SYM's > Options and DIMS > Options after opening a drawing.
 - LEVELS > Reset ALL also puts the settings and the drawing folder back. Our next drawing was saved in the wrong folder.
 - Ruler Scale divides the symbol scale and the parallel gap that are already set. Set the scale first.
 - With a cursor step over 0.7 mm, or snap to grid, slow mouse movement is lost. Use a step of 0.25.

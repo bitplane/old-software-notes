@@ -6,7 +6,7 @@ This folder has only the `.cad` files and the part `dumbbell.prt`. The exports, 
 
 IntroCAD opened every `.cad` and the `.prt` again.
 
-`text` and `birdhouse` hold the program's lettering, since it saves every letter as a line through its strokes.
+`birdhouse` holds the program's lettering, since it saves every letter as a line through its strokes.
 
 Positions are x,y in inches, y up. The points were set on a grid with the mouse, and we checked the numbers in the files. An object is in colour 4 (black), thin, line type 0 (solid) and in no group, except where it says so. The order is the order of drawing.
 
@@ -19,7 +19,6 @@ Positions are x,y in inches, y up. The points were set on a grid with the mouse,
 | arclong | Radius 2, start on the right. Centre 3,4 goes 270 degrees anticlockwise. Centre 7,4 goes about 310 degrees clockwise |
 | freehand | Two lines drawn by hand with the snap on, so all points are on the half-inch grid |
 | spiral2 | A spiral drawn by hand without the snap, 253 points, near the most that one object can have |
-| text | 0.21 inch capitals, 0.15 apart: the capitals at 1,7. The small letters at 1,6.5. `0123456789 +-*/=.,;:!?` at 1,6. `"#$%&()<>@[]_` at 1,5.5. "two" and "lines" on two lines at 1,5. "Size 1" at 1,3 with letters in a box of 0.5 by 1. "Wide" at 1,2 in a box of 1 by 0.5. Text starts 0.009 to the right of these places and 0.010 above them |
 | colours | 16 upright lines. Colours 0 to 7 at x 1 to 8, from y 1 to 3. Colours 8 to 15 at x 1 to 8, from y 4 to 6. Colour 0 is invisible, and colour 15 changes all the time |
 | linetypes | Lines x 1 to 4: types 0 to 6 at y 1, 1.5 ... 4, thin, and at y 4.5, 5 ... 7.5, thick. Boxes in types 0 to 3, 5,1 5.5,1.5 and then 1 to the right each. Boxes in types 4 to 6, 5,2 5.5,3 and then 1 to the right each. A thick circle in type 3, centre 7,6 radius 1 |
 | groups | Boxes 1,1 2,2 and 3,1 4,2 in one group. Box 5,1 6,2 alone. Boxes 1,4 2,5, 3,4 4,5, 5,4 6,5 and a circle 3.5,4.5 radius 0.5, first grouped without the first box and then all together, which made one flat group. Box 7,4 8,5 alone |
