@@ -15,3 +15,5 @@ Scripts that ran T-Square 2.3 SS on a hidden display and read its files. `EMU_HO
 | `drawing-scripts/` | what made the drawings in `../drawings`, and `prac.txt`, the practice piece. `t5` opens every drawing again, `menus` takes the picture of the menus |
 
 `SPEED=1` gives the mouse and keys the pace of a hand. 8 to 10 was used for the test drawings.
+
+`film/` made the film. `drive.py` does the drawing, one function for each line of `film-script.txt`. `scenes.txt` ties the words to moments in the recordings, `plan.py` works out the speeds from it, `stills.py` and `cut.py` make the film, and `check.py`, `flash.py` and `sync.py` check it. The paths in them are from the folder that they ran in.

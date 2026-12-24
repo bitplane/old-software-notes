@@ -1,0 +1,39 @@
+# chapter|id|line|extra seconds
+The job|a1|A workshop saw turns too fast. A bigger pulley on the saw will slow it down, and a machine shop can make one from a drawing.|0
+The job|a2|The drawing has to answer three things. How big the pulley is, whether it clears the base and the guard, and how long the belt has to be.|0
+The job|a3|This is T-Square, a British drafting program for DOS, from nineteen ninety. It's the shareware version, so a notice comes up now and then. Press any key, and go on.|0
+Setting up|b1|The menus come in three pages, and More turns the page. The bottom line says what the program wants next. Right click on a command, and you get its page of the manual.|0
+Setting up|b2|The sheet size is A three. Ruler Scale is one to two, so type a two. From here on you type the real sizes, and the program halves them. If you halve them yourself, it all comes out half as big as it should.|0
+A pulley that fits|c1|Start with what's there already. Lines, Rectangle, for the base. Type X and a number, Y and a number, and D puts the point down.|0
+A pulley that fits|c2|The shafts are four fifteen apart, and a hundred and ten above the base. Center lines go in first. That's line type six, in red, on a level of its own.|0
+A pulley that fits|d1|The motor turns thirty-four fifty, with a hundred millimeter pulley on it. The saw should turn fifteen hundred. That's two point three to one, so the saw needs a two hundred and thirty.|0
+A pulley that fits|d3|Go in closer with Window, and look at the bottom. It runs five millimeters into the base, and that's before it has a rim. So that one's no good.|0
+A pulley that fits|d4|There's no undo. F six takes back the last line while you're drawing lines, and that's all. Anything else, you erase. Click it, and say yes.|0
+A pulley that fits|d5|For the speed, the size by itself doesn't matter. What counts is one pulley against the other. Put an eighty on the motor, and the saw only needs a hundred and eighty-four, and it still turns fifteen hundred.|0
+The belt|e1|The belt is two tangents. Tan to two arc, then click both circles. It can go four ways, and it shows you all of them. Click the one you want. Then the same along the bottom.|0
+The belt|e2|A tangent cuts the circle where it touches. That comes in handy. There's a Trim on the menu, but not in this version. The inside of each circle isn't needed. So erase it, and what's left is the belt.|0
+The belt|e3|For the length, take twice the distance between the shafts, half the way around each pulley, and a little more because one's bigger. It comes to twelve fifty-one. Belts are sold at twelve fifty.|0
+The belt|e4|The belt sits in a groove, and the rim stands three millimeters past it. That makes it a hundred and ninety across. It clears the base by fifteen.|0
+The guard|f1|The guard goes on level three, in yellow. Draw it with square corners. It's thirty clear of the rim, on top and at the side.|0
+The guard|f2|A fillet rounds off a corner. Click both lines, then the corner. T cuts the lines back to the curve, B breaks them, and L leaves them alone. T is as close as you get to a trim.|0
+The bolts|g0|The motor and the bearings sit on the base, and they're bolted down.|0
+The bolts|g1|A bolt head gets drawn once, off to the side. Under Symbols, pick Save. Put a box around it, and give the point that goes on the spot. It doesn't need snapping points. The name can have four letters.|0
+The bolts|g2|Before you use it, look in Options. It's set to draw every symbol seven and a half times as wide, and five times as high. Make them both one.|0
+The bolts|g3|Now it's one point for each bolt.|0
+The bolts|g4|The motor's bolts go through slots, so it can slide back and pull the belt tight. You can't see the slots from the front, so they're dashed.|0
+The pulley|h1|The machine shop needs the pulley by itself. The rim and the hub are just circles.|0
+The pulley|h2|The bore has a slot for a key. With no trim, you have to leave the gap when you draw it. Part Circ wants the center, the start, and the end, counterclockwise. Three lines finish the slot.|0
+The pulley|h3|Six holes take some weight off. Draw one. Radial Repeat asks how many more, and how far apart. Five, and sixty degrees. Then Box Copy, a box around the hole, and the middle of the pulley, twice.|0
+The pulley|h4|Put the repeat back to zero, or the next copy does it all again.|0
+Cut open|i1|From the side, the pulley is sawed down the middle, and hatching shows where the metal got cut. Draw one end of the rim, close it, and hatch it right away. If other lines touch it first, the program stops and asks which way to go.|0
+Cut open|i2|The other end is the same piece, turned halfway around. Set a hundred and eighty degrees, and copy it.|0
+Cut open|i3|The two halves of the hub aren't alike, because the slot is only on top. So those get drawn one at a time.|0
+The sizes|j1|Sizes come set five millimeters high, and with the whole sheet up you can't read them. Make them eight.|0
+The sizes|j2|A dimension takes three points. The start, the finish, and a spot for the number. That last one sets the direction, too. Straight down from the second point, and it runs level. Straight out to the side, and it runs up and down. In between, it slants.|0
+The sizes|j3|The pulley gets three of them.|0
+The sizes|j4|There's nothing for the size of a circle. Use a Label. Give it the point of the arrow, then the place for the words, and type it in yourself.|0
+The sizes|j5|The speeds, both pulleys, and the belt go in a note.|0
+The sizes|j6|The guard's on a level of its own, so you can turn it off and see what's behind it. Then turn it back on.|0
+Saving|k1|Save Drawing asks for a name and a number.|0
+Saving|k2|Make D X F writes it for other programs. In that file, everything is half size, so tell whoever gets it. Make H P G L is for a pen plotter.|0
+Saving|k3|The pulley is a hundred and ninety across, it clears everything, and the belt is a twelve fifty. The machine shop can work from this.|1
