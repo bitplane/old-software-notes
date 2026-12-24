@@ -36,7 +36,7 @@ Each program that `oldcad` supports gets all five:
 | [CADKEY Light 7](cadkey-light/) | no, layout known | yes | yes | bearing stand | [YouTube](https://youtu.be/Iavknt5-ZH4) |
 | [Hullform 3.28A](hullform/) | no, layout known | yes | yes | rowing boat | made, not uploaded |
 | [T-Square 2.3 SS](t-square/) | no, layout known | yes | yes | belt drive, being planned | being planned |
-| [OCAD 6](ocad/) | no, layout known | yes | yes | water pipes on a farm, being planned | being planned |
+| [OCAD 6](ocad/) | no, layout known | yes | yes | water pipes on a farm | being recorded |
 | [SURFCAM 6.1 demo](surfcam/) | no, layout known | yes, by its converter; the demo's own files are scrambled | yes | ventilator cowl | made, not uploaded |
 | [IntroCAD 2.0](introcad/) | no, layout known | yes | yes | plan of a bedroom, being planned | being planned |
 | VariCAD 9 trial | no, layout known | being learned, files stay private | | | |
