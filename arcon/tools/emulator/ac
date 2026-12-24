@@ -1,0 +1,5 @@
+#!/bin/bash
+# ac - start ArCon, pass its evaluation notice, maximise it
+cd $HOME/tmp/next-cad-learn; wake; [ "$(mine)" ] && { echo running already; exit 1; }
+BOOT=1 start2 "c:\\ArCon\\Program\\ArCon.exe" "$@"; for i in $(seq 60); do sleep .5; DISPLAY=:271 xdotool search --name "Register Arcon" >/dev/null 2>&1 && break; done; sleep 2
+m 687,527 w:7 771,39 w:1.5

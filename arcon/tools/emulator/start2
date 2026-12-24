@@ -1,0 +1,5 @@
+#!/bin/bash
+# start EXE [ARGS] - start a program in a Wine desktop on the hidden display, only once at a time
+cd $HOME/tmp/next-cad-learn; up
+setsid sand /opt/wine-stable/bin/wine "$@" </dev/null >wine.log 2>&1 &
+sleep ${BOOT:-8}

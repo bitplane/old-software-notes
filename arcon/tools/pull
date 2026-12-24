@@ -1,0 +1,3 @@
+#!/bin/bash
+# pull - fetch the drawings and exports from the emulator machine into data/
+rsync -a -e "ssh -o ClearAllForwardings=yes" $EMU_HOST:tmp/next-cad-learn/box/pfx/drive_c/work/ $HOME/tmp/next-cad-learn/data/

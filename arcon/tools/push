@@ -1,0 +1,3 @@
+#!/bin/bash
+# push - send the scripts in rs/ to the emulator machine
+rsync -q -e "ssh -o ClearAllForwardings=yes" $HOME/tmp/next-cad-learn/rs/* $EMU_HOST:tmp/next-cad-learn/scripts/

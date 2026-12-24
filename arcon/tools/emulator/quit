@@ -1,0 +1,4 @@
+#!/bin/bash
+# quit - leave ArCon by its menu without saving, then end what is left of Wine
+cd $HOME/tmp/next-cad-learn; wake; export DISPLAY=:271
+xdotool key alt+f; sleep .6; xdotool key x; sleep 2; xdotool key n; sleep 2.5; stop
