@@ -1,0 +1,3 @@
+#!/bin/bash
+# get FILE... - copies files from the emulator machine's shots/ to work/
+cd $HOME/tmp/pc-draft-cad-learn; exec rsync -q -e "ssh -o ClearAllForwardings=yes -o ControlPath=$PWD/work/ssh.sock" $(printf '$EMU_HOST:tmp/pc-draft-cad-learn/shots/%s ' "$@") work/

@@ -1,0 +1,3 @@
+#!/bin/bash
+# fetch [FILE] - copies the DOS disk's changed files here (back/) and lists one drawing
+cd $HOME/tmp/pc-draft-cad-learn; rsync -a -e "ssh -o ClearAllForwardings=yes -o ControlPath=$PWD/work/ssh.sock" $EMU_HOST:tmp/pc-draft-cad-learn/c/ back/; [ -z "$1" ] || python3 -I tools/dwg.py back/PCDCAD/$1

@@ -1,0 +1,22 @@
+#!/bin/bash
+# p < python - runs python on the emulator machine with s = the Hand (PC awake) and shot('x') to take pictures. They come back side by side as work/v.png. COLS, T=seconds allowed, SPEED=how fast the hand moves
+cd $HOME/tmp/pc-draft-cad-learn; mkdir -p work/run; exec 9>work/.lock; flock -n 9 || { echo "another run is still going"; exit 9; }
+{ cat <<'P'
+import sys,time,math,os; sys.path.insert(0,os.path.expanduser('~/tmp/pc-draft-cad-learn'))
+from studio import *
+try: from draft import *
+except ImportError: pass
+awake(1); s=globals().get('Draft',Hand)(speed=float(os.environ.get("SPEED","3")))
+open(D+'/shots/new.txt','w').close()
+def shot(n,box=None): im=grab(); (im.crop(box) if box else im).save(f'{D}/shots/{n}.png'); print(n,file=open(D+'/shots/new.txt','a'))
+try:
+P
+sed 's/^/    /'; cat <<'P'
+    pass
+except Problem as e: print('PROBLEM',e); shot('problem')
+finally: s.close(); awake(0)
+P
+} > work/run/run.py
+rsync -q -e "ssh -o ClearAllForwardings=yes -o ControlPath=$PWD/work/ssh.sock" *.py work/run/run.py $EMU_HOST:tmp/pc-draft-cad-learn/
+./r "SPEED=${SPEED:-3} timeout ${T:-110} python3 -u run.py"; rc=$?
+./r "L=\$(tr '\n' ' ' < shots/new.txt); [ -z \"\$L\" ] || python3 -I sheet.py v ${COLS:-2} \$L" && ./get v.png; exit $rc
