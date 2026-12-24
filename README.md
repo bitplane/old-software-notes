@@ -32,7 +32,7 @@ Each program that `oldcad` supports gets all five:
 | [Home Plan Pro 5.2.19](home-plan-pro/) | no, layout known | yes | yes | small cabin | [YouTube](https://youtu.be/2ZYfomkj8w0) |
 | [DesignCAD 3D MAX 12](designcad/) | no, layout mostly known | yes | yes | light tower | [YouTube](https://youtu.be/VlkwYFlq0cM) |
 | [ArCon+ 5.04](arcon/) | no, layout mostly known | yes | yes | bakery with a flat above | [YouTube](https://youtu.be/wrbU9-x54cY) |
-| [DesignWorkshop Lite 1.8](designworkshop/) | no, layout known | yes | yes | bird-watching hide on stilts | being recorded |
+| [DesignWorkshop Lite 1.8](designworkshop/) | no, layout known | yes | yes | bird-watching hide on stilts | made, not uploaded |
 | [CADKEY Light 7](cadkey-light/) | no, layout known | yes | yes | bearing stand | [YouTube](https://youtu.be/Iavknt5-ZH4) |
 | [Hullform 3.28A](hullform/) | no, layout known | yes | yes | rowing boat | being recorded |
 | T-Square | no, layout known | being checked | | | |
