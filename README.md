@@ -19,7 +19,7 @@ Each program that `oldcad` supports gets all five:
 
 | Program | Reader | Plain test data | Guide | Showpiece | Film |
 |---|---|---|---|---|---|
-| [X-CAD 2000](x-cad-2000/) | 2D yes, 3D no | yes, 3D model not read yet | yes | wind pump | made, not uploaded |
+| [X-CAD 2000](x-cad-2000/) | 2D yes, 3D no | yes, 3D model not read yet | yes | wind pump | [YouTube](https://youtu.be/cnmJWEe4sgk) |
 | [DraftChoice 2.15](draftchoice/) | no, layout known | made, not in oldcad yet | yes | covered wagon | [YouTube](https://youtu.be/uxTnX42DiwM) |
 | [ProtoCAD 3D 2.0](protocad-3d/) | no, layout known | made, not in oldcad yet | yes | chess pieces, being planned | being planned |
 | [DESI-III](desi-iii/) | no, layout known | being made | being written | | |
@@ -28,7 +28,7 @@ Each program that `oldcad` supports gets all five:
 | [ST-CAD 1.63](st-cad/) | no, layout known | yes | yes | oil lantern, being planned | being planned |
 | [GammaCAD 3.00](gammacad/) | no, layout known | yes | yes | steam locomotive | [YouTube](https://youtu.be/6FanjAWBDG0) |
 | [CadStd Lite](cadstd-lite/) | no, layout known | yes | yes | bicycle | [YouTube](https://youtu.be/dpI_GclaTEE) |
-| [CAD Vantage 1.00](cad-vantage/) | no, layout known | yes | yes | pocket compass | made, not uploaded |
+| [CAD Vantage 1.00](cad-vantage/) | no, layout known | yes | yes | pocket compass | [YouTube](https://youtu.be/XdqcH1w8A2Q) |
 | [Home Plan Pro 5.2.19](home-plan-pro/) | no, layout known | yes | yes | small cabin, being planned | being planned |
 | DesignCAD trial, EasyCAD, MegaCAD or VariCAD, whichever qualifies | layouts partly known | being checked | | | |
 
