@@ -1,0 +1,10 @@
+#!/bin/bash
+# mont OUT A B ... - joins pictures in work/ into one, two across, cut to the program's screen (640x400 at 74,36) unless FULL=1
+cd ~/tmp/introcad-learn/work; ulimit -v 1500000; python3 - "$@" <<'P'
+import sys,os
+from PIL import Image
+o,*n=sys.argv[1:]; n=[x for x in n if os.path.getmtime(x+'.png')>os.path.getmtime('run/run.py')]; box=None if os.environ.get('FULL') else (74,36,714,436)
+i=[Image.open(x+'.png').convert('RGB').crop(box) if box else Image.open(x+'.png').convert('RGB') for x in n]; w,h=i[0].size; c=Image.new('RGB',(w*2+4,(h+4)*((len(i)+1)//2)),(255,0,255))
+for k,x in enumerate(i): c.paste(x,((k%2)*(w+4),k//2*(h+4)))
+c.save(o+'.png')
+P

@@ -1,0 +1,5 @@
+#!/bin/bash
+# job < AmigaDOS commands - starts the Amiga once just to run them (the start-up script looks for SYS:cmd/job), and stops it
+cd ~/tmp/introcad-learn; { echo 'stack 20000'; echo 'failat 30'; cat; echo 'echo done >SYS:out/job.done'; } > work/run/job; rsync -q -e "ssh -o ClearAllForwardings=yes -o ControlPath=$PWD/work/ssh.sock" work/run/job EMU_HOST:tmp/introcad-learn/sys/cmd/job
+./r 'rm -f sys/out/job.done' </dev/null; NOFLOPPY=1 JIT=0 BOOT=1 ./up </dev/null
+./r 'for i in $(seq 90); do [ -e sys/out/job.done ] && break; sleep 1; done; ls sys/out/job.done; touch stop; sleep 3; rm -f sys/cmd/job' </dev/null
