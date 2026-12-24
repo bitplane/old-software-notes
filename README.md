@@ -20,14 +20,14 @@ Each program that `oldcad` supports gets all five:
 | Program | Reader | Plain test data | Guide | Showpiece | Film |
 |---|---|---|---|---|---|
 | [X-CAD 2000](x-cad-2000/) | 2D yes, 3D no | yes, 3D model not read yet | yes | wind pump | made, not uploaded |
-| [DraftChoice 2.15](draftchoice/) | no, layout known | made, not in oldcad yet | yes | covered wagon, being made | being recorded |
+| [DraftChoice 2.15](draftchoice/) | no, layout known | made, not in oldcad yet | yes | covered wagon | [YouTube](https://youtu.be/uxTnX42DiwM) |
 | [ProtoCAD 3D 2.0](protocad-3d/) | no, layout known | made, not in oldcad yet | yes | chess pieces, being planned | being planned |
 | [DESI-III](desi-iii/) | no, layout not known | being made | being written | | |
-| [NorthCAD-3D](northcad-3d/) | no, layout known | yes | yes | sailing boat | made, not uploaded |
-| [PC-Draft-CAD 3](pc-draft-cad/) | no, layout known | made, not in oldcad yet | yes | blacksmith's workshop, being made | being recorded |
+| [NorthCAD-3D](northcad-3d/) | no, layout known | yes | yes | sailing boat | [YouTube](https://youtu.be/gBHtIS_sZrs) |
+| [PC-Draft-CAD 3](pc-draft-cad/) | no, layout known | made, not in oldcad yet | yes | blacksmith's workshop | [YouTube](https://youtu.be/_kP7sEDUva4) |
 | [ST-CAD 1.63](st-cad/) | no, layout known | yes | yes | oil lantern, being planned | being planned |
-| [GammaCAD 3.00](gammacad/) | no, layout known | yes | yes | steam locomotive | made, not uploaded |
-| [CadStd Lite](cadstd-lite/) | no, layout known | yes | yes | bicycle | made, not uploaded |
+| [GammaCAD 3.00](gammacad/) | no, layout known | yes | yes | steam locomotive | [YouTube](https://youtu.be/6FanjAWBDG0) |
+| [CadStd Lite](cadstd-lite/) | no, layout known | yes | yes | bicycle | [YouTube](https://youtu.be/dpI_GclaTEE) |
 | [CAD Vantage 1.00](cad-vantage/) | no, layout known | made, not in oldcad yet | yes | pocket compass, being made | being recorded |
 | Home Plan Pro 5 (`home-plan-pro/`) | no, layout partly known | being made | being written | | |
 | DesignCAD trial, EasyCAD, MegaCAD or VariCAD, whichever qualifies | layouts partly known | being checked | | | |
