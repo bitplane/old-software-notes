@@ -1,0 +1,44 @@
+# chapter|id|line|extra seconds of picture after it
+Opening|a1|My horse threw a shoe a mile back. The smith's seeing to him now, so I've got a while to sit. I might as well draw the man's shop.|0
+Opening|a2|The program's P C Draft CAD. It ran under DOS, in nineteen ninety three. It draws flat plans, and mostly it goes by single keys.|0
+Walls|b1|Set the scale first. F six, then E. Mind that box, though. It types over the old number, and leaves the tail end of it behind.|0
+Walls|b2|Control and End clears it out. Then type it again. That's an eighth of an inch to the unit.|0
+Walls|b3|Put a grid down, a dot every six inches, and turn on snap. Now a line lands on the dots.|0
+Walls|c1|The walls are double lines. Make the gap a foot, and the lines an inch wide.|0
+Walls|c2|Point at a corner and press Alt and L. Point at the next one, right button. It asks how each end should finish. One runs the outside long, and stops the inside short.|0
+Walls|c3|Give the next wall the same, and there's your corner.|0
+Walls|c4|Go on round. Leave one gap for a door, and one for a window.|0
+Walls|c5|A box and a line will do for the window.|0
+Walls|c6|The door's wide enough to lead a horse in. An arc on each side shows which way it swings.|0
+Forge|d1|For small work, get up close. You can keep ten views, on Shift and the function keys. I've got the shop on one, and this on two.|0
+Forge|d2|Start a new layer for the fittings, and a new object called forge. What I draw now belongs to that.|0
+Forge|d3|There's the hearth, the flue at the back, and the fire with some coal on it.|0
+Forge|d4|The hood's up over your head, so that goes in dashes.|0
+Forge|d5|Back to the shop. Point where you want it, F three, M, and there it goes. Then R, and ninety, to put its back to the wall.|0
+Fittings|e1|Now the bellows. For a bent line, you give it both ends, then a place to pull it toward.|0
+Fittings|e2|Set it down with its nose to the fire.|0
+Fittings|e3|The anvil stands on a block. It's got a horn at one end to bend things round, and a square hole for his tools.|0
+Fittings|e4|He keeps two water barrels, so make one and copy it. F three, C, and there's the second.|0
+Fittings|e5|The bench goes under the window, so he can see what he's filing. That's a vice on the front.|0
+Fittings|e6|His iron's on a rack at the back. F two, P, gives you the last line over again.|0
+Fittings|e7|Draw the hammer big, where you can see it. Then S makes it half the size, once it's in place.|0
+Shoes|f1|A horseshoe's a smooth curve. Give it plenty of points. I tried one with three, and it didn't draw a thing.|0
+Shoes|f2|Four on the wall, and they're all the same shoe. There's one on the floor, turned. I believe that one's ours.|0
+Shoes|f3|And two at full size, up where the name goes.|0
+Floor|g1|It's brick underfoot, where the horse stands. Draw one small piece of it, and that's an object too.|0
+Floor|g2|Now erase it. It's gone off the sheet, but the program hangs on to it.|0
+Floor|g3|Alt and F, two corners, and pick brick off the list. It lays the whole patch.|0
+Words|h1|The figures get their own layer.|0
+Words|h2|Snap won't help you here. Press Alt and S, and that puts you on the dot. Do it at both ends, or your numbers come out a hair off.|0
+Words|h3|Twenty foot by eleven, and five for the door. Those are the program's figures, not mine.|0
+Words|h4|Write in what's what. T, the word, then the angle and the size.|0
+Words|h5|Then the title, a good deal larger.|0
+Words|h6|You get five kinds of lettering. Type the file name right. I got one wrong, and it spoiled the letters.|0
+Looking|i1|Here's what the layers are good for. Turn the fittings off, and it's an empty shop.|0
+Looking|i2|Turn them on, and he's back in business.|0
+Looking|j1|The colours don't mean much. They only show you what's picked. So for a proper look, I make it all white on blue.|0
+Looking|j2|Put the panel away too. Now you can see how he works. Out of the fire, one step to the anvil, and the water's close by.|3
+Cost|k1|Save that.|0
+Cost|k3|Every fitting in there has a name, so it can be priced. Leave the program, and write a list. The name, then what it costs.|0
+Cost|k4|Now it goes through the drawing, counts them, and adds it up. Seven shoes. It got the two by the title as well.|1
+Cost|k5|Sixty dollars and forty five cents, for everything in the place. He's calling me over. That's one shoe I owe him for, and I know what it cost.|2

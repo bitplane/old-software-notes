@@ -18,7 +18,7 @@ Each one is there as:
 
 ## Plain test drawings
 
-**EMPTY** - nothing. One nameless layer, no objects.
+**EMPTY** - nothing. No layers, no objects.
 
 **SHAPES** - one of each kind, first object at 14800,13100:
 
@@ -58,6 +58,6 @@ Each one is there as:
 
 Drawn at hand speed with the mouse.
 
-**SHED** - plan of a small shed, scale 0.125, 120 x 84 inches, lines of width 8: double walls with neat corners, a door, a bench, 4 pots (one object, 4 copies), a path filled with slabs, two dimensions, two texts. The width reads 119.5, because the snap didn't work on the dimension's points.
+**SHED** - plan of a small shed, scale 0.125, 120 x 84 inches, lines of width 8: double walls with neat corners, a door, a bench, 4 pots (one object, 4 copies), a path filled with slabs, two dimensions, two texts. The width reads 119.5, because the snap didn't work on the dimension's points. The one in oldcad's test data was drawn again with Alt-S, and reads 120.
 
 **ROSE** - a rosette: one petal (two bent curves and a line) in 8 turned copies, one stamen in 8, two thick circles.

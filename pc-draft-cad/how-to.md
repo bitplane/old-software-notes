@@ -142,7 +142,7 @@ A drawing is made of objects, which are groups of elements. This is the main ide
 | Remove a copy | F3 E, Y. The object stays in the file, and F3 P puts it back |
 | Make an object of loose elements | corner, F3 G, other corner, Enter, name. The origin is the second corner |
 | Save all objects as a library | F4 O S |
-| Use a library | F4 O L, then F3 A |
+| Use a library | F4 O L, then F3 A. Only one at a time: the next F4 O L asks whether to erase it |
 
 F3 commands leave the cursor on a whole pixel, see section 5.
 
@@ -203,7 +203,8 @@ Then S or L, and the name. Press Home and Ctrl-End first to clear the old name. 
 - Saving over a file asks "overwrite old file [Y/N]" after the name.
 - Loading asks "Erase current drawing [Y/N]" before the name, even when all is saved.
 - **Check a font's name before Enter.** After a name that doesn't exist, some letters were damaged, and after a second try the program stopped answering. The five fonts load well: SIMPLEX (thin), DUPLEX, SANS, TRIPLEX (heavy), SCRIPT.
-- **CAVE loses things:** joined-up lines and smooth curves lose their points, and then spoil the extents. Hidden layers come back shown, and the views are gone. Everything else came back. Reading a CAVE file **adds** it to the drawing that is open, so clear first.
+- **CAVE loses things:** joined-up lines and smooth curves lose their points, and then spoil the extents. Hidden layers come back shown, and the views are gone. A text with a semicolon in it breaks off there, and what comes after it is lost. In a mirrored object, two lines came back wrong. A drawing whose smooth curve was in a placed object hung the program when it was read back, both times. Reading a CAVE file **adds** it to the drawing that is open, so clear first.
+- **Don't save an empty drawing that you've just opened.** The program hangs, and the file grows without end. Draw something first.
 - **A library file holds only the objects of the current layer** (checked with three layers). Saving over an older, longer library leaves the end of the old one in the file.
 
 ## 13. Printing and other formats (F8)
