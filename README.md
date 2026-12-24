@@ -38,7 +38,7 @@ Each program that `oldcad` supports gets all five:
 | [T-Square 2.3 SS](t-square/) | no, layout known | yes | yes | belt drive, being planned | being planned |
 | [OCAD 6](ocad/) | no, layout known | yes | yes | water pipes on a farm, being planned | being planned |
 | [SURFCAM 6.1 demo](surfcam/) | no, layout known | yes, by its converter; the demo's own files are scrambled | yes | ventilator cowl, being planned | being planned |
-| IntroCAD 2.0 | no, layout known | being learned | | | |
+| [IntroCAD 2.0](introcad/) | no, layout known | yes | yes | plan of a bedroom, being planned | being planned |
 | VariCAD 9 trial | no, layout known | being learned, files stay private | | | |
 
 Next in line, all checked and able to save: PV Elite (pressure vessels), CC-SURVeyor (land surveys), Jw_cad, CADRE, Rad CAD, CAD/DRAW, FloorPlan 3D, DANCAD3D, MegaCAD, PrintCADD 3-D, TurboCAD 4, FastCAD 32, Easy Draft and MTcad. The demos of MaxonCAD, EasyCAD and Generic CADD 6 can't save, so they'd give a guide and a film, but no test data. The shared drawing model has to be reviewed before more readers are written, and `oldcad` stays private until there is something to show.
