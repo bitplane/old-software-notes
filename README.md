@@ -21,19 +21,19 @@ Each program that `oldcad` supports gets all five:
 |---|---|---|---|---|---|
 | [X-CAD 2000](x-cad-2000/) | 2D yes, 3D no | yes, 3D model not read yet | yes | wind pump | [YouTube](https://youtu.be/cnmJWEe4sgk) |
 | [DraftChoice 2.15](draftchoice/) | no, layout known | yes | yes | covered wagon | [YouTube](https://youtu.be/uxTnX42DiwM) |
-| [ProtoCAD 3D 2.0](protocad-3d/) | no, layout known | yes | yes | chess pieces | made, not uploaded |
+| [ProtoCAD 3D 2.0](protocad-3d/) | no, layout known | yes | yes | chess pieces | [YouTube](https://youtu.be/i8P2f0zrrNc) |
 | [DESI-III 6.03](desi-iii/) | no, layout known | yes | yes | stained glass window, being planned | being planned |
 | [NorthCAD-3D](northcad-3d/) | no, layout known | yes | yes | sailing boat | [YouTube](https://youtu.be/gBHtIS_sZrs) |
 | [PC-Draft-CAD 3](pc-draft-cad/) | no, layout known | yes | yes | blacksmith's workshop | [YouTube](https://youtu.be/_kP7sEDUva4) |
-| [ST-CAD 1.63](st-cad/) | no, layout known | yes | yes | oil lantern | made, not uploaded |
+| [ST-CAD 1.63](st-cad/) | no, layout known | yes | yes | oil lantern | [YouTube](https://youtu.be/vNAE1plgyaU) |
 | [GammaCAD 3.00](gammacad/) | no, layout known | yes | yes | steam locomotive | [YouTube](https://youtu.be/6FanjAWBDG0) |
 | [CadStd Lite](cadstd-lite/) | no, layout known | yes | yes | bicycle | [YouTube](https://youtu.be/dpI_GclaTEE) |
 | [CAD Vantage 1.00](cad-vantage/) | no, layout known | yes | yes | pocket compass | [YouTube](https://youtu.be/XdqcH1w8A2Q) |
-| [Home Plan Pro 5.2.19](home-plan-pro/) | no, layout known | yes | yes | small cabin | made, not uploaded |
-| [DesignCAD 3D MAX 12](designcad/) | no, layout mostly known | yes | yes | light tower | made, not uploaded |
-| [ArCon+ 5.04](arcon/) | no, layout mostly known | yes | yes | bakery with a flat above | made, not uploaded |
+| [Home Plan Pro 5.2.19](home-plan-pro/) | no, layout known | yes | yes | small cabin | [YouTube](https://youtu.be/2ZYfomkj8w0) |
+| [DesignCAD 3D MAX 12](designcad/) | no, layout mostly known | yes | yes | light tower | [YouTube](https://youtu.be/VlkwYFlq0cM) |
+| [ArCon+ 5.04](arcon/) | no, layout mostly known | yes | yes | bakery with a flat above | [YouTube](https://youtu.be/wrbU9-x54cY) |
 | [DesignWorkshop Lite 1.8](designworkshop/) | no, layout known | yes | yes | bird-watching hide on stilts | being recorded |
-| [CADKEY Light 7](cadkey-light/) | no, layout known | yes | yes | bearing stand | made, not uploaded |
+| [CADKEY Light 7](cadkey-light/) | no, layout known | yes | yes | bearing stand | [YouTube](https://youtu.be/Iavknt5-ZH4) |
 | Hullform | no, layout known | being checked | | | |
 | T-Square | no, layout known | being checked | | | |
 
