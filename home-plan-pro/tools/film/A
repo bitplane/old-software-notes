@@ -1,0 +1,98 @@
+#a2 the notice at the start, then a new plan
+s 1
+c 479 413
+s 2.6
+#a3 one inch to a dot
+c 540 233
+s 1.2
+shot a3
+c 636 299
+s 1.4
+#b1 snap to three inches
+c 615 501
+s .9
+c 326 206
+s .5
+c 486 206
+s .4
+dc 365 282
+t 3
+s .5
+shot b1
+c 411 367
+s .7
+#c1 the outer walls, 28 by 18 feet
+menu auto 159
+s .5
+w 60 24
+s .9
+t 28
+dc 431 323
+t 18
+s .4
+c 420 377
+s 1.2
+#c2 an inner wall, on the wrong side, and undo
+tool wall
+w 264 30 264 234
+s 1
+shot c2
+k u
+s .8
+#c3 space, then both inner walls
+k space
+w 264 30 264 234
+s .6
+w 270 150 390 150
+s .5
+#d1 tile in the washroom
+tool pattern
+s .8
+c 380 403
+s .3
+dc 567 181
+t 12
+dc 567 217
+t 12
+c 510 354
+s .8
+c 569 242
+s .6
+shot d1
+c 557 382
+s .5
+w 270 156 390 234
+s .6
+#d2 bricks for the stove
+tool pattern
+s .8
+c 380 387
+s .3
+c 510 354
+s .8
+c 437 266
+s .5
+c 557 382
+s .5
+w 66 162 114 210
+s .5
+#d3 boards for the porch
+tool pattern
+s .8
+c 380 355
+s .3
+c 490 141
+dc 567 181
+t 6
+c 510 354
+s .8
+c 557 254
+s .5
+c 592 354
+s .8
+c 485 194
+s .6
+c 557 382
+s .5
+w 60 240 396 312
+s .6

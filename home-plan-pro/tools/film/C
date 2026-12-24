@@ -1,0 +1,98 @@
+#h1 one post
+tool fill
+s .8
+c 479 80
+s .8
+c 497 290
+s .8
+w 60 306 66 306 66 312 60 312
+s .6
+w 60 312
+s .5
+#h2 clones, steps, bench
+tool clone
+s .3
+w 138 312 192 312 390 312
+s .4
+tool rect
+w 144 312 192 324
+s .3
+tool clone
+w 144 324
+s .4
+fig yard 2 3
+w 276 258
+s .5
+shot h2
+#i1 walls and roof from the front
+tool pattern
+s .8
+c 380 355
+s .3
+c 344 141
+s .3
+c 557 382
+s .4
+w 480 192 816 288
+s .5
+tool pattern
+s .8
+c 380 419
+s .3
+c 510 354
+s .8
+c 401 350
+s .5
+c 592 354
+s .8
+c 521 278
+s .5
+c 557 382
+s .4
+w 468 114 828 192
+s .5
+#i2 the porch floor and a step
+tool rect
+w 480 288 816 294
+s .3
+w 564 294 612 300
+s .3
+#i4 door and windows from the front
+fig doors 1 2
+w 588 249
+s .3
+fig w2 1 2
+w 522 228
+s .3
+fig w2 1 2
+w 648 228
+s .3
+fig w2 0 0
+w 738 222
+s .4
+#i5 posts, stovepipe, ground
+tool fill
+s .8
+c 479 80
+s .8
+c 497 290
+s .8
+w 480 192 486 192 486 288 480 288
+s .6
+w 480 288
+s .5
+tool clone
+s .3
+w 558 288 612 288 810 288
+s .4
+tool rect
+w 498 84 510 114
+s .3
+tool line
+k space
+k space
+s .3
+w 462 300 828 300
+s .5
+k Escape
+shot i3

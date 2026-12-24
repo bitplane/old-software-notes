@@ -1,0 +1,122 @@
+#j1 a layer for the sizes, and the question
+menu layers 74
+s .8
+t Sizes
+s .3
+k Return
+s 1
+w 200 100
+s .7
+w 620 60
+s .7
+c 540 304
+s 1
+shot j1
+c 393 212
+s .5
+#j2 blue, then the sizes of the plan
+c 804 524
+s .4
+c 804 524
+s .8
+shot j2
+c 542 393
+s .6
+shot j2b
+k space
+k space
+k space
+k space
+k space
+tool dim
+s .3
+w 60 -9 396 -9
+s .3
+w 60 9 264 9
+s .3
+w 264 9 396 9
+s .3
+w 42 312 42 240
+s .4
+w 42 24 42 240
+s .3
+w 414 24 414 150
+s .3
+w 414 150 414 240
+s .5
+#j3 sizes of the front
+w 450 114 450 192
+s .4
+w 450 300 450 192
+s .5
+k Escape
+s .3
+shot j3
+#j4 names
+tool fast
+s .4
+w 102 72
+t Kitchen
+k Return
+s .3
+w 126 144
+t Living
+k Return
+s .3
+w 306 129
+t Bedroom
+k Return
+s .3
+w 279 210
+t Washroom
+k Return
+s .3
+w 210 300
+t Porch
+k Return
+s .3
+w 630 324
+t Front
+k Return
+s .3
+k Escape
+s .4
+shot j4
+#k1 only the sizes, and all of it back
+menu layers 194
+s 1.8
+shot k1
+menu layers 177
+s 1
+shot k1b
+#k2 save
+menu file 169
+s 1.2
+shot k2
+#k3 closer, and back
+menu tools 57
+s .4
+w 258 144
+s .4
+w 402 246
+s 1.6
+shot k3
+k ctrl+s
+s 1.2
+shot k3b
+#k4 print, PDF, DXF
+c 20 37
+s .6
+m 60 272
+s .7
+m 60 220
+s .7
+m 60 246
+s 1
+shot k4
+k Escape
+k Escape
+k Escape
+s .4
+shot k5
+s 2

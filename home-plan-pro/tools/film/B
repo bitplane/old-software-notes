@@ -1,0 +1,100 @@
+#e1 the front door
+tool door
+w 84 240 120 240 102 210
+s .8
+shot e1
+#e2 two doors inside
+w 264 132 264 102 288 120
+s .4
+w 264 186 264 156 288 174
+s .5
+#e3 windows
+tool window
+w 96 27 132 27
+w 312 27 348 27
+w 393 72 393 108
+w 210 237 246 237
+w 306 237 330 237
+s .4
+k Escape
+#e4 save
+menu file 177
+s 1
+k ctrl+a
+t cabin
+s .3
+k Return
+s 1.2
+shot e4
+#f1 the wood stove, turned
+fig furn 3 4
+wm 90 186
+s .3
+turn 6
+s .3
+shot f1
+w 90 186
+s .7
+#f2 look at the door
+wm 102 222
+wm 114 207
+wm 90 222
+s .5
+#f3 move the door
+tool select
+wr 84 228
+s .8
+shot f3
+c 262 281
+s .8
+wm 120 222
+s .3
+wd 168 222
+s 1
+k Escape
+s .4
+#f4 another window
+tool window
+w 84 237 120 237
+s .4
+k Escape
+shot f4
+#g1 kitchen
+fig kit 1 0
+w 81 45
+s .3
+fig kit 0 1
+w 114 42
+s .3
+fig kit 2 2
+w 147 45
+s .3
+fig cab 0 2
+w 174 42
+s .4
+#g2 table, bed, love seat
+fig kit 3 5
+w 207 99
+s .3
+fig furn 2 4
+w 330 75
+s .3
+fig furn 2 1
+w 291 42
+s .3
+fig furn 0 1
+wm 216 186
+turn 2
+w 216 186
+s .4
+#g3 washroom
+fig bath 0 1
+w 372 216
+s .3
+fig bath 3 0
+w 318 174
+s .3
+fig bath 2 3
+w 354 168
+s .5
+shot g3

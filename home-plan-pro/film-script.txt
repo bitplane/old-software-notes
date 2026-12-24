@@ -1,0 +1,37 @@
+# chapter|id|line|extra seconds
+The job|a1|I'm going to build a small cabin. I want the plan settled before I buy any lumber, so I can count the walls, doors and windows, and somebody else can build from it.|0
+The job|a2|This is Home Plan Pro, for Windows, from twenty ten. You get thirty days to try it, and nothing I tried was held back. Start a New Plan.|0
+The job|a3|This sets the scale. For a cabin, each dot on the screen can be one inch. From here on it's all feet and inches.|0
+Walls|b1|First, Snap Settings. Turn it on, and make it three inches. Now a click can only land on an even three, and everything meets.|0
+Walls|c1|Auto Draw will do the outside in one go. Click a corner, then type the size. Twenty-eight feet by eighteen. You get four walls, six inches thick, with the studs marked in.|0
+Walls|c2|Then a wall inside, from top to bottom. The wall goes to one side of the line you draw. That's the side I didn't want. Press U, and it's gone.|0
+Walls|c3|The space bar flips it over, and it stays flipped for the next one. There's a bedroom, and a washroom.|0
+Floors|d1|Do the floors before the doors, because whatever you draw last lies on top. This is tile, a foot square. It's drawn to size, so you can count how many to buy.|0
+Floors|d2|Bricks go where the stove will stand.|0
+Floors|d3|And boards on the porch, six inches wide. You'll find them under siding. Stand it upright, then pick a color for the lines, and one for the wood.|0
+Doors and windows|e1|A door takes three clicks. The hinge, the latch, and the side it swings to. It opens up the wall, and writes down how wide it is.|0
+Doors and windows|e2|Two more inside, two foot six apiece.|0
+Doors and windows|e3|A window is two clicks, one at each end.|0
+Doors and windows|e4|Save it about now. It wants a name.|0
+Moving a door|f1|Figures are things already drawn for you. Here's a wood stove. The right button turns it a bit at a time. The left one sets it down.|0
+Moving a door|f2|Now you can see the trouble. That front door opens right against the stove.|0
+Moving a door|f3|So take the arrow, and click the door with the right button. Move Door. Then click twice where it ought to be. A door's easy to move while it's only a line.|0
+Moving a door|f4|The wall closes up behind it, and there's room for a window.|0
+Furniture|g1|The kitchen goes along the back. A refrigerator, the sink under the window, a range, and a piece of counter.|0
+Furniture|g2|Then a table, a bed, and a seat that faces the stove. They come in true sizes, so you find out now if there's room to walk around them.|0
+Furniture|g3|A shower, a toilet, and a basin.|0
+The porch|h1|The porch roof needs posts. Use Fill for a solid shape. Four corners, and click the last one again to finish.|0
+The porch|h2|Clone gives you another of whatever you drew last. That's three more posts. A step works the same way. And a bench to sit on.|0
+The front|i1|Next to the plan goes the front of the cabin, at the same scale. It's siding again, and this time it lies flat. Then shingles for the roof.|0
+The front|i2|The porch floor, and a step up to it.|0
+The front|i4|The doors and windows come as figures from the front, too. Each one goes where the plan says.|0
+The front|i5|It gets the same posts, a stovepipe, and a heavy line for the ground. The space bar goes through the kinds of line.|0
+Sizes|j1|The sizes get a layer of their own. It asks whether to work on that one now. You can click all over the plan, and nothing happens until you answer it. Yes.|0
+Sizes|j2|Make them blue. Click where a wall starts and where it stops, and it does the measuring. The whole length goes in first, then each room, or nobody will know where that inside wall stands.|0
+Sizes|j3|Nine feet from the ground to the eaves. Six and a half more of roof.|0
+Sizes|j4|Fast Text goes straight on the plan. Stay with one word at a time. I put in a space, then an R, and it opened up the colors on me.|0
+Keeping it|k1|The Layers menu can put away everything but the layer you're on. That's a good way to check the sizes. The line above it brings back the rest.|0
+Keeping it|k2|Save it from the File menu, and not from the keys.|0
+Keeping it|k3|Here's why. Magnify Area takes you up close. Now, Control and S won't save your work. It only fits the whole drawing back on the screen.|0
+Keeping it|k4|File will print it, too. Export writes a D X F, for some other drawing program.|0
+Keeping it|k5|Six walls, three doors, and six windows. Every wall has its size on it. That's a plan I can order lumber from.|1
