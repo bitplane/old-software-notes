@@ -3,7 +3,7 @@
 Everything was rehearsed, and then recorded, in the real program (OCAD 6.10) at normal hand speed. The seven scenes were played one after another from an empty program.
 
 - Coordinates are what the program shows at the bottom: millimetres on the sheet from its middle, which are metres on the ground at 1:1000.
-- "Hand" is how long the step took in seconds, without the parts that are cut. "Voice" is how long the words are. "Starts at" is the place in the finished film, which is **6:39** long with the end card.
+- "Hand" is how long the step took in seconds, without the parts that are cut. "Voice" is how long the words are. "Starts at" is the place in the finished film, which is **6:42** long with the end card.
 - The scenes are `scenes/s1.py` to `s7.py`, and `oc.py` plays them. Marks `(` and `)` stand round the parts that are cut.
 - **Cut out:** ten of the eleven colours, sixteen of the twenty symbols, the small pictures of the first three, some of the words, the sample pipe, valve and faucet in the key, and the windows that show folders.
 - **Menus** are opened with `Alt` and a letter, all through the film. After a click on the map, OCAD's menus don't open by mouse in Wine.
@@ -45,8 +45,8 @@ Everything was rehearsed, and then recorded, in the real program (OCAD 6.10) at 
 | h1 | Words on a line, curve tool, along the left of the lane. Type Water main, OK | 7.9 | 5.7 | 5:15.9 |
 | h2 | Words, straight tool: click and type House, Barn, Pond, Pasture, Yard, Shed, Shed | 10.2 | 3.1 | 5:22.1 |
 | h3 | Title. A piece of pipe, a valve and a faucet with their names. The numbers 1 to 5 with what each one shuts off | 42.0 | 11.7 | 5:26.7 |
-| h4 | North arrow, one click. Scale bar from 26.8 to 36.8, with 10 m. Frame, one drag from corner to corner | 16.0 | 10.6 | 5:46.7 |
-| h5 | Click the grid button. Redraw | 6.0 | 4.3 | 5:57.9 |
-| h6 | File > Save as (the window with folders is cut out). File > Print: EPS file, print scale 250, OK (window cut out) | 8.0 | 12.4 | 6:03.6 |
-| h7 | File > Export > DXF. Show the window, OK | 5.9 | 8.6 | 6:17.2 |
-| h8 | Move from valve 1 to the key, and hold the finished map | 5.2 | 5.9 | 6:26.3 |
+| h4 | North arrow, one click. Scale bar from 26.8 to 36.8, with 10 m. Frame, one drag from corner to corner | 16.0 | 10.6 | 5:50.1 |
+| h5 | Click the grid button. Redraw | 6.0 | 4.3 | 6:01.3 |
+| h6 | File > Save as (the window with folders is cut out). File > Print: EPS file, print scale 250, OK (window cut out) | 8.0 | 12.4 | 6:07.0 |
+| h7 | File > Export > DXF. Show the window, OK | 5.9 | 8.6 | 6:20.6 |
+| h8 | Move from valve 1 to the key, and hold the finished map | 5.2 | 5.9 | 6:29.7 |
