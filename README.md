@@ -36,8 +36,11 @@ Each program that `oldcad` supports gets all five:
 | [CADKEY Light 7](cadkey-light/) | no, layout known | yes | yes | bearing stand | [YouTube](https://youtu.be/Iavknt5-ZH4) |
 | [Hullform 3.28A](hullform/) | no, layout known | yes | yes | rowing boat | made, not uploaded |
 | [T-Square 2.3 SS](t-square/) | no, layout known | yes | yes | belt drive, being planned | being planned |
+| OCAD 6 | no, layout known | being learned | | | |
+| SURFCAM 6.1 demo | no, layout known | being learned | | | |
+| IntroCAD 2.0 | no, layout known | being learned | | | |
 
-Next in line: the demos of Generic CADD 6 (DOS), DynaCADD and Aegis Draw (Amiga). None of them can save, so they'd give a guide and a film, but no test data. The DesignCAD 2-D demo is only a slide show, and the ProCAD+ demo can't save. The shared drawing model has to be reviewed before more readers are written, and `oldcad` stays private until there is something to show.
+Next in line, all checked and able to save: PV Elite (pressure vessels), CC-SURVeyor (land surveys), Jw_cad, CADRE, VariCAD, Rad CAD, CAD/DRAW, FloorPlan 3D, DANCAD3D, MegaCAD, PrintCADD 3-D, TurboCAD 4, FastCAD 32, Easy Draft and MTcad. The demos of MaxonCAD, EasyCAD and Generic CADD 6 can't save, so they'd give a guide and a film, but no test data. The shared drawing model has to be reviewed before more readers are written, and `oldcad` stays private until there is something to show.
 
 ## Drawing programs
 
