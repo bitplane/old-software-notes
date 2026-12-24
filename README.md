@@ -39,16 +39,17 @@ Each program that `oldcad` supports gets all five:
 | [OCAD 6](ocad/) | no, layout known | yes | yes | water pipes on a farm | made, not uploaded |
 | [SURFCAM 6.1 demo](surfcam/) | no, layout known | yes, by its converter; the demo's own files are scrambled | yes | ventilator cowl | made, not uploaded |
 | [IntroCAD 2.0](introcad/) | no, layout known | yes | yes | plan of a bedroom | made, not uploaded |
-| [VariCAD 9 trial](varicad/) | no, layout known | yes, but they stay private | yes | hand crank of a winch | being recorded |
+| [VariCAD 9 trial](varicad/) | no, layout known | yes, but they stay private | yes | hand crank of a winch | made, not uploaded |
 | [CC-SURVeyor 4](cc-surveyor/) | no, layout known | yes | yes | field divided by a fence, being planned | being planned |
 | [Rad CAD 1.01](rad-cad/) | no, layout known | yes | yes | hand pump that moves | made, not uploaded |
 | [CADRE 1.02](cadre/) | no, layout known | yes | yes | shaking fan arm, being planned | being planned |
 | [PV Elite demo](pv-elite/) | no, layout known | yes | yes | column of a still, being planned | being planned |
 | PrintCADD 3-D 1.09 | no, layout known | being learned | | | |
 | Jw_cad 2.22B for DOS | no, layout known | being learned | | | |
+| FloorPlan 3D 7 trial | no, layout partly known | being learned | | | |
 | [DANCAD3D 2.5G](dancad3d/) | no, layout known | yes | yes | gate on a slope, being planned | being planned |
 
-Next in line, all checked and able to save: FloorPlan 3D, CAD/DRAW, MegaCAD, TurboCAD 4, FastCAD 32, Easy Draft and MTcad. The demos of MaxonCAD, EasyCAD and Generic CADD 6 can't save, so they'd give a guide and a film, but no test data. The shared drawing model has to be reviewed before more readers are written, and `oldcad` stays private until there is something to show.
+Next in line, all checked and able to save: CAD/DRAW, MegaCAD, TurboCAD 4, FastCAD 32, Easy Draft and MTcad. The demos of MaxonCAD, EasyCAD and Generic CADD 6 can't save, so they'd give a guide and a film, but no test data. The shared drawing model has to be reviewed before more readers are written, and `oldcad` stays private until there is something to show.
 
 ## Drawing programs
 
