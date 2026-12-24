@@ -47,7 +47,7 @@ Each program that `oldcad` supports gets all five:
 | PrintCADD 3-D 1.09 | no, layout known | being learned | | | |
 | Jw_cad 2.22B for DOS | no, layout known | being learned | | | |
 | FloorPlan 3D 7 trial | no, layout partly known | being learned | | | |
-| [DANCAD3D 2.5G](dancad3d/) | no, layout known | yes | yes | gate on a slope, being planned | being planned |
+| [DANCAD3D 2.5G](dancad3d/) | no, layout known | yes | yes | gate on a slope | being recorded |
 
 Next in line, all checked and able to save: CAD/DRAW, MegaCAD, TurboCAD 4, FastCAD 32, Easy Draft and MTcad. The demos of MaxonCAD, EasyCAD and Generic CADD 6 can't save, so they'd give a guide and a film, but no test data. The shared drawing model has to be reviewed before more readers are written, and `oldcad` stays private until there is something to show.
 
