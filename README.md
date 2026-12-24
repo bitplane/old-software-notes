@@ -31,7 +31,7 @@ Each program that `oldcad` supports gets all five:
 | [CAD Vantage 1.00](cad-vantage/) | no, layout known | yes | yes | pocket compass | [YouTube](https://youtu.be/XdqcH1w8A2Q) |
 | [Home Plan Pro 5.2.19](home-plan-pro/) | no, layout known | yes | yes | small cabin | made, not uploaded |
 | [DesignCAD 3D MAX 12](designcad/) | no, layout mostly known | yes | yes | light tower | made, not uploaded |
-| [ArCon+ 5.04](arcon/) | no, layout mostly known | yes | yes | bakery with a flat above, being planned | being recorded |
+| [ArCon+ 5.04](arcon/) | no, layout mostly known | yes | yes | bakery with a flat above | made, not uploaded |
 | DesignWorkshop Lite, or RFFlow | layout of DesignWorkshop known | being checked | | | |
 | [CADKEY Light 7](cadkey-light/) | no, layout known | yes | yes | bearing stand, being planned | being planned |
 
