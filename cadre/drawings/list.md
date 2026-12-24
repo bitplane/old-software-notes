@@ -1,7 +1,7 @@
 # Our models for CADRE
 
 Lengths are in mm, forces in N and masses in tonnes, unless the table says otherwise. The "bar" is steel, 40 wide and 60 high.
-All typed by us. `.FEM` is the model and `.DTA` the results. The same files are in oldcad's test data, where every number is listed.
+All made by us, 21 typed and `EDITED` changed on the screen. `.FEM` is the model and `.DTA` the results. The same files are in oldcad's test data, where every number is listed.
 
 | File | What is in it | What comes out |
 |---|---|---|
@@ -25,7 +25,7 @@ All typed by us. `.FEM` is the model and `.DTA` the results. The same files are 
 | `OFFSETM` | The bar, 800 along X and then 600 along Z, fixed at the start. 0.08 t at node 3, with its centre at 950, -120, 680 instead of the node's 800, 0, 600, and moments of inertia of 300, 500 and 900. 0.02 t at node 2 | 5.42688 and 5.74087 |
 | `GANTRY1` | A gantry for lifting an engine: a beam of 2400 at a height of 2200, on two pairs of legs that stand 1200 apart. All of it in square steel tube, 40 x 40 x 3. 3500 N in the middle. The feet at one end can slide in X | the middle goes down 48.2532: too weak |
 | `GANTRY2` | The same with a beam of 50 x 100 x 4 | the middle goes down 3.43472 |
-| `EDITED` | `GANTRY2` changed in the program's screen editor: the beam split at node 100, a new beam from node 1 to 6, a loose node 101, and another EIz for the beam | the largest movement is 6.52334 |
+| `EDITED` | `GANTRY2` changed in the program's screen editor: the beam split at a new node 100, which was then pulled down to 595.3307, 1570.545, a new beam from node 1 to 6, a loose node 101, and another EIz for the beam | the largest movement is 6.52334 |
 | `ROOF1` | A roof of 6000 wide and 2000 high: two rafters of 50 x 125 and a tie of 50 x 100, in softwood. 2700 N down at nodes 2, 3 and 4 | the tie goes down 14.9207, the middle of the rafters 10.9874 |
 | `ROOF2` | The same with four webs of 50 x 75, pinned at their ends | the largest movement is 1.41445 |
 

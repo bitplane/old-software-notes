@@ -8,7 +8,7 @@ It works out how frames of straight beams bend under loads, and how they vibrate
 
 Shareware for evaluation, $62 to register in 1996. It may be passed on whole and unchanged. The package says that business users must register within 30 days. Without registering there is no DXF, no unit converter and no tool that works out sections. Nothing else is missing: it solves, saves and prints.
 
-**The start counter.** Every start shows "You have evaluated CADRE n times before". It went from 0 to 17 here, one for each start, and nothing changed. No limit was seen or read about.
+**The start counter.** Every start shows "You have evaluated CADRE n times before". It went from 0 to 18 here, one for each start, and nothing changed. No limit was seen or read about.
 
 ## Starting
 
@@ -16,7 +16,7 @@ Shareware for evaluation, $62 to register in 1996. It may be passed on whole and
 
 1. "Do you accept this agreement?" Yes.
 2. The title picture stays until New or Open. The first New, Open or model brings a notice about registering. OK.
-3. `CADRE.EXE C:\WORK\NAME.FEM` opens a model at once, without the file window.
+3. `CADRE.EXE C:\WORK\NAME.FEM` opens a model at once, without the file window. The same model is then at the bottom of the File menu, and opens from there without it too.
 
 ## Units
 

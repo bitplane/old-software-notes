@@ -1,0 +1,10 @@
+#!/bin/bash
+# again NAMES... - (EMU_HOST) open each saved model again without a file window: a copy, NOW.FEM, is the last model in the File menu, and each model takes its place in turn
+export PATH=$HOME/tmp/cadre-learn/tools:$PATH; cd ~/tmp/cadre-learn; W=box/pfx/drive_c/work; mkdir -p screen; wake; stop; calm 14 || exit 1; cut -c1-20 /proc/loadavg
+c(){ crashed && { echo "CRASH $1"; exit; }; }
+cp $W/$1.FEM $W/NOW.FEM; start "C:\\CADRE\\CADRE.EXE" "C:\\WORK\\NOW.FEM"; shot counter; c start; m k:Return w:1.5 settle; c agree; m k:Return w:1.5 settle; c notice
+R="985,129 985,129 985,129 985,129 985,129 985,94 985,94"
+for n in "$@"; do cp $W/$n.FEM $W/NOW.FEM; m k:alt+f w:.5 k:1 w:1.2 settle; c $n; shot $n-again; mv shots/$n-again.png screen/$n-again.png
+ case $n in SPACE|TURNED|PINS|HALFPIN|LOADS6|GANTRY*|OFFSETM|IDENTS|EDITED) m $R w:.8 settle; shot $n-turned; mv shots/$n-turned.png screen/$n-turned.png; m 574,160 w:.6 settle;; esac
+ echo "$n done"; done
+nap
