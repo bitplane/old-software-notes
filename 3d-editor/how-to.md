@@ -107,6 +107,8 @@ Copy `!3DEditor` from it into `hostfs/`. A folder whose name starts with `!` is 
 **Sweep.** The line down the middle is the y axis. Points go to the left of it. The result starts at the left and goes round.
 
 - The y shift is for every face, not for the whole turn. 8 faces with 60 climb 480.
+- The drawing space ends at about x -616 to 616 and y -467 to 467, at any zoom. Draw bigger or smaller and use Scale.
+- A point on the middle line needs the lock, and a click slightly to the left of the line.
 - 720 degrees with 20 faces and a y shift of 10 makes two turns of a spiral.
 
 **Mesh.** Select planes and press Ctrl-I. Corners in the same place become one point. In the Mesh tool: new plane, delete plane, snap together, split apart.
@@ -136,6 +138,8 @@ The maker's empty scene has pieces of the program's own code in its spare bytes,
 - **Delete, in the menu beside an object's name**, asks whether you're sure. After Delete, the program is gone from the bar, without a message.
 - Make root puts up a box with "1" in it. The object is the main one after that, at number 0 in the file.
 - An object placed inside itself didn't show, and nothing else happened. We didn't look into the file.
+- **A sweep that starts where the last one started loses its first point.** A stool with its foot at -150,0 came out without a foot, after a cord that began at -150,0. It did so four times out of four, at any speed. After a cord from -100,0 the foot was there.
+- Making a new colour doesn't paint the selected item. Pick the colour from the list afterwards.
 - "Convert to mesh" is always grey.
 - The arrow in the colour box, for going to another colour, mixes up the surface type.
 - OK on a shiny colour copies the specular values into the transmission. `shiny1` and `shiny2` show it.
