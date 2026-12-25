@@ -1,0 +1,5 @@
+#!/bin/bash
+# r PICTURE [CROP] WORDS... - (laptop) runs m WORDS on the build machine, takes a picture and fetches it
+n=$1; shift; c=1024x740+0+0; [[ $1 =~ ^[0-9]+x[0-9]+\+ ]] && { c=$1; shift; }
+ssh HOST "cd ~/tmp/mtcad-learn; bash tools/m $(printf '%q ' "$@"); sleep ${S:-.5}; import -display :481 -window root -crop $c +repage +dither -colors 128 PNG8:shots/$n.png" 2>&1 | grep -v -E '^bind|channel_setup'
+scp -q HOST:tmp/mtcad-learn/shots/$n.png ~/tmp/mtcad-learn/shots/ 2>/dev/null

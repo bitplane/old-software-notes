@@ -1,0 +1,19 @@
+#!/bin/bash
+# m WORDS... - small mouse and key language: "x,y" click; "r:x,y" right click; "d:x,y" double; "m:x,y" move; "t:text"; "k:key"; "w:secs"; "drag:x,y:x,y"; "shot:name"
+export DISPLAY=:481
+for a in "$@"; do case $a in
+ M:*) c=${a#M:}; mx=(0 18 53 81 115 162 203 237 271 306 341 375 413 457 491); xdotool mousemove ${mx[${c%%,*}]} 37 click 1; sleep .3; q=${c#*,}; xdotool mousemove $((mx[${c%%,*}]+20)) $((57+17*(${q%%,*}-1))); sleep .15; xdotool click 1; sleep .4;;
+ abs:*) xdotool key asterisk; sleep .35; xdotool type --delay 15 -- "${a#abs:}"; xdotool key Return; sleep .3;;
+ r:*) c=${a#r:}; xdotool mousemove ${c/,/ }; sleep .1; xdotool click 3;;
+ d:*) c=${a#d:}; xdotool mousemove ${c/,/ }; sleep .1; xdotool click --repeat 2 --delay 80 1;;
+ m:*) c=${a#m:}; xdotool mousemove ${c/,/ };;
+ drag:*) IFS=: read _ p q <<<"$a"; xdotool mousemove ${p/,/ }; sleep .1; xdotool mousedown 1; sleep .1; xdotool mousemove ${q/,/ }; sleep .15; xdotool mouseup 1;;
+ p:*) IFS=, read x y <<<"${a#p:}"; xdotool mousemove ${PT:-300 400}; sleep .1; xdotool click 3; sleep .45; xdotool type --delay 20 -- "$x"; xdotool key Tab; xdotool type --delay 20 -- "$y"; sleep .1; xdotool key Return; sleep .15;;
+ a:*) c=${a#a:}; xdotool key alt+${c:0:1}; sleep .25; for ((i=1;i<${#c};i++)); do xdotool key ${c:i:1}; sleep .2; done;;
+ v:*) xdotool key ctrl+a; xdotool type --delay 20 -- "${a#v:}"; xdotool key Return;;
+ t:*) xdotool type --delay 25 -- "${a#t:}";;
+ k:*) xdotool key ${a#k:};;
+ w:*) sleep ${a#w:};;
+ shot:*) import -display :481 -window root +dither -colors 200 PNG8:$HOME/tmp/mtcad-learn/shots/${a#shot:}.png;;
+ *,*) xdotool mousemove ${a/,/ }; sleep .1; xdotool click 1;;
+ *) echo "what is $a?" >&2; exit 1;; esac; sleep .2; done

@@ -1,0 +1,3 @@
+#!/bin/bash
+# dl OUT ITEMS... - (laptop) dlg.sh on the build machine, then fetch
+ssh HOST "bash ~/tmp/mtcad-learn/tools/dlg.sh $*" 2>&1 | grep -v -E '^bind|channel_setup'; scp -q HOST:tmp/mtcad-learn/shots/$1.png ~/tmp/mtcad-learn/shots/ 2>/dev/null

@@ -1,0 +1,4 @@
+#!/bin/bash
+# go PICTURES... - (laptop) runs the Python lines on standard input with mt.py on the build machine (up to 9 minutes), then fetches the named pictures
+{ echo 'import sys,os; sys.path.insert(0,os.path.expanduser("~/tmp/mtcad-learn/tools")); from mt import *'; cat; } | ssh HOST 'cat > ~/tmp/mtcad-learn/job.py; [ -f ~/tmp/mtcad-learn/app.pid ] && kill -0 $(cat ~/tmp/mtcad-learn/app.pid) || { echo "program is not running"; exit 1; }; timeout ${T:-560} python3 -u -I ~/tmp/mtcad-learn/job.py' 2>&1 | grep --line-buffered -v -E '^bind|channel_setup'
+for n in "$@"; do scp -q HOST:tmp/mtcad-learn/shots/$n.png ~/tmp/mtcad-learn/shots/ 2>/dev/null; done
