@@ -2,7 +2,7 @@
 import base64,ctypes,math,os,random,sys,time,zlib
 import numpy as np
 from PIL import Image
-D=os.path.expanduser('~/tmp/jw-cad-learn')
+D=os.path.expanduser('~/tmp/jw-cad-film')
 class XImage(ctypes.Structure): _fields_=[(n,ctypes.c_int) for n in('width','height','xoffset','format')]+[('data',ctypes.POINTER(ctypes.c_char))]+[(n,ctypes.c_int) for n in('byte_order','bitmap_unit','bitmap_bit_order','bitmap_pad','depth','bytes_per_line','bits_per_pixel')]
 X=ctypes.CDLL('libX11.so.6'); T=ctypes.CDLL('libXtst.so.6'); P=ctypes.c_void_p
 X.XOpenDisplay.restype=P; X.XDefaultRootWindow.restype=ctypes.c_ulong; X.XDefaultRootWindow.argtypes=[P]
@@ -76,7 +76,7 @@ def lines(im=None,box=(0,0,640,480)):
 class Hand:
     """the mouse and keyboard, moving at a person's speed. Positions are pixels of the program's own 640x480 screen"""
     def __init__(s,speed=1.0,seed=5):
-        s.speed=speed; s.r=random.Random(seed); s.x,s.y=320,240
+        s.speed=speed; s.rnd=random.Random(seed); s.x,s.y=320,240
         try: s.x,s.y=map(float,open(D+'/pos.txt').read().split())
         except (OSError,ValueError): pass
     def close(s): open(D+'/pos.txt','w').write(f'{s.x} {s.y}')
@@ -89,13 +89,13 @@ class Hand:
     def move(s,x,y,pace=1.0,curve=1.0):
         x0,y0=s.x,s.y; d=math.hypot(x-x0,y-y0)
         if d<.3: return s.put(x,y)
-        t=(.16+.16*math.log2(1+d/14))/s.speed/pace; n=max(3,int(t/.0165)); bend=s.r.uniform(-.07,.07)*d*curve; nx,ny=-(y-y0)/d,(x-x0)/d; t0=time.time(); pk=s.r.uniform(.9,1.15)
+        t=(.16+.16*math.log2(1+d/14))/s.speed/pace; n=max(3,int(t/.0165)); bend=s.rnd.uniform(-.07,.07)*d*curve; nx,ny=-(y-y0)/d,(x-x0)/d; t0=time.time(); pk=s.rnd.uniform(.9,1.15)
         for i in range(1,n+1):
             u=(i/n)**pk; e=u*u*u*(10-15*u+6*u*u); b=math.sin(math.pi*e)*bend; s.put(x0+(x-x0)*e+nx*b,y0+(y-y0)*e+ny*b)
             w=t0+t*i/n-time.time()
             if w>0: time.sleep(w)
         s.put(x,y)
-    def pause(s,a=.12,b=.25): time.sleep(s.r.uniform(a,b)/s.speed)
+    def pause(s,a=.12,b=.25): time.sleep(s.rnd.uniform(a,b)/s.speed)
     def button(s,b,on): T.XTestFakeButtonEvent(dpy(),b,on,0); X.XFlush(dpy())
     def press(s,b=1): s.button(b,1); time.sleep(.09); s.button(b,0)
     def click(s,x,y,b=1,pace=1.0): s.move(x,y,pace); s.pause(); s.press(b); s.pause()
@@ -113,7 +113,7 @@ class Hand:
             if c in SHIFTED: s.key('Shift_L+'+NAMES.get(SHIFTED[c],SHIFTED[c]))
             elif c.isupper(): s.key('Shift_L+'+c.lower())
             else: s.key(NAMES.get(c,c))
-            time.sleep(s.r.uniform(.02,.09)/s.speed)
+            time.sleep(s.rnd.uniform(.02,.09)/s.speed)
 def awake(on):
     """wakes the PC, or freezes it so that it uses no processor"""
     p=open(D+'/pids').read().split()
@@ -201,3 +201,13 @@ class Jw(Hand):
     def at(s,x,y): f,a,b=s.z; return 380.5+(x-a)*f,243.5-(y-b)*f
     def Lz(s,x,y): s.click(*s.at(x,y)); time.sleep(.25)
     def Rz(s,x,y): s.click(*s.at(x,y),3); time.sleep(.25)
+    # the same as R, L, M for a sheet W mm wide shown whole: A4 is 297
+    f=518/297
+    z=eval(open(D+'/z.txt').read()) if os.path.exists(D+'/z.txt') else (1,0,0)
+    def paper(s,W): s.f=518/W
+    def p(s,x,y): return 120.8+s.f*x,462-s.f*y
+    def r(s,x,y): s.click(*s.p(x,y),3); time.sleep(.25)
+    def l(s,x,y): s.click(*s.p(x,y)); time.sleep(.25)
+    def win(s,x1,y1,x2,y2):
+        s.whole(); s.key('space'); s.l(x1,y1); s.l(x2,y2); time.sleep(.6); s.z=(min(518/abs(x2-x1),448/abs(y2-y1)),(x1+x2)/2,(y1+y2)/2)
+        open(D+'/z.txt','w').write(repr(s.z))

@@ -1,0 +1,28 @@
+# chapter|id|line|extra seconds
+The job|a1|I'm going to build a tall shed near a vegetable bed. Before the posts go in, I want to know where it can stand so the bed keeps its sun.|0
+The job|a2|The bed runs along the north fence, so the shed has to go on the south side. That's where the sun is.|0
+The job|a3|This is Jw_cad, a free drafting program from Japan, for DOS, from nineteen ninety-eight. The screen is in Japanese, but the keys are all you need, and I'll name each one.|0
+Two buttons|b1|The left column of commands takes small letters, and the right column takes capitals. So a small c moves something, and a capital C copies it.|0
+Two buttons|b2|The best thing in it is the mouse. Click left, and the point goes right where you clicked. Click right, and it jumps to the nearest corner, or to a dot on the grid. I draw with the right button.|0
+Two buttons|b3|The sheet is A four, at one to a hundred. You type real sizes, in millimeters.|0
+Two buttons|b4|Those sixteen buttons are layers. Right click one to draw on it. Left click another to put it out of sight.|0
+The bed|c1|Capital B is a box. Press one, and type the size. Six meters by two.|0
+The bed|c2|A cabbage is a circle. Copy it half a meter over, and then every three you press plants another one.|0
+The bed|c3|Now watch out for Escape. I only meant to get out of the copying, and it took a whole row with it. Escape is undo here. To leave a command, pick the next one.|0
+The bed|c4|A fence goes around it, and a line up the side shows which way is north. Small s, five, one, four, and click its end.|0
+The shed|d1|The shed is three meters by two. The roof slopes both ways, so I draw two boxes that share the ridge.|0
+The shed|d2|So far that's flat. S, five, one, one. Then it asks how high each corner is, and that's in meters. The walls are two point two. A right click gives the next corner the same. The ridge is three.|0
+The shed|d3|Backspace, then five, shows what it understood. It has the roof right.|0
+The shadow|e1|This first place is a meter from the bed. S, five, two, two draws the shadow for every hour from eight to four. That's at thirty-six degrees north, on the shortest day of the year.|0
+The shadow|e2|I don't take its word for it. At noon that day the sun is thirty and a half degrees up, so a three-meter ridge throws five meters and eight centimeters. Q measures it. That's right, and it falls to the north.|0
+The shadow|e3|Noon here means the sun is due south, whatever the clock says.|0
+The shadow|e4|Farther north, the shadows get longer. Press four and then three, and type your own latitude, anything from twenty-five to forty-six.|0
+How many hours|f1|Those lines don't say how long the bed sits in the shade. S, five, three, two does. It goes through the day a minute at a time.|0
+How many hours|f2|Then two draws the edge of two hours, and four the edge of three. Inside a line, you get at least that much shade. All of the bed is in the first one, and most of it is in the second.|0
+Another place|g1|So I move the shed back, and turn its narrow end to the bed. Start the box with the right button, or the heights stay behind. Seven, three, one puts the copy on the new layer. Six turns it, ninety degrees.|0
+Another place|g2|Now it's four meters away. The noon shadow still touches the bed, but it doesn't stay there. The two-hour line stops short of it.|0
+Another place|h1|And that's the worst day there is. The same page has a key for the season. Press four, and it's the first day of spring, or of fall. The shadows stop a little over two meters from the shed, all day long, and the bed gets none.|2
+On paper|i1|Capital S puts a size on it, and two is for up and down. Four thousand millimeters, from the bed to the wall.|0
+On paper|i2|The door goes at the other end, by the gate.|0
+On paper|j1|Q, one, one saves it. Q, one, six, one writes D X F, for other programs. That goes by the scale of the first group of layers. A group with another scale comes out the wrong size.|0
+On paper|j2|I can lay that out with a tape. Four meters from the bed, narrow end first. At thirty-six degrees north, the cabbages won't lose two hours of sun on any day of the year.|1.5
