@@ -22,6 +22,7 @@ Found out by running it. *(read)* marks what was only read on its screen or in i
 - Wine 9.0, 32-bit, Windows folder of its own, no network and no `z:` drive. The locale is `pl_PL.UTF-8`, or the Polish letters come out wrong.
 - One Wine desktop of 1024x768 on a hidden display. `tools/boot.sh`, then `tools/app.sh`.
 - It shows its title for some seconds, and a click takes that away.
+- For the film the desktop is 1440x960, and `tools/film/mg.py` has the positions for that. The first view is then 3.78 pixels to the mm too, with 0,0 near 114, 925.
 - At the first view, a drawing position X, Y is at pixel 90 + 3.78 X, 734 − 3.78 Y. About 247 by 178 mm are in view. After "all" with `a` this no longer holds.
 
 ## 4. Working it with a script
@@ -33,6 +34,8 @@ Found out by running it. *(read)* marks what was only read on its screen or in i
 - **Never press a letter after clicking a grey menu entry.** The menu is still open. Our `k` picked Kasowanie, and the program asked whether to delete a file. It had no file to delete.
 - Right clicks leave a command one step at a time. Two or three bring back the main buttons. The button MENU GŁÓWNE does it at once.
 - Boxes open at the top left, over the buttons.
+- `new` while a box is open leaves the old drawing in place. Check that the sheet is empty.
+- Escape doesn't close the box for line styles. Its own `powrót` does.
 - The editor for text blocks can end up behind the main window after Escape or a click elsewhere. Then nothing answers. Leave it with its own `O.K.`.
 
 ## 5. What the commands ask
@@ -51,6 +54,7 @@ Found out by running it. *(read)* marks what was only read on its screen or in i
 | Text block | editor, `O.K.`, the place, and a box at the end |
 | Hatching | box: pattern, `Skala`, `Kąt`. Then click inside, click each hole, right click |
 | Dimension | box: kind and look. Then two points and the place of the line |
+| Diameter with a pointer | the circle, then the bend of the pointer, then the place of the number |
 | Chain and base dimensions | first two points, the place, then only one more point and a click each time |
 | Stretch | two corners of a window, the point to take hold of, where it goes |
 | Move, mirror, turn, scale | pick, right click, box with `n`, then the points or the angle |
@@ -62,6 +66,7 @@ Found out by running it. *(read)* marks what was only read on its screen or in i
 
 - Rectangles and polygons turn into single lines. Curves turn into points.
 - A dimension holds no link to what it measures. Stretching with a window moves it along and writes the new number. Scaling by 2 leaves the number as it was.
+- **A copy takes the colour, width, style and layer that are set at the time**, not those of the shape it came from. Centre lines turn into plain lines that way.
 - A hatching has an outline of its own. Stretching fills it again.
 - A symbol goes into the drawing as its shapes, plus a record with the whole path of its file. When we stretched a rail with five pegs, the last peg moved by 30, and its record still had the old place.
 - Choosing a paper size puts the program's own frame into the drawing. **Don't share such a drawing.**
@@ -71,8 +76,8 @@ Found out by running it. *(read)* marks what was only read on its screen or in i
 ## 7. Other programs
 
 - **DXF**, `WDXF5.EXE`: Rysunek, `PRT -> DXF`. It asks for the drawing, then for the new name. `DXF -> PRT` read our own file back. The picture is the same, with the dimension as loose lines and a text.
-- **DWG**, `DWG\WDWG.EXE`: the menu `ACAD wersja ?` has 2.5, 2.6, 9, 10, 11 and 12. It writes all six. We didn't read a DWG.
-- **Plot**, `PLOT\WPLOT5.EXE`: load, answer the scale and the angle, click the place, then the button for an HPGL file. A box gives a pen and a width for each colour. 40 units are 1 mm, and 0,0 is in the middle of the sheet. Letters are strokes.
+- **DWG**, `DWG\WDWG.EXE`: the menu `ACAD wersja ?` has 2.5, 2.6, 9, 10, 11 and 12. It writes all six. Reading back, it measures every dimension again: the 40 over 80 mm became 80.00, tolerances and the Ø were gone, and Ø16 became R16.00. The letters "40" are in the file all the same. A file for 2.5 came back without dimensions, and one time the program hung on it.
+- **Plot**, `PLOT\WPLOT5.EXE`: load, answer the scale and the angle, click the place, then the button for an HPGL file. A box gives a pen and a width for each colour. 40 units are 1 mm, and 0,0 is in the middle of the sheet. Letters are strokes. Choose the sheet in the menu Ploter before you place anything, or the placed drawing stays where it was. The first click after its message about the missing printer does nothing. Return answers the box for the scale, but the one for the angle needs a click on OK.
 
 ## 8. Not tried
 

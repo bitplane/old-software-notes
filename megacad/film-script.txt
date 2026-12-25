@@ -1,0 +1,33 @@
+# chapter|id|line|extra seconds
+The job|a1|The pin on a gate hinge has worn the eye out of round, and now the gate sags. The eye gets reamed out clean, and a bush turned to fill the gap. Whoever turns it needs a drawing.|0
+The job|a2|The new pin is sixteen millimeters, and the eye gets reamed to twenty-two. That leaves about three millimeters of bronze all the way around, and a flange at one end, so it can't slip through.|0
+The job|a3|This is MegaCAD L T, for Windows, from nineteen ninety-seven. It's the Polish one. Most of the buttons are pictures, so I'll tell you where each one is.|0
+The bottom line|b1|Keep an eye on the gray line at the bottom. L is the left mouse button, and P is the right one. It always says what each of them does next.|0
+The bottom line|b2|Past that, MODUS is how you pick a spot. Press G, and it says siatka. That's the grid, and this one steps a millimeter at a time.|0
+The bottom line|b3|Powrót, next to the P, means back. When you're done with something, that's the way out.|0
+From the end|c1|First, the bush from the flange end. The circle is a little past halfway down, on the right. Click the middle, and then the edge. The flange is thirty-two across, and the bore is sixteen.|0
+From the end|c2|The body is behind the flange, so from here it's hidden. The strip across the top sets how lines look, and style two is dashes. The body is twenty-two.|0
+Cut in half|d1|Next to it goes the bush cut in half the long way. The top button on the right is for lines. I only need the upper half. The flange is five thick, and the body's thirty long.|0
+Cut in half|d2|The end that goes in first gets its corner taken off, so it starts into the eye straight. Click EDIT at the top, and the buttons change. The cut corner is the last one down, on the right. One millimeter each way. Now click the two lines.|0
+Cut in half|d3|The lower half is a mirror image. That's the button with the red line between two shapes. Put a window around the half, and click right twice to say that's enough.|0
+Cut in half|d4|Then give it two points on the middle line. N is how many copies to make. One.|0
+Cut in half|d5|Two more lines close the ends of the bore.|0
+Cut in half|d6|Slanted lines show where the metal was cut through. That's the striped box, low on the left. Pick a pattern, then the solid red shape, which stands for a whole area. Click inside both pieces, and click right.|0
+Cut in half|d7|The center lines are style four, a long dash and a short one, in a color of their own.|0
+The sizes|e1|The sizes go on layer two. That way I can shut them off, and look at nothing but the bush.|0
+The sizes|e2|Sizes are right under the hatching button. H is for one that runs across. Click one end, then the other, and then where the number goes. You don't type the number, it measures.|0
+The sizes|e3|V is for up and down. This one, first, puts the sign for a diameter in front of the number. Thirty-two for the flange.|0
+The sizes|e4|The bush gets pressed in, so it has to be a hair bigger than the hole. Here's the button for a tolerance. At least twenty-two thousandths of a millimeter over. At most, thirty-five. The eye itself gets reamed to no more than twenty-one over.|0
+The sizes|e5|The bore goes the other way. It's about a tenth to two tenths over sixteen, so the pin turns, even with some dirt in there.|0
+The sizes|e6|What you can't measure goes in a note. Bronze, make one, and how much comes off that corner. Then I save it.|0
+Too short|f1|Now I've measured the eye again, and it's forty long. I drew thirty.|0
+Too short|f2|I won't start over. EDIT again, and stretch is about halfway down, on the right. Two corners make a window around the end that has to move.|0
+Too short|f3|Then a point to grab it by, and the same point ten millimeters over.|2
+Too short|f4|The bush got longer, and the hatching filled itself in. And look at the numbers. The thirty is a forty now, and the thirty-five's a forty-five. I never touched them.|1
+Too short|f5|But that's only because they were in the window. Move one line by itself, and its number stays behind.|0
+Twice the size|g1|Now for the one that can fool you. Scale is a little below stretch, marked one to two. I'll try it on a copy, and make it two times as big.|0
+Twice the size|g2|That body is eighty millimeters long now, and it still says forty.|2
+Twice the size|g4|This one doesn't measure anything again. Send that out, and you'd get a part that fits nothing.|0
+Twice the size|g3|U takes it back.|0
+Off to the shop|h1|Save it once more. A second program comes with this one, and it makes a D X F, for people who use something else. There, a size is only lines and letters. So get the numbers right in here, before you go.|0
+Off to the shop|h2|That's forty long, tight on the outside, and loose on the pin. Now it can go on the lathe.|1.5
