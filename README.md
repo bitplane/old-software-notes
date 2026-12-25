@@ -50,9 +50,10 @@ Each program that `oldcad` supports gets all five:
 | [MegaCAD Lt 1.5 (Polish)](megacad/) | no, layout known | yes | yes | bush for a worn gate hinge | made, not uploaded |
 | [Easy Draft 2.6](easy-draft/) | no, layout known | yes | yes | small stage in frames | made, not uploaded |
 | [MTcad 2.22 (Japanese)](mtcad/) | no, layout known | yes | yes | | none planned, Jw_cad's covers it |
+| CAD/DRAW 1.11a | no, layout known | being learned | | | |
 | [DANCAD3D 2.5G](dancad3d/) | no, layout known | yes | yes | gate on a slope | made, not uploaded |
 
-Next in line, all checked and able to save: CAD/DRAW, TurboCAD 4 and FastCAD 32. The demos of MaxonCAD, EasyCAD and Generic CADD 6 can't save, so they'd give a guide and a film, but no test data. The shared drawing model has to be reviewed before more readers are written, and `oldcad` stays private until there is something to show.
+Next in line, all checked and able to save: TurboCAD 4 and FastCAD 32. The demos of MaxonCAD, EasyCAD and Generic CADD 6 can't save, so they'd give a guide and a film, but no test data. The shared drawing model has to be reviewed before more readers are written, and `oldcad` stays private until there is something to show.
 
 ## Drawing programs
 
