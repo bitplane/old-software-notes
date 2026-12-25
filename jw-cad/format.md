@@ -55,6 +55,8 @@ First settings line, counted from 0:
 | 26, 27 | grid spacing in mm | checked |
 | 30 | dots across the sheet | checked |
 
+There are three settings lines, at 200, 400 and 600, 200 bytes each and ended by byte 10. What follows at 800 isn't text.
+
 Line 3 has the latitude 36 and -23.45 for shadows: the sun's height at midwinter. Not changed as a test.
 
 ### Marks on objects (checked by setting them with "change attributes")
@@ -76,6 +78,7 @@ The three unknown bytes of a line, and those of the others, are a leftover and t
 
 - Our door-or-window lines also had 0x10 in byte 21. The samples have 0x80 alone.
 - The pattern hatch has 0x30 instead of 0x20 on a few pieces.
+- **Marks can be missing.** In files from older versions, nearly all numbers on dimension lines have no dimension mark, so a reader can't count on it.
 - Bits 0x01 and 0x02 of line byte 20 come from picking, and mean nothing.
 - The equal-time shadow curves have 0x10 as well on some pieces. Not understood.
 - Line byte 19, arc byte 31 and point byte 11 hold leftovers of other work. **They don't link the pieces of a hatch or symbol**, which was the page's guess.
@@ -97,13 +100,13 @@ The three unknown bytes of a line, and those of the others, are a leftover and t
 | Layers | 16 groups of 16, each shown, shown only or hidden, and so are the groups | checked |
 | Dimensions | Lines, points or arrows, and a text, with a mark. Not linked, and the value isn't updated | checked |
 | Hatching | Single lines with a mark. No outline or area | checked |
-| Filled areas | None as objects. With `-L`, a layer named `#p...` is filled when printing, and `#h`, `#i` or `#j...` is hatched, one closed outline per shape | checked in the plot file, for `#p` and `#h` |
+| Filled areas | None as objects. With `-L`, a layer named `#p...` is filled when printing, and `#h`, `#i` or `#j...` is hatched, one closed outline per shape | checked in the plot file, for `#p` and `#h`. Plotted without `-L`, `fills.jwc` gives only its 8 lines and the circle |
 | Curves | Short lines with start, middle and end marks | checked |
 | Symbols | Placed as plain objects with a mark. No name, scale or place is kept | checked |
-| Heights for shadows | In the drawing, as texts in metres at the ends of lines, on the same layer | checked |
+| Heights for shadows | In the drawing, as texts in metres at the ends of lines, on the same layer | checked. A box marked `9.000` at 1:200 throws a shadow of 15.247 m at midwinter noon, and 9 m / tan 30.55° is 15.25 m |
 | Heights for 2.5D | In the drawing too. Texts such as `6,0` (top, bottom, in metres) at the ends of lines and the middles of circles | checked |
-| Height of a layer | In its name: `#lv3.0` lifts it by 3 m | checked in the view |
-| Height of a group | A text in metres at 0,0 of the sheet, on that group. A name `#lv...` for the group is only read about | first part checked |
+| Height of a layer | In its name: `#lv3.0` lifts it by 3 m | checked by measuring. Placed as a true isometric view at 1:100, the layer's foot is 24.49 mm higher, and 30 mm x 0.8165 is 24.49 |
+| Height of a group | A text in metres at 0,0 of the sheet, on that group. The `4` in `levels.jwc` lifts by 32.66 mm in the same view, which is 4 m. A name `#lv...` for the group is only read about | first part checked |
 | The view itself | Not kept. The drawn view is plain lines on the sheet | checked |
 | Names, dates, paths | None in a drawing. The settings file outside it keeps folders and recent file names | checked |
 
@@ -134,6 +137,6 @@ Two seen, both ours. `part1.jwk` has 549 bytes:
 
 ## Not known
 
-- Most of settings lines 2 and 4, and fields 14 to 17, 19 to 25 of line 1.
+- Most of settings lines 2 and 3, and fields 14 to 17, 19 to 25 of line 1.
 - The five `#h` letters beyond what the help says.
 - If the large sheet codes use the widths in the menu.
