@@ -1,0 +1,4 @@
+#!/bin/bash
+# st DIR [PROGRAM] - Atari ST with C: = work/st/DIR. MON=mono|rgb|vga
+AUTO=(); [ -n "$2" ] && AUTO=(--auto "$2")
+exec ~/tmp/student-cad2-learn/tools/run hatari --confirm-quit off --tos /dl/emutos/x/emutos-1024k-1.3/etos1024k.img --machine ${M:-ste} --memsize ${MEM:-4} --cpuclock ${MHZ:-16} --monitor ${MON:-mono} --sound off --mousewarp off --statusbar off --drive-led off --window --zoom 1 --borders off --fast-forward off --fastfdc on --harddrive /w/st/$1 "${AUTO[@]}" $EXTRA

@@ -1,0 +1,5 @@
+#!/bin/bash
+# menus PREFIX - picture of every pull-down
+a=(); i=0; for x in 38 76 140 204 264 312 370 428; do a+=(m:$x,200 m:$x,9 w:.5 s:$1$i,0,0,640,400); i=$((i+1)); done
+python3 ~/tmp/student-cad2-learn/tools/h.py "${a[@]}" m:600,300 c:600,300
+cd ~/tmp/student-cad2-learn/shots; montage $1[0-7].png -tile 3x -geometry +4+4 $1-all.png

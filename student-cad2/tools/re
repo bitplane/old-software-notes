@@ -1,0 +1,3 @@
+#!/bin/bash
+# re - stop the emulator and start the program again, first file box put away
+cd ~/tmp/student-cad2-learn; tools/stop; EXTRA="--printer /w/print.txt" tools/st c "C:\\CAD2.PRG" || exit 1; python3 tools/h.py home c:327,361 w:1.5

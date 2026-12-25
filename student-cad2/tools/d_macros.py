@@ -1,0 +1,13 @@
+from cad import *
+new('MACROS'); tool('box'); put(300,300,900,700); none(); tool('circle'); put(700,500,800,500); none(); tool('line'); put(900,500,1300,400); none(); tool('arc'); put(1300,700,1500,700); none()
+all_(); macro('VENTIL'); none()
+def dup(): pick(500,300); copy(); none(); pick(1000,1200)
+dup(); drag(1000,1200,2200,-500); none()
+dup(); turn(); drag(1300,1700,3500,-300); none(); shot('m1')
+dup(); mirh(); drag(1000,1400,0,900); none()
+dup(); mirv(); drag(1700,1200,1300,900); none(); shot('m2')
+dup(); size('1.5'); drag(1500,1800,2400,700); none(); shot('m3')
+pick(3200,300); add(4800,1400); shot('m4'); macro('PAAR'); shot('m5'); none()
+pick(1000,2300); do('i:M,13','w:.6'); none(); save(); shot('macros')
+pick(3200,300); down(); none(); pick(3200,300); down(); shot('m6'); none(); do('i:M,11','w:.8')
+pick(500,300); msave('VENTIL')

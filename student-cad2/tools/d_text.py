@@ -1,0 +1,10 @@
+from cad import *
+new('TEXT')
+text(size=3)
+write('Tuer 90',500,500); none()
+for i,s in ((1,'Holz'),(2,'Blech'),(4,'Rohr'),(5,'Dach'),(6,'Tor')): text(size=i); write(s,500,500+350*(i if i<3 else i-1)); none()
+text(size=3)
+for i,s in ((1,'Fett'),(2,'Hell'),(3,'Schief'),(4,'Strich'),(5,'Umriss'),(6,'Schatten')): text(forms=[i]); write(s,2200,200+350*i); none(); text(forms=[i]); none()
+for a,x,y in ((2,4600,1500),(3,5900,500),(4,5200,1900)): text(angle=a); write('W%d'%(90*a-90),x,y); none()
+text(angle=1,size=2); write('Groesse 12.5 m',4000,2700); none()
+save(); shot('text')

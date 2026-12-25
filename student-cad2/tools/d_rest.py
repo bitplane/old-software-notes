@@ -1,0 +1,11 @@
+from cad import *
+new('REST'); tool('box'); put(500,500,1500,1000); none()
+do('i:S,6','w:.6','l:273,186','k:Escape','t:00050','k:Return','w:1'); shot('r1'); do('i:S,6','w:.6','l:273,203','k:Return','w:1')
+do('i:S,7','w:.5'); tool('circle'); put(3000,1000,3400,1000); none(); do('k:Control_L+x','w:1','k:Control_L+z','w:.6'); shot('r2')
+do('g:20,70,100,110','w:1.2'); shot('r3'); do('i:Z,3','w:1.2'); shot('r4'); do('i:Z,5','c:243,238','k:Return','w:.8')
+do('i:X,2','w:.5'); pick(3400,1000); do('i:E,2','w:1'); shot('r5'); none(); do('i:X,3','w:.8'); shot('r6'); do('i:X,3','w:.8')
+all_(); do('i:E,10','w:1'); shot('r7'); do('k:Return','w:.8'); save()
+new('RESTB'); do('i:E,11','w:1.5'); shot('r8'); save(); do('i:X,5','w:1.5'); shot('r9')
+do('i:D,15','w:1.5'); shot('r10'); do('c:327,361','w:1')
+do('i:A,1','w:1'); shot('r11'); do('k:Return','w:.5')
+hand(); do('raw+Alt_L','w:.2','c:600,360','raw-Alt_L','w:1.4'); shot('r12'); do('c:365,260','w:.6')

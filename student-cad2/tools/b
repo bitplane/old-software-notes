@@ -1,0 +1,3 @@
+#!/bin/bash
+# b CMD - a command on the emulator machine in the work folder
+ssh -o ClearAllForwardings=yes $EMU "cd ~/tmp/student-cad2-learn && $1"

@@ -1,0 +1,4 @@
+#!/bin/bash
+# run1 NAME... - on the emulator machine: restart the program, run d_NAME.py for each name; an older drawing of that name goes to OLD
+cd ~/tmp/student-cad2-learn; mkdir -p work/st/c/OLD
+for n in "$@"; do for e in ZEI BAK; do f=work/st/c/${n^^}.$e; [ -f "$f" ] && mv "$f" "work/st/c/OLD/${n^^}.$(date +%s).$e"; done; tools/re || exit 1; timeout 1200 python3 tools/d_$n.py; done

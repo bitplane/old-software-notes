@@ -1,0 +1,5 @@
+#!/bin/bash
+# x SCRIPT [SHOT...] - send my tools, run a script on the emulator machine, fetch pictures into shots/b.png and the saved drawings
+cd ~/tmp/student-cad2-learn; O="-o ClearAllForwardings=yes"; scp $O -q tools/*.py $EMU:tmp/student-cad2-learn/tools/
+s=$1; shift; ssh $O $EMU "cd ~/tmp/student-cad2-learn; timeout 900 python3 tools/$s.py; cd shots; montage $(printf '%s.png ' "$@") -tile ${TILE:-2}x -geometry +4+4 b.png"
+scp $O -q $EMU:tmp/student-cad2-learn/shots/b.png shots/; rsync -q -e "ssh $O" --include='*.ZEI' --include='*.zei' --include='*.PI3' --include='*.DOO' --include='*.NEO' --include='*/' --exclude='*' -r $EMU:tmp/student-cad2-learn/work/st/c/ c/
