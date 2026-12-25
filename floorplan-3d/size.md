@@ -4,7 +4,7 @@
 
 **The guide and the plans are enough. A film isn't needed.** It draws a house well and fast, but films in ArCon+ and Home Plan Pro showed that already, and the pictures of ArCon+ are better. What it could have added, the photorealistic pictures, doesn't run in our setup.
 
-**Since then** a film was planned after all, about a room seen from a wheelchair. It needs the camera at a chosen height, and that's something the other two don't show. The first advice was:
+**Since then** a film was made after all, about a bathroom changed for a wheelchair. It is 5:15 long. See `film-script.txt`, `film-steps.md` and `film-picture.md`. It needs the camera at a chosen height, and that's something the other two don't show. The first advice was:
 
 If there's a film, make it **about 6 minutes**, about something that needs the camera at a chosen height, or the list of materials.
 

@@ -1,0 +1,33 @@
+# chapter|id|line|extra seconds
+The question|a1|Somebody in a wheelchair is going to use this bathroom alone. One wall can move, and the door can be hung the other way. Before anybody takes that wall down, I want to know where things go.|0
+The question|a2|This is FloorPlan 3D, version seven, for Windows, from two thousand and two. Walls come out of a list, and the list says how thick they are. These are four inches.|0
+The old room|a3|You type how long they are, from the middle of one wall to the outside of the next. Thirty-five hundred inside makes thirty-six fifty-two.|0
+The old room|b1|Inside, that's thirty-five hundred by twenty-three fifty, for the bathroom and a closet together.|0
+The old room|b2|One more wall goes between them. That leaves the bathroom two meters wide.|0
+The old room|c1|Doors come out of a list, too. The old one is thirty inches by eighty.|0
+The old room|c2|A door can't stand on its own here. It belongs to a wall, and the hole goes wherever the door goes. The closet has one that opens out.|0
+The old room|d1|The tub, the toilet, the mirror and the basin are in the library. The maker drew those. I only put them where they are in the real room.|0
+The old room|d2|They pull themselves up against a wall.|0
+The old room|d3|This basin stands on a post, right where a person's knees ought to go. The new one shouldn't have a post. This one only holds the place.|0
+The chair|e1|Now the chair. The American standard for accessible buildings gives it a circle to turn around in, fifteen hundred and twenty-five across. The program has no such circle, so I make one. It's a round column, five millimeters high.|0
+The chair|e2|I paint it blue, so nobody takes it for a real one.|0
+The chair|e3|And it won't go in. I point at the room, and the circle stays outside. Between the toilet and the closet wall there's only thirteen hundred and forty.|0.5
+The chair|e4|The toilet needs free floor, too. Fourteen twenty out from the wall behind it, and fifteen twenty-five along that wall from the corner. I made a green sheet that size. It stays outside as well. The basin is in the way, and so is the door.|0.5
+The changes|f1|So the closet has to give. Take hold of its wall and pull. The number at the bottom says how far. Six hundred. The closet keeps eight hundred, and that's enough to hang a coat.|0
+The changes|f2|Now the basin can go beside the tub. Drag it there, and it turns itself to the new wall. The mirror comes along after it.|0
+The changes|g1|The floor is big enough now, but the circle still won't go down. The door swings through it.|0
+The changes|g2|Pull the door across the wall, and it opens the other way.|0
+The changes|g3|Now they both go down. A chair can pull up beside the toilet, and it can turn all the way around. The green stops sixty millimeters short of the tub, so there's not much to spare.|0.5
+The changes|g4|Then the door. The standard wants eight hundred and fifteen clear, with the door standing open. This one is only seven sixty-two to begin with. The size is gray. It came from the list, and you can't type over it.|1
+The changes|g5|So that door comes out, and the thirty-six-inch one goes in, straight across from the basin. That's nine fourteen, less about sixty for the leaf and the stop. I put it in from the hall side, and it opens to the hall.|0
+The changes|g6|The green sheet has done its work, so I take it out.|0
+From the chair|h1|The other question is what you see from the chair. This is the same room in three D. I drag in the little plan, from where the eyes are to where they look.|0
+From the chair|h2|It starts at a meter and a half. That's too high for somebody sitting down. Twelve hundred is about right.|0.5
+From the chair|h3|A wider lens takes in more of the room. The mirror starts at ten sixty-seven. Over a basin, the standard says ten fifteen at the most.|1
+From the chair|i1|I can put that right from here. Click on the mirror, ask for its properties, and type nine hundred for the distance off the floor.|0
+From the chair|i2|Tip the camera down, and there's the circle on the floor, with the basin beyond it and the toilet to one side.|0
+Keeping it|j1|Back on the plan, one check mark puts the sizes on. The program works them out by itself, around the outside.|0
+Keeping it|k2|Save it, and ask for the material list. It goes room by room. It counts my blue circle, too, so don't order that.|0
+Keeping it|k3|It writes D X F for other drawing programs, but here those files came out empty. That may be this computer's doing.|0
+Keeping it|k4|It isn't all settled. The toilet and the tub need grab bars, the tub needs a seat, and somebody has to measure the hall, because the door opens into it. Building rules differ from place to place, too, so these numbers have to be checked where the room is.|0
+Keeping it|k5|But the big things have their places. The closet wall moves six hundred, the basin goes beside the tub, the new door opens to the hall, and the mirror comes down a little. This is the plan to show whoever does the checking.|1
