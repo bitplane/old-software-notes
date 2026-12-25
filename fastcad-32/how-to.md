@@ -30,7 +30,7 @@ FastCAD 32 is a flat drafting program for Windows 95 by Evolution Computing. We 
 3. Everything works from the command line at the bottom. Type at a steady pace, 12 to 20 ms a letter was fine.
 4. `LOADM C:\FCWORK\BASE.FCW` and `SAVEASM name` skip the windows for files. If the old drawing was changed, it asks whether to save it: N.
 5. **Click 400,35, the title bar, if letters go nowhere.** Never click below the window.
-6. After 65 minutes and about 200 drawings, the program hung at full load while opening the window for fills. We ended it by its process id. `EXIT` at the end of the second session ended in a crash box of Wine's. No file was harmed by either.
+6. After 65 minutes and about 200 drawings, the program hung at full load while opening the window for fills. We ended it by its process id. `EXIT` at the end of the second session ended in a crash box of Wine's, and at the end of the third it was fine. No file was harmed.
 
 ## 3. The screen
 
