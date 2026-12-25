@@ -1,0 +1,3 @@
+#!/bin/bash
+# bg < script - on the laptop: like do, but the script goes on by itself where the emulator is; its messages go to go.log. Then: tools/w
+O="-o ClearAllForwardings=yes"; cd ~/tmp/cad-3d-learn; scp -q $O tools/*.py EMU_HOST:tmp/cad-3d-learn/tools/; ssh $O EMU_HOST 'cd ~/tmp/cad-3d-learn/tools; (echo "import cad; globals().update(vars(cad))"; cat; echo; echo "print(\"DONE\",flush=True)") > ../go.py; PYTHONPATH=. nohup setsid timeout 1500 python3 -u ../go.py > ../go.log 2>&1 < /dev/null & echo $! > ~/tmp/cad-3d-learn/go.pid'
