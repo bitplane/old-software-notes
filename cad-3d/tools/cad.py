@@ -110,8 +110,8 @@ def scale(pc):
     menu('Objects','Scale'); _slide('size',pc)
 def slot(i): return 200+72*(i%4),145+16*(i//4)
 def boxup():
-    """whether the box with the bar of a join is on the screen: its lower half is all white"""
-    b=grab(195,266,60,18); return min(b)>200
+    """whether the box with the bar of a join is on the screen: no line of a window at its lower left"""
+    b=grab(188,246,26,38); return min(b)>200
 def joinwait(limit=1200):
     t=time.time(); n=0
     while not boxup() and time.time()-t<12: time.sleep(.2)     # it takes some seconds to appear at 8 MHz
@@ -121,10 +121,10 @@ def joinwait(limit=1200):
         time.sleep(.3)
     sys.exit('the join goes on and on')
 def join(a,b,op,n,s=None,fresh=True):
-    """a, b: places in the list, from 0; op Add Subtract And Stamp. The two leave the list and the result comes last"""
+    """a, b: places in the list, from 0; op Add Subtract And Stamp. The two leave the list and the result comes first"""
     menu('Join','Join'); click(*slot(a)); click(*slot(b)); click(dict(Add=212,Subtract=284,And=356,Stamp=428)[op],273); typ(n)
     if s: shot(s)
-    key('Return'); time.sleep(1.5); return joinwait()
+    key('Return'); time.sleep(1.5); t=joinwait(); shot('joined'); return t
 def select(*i,box='Select',shotname=None):
     """leaves only the given places of the list chosen"""
     menu('Objects',box)

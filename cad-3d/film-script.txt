@@ -1,0 +1,26 @@
+# chapter|id|line|extra seconds
+The job|a1|The wooden knob on a pan lid has split. Whoever turns a new one has to drill it from below, because the screw comes up through the lid. Does that leave enough wood to hold?|0
+The job|a2|To find out, I'll draw the knob, drill it, and saw it in half. That way no wood gets spoiled. This is Cad 3 D, for the Atari S T, from nineteen eighty-six.|0
+Counting dots|b1|It makes solids out of outlines. Extrude pushes one straight up. Spin takes it around in a circle, like a lathe.|0
+Counting dots|b2|There's no place to type a size, and it doesn't use any units. So turn on the grid, and turn on the snap, and go by the dots. One dot is one millimeter here, because I say so.|0
+Counting dots|b3|The slider at the bottom sets how many flat sides it gets. Sixteen is round enough. The more there are, the longer a cut takes.|0
+Counting dots|b4|The heavy line is the middle. Draw the right half only, and go around clockwise, or it won't take it. The left half draws itself.|0
+Counting dots|b5|Now read it off. The head goes out sixteen dots, the neck eight, and the foot ten. So the head sticks out eight past the neck, and that's the part you pull on.|0
+Counting dots|b6|Do Spin makes it solid, and wants a name, a color and a shade. The shades go from one to seven. Take four, which is dull. That matters later.|0
+Drill, lid, screw, saw|c1|The drill is a plain rod, four across, as wide as the screw is with its threads. It goes twenty into the wood. Let it stick out two at the bottom, because a cutter has to come out past the end.|0
+Drill, lid, screw, saw|c2|The lid is a hundred and twelve across, and the page only takes seventy-seven dots. So draw it half size. It's metal, so it gets the second color.|0
+Drill, lid, screw, saw|c3|The screw is twenty long, and two of that is lost in the lid. With the snap off, I made it three across, a little thin, so it shows up against the hole.|0
+Drill, lid, screw, saw|c4|The saw is only a block that covers half the knob. Extrude makes that. Start it a little past the middle. Right on the middle, the program said the join was too complex.|0
+Drill, lid, screw, saw|c5|Select the lid and the saw, and leave the rest out. Scale takes them to two hundred percent, and now everything's the same size.|0
+Drill, lid, screw, saw|c6|Save it before you cut. A cut uses up both pieces, and you can't take it back.|0
+Two cuts|d1|Join does the cutting. Click the knob, then the drill, then Subtract, and give the result a name. I took the wait out. At the speed of the old machine, that was a minute and three quarters.|0
+Two cuts|d3|Only what's selected gets shown, so leave the saw out and look. From the outside, you can't see that there's a hole at all.|0
+Two cuts|d4|So bring the saw back. The knob, the saw, and Subtract again.|0
+Two cuts|d5|Home puts it in the middle. Keep the camera level for this. From higher up, it paints the back of the hole over the screw. Super View fills the screen, and there's the inside.|0
+In color|f1|I drew it in black and white on purpose. On the color screen, the grid looks just as even, but going up, each dot counts for a tenth more. The knob would come out too tall.|0
+In color|f2|The colors have to be picked again. Yellow for wood, white for metal. That's the knob before anything was cut, in the dull shade.|0
+In color|f3|And that's after. A cut face takes the shade of the tool that cut it. The saw was a seven, so sawed wood is bright. The drill was a three, so the hole is dark.|0
+In color|g1|Now go closer, and measure with your eye. The hole is four wide, and there's six of wood on each side of it in the neck. Over the end of the hole, there's eight.|0
+In color|g2|The screw goes on past the neck and seven up into the head, so it holds in the thick part too.|0
+In color|g3|And that's the worst case. A real hole gets drilled narrower than the screw, so the threads have something to bite.|0
+In color|g4|So there's enough. Thirty-two across the head, sixteen across the neck, twenty-eight high, and stop the drill at twenty.|1
