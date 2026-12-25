@@ -2,9 +2,9 @@
 
 We drew all of these for this purpose in DANCAD3D 2.5G (DOS, for release February 1991). There are no names in them.
 
-This folder has the 3D-Quick files, two element sets and one macro. The other formats, plots, prints, pictures and the macros of all the rest are in the test data of oldcad, `tests/data/dancad3d`. The program opened every file again and saved the same numbers.
+This folder has the 3D-Quick files, five element sets and three macros. The other formats, plots, prints, pictures and the macros of all the rest are in the test data of oldcad, `tests/data/dancad3d`. The program opened every file again and saved the same numbers.
 
-Positions are x,y,z. x right, **y down**, z towards you. In inches, except `gate1`, which is in feet. Lines are colour 1, width 1, solid, except where it says so.
+Positions are x,y,z. x right, **y down**, z towards you. In inches, except the gates, which are in feet. Lines are colour 1, width 1, solid, except where it says so.
 
 | File | What is in it |
 |---|---|
@@ -20,3 +20,4 @@ Positions are x,y,z. x right, **y down**, z towards you. In inches, except `gate
 | views | box -1.5,-0.5,0 to 0.5,0.5,0.75. -1.5,-0.5,0.75 to -1.5,-1.25,0.375 to -1.5,-0.5,0, colour 4. 0.5,0.5,0.75 to 1,0.5,0.75, colour 2 |
 | dimen | drawn by hand: -1.5,-0.5 to 0.25,-0.5 to 0.25,0.75. The dimension 1.750 from -1.5,-1 to 0.25,-1 |
 | gate1, swing | the practice piece. Posts -0.75,-5.5,-0.25 to -0.25,0,0.25 and 10.25,-5.5,-0.25 to 10.75,0,0.25. Ground -2,0,0 13,0,0 13,-1.5,-11 -2,-1.5,-11. Gate 0,-4.5 to 10,-0.5, rails at -3.5, -2.5, -1.5, brace 0,-0.5 to 10,-4.5, hinge 0,0,0. The macro `swing` opens it in ten pictures |
+| gshut, guphi, gdown | the gate from the film: shut, turned 90 uphill with the hinge at 0,0,0, and turned -90 downhill with the hinge at 0,0,0.25. The README of oldcad's test data has all the numbers. `open.mac` is the macro from the film. `gates.mac` made the three |

@@ -14,3 +14,16 @@ Scripts that ran DANCAD3D 2.5G in DOSBox-X on a hidden display, and read its fil
 | `out.py` | makes and collects the plots and prints. Run it through `p` |
 | `gate.py` | the practice piece with the time of every step. Run it through `p` with `SPEED=1` for a hand |
 | `unprint.py` | draws a LaserJet or 9-pin print file as a picture |
+
+`film/` has what made the film, in `~/tmp/dancad3d-film` on both machines:
+
+| Script | What it does |
+|---|---|
+| `lines.py` | the keys for each line of the script. `film.py` has the parts they share |
+| `take.py`, `film.sh`, `recorder.py` | do a take at hand speed and film the hidden screen, with the time of every key |
+| `peek.py` | stills from the takes |
+| `timeline.py` | which moment of which take goes with which sentence, and how close |
+| `cut.py`, `cutit` | put the film together there, or make a sheet of stills. `cut.py` complains if a text screen is shown down to its bottom line |
+| `flash.py`, `thin.py` | how often a place on the screen changes between light and dark. `thin.py` sees thin lines too |
+| `distinct.py` | every different picture in a stretch of film |
+| `hear.py` | compares what a speech recogniser hears with the script |

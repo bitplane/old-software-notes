@@ -1,0 +1,31 @@
+# chapter|id|line|extra seconds
+The job|a1|A gate is going into a fence that runs across a slope. Once the posts are set, it's settled which way the gate opens. So before anybody digs, I want to know if it can open uphill.|0
+The job|a2|A flat plan won't show that. It takes a drawing with height and depth, and a gate that turns. This is DANCAD3D, for DOS, from nineteen ninety-one.|0
+The ground|b1|S sets the zoom, and sixty fits a gate this size. It only counts once you press the star. Leave without it, and you get the old zoom back.|0
+The ground|b2|Every point has three numbers. X goes to the right, and Z comes toward you. Y goes down, so anything above the ground is a minus number.|0
+The ground|b3|I'll call one unit a foot. G goes to a point, Delete starts a line there, and Insert draws to the next one. This is the ground, and it rises a foot and a half in eleven. From the front, that's only a box.|0
+The posts|c1|The color for the next lines is under Lines edit. Yellow, for the posts. This screen only has white, so you'll see it later.|0
+The posts|c2|A post is a box, so that's Cube, and two opposite corners. Press Return before you go to a corner, and Escape once you're there.|0
+The posts|c3|It's eight feet long, and two and a half of that goes in the ground. Make it a new element. An element is a part you can move by itself.|0
+The posts|c4|Every element has a center, and that's what you hold it by. For the second post, make a copy, and put its center eleven feet over.|0
+The gate|d1|The gate is another element, and it has to turn. So its center goes on the hinge.|0
+The gate|d2|It's ten feet long and four feet high, and it hangs half a foot off the ground. Then come the rails, and a brace that goes up from the hinge.|4
+The gate|d3|The fence is three lines on the left, and a copy of them on the right.|3
+The gate|e1|V changes the view. That's from the top. And this is from a corner, where you can see the slope.|0
+Uphill|e2|This one is from the side. The ground is a single line now, and uphill is to the right.|0
+Uphill|f1|Rotate, element four, around its center. Y is the line that goes straight up, so that's the one the gate turns on. At twenty-one and a half degrees, the corner runs into the ground.|2
+Uphill|f2|Turn it the rest of the way to ninety, and the end of the gate is underground. The bank is a foot and four inches high out there.|0
+Uphill|f3|It could hang higher. Offset moves it, and nine tenths of a foot is just enough. But then there's almost a foot and a half under the gate when it's shut, and a sheep can walk out through that.|0
+Downhill|g1|So put it back down, and shut it. The hinge comes forward three inches, to the downhill side of the post.|0
+Downhill|g2|Now minus ninety. The gate stays level, and the ground drops away from it. At the far end, there's almost two feet of room.|0
+Downhill|g3|So it opens downhill, and the hinge pins go on that side of the post. That's these two short lines.|0
+The size|h1|Whoever digs the holes needs to know how far apart. Dimension takes two points, and works out the number. That's ten and a half feet between the posts.|0
+The size|h2|The number is made of short lines, like everything else in here. If you move a post, it won't change.|0
+Color|i1|Preview has the colors. It asks how far to turn the drawing, and how far away you stand.|0
+Color|i2|After that, plus turns it five degrees at a time, and minus turns it back.|0
+Opening it|j1|To see the gate move, save the drawing first. Back up keeps every element by itself, with its center.|0
+Opening it|j2|Then write a macro. That's a list of commands. It loads the gate, turns it, draws it, and saves the picture. Then it goes around again, with five degrees more. That makes nineteen pictures.|1.5
+Opening it|j3|Run it, and it plays them one after another. B plays them forward and then back.|2
+Opening it|j4|These are in black and white for a reason. A picture saved in color loses some of the lines.|0
+Keeping it|k1|For other programs, there's D X F, under Plot. It's flat, so you pick one view. This is the side, because it shows the slope. The colors are gone, and so are the elements.|0
+Keeping it|k2|Now the holes can be dug, eleven feet from middle to middle. The hinges go on the downhill side, and the gate opens all the way to ninety.|3

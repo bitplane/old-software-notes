@@ -1,0 +1,4 @@
+#!/bin/bash
+# cutit OUT.mp4 - makes the film on EMU_HOST and fetches it.  cutit OUT.png SECONDS... - stills
+cd ~/tmp/dancad3d-film; S="ssh -o ClearAllForwardings=yes"; python3 timeline.py; $S EMU_HOST 'mkdir -p tmp/dancad3d-film/final'; rsync -rq -e "$S" cut.py timeline.json voice EMU_HOST:tmp/dancad3d-film/
+$S EMU_HOST "cd tmp/dancad3d-film; nice python3 cut.py final/$*"; rsync -q -e "$S" "EMU_HOST:tmp/dancad3d-film/final/$1" final/

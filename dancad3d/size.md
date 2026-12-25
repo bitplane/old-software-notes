@@ -87,3 +87,5 @@ In each, somebody else needs the drawing, and a flat one wouldn't answer the que
 5. **A roof with a hip.** A carpenter needs the length and the slope of the corner rafter, which no flat view shows. Turn the drawing until that rafter is seen square on. Nothing moves but the view, and it's the only one without a macro.
 
 I'd take the gate. It has a real question, the program answers it in the side view, and it ends in movement.
+
+That's the one that was filmed. It's 4:43 long, see `film-steps.md`.
