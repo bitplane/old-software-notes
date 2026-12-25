@@ -53,7 +53,7 @@ Colours aren't in the file. On the screen they belong to the layer number: 1 blu
 Written when a plot is made. Text, one setting on a line, `NAME,on , pen`:
 
 - `CROSS`, `PTNO`, `ELEV`, `DESC`, `LINE`: the parts of a plot, with pen 0. Then the seven layers by name with pens 1 to 7, then `NET`, `CONTIC`, `CONTOUR` with pen 8.
-- `-1` is on. Off is probably 0 (guess; none of ours was saved with one off).
+- `-1` is on and `0` is off. Checked: `CONTROL  , 0 , 1` after that layer was switched off.
 - Then `PenOption, 2`, `Scale, 80`, `PenTextHt, .1`, `PlotSize, 1`, `PrTextHt,-1`. Scale is feet per inch, checked against 16 plots. PenOption 2 is a plotter with many pens, and PlotSize 1 is an A sheet (each seen with one value only).
 
 ## `.ccx`
@@ -84,5 +84,5 @@ We wrote these by hand, since the contour module isn't in the shareware version.
 ## Not known
 
 - Files of the contour and balancing modules, apart from `.net` and `.tic`.
-- `.set` with a layer off, other sheet sizes or a user's size.
+- `.set` with other sheet sizes or a user's size.
 - A `.ccc` file with more than 99 points, or from another version.

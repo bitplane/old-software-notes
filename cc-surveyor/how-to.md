@@ -63,8 +63,11 @@ This is the practice piece, `drawings/practice.ccc`: a field divided in two equa
 - Modules > Plot in COGO starts CC-PLOT with the survey. Going back with Modules > Cogo and Escape at the question about saving ended at the DOS prompt, both times.
 - Plot files get the name of the survey, and go to the program's folder, not to the survey's.
 - Where the survey lies on the sheet follows the frame shown in Origin/plot size. Zoom out there first to see all of the frame.
+- F10 keeps the view of the last look, also after zooming. Home shows everything again.
+- Layer display switches layers off, separately in COGO and in PLOT. A layer that's off in PLOT is left out of the DXF too.
+- The title screen has a person's name and address on it. Leave it out of a film.
 - The DXF was read back with a script of ours, and all points were right.
 
 ## 6. Not tried
 
-Angle codes 6, 8 and 9, the 0.1 second setting, `Layer display` with something switched off, File > Dos command, sheet sizes B to E and a user's own size, Pause for pen chg, the IBM printers, the /E and /V options **[read only]**, printing on real paper, and surveys near the limit of 99 points.
+Angle codes 6, 8 and 9, the 0.1 second setting, File > Dos command, sheet sizes B to E and a user's own size, Pause for pen chg, the IBM printers, the /E and /V options **[read only]**, printing on real paper, and surveys near the limit of 99 points.

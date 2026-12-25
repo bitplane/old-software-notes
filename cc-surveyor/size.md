@@ -42,7 +42,7 @@ The working time of the first row is measured. The rest is my judgement; allow a
 - Most of the work is numbers. Say what each means, and look at the plot often.
 - The plot has only point numbers. Names, heights, sizes and a title can't be shown on the screen.
 - Point numbers run into each other when points are close, as in small street corners.
-- The plot always fills the screen, so its scale changes whenever a point is added further out.
+- The first look at the plot fits the screen. After that F10 keeps the same view, and points added further out are cut off until Home is pressed.
 - Nothing can be drawn with the mouse.
 
 A finished sheet for the end of the film is best made from the `.PLF` file. It has numbers, heights and descriptions as text.
