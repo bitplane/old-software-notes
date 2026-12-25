@@ -1,0 +1,8 @@
+#!/bin/bash
+# take NAME STEP... - on the emulator machine: loads the empty drawing, records the hidden screen, does the steps, stops the recording by its id
+cd $HOME/tmp/turbocad-4-learn; export PATH=$PWD/tools:$PATH DISPLAY=:551; N=$1; shift; R=$HOME/tmp/turbocad-4-film/rec; rm -f $R/marks-$N.txt
+[ -s $R/$N.mkv ] && { echo "take exists"; exit 1; }
+xdotool mousemove 1100 850; sleep 1
+nice -n 5 ffmpeg -y -loglevel info -thread_queue_size 512 -f x11grab -framerate 30 -video_size 1280x960 -draw_mouse 1 -i :551 -t 1200 -c:v libx264rgb -preset ultrafast -threads 4 -qp 0 $R/$N.mkv </dev/null >$R/$N.log 2>&1 & P=$!
+for i in $(seq 200); do grep -q "Output #0" $R/$N.log && break; sleep .05; done; date +%s.%N > $R/$N.t0; sleep 1.5
+MARKS=$R/marks-$N.txt timeout 900 python3 -I ../turbocad-4-film/film.py ../turbocad-4-film/plan.txt "$@"; sleep 2; kill -INT $P; wait $P; ls -la $R/$N.mkv; echo finished

@@ -51,15 +51,23 @@ TurboCAD 4 is a flat drafting program for Windows 95 by IMSI. We used the maker'
 - **Units:** Options > Units and Scale, choose Metric, type the scale, such as 1:20. Sizes of text, arrows and gaps stay at the same numbers, so 0.25 inches becomes 0.25 mm. Set them by hand. For 1:20 we used text 110, arrows 70, extension 40, offset 30, gap 25.
 - **Walls:** set the width of the double line first. Modify > T-Meet 2 Double Lines: click the one that ends, then the one it runs into. Meet 2 Lines joins two ends in a corner.
 - **Copies round a centre:** select, then Edit > Copy Entities > Radial. The numbers are at the bottom left. Sets is the total with the first one. Give the centre, **then** the angle, as giving the centre changes it. Return.
-- **Frames:** View > Create View, **click** both corners (typed ones give an empty view), name it. Then Insert > Viewport, two corners, choose the view. It shows all of the view, from the frame's lower left. No scale is shown, so work it out: frame width through view width.
+- **Frames:** View > Create View, **click** both corners (typed ones give an empty view), name it. Then Insert > Viewport, two corners, choose the view. It shows all of the view, from the frame's lower left. No scale is shown, so work it out: frame width through view width, or the same with the heights, whichever is smaller. The frame shows the same after saving and reopening.
 - **Fill with a hole:** select both shapes, then Format > Create Hatch. The menu entry is grey unless the Select tool is on and something is selected. The hatch is a separate shape. Its circles turn into 120 short lines.
 - **Blocks and groups:** Format > Create Block and Create Group **[read only]**. We made and placed ours by script. A block hangs from the middle of its frame.
 - **Symbols:** a library is just a folder of drawings, and the palette shows a picture of each. Drag one onto the page. It arrives as loose things, with no link to its file. The window to add a folder was garbled in Wine, so we put a line into our copy of `TCW40.INI`.
 - **Put another drawing in:** Insert > File. It lands at its own positions.
 - **Dimensions** belong to the line they were clicked on, and follow it. Put them on with the points of the line.
-- **Angles:** the program measures from the far side of the lines. Clicking the place between two lines at 60 gave 300. Clicking on the other side of the corner gave 60 (59.99 there, as the corners were rounded).
+- **Angles:** click the two lines, then the place for the number. Which angle you get depends on where you click the lines. Clicked on the half near the corner, the long line gave 240. Clicked past its middle, away from the corner, it gave 60.
 - **Area:** Tools > Measurement > Area, click the corners, right-click, Close. The palette at the left shows it for the world and for the paper.
-- **Order:** Format > Bring to Front. Send to Back **[read only]**.
+- **Order:** Format > Bring to Front, Send to Back. After Send to Back the screen shows the old order until View > Redraw.
+- **Exact points while drawing:** go near the point, then press one letter. I takes the nearest crossing, V the nearest corner. It works for lines and for sizes.
+- **A circle by its distance around:** give the centre, then type into Circumf. at the bottom left, not Radius.
+- **Making one thing larger:** select it, type XScale and YScale at the bottom left, Return.
+- **Moving corners:** Modify > Stretch, drag a window over the corners, click a corner to hold it by, then where it goes. The sizes follow.
+- **Selecting several:** click the first, Shift and click the others. Never click on a blue square: that's a handle, and it squashed one of our shapes flat.
+- **Guides:** Insert > Construction. Edit > Clear > All Constructions takes them all away.
+- The submenus of Edit move to the right when the undo entry at its top is long.
+- **Text height:** the first click after typing a height only leaves the field. Click the place a second time.
 - **Layers** are in Options > Layers **[read only]**. We made ours by script.
 - **Scripts:** Tools > Run Scripts runs files in its own Basic. That's how we made most drawings. A script can also open and save by file name, and the extension chooses the format.
 
@@ -67,7 +75,7 @@ TurboCAD 4 is a flat drafting program for Windows 95 by IMSI. We used the maker'
 
 - `.TCW` drawing, `.TCT` template, `.TCX` text, `.WMF` picture. In Wine the windows list only these. Through a script, `.DXF`, `.DWG`, `.DWF` and `.PLT` work too.
 - DXF and DWG are for AutoCAD 11 and 12.
-- **A DXF of a drawing with a frame comes back at the wrong size.** Without a frame it's right.
+- **A DXF or DWG of a drawing with a frame comes back too large or small**, by the frame's scale, although the file is right. Delete the frame first.
 - The program can't open its own `.TCX`: it stops at "Loading Header".
 - WMF comes back with its text missing or damaged. DWF and PLT leave the frames empty.
 - Each save keeps a backup of the last version, unless it's switched off in Options > General.
@@ -76,6 +84,7 @@ TurboCAD 4 is a flat drafting program for Windows 95 by IMSI. We used the maker'
 
 - `tools/walls-by-hand.txt`: outer walls, two inner ones, two T-joins, a corner and a dimension. **84 seconds.** `pictures/walls-first-meet.png`, `walls-joined.png`.
 - `tools/bench-by-hand.txt`: a tree, one board, five copies round it, two lengths and an angle. **96 seconds.** `pictures/copies-round.png`. The angle came out as 300, see above.
+- `film-steps.md`: the bench round a tree from our film, with every click. **9 minutes** at the speed of a hand, four times without a stop.
 - The first tries failed because the pointer went diagonally into the submenus.
 - `workshop` has its doors and names from a script, and the rest by mouse at machine speed.
 

@@ -1,0 +1,7 @@
+// a
+k Escape
+k Escape
+menu 97 347
+w 1
+k Escape
+shot u1

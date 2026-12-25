@@ -19,3 +19,5 @@ Scripts that ran the trial edition of TurboCAD v4 in Wine on a hidden display, a
 | `our-settings.txt` | our hatch patterns, and the settings we changed in our own copy of `TCW40.INI` |
 
 `sand` lays that copy, `tcw40.ini`, over the real one, so the box keeps its own settings. To make it: copy the box's `TCW40.INI`, take out all hatch patterns except the six that start with `WH_`, and put in `our-settings.txt`. `sand` also lays the program's own older `MFC42.DLL` over the box's, see `how-to.md`.
+
+`film/` has what made our film: the numbers, the steps, the hand (`film.py`), the recording (`take`), the voice takes and how they were chosen (`alts.py`, `pick.py`, `pick1.py`), and the cut (`timeline.py`, `cut.py`).

@@ -1,0 +1,4 @@
+#!/bin/bash
+# cutit OUT.mp4 - makes the film on EMU_HOST and fetches it.  cutit OUT.png SECONDS... - stills
+cd ~/tmp/turbocad-4-film; S="ssh -o ClearAllForwardings=yes"; python3 timeline.py || exit 1; $S brett 'mkdir -p tmp/turbocad-4-film/final'; rsync -rq -e "$S" cut.py timeline.json voice brett:tmp/turbocad-4-film/
+$S brett "cd tmp/turbocad-4-film; nice python3 cut.py final/$*"; rsync -q -e "$S" "brett:tmp/turbocad-4-film/final/$1" final/

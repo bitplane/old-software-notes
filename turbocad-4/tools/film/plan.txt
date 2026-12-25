@@ -1,0 +1,643 @@
+// new
+k Escape
+k Escape
+k shift+a
+k Escape
+k ctrl+n
+i New TurboCAD Drawing|27,174
+w .8
+// units
+menu 362 227
+w .5
+i Drawing Setup|225,176
+f 1" = 1'-0"
+k Tab
+i Drawing Setup|157,298
+k End
+k Return
+i Drawing Setup|199,294
+i Drawing Setup|199,294
+w .3
+shot units
+i Drawing Setup|53,394
+w .6
+// dimset
+r 592,33
+w .5
+i Properties|158,18
+set Properties|208,268|12
+shot dimset
+i Properties|374,61
+w .3
+// barkset
+r 503,33
+w .5
+i Properties|125,18
+i Properties|75,148
+w .2
+i Properties|291,61
+w .4
+k End
+w .2
+i Properties|225,210
+w .3
+shot br-bark
+i Properties|374,61
+w .3
+// trunk
+menu 136 99 99
+P 45,60
+c 187,899
+f 60
+k Return
+w .4
+k Escape
+shot trunk
+// slants
+menu 136 31 31
+P 45,60
+e 70|60
+k Return
+P 45,60
+e 70|120
+k Return
+k Escape
+// levels
+menu 136 31 48
+P 45,44.5
+P 45,39
+P 45,38.5
+P 45,33
+P 45,32.5
+P 45,27
+k Escape
+shot levels
+// woodset
+r 460,33
+w .5
+i Properties|80,18
+set Properties|232,253|.03
+k Tab
+w .2
+i Properties|125,18
+i Properties|75,148
+w .2
+i Properties|291,61
+w .4
+k Home
+w .2
+i Properties|225,162
+w .3
+shot br-tan
+i Properties|374,61
+w .3
+// board1
+menu 136 65 116
+L 33.28,39.40
+k i
+L 56.72,39.40
+k i
+L 53.55,44.10
+k i
+L 36.45,44.10
+k i
+r 760,300
+c 820,389
+w .4
+k Escape
+shot board1
+// board2
+menu 136 65 116
+L 29.81,33.40
+k i
+L 60.19,33.40
+k i
+L 57.01,38.10
+k i
+L 32.99,38.10
+k i
+r 760,300
+c 820,389
+w .4
+k Escape
+shot board2
+// board3
+menu 136 65 116
+L 26.35,27.40
+k i
+L 63.65,27.40
+k i
+L 60.48,32.10
+k i
+L 29.52,32.10
+k i
+r 760,300
+c 820,389
+w .4
+k Escape
+shot board3
+// sizes
+menu 136 167 167
+L 26.25,27.30
+k v
+L 63.75,27.30
+k v
+M 45,15.4
+w .4
+k Escape
+menu 136 167 167
+L 29.71,33.30
+k v
+L 60.29,33.30
+k v
+M 45,11.8
+w .4
+k Escape
+menu 136 167 167
+L 33.18,39.30
+k v
+L 56.82,39.30
+k v
+M 45,8.2
+w .4
+k Escape
+shot sizes
+// thicker
+c 338,33
+M 45,57
+w .4
+e 78|1.2
+e 162|1.2
+k Return
+w .5
+shot thicker
+k Escape
+// newlevel
+menu 136 31 48
+P 45,25
+k Escape
+// stretch1
+menu 268 48
+w .3
+D 21,47 69,26.0
+w .4
+L 26.35,27.30
+k v
+w .3
+L 25.19,25.3
+k i
+w .6
+shot stretch1
+// stretch2
+D 50.79,45 69,24.0
+w .4
+L 62.50,25.30
+k v
+w .3
+L 64.81,25.3
+k i
+w .6
+k Escape
+shot stretch2
+// unguide
+k Escape
+menu 62 142 193 250
+w .4
+shot unguide
+// pickseat
+k Escape
+c 338,33
+M 37,40
+shot pick1
+S 37.00,34.00
+S 37.00,28.00
+w .4
+shot pickseat
+// seats
+c 62,11
+c 62,245
+w .2
+m 304,245
+c 310,262
+w .5
+e 365|6
+w .3
+P 45,60
+w .4
+c 450,899
+f 60
+k Return
+w .8
+shot seats
+k Escape
+// dashset
+r 460,33
+w .5
+i Properties|125,18
+i Properties|75,115
+w .2
+i Properties|80,18
+i Properties|75,200
+set Properties|228,149|.4
+set Properties|232,253|0
+k Tab
+w .3
+shot dashset
+i Properties|374,61
+w .3
+// leg
+menu 136 65 133
+P 65.25,58.25
+P 84.25,61.75
+w .2
+P 65.25,58.25
+P 68.75,61.75
+w .2
+P 80.75,58.25
+P 84.25,61.75
+w .2
+k Escape
+// cleat
+menu 136 65 133
+P 43.25,26
+P 46.75,41.5
+w .2
+k Escape
+shot leg
+// pickleg
+c 338,33
+M 73,61.75
+S 68.75,60.70
+S 80.75,60.70
+S 43.25,30.00
+w .4
+shot pickleg
+// legs
+c 62,11
+c 62,245
+w .2
+m 264,245
+c 270,262
+w .5
+e 365|6
+w .3
+P 45,60
+w .4
+c 450,899
+f 60
+k Return
+w .8
+shot legs
+k Escape
+// heartset
+r 503,33
+w .5
+i Properties|125,18
+i Properties|75,148
+w .2
+i Properties|291,61
+w .4
+k Home
+w .2
+i Properties|225,194
+w .3
+shot br-gold
+i Properties|374,61
+w .3
+// heart
+menu 136 99 99
+P 45,60
+c 76,899
+f 10
+k Return
+w .2
+k Escape
+// ringset
+r 503,33
+w .5
+i Properties|125,18
+i Properties|75,115
+w .2
+i Properties|374,61
+w .3
+// rings
+menu 136 99 99
+P 45,60
+c 76,899
+f 7
+k Return
+w .2
+P 45,60
+c 76,899
+f 4
+k Return
+w .2
+P 45,60
+c 76,899
+f 1.5
+k Return
+w .2
+P 45,60
+c 76,899
+f 16.6
+k Return
+w .2
+k Escape
+shot rings
+// earthset
+r 614,33
+w .5
+i Properties|125,18
+i Properties|75,148
+w .2
+i Properties|291,61
+w .4
+k Home
+w .2
+i Properties|225,210
+w .3
+shot br-sienna
+i Properties|374,61
+w .3
+// earth
+c 338,33
+M 28.40,60
+S 33.5,60
+w .5
+shot earth0
+menu 182 57
+w .8
+c 338,33
+k Escape
+w .3
+shot earth
+// grassset
+r 503,33
+w .5
+i Properties|125,18
+i Properties|75,148
+w .2
+i Properties|291,61
+w .4
+k Home
+k Next
+k Next
+w .2
+i Properties|225,162
+w .3
+shot br-grass
+i Properties|374,61
+w .3
+// grass
+menu 136 99 99
+P 45,60
+c 76,899
+f 41
+k Return
+w .2
+k Escape
+shot grass0
+// back
+c 338,33
+M 45,101
+w .5
+menu 182 160
+w .6
+c 338,33
+k Escape
+menu 97 31
+w .6
+shot back
+// angle
+menu 136 167 304
+M 33,95
+M 63.48,92
+M 52.21,87.5
+w .5
+k Escape
+shot angle
+// view
+menu 97 142
+w .4
+M 48.2,80.4
+M 68.2,99.4
+w .3
+i Create Named View|110,44
+t CORNER
+i Create Named View|263,21
+w .6
+// frame
+menu 136 184
+P 90,57
+P 130,95
+i Named View|100,37
+t CORNER
+w .2
+i Named View|262,26
+w .8
+k Escape
+shot frame
+// caption
+menu 136 150
+e 78|2.5
+M 90,54.5
+w .2
+M 90,54.5
+w .2
+t One corner, twice as large. Set the saw to 30.
+k Return
+w .2
+k Escape
+menu 136 150
+k Escape
+// stripset
+r 460,33
+w .5
+i Properties|80,18
+i Properties|75,113
+w .2
+set Properties|232,253|.03
+k Tab
+w .2
+i Properties|125,18
+i Properties|75,148
+w .2
+i Properties|291,61
+w .4
+k Home
+w .2
+i Properties|225,162
+w .3
+shot br-tan
+i Properties|374,61
+w .3
+// strip
+menu 136 65 133
+P 3,1
+P 99,6.5
+w .2
+k Escape
+menu 136 65 65
+P 3.14,1
+P 6.32,6.5
+w .2
+P 43.56,1
+P 40.38,6.5
+w .2
+P 70.84,1
+P 74.01,6.5
+w .2
+P 97.54,1
+P 94.37,6.5
+w .2
+k Escape
+shot strip
+// names
+menu 136 150
+e 78|2.5
+M 19,5
+w .2
+M 19,5
+w .2
+t 40 7/16
+k Return
+w .2
+k Escape
+menu 136 150
+M 54,5
+w .2
+t 33 1/2
+k Return
+w .2
+k Escape
+menu 136 150
+M 80,5
+w .2
+t 26 9/16
+k Return
+w .2
+k Escape
+menu 136 150
+M 72,11.5
+w .2
+t Cut 6 boards like this
+k Return
+w .2
+k Escape
+menu 136 150
+k Escape
+shot names
+// side
+menu 136 65 133
+P 101.3,12
+P 104.8,25
+w .2
+P 116.8,12
+P 120.3,25
+w .2
+P 101.3,25
+P 120.3,28.5
+w .2
+P 101.25,28.5
+P 107.5,30
+w .2
+P 108.25,28.5
+P 114.5,30
+w .2
+P 115.25,28.5
+P 121.5,30
+w .2
+k Escape
+// stoneset
+r 460,33
+w .5
+i Properties|125,18
+i Properties|75,148
+w .2
+i Properties|291,61
+w .4
+k Home
+w .2
+i Properties|225,130
+w .3
+shot br-stone
+i Properties|374,61
+w .3
+// stones
+menu 136 65 133
+P 99.8,10.5
+P 106.3,12
+w .2
+P 115.3,10.5
+P 121.8,12
+w .2
+k Escape
+// height
+menu 136 167 184
+L 120.10,12.30
+k v
+L 121.30,29.80
+k v
+M 126,21
+w .4
+k Escape
+shot height
+// sets
+menu 136 150
+e 78|2.5
+M 97,34.5
+w .2
+M 97,34.5
+w .2
+t 6 sets of legs like this
+k Return
+w .2
+k Escape
+menu 136 150
+k Escape
+// words
+menu 136 150
+e 78|2.5
+M 90,47
+w .2
+M 90,47
+w .2
+t 6 of 2 x 6 x 8 ft, seat
+k Return
+w .2
+k Escape
+menu 136 150
+M 90,43
+w .2
+t 3 of 4 x 4 x 8 ft, legs
+k Return
+w .2
+k Escape
+menu 136 150
+M 90,39
+w .2
+t 1 of 2 x 4 x 8 ft, under the seat
+k Return
+w .2
+k Escape
+menu 136 150
+k Escape
+shot words
+// title
+menu 136 150
+e 78|3.5
+M 90,101
+w .2
+M 90,101
+w .2
+t Bench around an old tree
+k Return
+w .2
+k Escape
+menu 136 150
+k Escape
+// look
+k Escape
+m 1240,560
+w 1
+shot all

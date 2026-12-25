@@ -1,0 +1,25 @@
+# chapter|id|line|extra seconds
+The guess|a1|Somebody is going to build a six-sided bench around an old tree. Nobody has measured the tree yet, so the trunk is a guess for now. How long are the seat boards, what's the angle on the ends, and how much wood does it take?|0
+The guess|a2|This is TurboCAD, version four, for Windows, from nineteen ninety-seven. One inch on the sheet stands for a foot, and sizes are to show in sixteenths.|0
+The guess|b1|A circle generally wants a radius. This one will also take the distance around, and that's what you get when you put a tape on a tree. Say sixty inches.|0
+The guess|b2|The dashed lines are guides. Two go through the middle, at sixty degrees and a hundred and twenty. The corners of the bench will sit on those.|0
+The guess|b3|The rest run across. The seat begins six inches from the bark, so the tree has room to grow. It's three boards deep, five and a half inches apiece, with half an inch between for the rain.|0
+The boards|c1|Point near a crossing and press I, and the corner lands right on it. Four of those make a board, and I haven't typed a length yet.|0
+The boards|c2|Finish, on the right-click menu, closes the shape and fills it in. Every row farther out is longer than the last.|0
+The boards|c3|To measure one, press V near each end. That finds a corner the way I finds a crossing. The outside board comes to thirty-eight and an eighth.|0
+The tape|d1|Now somebody's had a tape around the tree. It's seventy-two inches, not sixty. That's one and one-fifth times the guess, so scale the trunk by one point two, both ways.|0
+The tape|d2|Now there's only four inches left at the bark. The seat has to move out two. Stretch wants a window around the side, a corner to hold it by, and the place that corner goes.|0
+The tape|d3|The left ends are on their guide again, and the right ones aren't. So stretch those by themselves. And there the sizes changed on their own. Forty and seven-sixteenths, thirty-three and a half, and twenty-six and nine-sixteenths.|0
+All around|e1|The guides are done, and one command clears them. Pick the three boards, and copy them around the middle. Six sets, sixty degrees apart. That's eighteen boards.|0
+All around|e2|The boards all end at the corners, so every corner needs a leg under it. That's a four-by-four along the joint, on two posts. It's dashed because it's underneath.|0
+All around|e3|And a two-by-four under each side ties the three boards together. Pick those, and send them around the same way.|0
+All around|e4|The legs get set around the trunk first, one at a time. Then each side goes down on top in one piece, with screws from above. So nothing has to go over the tree, and any side will lift off again.|0
+The ground|f1|For bare dirt, pick a circle and the trunk. Create Hatch fills in between, and leaves the hole empty. So the dirt stops at the bark.|0
+The ground|f2|The grass is one big circle, and it lands on top of the whole bench. Send to Back, and then Redraw.|0
+The corner|g1|An angle takes two lines, and a place for the number. Pick the long edge past its middle, away from the corner. Pick it close by, and it reads two hundred and forty. It's sixty.|0
+The corner|g2|Now give that corner a name, as a view, and put a frame on the sheet for it. It shows the same boards, twice as large.|0
+The corner|g3|A saw starts counting from a square cut. So sixty on the drawing is thirty on the saw.|0
+The wood|h1|This is an eight-foot two-by-six. With the middle board turned around, the slants fit against each other, and one whole side comes out of it, with an inch to spare. All facing one way, they'd take a hundred and one inches, and it's ninety-six.|0
+The wood|h2|From the end, the posts stand on flat stones, so nobody digs through the roots. The seat is eighteen inches high.|0
+The wood|h3|So it's six two-by-sixes for the seat, three four-by-fours for the legs, and one two-by-four for the ties.|0
+The wood|h4|Three lengths and one angle. All the sawing can be done before anything gets carried out to the tree.|2
