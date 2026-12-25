@@ -1,0 +1,59 @@
+# line: [(moment in the recording, seconds into the line when it's said), ...]
+FASTEST=2.8; TAKES[:]=[TAKE_N]
+for _n,_a in json.load(open(f'{R}rec/{TAKE_N}.json'))['marks']:
+    if _n.endswith(('.cut','.end','.start')) or '.on' in _n or _n=='end': FAST[_n]=0       # work that's left out
+FAST['j5.still']=0
+TRUE={'e2.draw','g1.draw'}
+EXTRA={'e2':2.6,'f3':.6,'g2':1.6,'h2':.5,'j5':1.0,'d6':.5}
+MAXF={'b1':1.6,'i1':2.0,'i2':3.2,'i3':4.6,'j3':3.4,'b4':3.0}
+SLACK={'e2':9.,'g1':9.,'i3':1.6,'f2':1.6}
+PLAN=[(TAKE_N,{
+ 'b1':[('b1.look',0),('b1.letters',5.3),('b1.numbers',6.9),('b1.point',7.7),('b1.k',9.4)],
+ 'b2':[('b2.first',.5)],
+ 'b3':[('b3.mid',2.4),('b3.far',4.2),('b3.two',5.0),('b3.touch',7.3)],
+ 'b4':[('b4.lines',.5)],
+ 'b5':[('b5.still',0)],
+ 'c1':[('b5.hold',0)],
+ 'c2':[('c2.still',0),('c2.ed',4.2),('c2.name',5.5)],
+ 'd1':[('d1.type',.2),('d1.still',4.2)],
+ 'd2':[('d2.step',.1),('d2.shape',5.7)],
+ 'd3':[('d3.arcs',0)],
+ 'd4':[('d4.still',0)],
+ 'd5':[('d5.still',0)],
+ 'd6':[('d6.loop',0)],
+ 'e1':[('e1.save',0),('e1.back',.6),('e1.run',.95),('e1.thirty',1.75),('e1.mid',2.6),('e1.turn',4.7)],
+ 'e2':[('e2.draw',.2),('x1.tooth',2.35)],
+ 'e3':[('x1.hold',0),('x1.wheel',6.6)],
+ 'f1':[('f1.still',0),('f1.view',3.0)],
+ 'f2':[('f2.twenty',.1),('f2.mid',1.1),('f2.turn',2.5),('f2.draw',3.7)],
+ 'f3':[('f3.close',.5)],
+ 'f4':[('f4.del',.1),('f4.ac',.7),('f4.gone',1.6)],
+ 'g1':[('g1.sy',.1),('g1.eighteen',2.6),('g1.turn',4.4),('g1.draw',5.4)],
+ 'g2':[('g2.close',0)],
+ 'g3':[('g3.whole',0)],
+ 'h1':[('h1.type',3.2),('h1.eleven',5.4),('h1.draw',7.0)],
+ 'h2':[('h2.close',0)],
+ 'i1':[('i1.clear',.1),('i1.type',2.6),('i1.draw',3.8)],
+ 'i2':[('i2.hole',.3),('i2.slot',2.2),('i2.hub',3.7)],
+ 'i3':[('i3.face',.1),('i3.hatch',2.9),('i3.teeth',4.9),('i3.all',7.4)],
+ 'j1':[('j1.label',.1),('j1.words',.6),('j1.bow',1.9),('j1.close',8.5)],
+ 'j2':[('j2.back',0),('j2.undo',1.5),('j2.seven',2.5),('j2.old',5.0)],
+ 'j3':[('j3.two',.6),('j3.spot',2.3),('j3.thick',5.2),('j3.hub',7.0),('j3.note',9.4)],
+ 'j4':[('j4.still',0)],
+ 'j5':[('j5.hold',0)],
+})]
+_M=dict(json.load(open(f'{R}rec/{TAKE_N}.json'))['marks']); MARKS={TAKE_N:[('b5.hold',_M['b5.still']+1.4,1),('x1.hold',_M['x1.tooth']+.9,1),('j5.hold',_M['j5.still']+.6,1)]}; HOLDS={'e2':9.}; EXTRA.pop('e2')
+# what's shown from which moment on, and True if it's a cut
+_W=('wide',76); _L=('wide',100); _C=('wide',45); _E=('near',-36,0)
+LOOKS=[('b1.look',('full',),True),('b1.letters',('wide',4),True),('b2.first',_W,False),('c2.name',_E,True),('d2.shape',('near',-36,102),True),('d3.arcs',('near',-36,43),True),('d6.loop',('part',-36,26),True),('e1.save',_E,True),('e1.back',_W,True),
+ ('x1.tooth',('wide',70),True),('x1.wheel',_W,True),('f3.close',_C,True),('f4.del',_W,True),('g2.close',_C,True),('g3.whole',_W,True),('h2.close',_C,True),('i1.clear',_W,True),
+ ('j1.label',_L,False),('j1.close',('wide',62),True),('j2.back',_L,True),('j3.note',('wide',66),False),('j4.still',('part',0,71),True),('j5.hold',('full',),True)]
+STILL={'*open':('i3.all',('part',0,60)),'*open2':('x1.wheel',('part',0,60))}
+# g2: the two close views side by side
+PAIR=(('g2',1.2),('g3',0))
+# the letters that he's talking about: rows of the text on that page, from the top, and columns
+def _r(l,a,b,rows,c0=0,c1=52): return [((l,a),(l,b),(q,c0,c1)) for q in rows]
+LIGHT=_r('d1',4.1,5.35,[4],7,12)+_r('d1',5.4,6.6,[4],14,20)+_r('d1',6.65,50,[4],22,26)+_r('d2',.2,4.1,[6],0,18)+_r('d2',5.6,50,range(7,18),0,52)+_r('d3',1.75,2.75,[4,5,6],0,14)+_r('d3',2.75,3.65,[7,8,9],0,18)+_r('d3',3.7,5.05,[10,11,12],0,18)+_r('d3',5.1,50,[13,14,15],0,14) \
+ +_r('d4',2.0,2.8,[4],0,14)+_r('d4',2.8,3.65,[5],0,14)+_r('d4',3.7,50,[6],0,14)+_r('d5',.4,50,[4,5,10,11,14],2,3)+_r('d5',.4,50,[8],2,3)+_r('d6',1.2,2.9,[17],0,14)+_r('d6',2.95,4.4,[18],0,18)+_r('d6',4.5,8.6,[19],8,12)+_r('d6',6.95,50,[19],0,29)+_r('d6',8.7,50,[2],0,6)
+FAST['e2.drawn']=0
+LIGHT+=[(('e2',2.4),('e2',50),(x-7,y-7,x+8,y+8)) for x,y in ((137,256),(259,256),(419,272),(538,298))]

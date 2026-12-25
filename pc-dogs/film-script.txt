@@ -1,0 +1,36 @@
+# chapter|id|line|extra seconds
+The wheel|a1|An old laundry mangle has two rollers, and the wash goes in between. A pair of gear wheels makes them turn together. One wheel has lost its teeth, and I want a new one cast.|0
+The wheel|a2|So how many teeth does it need? They broke off before anybody counted them.|0
+The rollers|b1|This is PC-DOGS, from nineteen eighty-eight. The commands have no names on the screen. It's two letters, and then a number. You can point at them, or press K and type them.|0
+The rollers|b2|The wheel that's left has thirty teeth. Its roller is seven and a half inches across. The other roller is four and a half.|0
+The rollers|b3|Both rollers go in as dashed circles. Type where the middle is, and then how far out to go. They press against each other, so the circles touch, and that puts the shafts six inches apart.|0
+The rollers|b4|Both have to move the cloth at the same speed, or they'd scuff it. So the teeth go by the size of the roller. Thirty teeth on seven and a half inches is four for each inch across. Four and a half inches, times four, is eighteen.|0
+The rollers|b5|That's the arithmetic. Before anybody pours iron, I want to see the two of them run.|0
+One tooth|c1|A mangle has long teeth. Thick cloth pushes the rollers apart, and the teeth still have to reach. These stand out thirty-five hundredths of an inch past the roller. Plain ones this size would be a quarter inch.|0
+One tooth|c2|Two wheels come to forty-eight teeth. PC-DOGS can take its commands from a file, so I'll write down one tooth, and let the file turn it into a wheel.|0
+One tooth|d1|It has an editor for that. First the file asks three things. How many teeth, where the middle goes, and how far the wheel is turned.|0
+One tooth|d2|The step from one tooth to the next is three hundred and sixty degrees, divided by the teeth. The lines under it work out the shape of the tooth, and I'll skip those.|0
+One tooth|d3|A tooth is four arcs. Up one side, over the tip, down the other side, and along the bottom to the next one.|0
+One tooth|d4|Each arc takes three lines. Its middle, its start, and how far it swings.|0
+One tooth|d5|Now look for the letter T. That's the direction the tooth points in, and every arc starts from it. Change T, and the whole tooth moves around the wheel.|0
+One tooth|d6|So after each tooth, T goes up by one step, and the count goes up by one. L T is short for less than. While the count is less than the teeth, go back to the line called tooth.|0
+The first wheel|e1|Save it, and run it. Thirty teeth, four and a half inches from the edge, and no turn.|0
+The first wheel|e2|There's the old wheel, one tooth at a time. The dots are the middles of the arcs, and they don't print.|0
+The first wheel|e3|A proper gear tooth isn't made of arcs. These come within a hundredth of an inch of one, and a rough casting is off by more than that.|0
+A wrong number|f1|Now suppose I'd guessed, and said twenty. I'll try that in another view. A view is like a sheet of glass on top of the drawing. I can wipe it off, and what's under it stays.|0
+A wrong number|f2|Twenty teeth, six inches farther over, and turned nine degrees. That's half a step, so that a tooth comes opposite a gap.|0
+A wrong number|f3|Go in closer. The tips are down in the iron, and the sides cut across each other. That wheel wouldn't even go on its shaft.|0
+A wrong number|f4|Delete, and Accept, takes out everything in that view, and nothing else.|0
+Eighteen|g1|It's the same file again. This time the answer is eighteen, and half a step is ten degrees.|1
+Eighteen|g2|There's a tooth in every gap, and room on both sides of it.|1
+Eighteen|g3|That's only one position. I ran the numbers for the turn of a whole tooth, and nothing hits.|0
+Thick cloth|h1|Now put half an inch of blanket between the rollers. That moves the small shaft over, so the middle goes at eleven, where it was ten and a half.|0
+Thick cloth|h2|They still reach past each other, by two tenths of an inch. With plain teeth, there'd be nothing left to push.|0
+The new wheel|i1|Clear that off, go back to six inches, and put this one in the real drawing.|0
+The new wheel|i2|It gets a hole for a one-inch shaft, with a slot for the key, and a two-inch hub around it. On a wheel this small there's no room for spokes, so it's solid.|0
+The new wheel|i3|Beside it goes the same wheel, cut down the middle. Hatching means cut iron. The teeth are left plain, because that's the custom with gears.|0
+The sizes|j1|It needs a label. That's not a bow tie, it's my label. Letters come out that way when they're too small for the screen. Go in closer, and there they are.|0
+The sizes|j2|They'd print all right. But I'll undo it, and write it seven millimeters high, and then you can read it with the whole sheet up.|0
+The sizes|j3|A size wants two points, and then the spot where the number goes. The new wheel is five and two tenths across, and an inch and a half thick. With the hub, it's two inches.|0
+The sizes|j4|The drawing doesn't remember the file. All it keeps is arcs and lines. But the file's still there, and it'll draw a wheel for some other mangle, if the teeth are the same size.|0
+The sizes|j5|Eighteen teeth, on a one-inch shaft, for a foundry to cast. The old wheel can stay where it is.|1

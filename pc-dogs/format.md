@@ -132,6 +132,8 @@ A line with pen 0 and a length of exactly 1 in x and in y is a construction poin
 
 *checked (ARCS, also in the plot file)*
 
+A very short clockwise arc is right in the file and in the plot, but the screen shows it as a full circle. *seen (WHEEL12, 0.75 degrees; where that starts isn't known)*
+
 There are no other curves. A smooth curve through points becomes a chain of arcs that touch, and nothing says that they belong together. Rounded corners are arcs, and an arc in a skewed symbol becomes six arcs. *checked (BENDS, CORNER, SYM3)*
 
 ## Text, kind 3

@@ -28,7 +28,7 @@ DOSBox-X ran with fixed 20000 cycles. That is quick, and a redraw can still be s
 - **After `Retrieve` the drawing doesn't show** until `VS1`, `1,0` and `FA1`.
 - **Stopping.** `FA40` saves. If the emulator is killed, the drawing is marked as open and has nothing in it.
 - **The plot file has the date and the initials.** For our test files, the emulator's date was set with `date 01/01/1988` (with slashes, or nothing happens), and the initials are XX. The time of day in them is the real one. Drawings have neither.
-- **The plotter output** comes out of the serial port. With `serial1=file file:PATH` in DOSBox-X, `HPGL.EXE` asks for the plotter's type six times, gets no answer, and plots anyway.
+- **The plotter output** comes out of the serial port. With `serial1=file file:PATH` in DOSBox-X, `HPGL.EXE` asks for the plotter's type six times, gets no answer, and plots anyway. It runs at the speed of the line: `MANGLE`, 31 KB, takes between 25 and 75 seconds, and a file that is cut short looks fine until its last line.
 
 In `tools/`, `EMU_HOST` stands for the machine that the emulator ran on.
 
