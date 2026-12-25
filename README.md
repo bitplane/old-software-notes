@@ -55,6 +55,10 @@ Each program that `oldcad` supports gets all five:
 | TurboCAD 4 trial (1997) | no, layout mostly known | being learned | | | |
 | CAD-3D 1.0 (Atari ST) | no, only version 2's layout known | being learned | | | |
 | MaxonCAD 2.5 demo (Amiga) | no, layout known | can't save | being learned | | |
+| Varkon 1.15B (Linux, 1997) | no, layout not known yet | being learned | | | |
+| CYCAS 2.08 (Linux, 2000) | no, layout not known yet | being learned | | | |
+| STudent-CAD2 3.5d (Atari ST) | no, layout not known yet | being learned | | | |
+| 3D Editor 2.16 (Acorn) | no, layout not known yet | being learned | | | |
 | [DANCAD3D 2.5G](dancad3d/) | no, layout known | yes | yes | gate on a slope | made, not uploaded |
 
 More programs are being looked for, on DOS, Windows and other computers. The demos of EasyCAD and Generic CADD 6 can't save, so they'd give a guide and a film, but no test data. The shared drawing model has to be reviewed before more readers are written, and `oldcad` stays private until there is something to show.
