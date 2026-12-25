@@ -44,6 +44,17 @@ We tried the last one three times, twice of them with a fresh copy of the progra
 
 The `.LYR` is written beside the drawing. `Load` looks for it in the program's own folder, not in the `Optimise` folder: with `Optimise` in a third folder it was found in the program's, and with the drawing in a third folder it wasn't found.
 
+A new drawing that's dropped with No leaves its `.LYR` behind. The next new drawing with that name then starts with those layers, and a layer made again is in the list twice.
+
+## 4b. Seen while planning the film
+
+- `3ptArc` through three points with the same x wrote dots of the screen into the file as coordinates. `ptRadcirc` with the axes set to the view was right.
+- `Thickness` goes along the user's z axis, not the drawing's.
+- `Sides` for an arc doesn't take 2. It stayed at 16.
+- With 168 shapes, `Centresort` took 4 seconds and `Truesort` 32. `Centresort` drew the inside of an arched doorway wrong, and `Depthsort` was much worse.
+- `Stretch` moves the corners in the box through the whole depth, on the layers that are on. A size drawn before it keeps its number.
+- After the axes are set to a view, their zero is the middle of the window.
+
 ## 5. Keys and menus
 
 - Pressing the same letter again goes to the next command with that letter. In `Directry`, D is `Drawing` and then `Disp list`.
