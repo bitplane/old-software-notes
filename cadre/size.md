@@ -50,7 +50,7 @@ The program answers at once. The rest is my estimate: 30 seconds to change the s
 - Work out the sections beforehand. Show the sum once, on a plain card, and not in the program.
 - The program shows no stresses. One division gives them, moment by section modulus. It's the reason why the first try fails.
 - For a vibration: check that the first mode goes across the picture and not towards the viewer.
-- **CADRE often stops in Wine 11,** mostly when a file window opens. Most of our sessions ended that way, and everything unsaved was lost. This Wine has no 32-bit side of its own. **A 32-bit Wine 9.0 had no such trouble:** one session with six models typed, more than 20 file windows and all the film's rehearsals. Use that.
+- **Use a 32-bit Wine 9.0.** Nothing crashed in it, so a film can be recorded in one go. In Wine 11, which had no 32-bit side here, CADRE often stopped when a file window opened. More in `how-to.md`.
 - Each start counts up in the first window. Cut that window out or start before recording.
 - The mouse pointer has nothing to do for most of the typing. The screen editor is the place where it does: split the beam where the load hangs.
 

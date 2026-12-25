@@ -28,7 +28,7 @@
 | Screen editor: split, delete, add beams | yes | A | the only drawing with the mouse. Throws away the results |
 | Screen editor: move and add nodes | yes | B | flat views only |
 | Re-Identify, Re-Order, Sort | yes | C | |
-| Merge | not finished | C | Wine stopped after the second file was picked |
+| Merge | not finished | C | Wine 11 stopped after the second file was picked |
 | Vibration | yes | A | |
 | Swinging picture | yes | A | the only thing that moves by itself |
 | Free vibration | yes | C | |

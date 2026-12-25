@@ -1,0 +1,8 @@
+#!/bin/bash
+# fanpics - (EMU_HOST) open the fan arm's models again, take each picture turned, then solve and take it bent. Saves nothing
+export PATH=$HOME/tmp/cadre-learn/tools:$PATH; cd ~/tmp/cadre-learn; mkdir -p screen; wake
+R="985,129 985,129 985,129 985,129 985,129 985,129 985,129 985,129 985,94 985,94 985,94 985,94"
+for n in FANSAG FANARM BRACE1 BRACE2; do
+ reopen $n; crashed && { echo "CRASH $n"; exit 1; }; m 574,160 settle; [ $n = FANSAG ] || m $R w:.8 settle; shot $n-plain; k=v; [ $n = FANSAG ] && k=d
+ m k:alt+s w:.7 k:$k w:.6 settle k:Return w:1.2 settle; crashed && { echo "CRASH $n"; exit 1; }; [ $n = FANSAG ] || m 574,160 settle $R w:.8 settle; shot $n-bent
+ [ $n = FANSAG ] || { m 209,97 w:.8 settle; shot $n-bent2; }; echo $n; done; nap

@@ -1,0 +1,30 @@
+# chapter|id|line|extra seconds
+The job|a1|A fan in a workshop hangs on a steel arm that sticks straight out from the wall. When it runs, the arm shakes, and the bolts keep working loose. I want to weld a brace on, and first I need to know where it has to go.|0
+The job|a2|This is CADRE, for Windows three point one, from nineteen ninety-six. You give it a frame made of beams, and it works out how far the frame bends, and how fast it swings.|0
+The job|a3|I'm only showing you how an old program works. It's no substitute for an engineer.|0
+The arm|b1|There's no drawing to begin with. You type in points, and it calls them nodes. The arm is five hundred millimeters long. The two in between give it somewhere to bend.|0
+The arm|b2|The last one is way up high, and it isn't part of the arm. It's there to show the program which side is up.|0
+The arm|c1|Now the beams. This one goes from node one to node two, and ninety-nine is that point up high. The tube is sixty by forty, standing on edge, and that's how the program knows.|0
+The arm|c2|It doesn't have a list of steel. It wants four numbers, and you work those out beforehand. The first is how hard the tube is to stretch. Then how hard it is to bend sideways. Then to bend downward. And the last one is for twisting.|0
+The arm|c3|The Define button gives those numbers a name. After that, the other beams only need the name.|0
+The arm|d1|Node one is bolted to the wall. Fixed means it can't move and it can't turn.|0
+The weight|e1|The fan weighs thirty kilos. That pulls down with two hundred and ninety-four newtons, so it gets a minus sign.|0
+The weight|e2|Solve it, and it bends. That looks bad, but the program always stretches the picture so you can see something. The table has the real number. Node four goes down twenty-two hundredths of a millimeter.|0
+The weight|e3|So it hardly sags at all. Holding still, the arm's all right. The trouble starts when the fan does.|0
+The shaking|f1|I've added a ring and four blades, so you can see where the fan is. In here, they don't weigh anything. Turn the frame a little, and it's easier to make out.|0
+The shaking|f2|Under Operation, change Static to Dynamic. Now it asks for a mass and not a load. With millimeters and newtons, that has to be in tonnes, so thirty kilos is point oh three.|0
+The shaking|f2b|It's only ticked for up and down, since that's the way the weight pulled. Tick the other two as well, or you'll never hear about them.|0
+The shaking|f3|Solve for vibrations. If you gave this arm a knock, it would swing twenty-four point four times a second, all by itself.|0
+The shaking|f4|The motor does fourteen hundred and fifty turns a minute. That's twenty-four point two a second. So it pushes the arm every time it's ready to swing, and that would work a bolt loose.|0
+The shaking|g1|Press Control and A, and it starts to swing. It swings sideways, because the tube is only forty wide. The next one goes up and down, and that's thirty-three point seven.|0
+One brace|h1|My first thought was a brace underneath, like you'd have on a shelf. Node five is where it meets the wall, four hundred down.|0
+One brace|h2|You can add a beam with the mouse. Screen Edit, and drag a box around the whole frame. Click one end with the left button, and the other end with the right. Then Add.|0
+One brace|h3|It doesn't have any stiffness yet, so give it four numbers and a name, too. This one's a lighter tube, twenty-five square.|0
+One brace|h3b|Then fix the bottom end to the wall, the same as the arm.|0
+One brace|h4|Solve it again. Up and down went from thirty-four to a hundred and fifty-three. But look at the slowest one. It's twenty-five and a half. The arm still goes sideways, right about where the motor runs.|0
+Two braces|i1|So it takes two of them, spread apart. Move the first one three hundred to the side, and put in another one across from it. That one gets fixed to the wall, too.|0
+Two braces|i2|Solve it once more. Now the slowest is a hundred and fifty-five, and that's sideways. Up and down is a hundred and seventy-six. The motor doesn't get anywhere near that.|0
+Two braces|i3|The four blades go by ninety-seven times a second. That's well clear of it, too.|0
+Two braces|j1|It looks like it's swinging just as far as before. That's the stretched picture again, so go by the numbers.|0
+Two braces|j2|A real arm will swing slower than this. I left out what the arm weighs, and no wall is as stiff as the one in here.|0
+Two braces|j3|So there's a brace on each side, from the end of the arm to the wall, four hundred down and three hundred over. If I'd put one underneath, I'd still be tightening bolts.|1

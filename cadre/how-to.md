@@ -1,6 +1,6 @@
 # CADRE: raw notes
 
-Version 1.02 for Windows 3.1, by CADRE Analytic, May 1996. Run in Wine 11 on a hidden desktop of 1024 x 768. Everything here was seen in the program unless it is marked *(read)* or *(not tried)*.
+Version 1.02 for Windows 3.1, by CADRE Analytic, May 1996. First run in Wine 11 and then in Wine 9.0, on a hidden desktop of 1024 x 768. Everything here was seen in the program unless it is marked *(read)* or *(not tried)*.
 
 It works out how frames of straight beams bend under loads, and how they vibrate. Nothing is drawn with the mouse at first: a frame is typed as numbers, form by form, and then the program draws it as thin lines.
 
@@ -8,7 +8,15 @@ It works out how frames of straight beams bend under loads, and how they vibrate
 
 Shareware for evaluation, $62 to register in 1996. It may be passed on whole and unchanged. The package says that business users must register within 30 days. Without registering there is no DXF, no unit converter and no tool that works out sections. Nothing else is missing: it solves, saves and prints.
 
-**The start counter.** Every start shows "You have evaluated CADRE n times before". It went from 0 to 18 here, one for each start, and nothing changed. No limit was seen or read about.
+**The start counter.** Every start shows "You have evaluated CADRE n times before". It went from 0 to 20 here, one for each start, and nothing changed. No limit was seen or read about.
+
+## Which Wine to use
+
+**Start with a 32-bit Wine 9.0.** Two long sessions in it had no crash: ten models typed or changed, about 40 file windows, the rehearsals and the recording of the film. `tools/sand` runs it.
+
+Don't use a Wine that has no 32-bit side of its own, as Wine 11 was here. In that one, CADRE stopped in most sessions, usually when a file window opened, and unsaved work was lost.
+
+If the program has to move to another Wine, copy its whole folder with `CADRE.INI` as it is. The start counter is in there, and it goes on counting.
 
 ## Starting
 
@@ -88,7 +96,7 @@ Edit, Nodes, Elements, Bounds, Loads or Mass brings the forms back. New Page add
 - Nodes... changes to moving nodes, flat on, in one of three planes. Mark them again with a rectangle, then drag one. Ctrl+Alt and a click adds one.
 - The panel lies over the picture. Drag it away by its title.
 
-**Tools:** Sort, Re-Identify (number the nodes again), Re-Order (shorter sums for big frames, and it renumbers too). Merge joins a second file at three nodes *(not tried: Wine stopped at that point)*.
+**Tools:** Sort, Re-Identify (number the nodes again), Re-Order (shorter sums for big frames, and it renumbers too). Merge joins a second file at three nodes *(not tried: Wine 11 stopped at that point, and it wasn't tried again in Wine 9)*.
 
 ## Files and printing
 
@@ -105,6 +113,8 @@ Printing the picture on paper didn't work here. That is Wine's printer, not the 
 
 ## Traps
 
+- **The swinging picture is drawn as fast as the computer can.** On a modern one, that's faster than the screen shows, so the eight positions of the swing come up in no clear order. For the film, those pictures were put back in order and slowed to about one swing a second. Options, Defaults has an "Animate Frequency" *(not tried)*.
+- When the Open window is already in the right folder, typing the folder and `*.FEM` again closes it, and nothing is opened.
 - **The mass form ticks only one direction if the model had a load before**, the one of the load. The other swings are then left out without a word. That's how we first missed the slowest one. Tick X, Y and Z.
 - The centre of a new mass can be at 0, 0, 0. Press Locate at Node.
 - After Ctrl+T and back, the picture is squashed.
