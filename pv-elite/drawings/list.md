@@ -67,6 +67,12 @@ Drawn at hand speed, to see how long it takes. They're no designs either.
 | `AIRTANK` | lying: elli 24, shell 24 x 5, elli 24, wall 0.25. Saddles S1 at 0.75 ft and S2 at 4.25 ft, 4 wide, 18 high. Nozzles SCH 40: INLET at 1 ft, 1 in, 0 degrees; SAFETY at 2.5 ft, 1.5 in, 0; DRAIN at 2.5 ft, 1 in, 180; HAND in the middle of the right head, 6 in, with a blind flange |
 | `STILL` | standing, wall 0.375: skirt 30 x 3 ft, elli 30, shell 30 x 8, cone 30 to 18 in 1.5 ft, shell 18 x 4, elli 18. On the lower shell: six trays from 1 ft, 12 in apart; nozzles FEED at 4 ft, 3 in, 180 degrees, and RETURN at 0.5 ft, 4 in, 0. On the heads: BOTTOM 2 in, VAPOR 4 in. On the upper shell: a platform at 2 ft, 0 to 180 degrees, 300 sq in, 400 lb, and insulation 2 in thick over the whole 4 ft |
 
+## The column from the film
+
+| File | What is in it |
+|---|---|
+| `COLUMN` | standing, wall 0.25: skirt 36 x 4 ft, elli 36, shell 36 x 7, cone 36 to 24 in 1.5 ft with its own length of 18 in, shell 24 x 5.5, elli 24. On the lower shell: six trays from 1 ft, 12 in apart; nozzles IN at 3.5 ft, 3 in, 180 degrees, and OUT at 0.75 ft, 4 in, 0. On the upper shell: a platform at 2.25 ft, 0 to 180 degrees, 300 sq in, 400 lb, and insulation 2 in thick over the whole 5.5 ft. In the middle of the top head: TOP, 4 in. The steps are in `film-steps.md`. It's no design |
+
 ## Pictures
 
 - `NAME.PCX`: the program's own picture of each vessel, from `Dump Graphics to PCX`. 640x480, black on white, with the ruler, the file name and the date.

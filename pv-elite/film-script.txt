@@ -1,0 +1,28 @@
+# chapter|id|line|extra seconds
+The job|a1|A small distillery is getting a new column, taller than the old one, and it has to go up through the roof. Whoever cuts that roof needs to know how tall it is, how wide to make the hole, and where the platform comes.|0
+The job|a2|The roof is fourteen feet above the floor. The shop that's making the column sent the sizes of its parts, and I'm putting them together to see where they end up.|0
+The job|a3|This is the demo of PV Elite, for DOS, from nineteen ninety-five. It was written for people who design pressure vessels. This only shows how the old program works. Don't build a real vessel from it.|0
+The parts|b1|First it asks for the sizes that most of the parts share. Thirty-six inches across, seven feet long, and a quarter inch of wall. New parts start out with those, and you change the ones that differ.|0
+The parts|b2|You build from the bottom up, with one button for each part. A skirt, which is the open stand under the vessel. A head, which closes the bottom. And a shell, the straight part.|0
+The parts|b3|Next is a cone, to bring it in to twenty-four inches. But a new cone gets wider, not narrower. Fix that now, because the next shell takes its width from the cone.|0
+The parts|b4|Define opens the form for a part. The width at the far end is twenty-four. Press Update. Then the length, a foot and a half. Put it in again below, as eighteen inches, or you'll get no results later.|0
+The parts|b5|Build brings the buttons back, and the upper shell comes in at the right width.|0
+The parts|b6|The last head comes in upside down. The one on the skirt was right by itself, but at the top you have to press Flip.|0
+The parts|c1|Two of the lengths are still wrong. The skirt is four feet. Click the picture, and Page Up goes on to the next part. The upper shell is five and a half.|0
+The parts|c2|The ruler on the right has its zero at the start of the first part. That's the foot of the skirt, so here zero is the floor. Without a skirt, the bottom head would hang below it.|0
+What goes on it|d1|Everything else goes under Detail. Six trays in the lower shell, twelve inches apart, starting one foot up.|0
+What goes on it|d2|Then two pipes. The angle says which side they're on. A hundred and eighty is left, and zero is right.|0
+What goes on it|d3|On a head, the box for the distance changes to inches from the middle. This pipe goes in the middle, so leave it at zero.|0
+What goes on it|e1|The platform should be fifteen feet above the floor. But type fifteen, and it says that's outside the part.|0
+What goes on it|e2|It counts from the bottom of the part you're on. The line at the foot of the screen says this shell starts at twelve and three quarters. Take that from fifteen, and you get two and a quarter.|0
+What goes on it|e3|The insulation is two inches thick, over the whole upper shell. It shows as a brown edge.|0
+Saving and results|f1|Then save it, with Save As. This one is called column.|0
+Saving and results|f2|Analyze is meant to tell you if a vessel is strong enough. The demo can't. I typed a quarter inch of wall, and it worked with more than half an inch. It uses pressures I never typed, too.|0
+Saving and results|f3|So its results mean nothing for this column. But the file and the picture do keep the sizes I gave it.|0
+Saving and results|f4|Under Output, it writes the picture to a file, with the ruler beside it.|0
+The roof|g1|Now find the roof. Go to fourteen on the ruler, and straight across. That's the upper shell, a little above the cone.|0
+The roof|g2|The last head stops at eighteen and a half, but that's only its straight edge. The curve adds six inches. So the top is at nineteen feet, five feet above the roof, not counting the pipe.|0
+The roof|g3|The platform is at fifteen, so it's one foot above the roof.|0
+The roof|g4|Now the hole. The program shows twenty-four inches, and that's the inside. It shows the insulation too, two inches on each side. But it leaves out the wall, so I add that myself, a quarter inch on each side. That's twenty-eight and a half.|0
+The roof|g5|That's for the column once it stands. If it's lowered in from above, the foot has to fit through too, and that's over forty-three inches.|0
+The roof|g6|Which width counts depends on how the column comes in, and the roofer adds some room around that. That's the height, the platform and the hole, so the roof can be cut.|3
