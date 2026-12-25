@@ -1,0 +1,62 @@
+# MINOS for Windows 2.2: raw notes
+
+By Régis Le Boité, 1989 to 1998, 32-bit Windows, in English or French. A solid modeller. Run under Wine 11 on a hidden 1152x864 screen, without a Wine desktop. Everything here was seen in the program unless it is marked *(read)* or *(not tried)*. Positions are pixels of that screen, with the window at its largest.
+
+## Terms
+
+- The maker's archived pages say "Full freeware" and "Because it's FREE!" *(read)*. Each VRML file it writes says "MINOS is a freeware package".
+- The package has no licence text. Its About box says "All rights reserved".
+- No key, no time limit, nothing switched off that we noticed. Nothing was changed in the program, and it wasn't taken apart.
+
+`mfw22.zip`, sha256 `5198b2378b0de958adf4e327cff561eb2d5571c93a42c9cdaeeb73a7f024706d`. From DiscMaster item 12772, `11000.zip/AOLDLs/WIN_ CAD & Tech Drawing/MINOS_ V2.2 Solid Modeling CAD/mfw22.zip`. The Wayback Machine has it too, as `perso.wanadoo.fr:80/rleboite/binaries/mfw22.zip` (20051124045907), and a manual at `.../binaries/manual.doc` (20050319092624). Version 2.0 is there as well, `mfw20.zip`, sha256 `e9d7a7bebad2cf4fbd60a349122af359cd92f69afeb52777bd92eee37a07fc11`. We didn't use it.
+
+## Running it
+
+- Start it in its own folder, or it doesn't find its menus.
+- It has no menu bar. The icons on the left are the menu, and the logo at 75,28 goes back to the main one.
+- Leave out the Wine desktop. With one, the bar at the bottom was cut off.
+- It writes the date of saving into each file. `clock.c` sets the clock back to 1 June 1999.
+- Settings are in the registry under `Software\Minos`: language, tolerance 0.001, unit 1.0, folders, list of libraries, 32 pieces to a circle.
+
+`tools/make NAME WORDS` starts it empty, does the words, and saves everything as NAME.ids. `tools/m` lists the words. `tools/sets/` has the words for each test drawing.
+
+## How a command goes
+
+1. Click icons until the command's own box opens at the top left, or type `-` and its code of four letters, then Return.
+2. The box has a line for each thing it wants. The white line is the current one. Click a line to go back to it, or to change a setting such as SOLID to SURFACE.
+3. Answer: click an object, or type.
+4. Return is OK. If a line takes several objects, the first Return ends the picking and the second is OK.
+5. The box stays open for the next one. Escape closes it.
+
+**A point** can be typed: `n`, then `X..` Return, `Y..` Return, `Z..` Return, and one more Return for the next point. `DX`, `DY`, `DZ` count from the last point. The bar at the bottom has buttons for ends, middles, centres and crossings *(read in their tips)*.
+
+Traps:
+
+- If the first line of a box is a number, Escape doesn't close it. Press Return on the empty line first.
+- Typed letters outside a box are commands too. A list of coordinates that went to a box that wasn't open emptied our drawing.
+- `n` is typed once for a row of points. A second one gives "Syntax error".
+- A click finds the first object under it, in the order of making. Where an outline and the solid made from it lie on each other, that is the outline.
+- The top view has x going down and y to the right.
+- There is no undo that we found. RECO brings back the last destroyed object *(read in its tip)*.
+
+## The codes
+
+| Menu | Codes |
+|---|---|
+| Files | SAVE, REST (open), NET (empty), IGES with `>IGS` (out) and `IGS>` (in), BYE |
+| Lines | POLY polyline, SHAP closed shape, RECT rectangle, SEG2 endless line, HAP polyline to shape, HOLE face with holes, STR several lines as one, CONT contour, LIMI, REVR other direction |
+| Curves | CDES by control points, CPAS through points, LIMC part of a curve |
+| Circles and arcs | CTR centre and radius, CIR2, CIR3 through points, ARC3 through points, FILT rounding, and kinds that touch other lines |
+| Solids | BOX, CCYL round bar, CONE, CYL pull an outline, REVO turn, RULE between lines, PIPE along a path, EVVO, CUT, FUSE join, COMM common part |
+| Patches | PATD from rows of points, LIMP, POLD to flat faces, PAST faces to a solid, MESH triangles |
+| Tree | BEGT, DGRF, REPL, GDEL, CPUT, DBRP, ENDG |
+| Measuring | COOR, DIST, ANGL, AREA, PERI, GRAV, VOLU, RAD, ANAL |
+| Copies | MOVE, ROTA, SYM mirror, SCAL, DPLA, SAME, COMB |
+| Sets of parts | ASSY make, OASS open, CASS close, DROP take apart |
+| Showing | DISP, DALL all, ERA hide, DEST destroy, RECO, NAME |
+| Views | TOP, FRON, LEFT, RIGH, BOT, DOS (back), AXO, PERS, 2D, MU4 four at once, DSPM settings |
+| Pictures | SHAD, LAMP, VRML |
+| Libraries | CRED make, CNLB choose, STOR, RETR copy, XRET link, UNLK copy from link, LSLB list, PKLB pack |
+| Drafting | TEXT, HTCH, DSGN flat drawing from a solid, PLOT |
+
+"BRANCH NOT FOUND" means that the maker hasn't written that part yet *(read)*. We got it from FILT with a polyline, and from LIMP with a patch.
