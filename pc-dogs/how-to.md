@@ -23,6 +23,7 @@ DOSBox-X ran with fixed 20000 cycles. That is quick, and a redraw can still be s
 - **The mouse.** The program reads movements, not places. DOSBox-X needs `autolock=true` and `mouse_emulation=locked`. `dogs.py` finds the big cross on the screen after each move, and corrects.
 - **The keyboard.** Press `K` once, and everything can be typed. That's much safer than pointing.
 - **Parametric files.** Best of all. `batch.py` makes a drawing from each `NAME.PAR`, about 15 seconds each. New files must be there before DOSBox-X starts, since it reads the folder once.
+- **The program's own editor** (`SY30`) writes parametric files that run at once. After 17 typed lines, and then after every 21, it wants a Return for a new page and swallows whatever comes instead. A new file is saved with `FILTXNAME.PAR`.
 - **Wait for the question** before typing a name in the main menu. The first letters get lost otherwise, and it asks again.
 - **After `Retrieve` the drawing doesn't show** until `VS1`, `1,0` and `FA1`.
 - **Stopping.** `FA40` saves. If the emulator is killed, the drawing is marked as open and has nothing in it.
