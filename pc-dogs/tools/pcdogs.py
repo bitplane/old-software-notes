@@ -105,7 +105,9 @@ class Drawing:
                 if it.kind in('hatch','symbol'):
                     j=next((j for j,x in enumerate(v.items) if x.end==it.last),-1)
                     if j-i!=it.count: say(f'group at {it.at} should have {it.count} objects, found {j-i}')
-STYLE={1:(2,1.2),2:(9,1.5,1.5,1.5),3:(5,1.5)}
+                    if it.dead:
+                        for x in v.items[i+1:i+1+it.count]: x.dead=True       # the file doesn't mark them, but the program drops them when it compacts
+STYLE={1:(2.5,1.5),2:(9,1.5,2,1.5),3:(6.5,1.5)}      # they repeat every 4, 14 and 8 mm, by the plotter
 def strokes(d,show_all=False):
     """[(pen, [points], style)] and [(text...)] of everything that is shown"""
     L=[];T=[]

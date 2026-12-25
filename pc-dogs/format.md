@@ -28,12 +28,12 @@ They are the ten 360K disks of the free edition, on the CD-ROM Libris Britannia.
 - **Lengths:** 100,000 to the millimetre **on the paper**. Geometry is stored already scaled. A line drawn from 20,30 to 120,30 at 1:2 is stored as 10,15 to 60,15. *checked (SCALE against L2)*
 - **Positions:** from the lower left corner of the paper, x to the right, y up. *checked (L2 on the screen and in the plotter output)*
 - **Angles:** in millionths of a degree for the sweep of an arc, in ten-thousandths for a text. Anticlockwise is positive. *checked (ARCS, TEXT2)* Sweeps come out a little off, such as 90000008.
-- **Text:** four letters to a number, the first in the lowest byte, filled up with spaces. B0 is the degree sign and F9 the diameter sign. *checked (TEXT2, LENS, DIM4)*
+- **Text:** four letters to a number, the first in the lowest byte, filled up with spaces. B0 is the degree sign and F9 the diameter sign. `*` is the plus-minus sign: the program writes it before a tolerance, and draws a typed `*` as one too. *checked (TEXT2, LENS, DIM4)*
 - **Order of drawing:** the order in the file. *seen*
 
 Below, numbers are counted from 1, so number 1 of block 1 is bytes 0 to 3 of the file.
 
-**Recognising it.** There is no name or signature. The length divides by 2000, number 1 is 310 (version 3.1), number 3 is 61 and number 12 is 500. *seen* The extension is normally missing.
+**Recognising it.** There is no name or signature. The length divides by 2000, number 1 is 310 (version 3.1; 320 in a drawing that `CONVERT.BAT` changed, see `.CPS`), number 3 is 61 and number 12 is 500. *seen* The extension is normally missing.
 
 ## Block 1, the header
 
@@ -78,7 +78,7 @@ Block 2 has 20 rows of 25 numbers, each starting with its own row number and oth
 | 32 to 47 | numbers of the tiles, 1, 2, 3 and so on. All 0 with only one tile | seen |
 | 50 | number of the view | seen |
 
-**Tiles.** With the line `DSA=n` in the settings file, each view of a new drawing is divided into n by n tiles, up to 4 by 4, so that a zoom has less to read. The maker's samples have 4 by 4. Tiles run from left to right, and then up. The first blocks of a view's tiles follow one another: if the view begins in block 3, tile 2 begins in block 4. An object is in one tile only, also when it runs into others. For a line that is the tile of the lowest x and lowest y, for an arc that of its centre, and for a symbol or hatching that of its point in numbers 5 and 6. *checked (TILES, TILES2), the rule for arcs from two circles only*
+**Tiles.** With the line `DSA=n` in the settings file, each view of a new drawing is divided into n by n tiles, up to 4 by 4, so that a zoom has less to read. The maker's samples have 4 by 4. Tiles run from left to right, and then up. The first blocks of a view's tiles follow one another: if the view begins in block 3, tile 2 begins in block 4. An object is in one tile only, also when it runs into others. For a line that is the tile of **one of its two ends**: so for all 155 loose lines in the maker's two samples and all of ours. Which end isn't known. The tile of the lowest x and lowest y, which fits our own files, fails for 22 of the 155, and neither the first end nor the second fits them all. For an arc it is the tile of its centre, and for a symbol or hatching that of its point in numbers 5 and 6. *checked (TILES, TILES2, the maker's FILE1 and FILE2), the rule for arcs from two circles only*
 
 A reader can ignore that and take the tiles one after another, but the order of drawing between them is then lost, as in the program.
 
@@ -100,6 +100,8 @@ A record is a multiple of 6 numbers, called a unit here. 82 units fit into a blo
 
 **Deleted things stay.** The first number of a deleted record becomes negative, and nothing else changes. A changed object is mostly deleted and written again at the end. Only the pen and line type of a line were changed in place. Compacting the drawing, in the main menu, drops the deleted ones and keeps the old file as `NAME.U1`. *checked (GONE, GONE2, CHANGE, MOVED, PACK1)*
 
+**A deleted symbol header can have members that aren't marked.** When the same objects are made into another symbol, only the old header gets the minus sign, and the records that belong to it keep theirs. They are deleted all the same: after "Compact Drawing File" they are gone. So a reader has to leave out everything that belongs to a deleted header. *checked (SYMMAKE, SYMMAKE2, and SYMMAKE compacted)*
+
 ## The first number of a record
 
 Take away the sign, then:
@@ -112,7 +114,7 @@ Take away the sign, then:
 | 7 to 11 | units after the first |
 | 12 on | kind: 1 line, 2 arc, 3 text, 4 dimension, 5 group |
 
-Line types, *checked (TYPES, TABLES)*: 0 solid, 1 short dashes, 2 chain, 3 long dashes, 4 with barbs, 5 the drawing's own type 7, 6 its own type 8, 7 wavy. In the menu they are 1, 2, 3, 4, 5, 7, 8 and 6. The plotter draws the barbs as a zigzag 4 mm long and 1.3 mm up and down after every 20 mm, and the wave as arcs of 45.8 degrees, 1.92 mm across each. The lengths of the built-in dashes weren't measured.
+Line types, *checked (TYPES, TABLES)*: 0 solid, 1 short dashes, 2 chain, 3 long dashes, 4 with barbs, 5 the drawing's own type 7, 6 its own type 8, 7 wavy. In the menu they are 1, 2, 3, 4, 5, 7, 8 and 6. The plotter draws the barbs as a zigzag 4 mm long and 1.3 mm up and down after every 20 mm, and the wave as arcs of 45.8 degrees, 1.92 mm across each. The built-in dashes repeat every 4 mm (short), 14 mm (chain) and 8 mm (long): that is what the plotter gets, and the screen agrees.
 
 ## Line, kind 1
 
@@ -150,14 +152,14 @@ A letter takes 6/7 of the height. A second row of text is a text of its own, two
 
 ## Dimension, kind 4
 
-18 numbers and then the text. It keeps finished places, and **nothing says which line it measures**. The number is kept as text, such as `80`, `80+0.1` or `ABOUT 80`. It doesn't change when the thing beside it is changed. *checked (DIM1 to DIM6, SCALE)*
+18 numbers and then the text. It keeps finished places, and **nothing says which line it measures**. The number is kept as text, such as `80`, `80*0.1` or `ABOUT 80`. The `*` is a plus-minus sign. It doesn't change when the thing beside it is changed. *checked (DIM1 to DIM6, SCALE)*
 
 | Number | Meaning | |
 |---|---|---|
 | 2 | as for a text. Here 4194304 is a radius or diameter, 8388608 an angle, and neither is a plain length | checked (DIM4, also in the plot file) |
 | 3 | 4 | seen |
 | 4 | height of the text | checked |
-| 5 | 192 or 64 | not understood |
+| 5 | 192 in all 31 of ours, 0 in all 38 of the maker's samples | not understood |
 | 6 | 0 | seen |
 | 7 to 20 | seven points, below | |
 | 21 on | the text | checked |
@@ -229,7 +231,7 @@ A number never runs over the end of a line. If a line stops short of 80 characte
 
 *checked: L2, TEXT2, BENDS, SYM3, BIG and GONE read from the text are the same as the drawings, number for number, and so were all 46 in the end. The program itself unpacked PLATE again with only the counters and the mark for "open" changed.*
 
-A batch file on the disks changes the first number for drawings from the larger DOGS (3206), so that program wrote the same kind of text. *not tried*
+A batch file on the disks, `CONVERT.BAT`, changes the first number of a drawing from the larger DOGS from 3206 to 320, so that program wrote the same kind of text. *read from the batch file, not tried*
 
 ## `SSPUBL`, the public symbols
 
@@ -266,7 +268,7 @@ Construction isn't in it. *checked (L2, TYPES, PENS, ARCS, TEXT2, DIM4 and HATCH
 
 - the numbers marked "not understood", and most of block 2
 - number 5 of a dimension
-- the lengths of the built-in dashes
+- which end of a line decides its tile
 - most of the symbol file
 - private symbol files, archives, IGES and views 2 to 39, which the free edition doesn't have
 - drawings from other versions
