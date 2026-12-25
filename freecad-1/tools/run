@@ -1,0 +1,5 @@
+#!/bin/bash
+# run FILE.py [N] - copy the builder and a script to the emulator machine, run it there, fetch N pictures sh1.. in one sheet
+cd ~/tmp/freecad-1-learn; scp -q mk.py $1 EMU_HOST:tmp/freecad-1-learn/ ; scp -q fm EMU_HOST:tmp/freecad-1-learn/tools/fm
+ssh EMU_HOST "cd ~/tmp/freecad-1-learn; timeout ${T:-500} python3 $1; cd shots; montage \$(for i in \$(seq ${2:-0}); do echo sh\$i.png; done) -crop ${CROP:-760x620+100+30} +repage -tile ${COL:-3}x -geometry ${G:-+4+4} -background red +dither -colors 64 PNG8:sheet.png" 2>&1 | grep -v -E '8756|montage'
+[ "$2" ] && scp -q EMU_HOST:tmp/freecad-1-learn/shots/sheet.png shots/; true

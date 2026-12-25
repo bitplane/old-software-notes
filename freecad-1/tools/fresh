@@ -1,0 +1,3 @@
+#!/bin/bash
+# fresh - stop the program and start it again
+cd ~/tmp/freecad-1-learn; tools/stop; BOX=free BOOT=${BOOT:-6} tools/start "C:\\freecad\\freeCAD1.exe" "C:\\freecad\\freeCAD1.im"

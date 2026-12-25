@@ -1,0 +1,21 @@
+from mk import *
+def fm1(face,at,axis,pos):   # marker on a face, moved along the face
+    fm(S(*face),"w:.3","Insert/Marker","w:.5"); dlg(); ok()
+    if any(pos): fm("pop:%s:MAngle"%S(at[0]+axis[0]*.12,at[1]+axis[1]*.12),"w:.5"); dlg("Marker"); fm(F(*pos,0,0,0),"k:Tab"); ok()
+fresh(); t0=time.time(); new()
+part(); shape("Circle",(-.2,1.1,0,.5,.5),(-.2,1.1),(.2,1.4),at=(-.2,1.3)); extrude(0,.05); density(0,7000)
+fm1((-.4,1.3),(-.2,1.1),(1,0),(.25,0,0)); fm1((-.4,1.3),(-.2,1.1),(1,0),(0,0,0)); shot("sh1")
+part(); shape("Rectangle",(-1.2,0,-90,1.35,.1),(-1.6,-1.3),(-.9,.05)); extrude(.05,.1); shot("sh2")
+fm1((-1.14,-.3),(-1.2,0),(0,-1),(.05,.05,-.05)); fm1((-1.14,-.3),(-1.2,0),(0,-1),(1.3,.05,-.05)); shot("sh3")
+part(); shape("Rectangle",(2.1,-1.15,185,1.05,.1),(1.2,-1.5),(2,-.9)); extrude(0,.05); shot("sh4")
+fm1((1.9,-1.21),(2.1,-1.15),(-1,-.08),(.05,.05,0)); fm1((1.2,-1.235),(2.1,-1.15),(-1,-.08),(.65,.05,0))
+amarker(XY,(.9,-1.2,.05)); amarker(XY,(0,0,.05)); shot("sh5"); print("parts",time.time()-t0)
+density(1,700); density(2,700)
+E1,E2=(-1.15,-.05),(-1.15,-1.3)
+joint("RevoluteZ",(0,0),(-.2,1.1)); joint("RevoluteZ",(.05,1.1),E1); joint("RevoluteZ",E2,(1.4568,-1.2565)); joint("RevoluteZ",(.9,-1.2),(2.05,-1.2)); shot("sh2")
+motion("RotationalZ",(-.1,.55)); fm("t:0.0d","k:Tab","t:360.0d","k:Tab"); ok(); shot("sh3")
+print("drawn",time.time()-t0)
+sim("Dynamic",0,1,.02); fm("k:Tab"); ok(); time.sleep(6); fm("180,129","w:.5"); shot("sh4"); save("TREADLEH"); print("simulated",time.time()-t0)
+
+fm("View/Tilt Rotate World","w:1","shot:sh6","drag:520,370:560,330:600,300","w:1","shot:sh7")
+fm("Simulation/Animation","w:1","1320,107","w:1","shot:sh8","w:2","shot:sh9","1320,131"); print("end",time.time()-t0)

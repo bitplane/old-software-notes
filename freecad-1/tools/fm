@@ -1,0 +1,99 @@
+#!/usr/bin/env python3
+# fm WORDS... - on the emulator machine: work freeCAD 1 by names on the hidden display :631.
+#  Menu/Item[/Item]   press, slide and let go, as the program's menus want it (a number stands for the n-th item from 0, for lists that grow)
+#  x,y click  d:x,y double  r:x,y right  drag:x,y:x,y[:x,y..]  dn: up: mv:  t:text  k:key  w:secs  v:text (replace a field: ctrl+a does not work there, so End, shift+Home)  shot:NAME
+import os,sys,subprocess,time
+os.environ["DISPLAY"]=":631"
+H=os.path.expanduser("~/tmp/freecad-1-learn/")
+T={"Explain":(133,["Introduction","Tutorials","About"]),"File":(174,["Explain","New","Open","Save As","Exit"]),"Edit":(207,["Explain","Undo","Cut"]),
+"View":(243,["Explain","X right Y up","X right Z down","Y up Z left","Tilt Rotate World","Zoom In","Zoom Out","Transcript"]),
+"Select":(286,["Explain","Assembly","Part","Plane","Sketch","Marker"]),"Insert":(330,["Explain","Part","Sketch","Feature","Marker"]),"Draw":(372,["Explain","Rectangle","Circle","Ellipse"]),
+"Kinematic":(423,["Explain","InitialCondition","Joint","Motion","KinematicIJ"]),"Dynamic":(482,["Explain","Gravity","Mass","Force","Torque"]),
+"Simulation":(543,["Explain","QuasiStatic","Dynamic","Stop","-","Animation","Plot"]),"Sponsor":(602,["Explain"])}
+S={"Mass":[],"Tutorials":["Projectiles","CircularMotion","RelativeMotion","Pendulum","SpringMass","FourBarLinkage","PistonCrank","Gyro"],"Plane":["X right Y up","X right Z down","Y up Z left"],
+"InitialCondition":["Position/Direction","Position/Angle","Velocity"],"Joint":["Select","-","CylindricalZ","Fixed","PlanarXY","RevoluteZ","Spherical","TranslationalZ","UniversalZ"],
+"Motion":["Select","-","General","RotationalZ","TranslationalZ"],"KinematicIJ":["Select","-","Create"],"Force":["Select","-","General","SpringDamper"],"Torque":["Select","-","General","SpringDamper"]}
+Kex=["General","Joint","Motion"]; Dex=["Gravity","Mass","Force","Torque"]
+def x(*a): subprocess.run(["xdotool",*map(str,a)],check=True)
+HAND=os.environ.get("HAND")   # HAND=1: the speed of a person
+def mv(p,q):
+    if HAND:
+        a=[int(v.split("=")[1]) for v in subprocess.run(["xdotool","getmouselocation","--shell"],capture_output=True,text=True).stdout.split()[:2]]; far=abs(a[0]-p)+abs(a[1]-q)
+        if far>12: n=8 if far<60 else 16; glide(a,(p,q),n,.035); time.sleep(.12)
+    x("mousemove",round(p),round(q)); time.sleep(.09)
+def glide(a,b,n=5,t=.02):
+    for i in range(1,n+1): x("mousemove",round(a[0]+(b[0]-a[0])*i/n),round(a[1]+(b[1]-a[1])*i/n)); time.sleep(t)
+def off(L,n):
+    if str(n).isdigit(): return 18*int(n)
+    if not L: return 0
+    y=0
+    for s in L:
+        if s==n: return y
+        y+=7 if s=="-" else 18
+    raise SystemExit(f"no item {n} in {L}")
+OX=int(os.environ.get("OX",0)); OY=int(os.environ.get("OY",0))
+def dlg():  # place of the newest window that is neither the program's main window nor the transcript
+    r=subprocess.run(["xdotool","search","--onlyvisible","--name","."],capture_output=True,text=True).stdout.split(); g=None
+    for w in r:
+        n=subprocess.run(["xdotool","getwindowname",w],capture_output=True,text=True).stdout.strip()
+        if n.startswith(("cad - ","freeCAD")): continue
+        q=subprocess.run(["xwininfo","-id",w],capture_output=True,text=True).stdout; f=lambda k: int(q.split(k+":")[1].split()[0])
+        g=(f("Absolute upper-left X"),f("Absolute upper-left Y"),f("Width"),f("Height"),n)
+    return g
+def menu(w,hold=False):
+    global HAND
+    m=w.split("|" if "|" in w else "/")[0]; mv(T[m][0]+OX,151+OY); was,HAND=HAND,None   # inside a menu the small steps matter more than the speed
+    try: menu_(w,hold)
+    finally: HAND=was
+    if was: time.sleep(.5)
+def menu_(w,hold=False):
+    parts=w.split("|") if "|" in w else w.split("/"); m=parts[0]; X,L=T[m]; X+=OX; mv(X,151+OY); x("mousedown",1); time.sleep(.25)
+    y=169+OY+off(L,parts[1]); left={"Explain":108,"File":159}.get(m,X-25); mv(X+6,y-4); mv(X+14,y); cx=X+14
+    for i,p in enumerate(parts[2:]):
+        n=parts[1+i]; LL=(Kex if m=="Kinematic" else Dex) if n=="Explain" else S.get(n,[])
+        for k in range(1,14):
+            mv(cx+8*k,y)
+            if k*8+cx-X>=(W.get((m,n),48)): break
+        time.sleep(.3); cx+=8*k; y=y+2+off(LL,p); mv(cx+16,y); cx+=16
+    time.sleep(.25)
+    if not hold: x("mouseup",1); time.sleep(.5)
+W={("Dynamic","Force"):62,("Dynamic","Torque"):62,("Dynamic","Mass"):62,("Dynamic","Explain"):62,("Simulation","Plot"):72,("Kinematic","Position/Direction"):92,("Kinematic","Position/Angle"):92,("Kinematic","Velocity"):92,("Kinematic","InitialCondition"):92,("Kinematic","Joint"):92,("Kinematic","Motion"):92,("Kinematic","KinematicIJ"):92,("Kinematic","Explain"):92,("Explain","Tutorials"):72,("Select","Part"):62,("Select","Plane"):62,("Select","Assembly"):62,("Select","Sketch"):62,("Select","Marker"):62}
+P=lambda s: tuple(float(v) for v in s.split(","))
+if __name__=="__main__":
+  for w in sys.argv[1:]:
+    c,_,v=w.partition(":")
+    if w.startswith("hold="): menu(w[5:],True)
+    elif "|" in w or w.split("/")[0] in T: menu(w)
+    elif w=="dlg": print(dlg())
+    elif w[0]=="@":  # click at a place inside the dialog
+        g=dlg(); a=P(w[1:]); mv(g[0]+a[0],g[1]+a[1]); x("mousedown",1); time.sleep(.08); x("mouseup",1); time.sleep(.25)
+    elif c=="w": time.sleep(float(v))
+    elif c=="t": x("type","--delay",140 if HAND else 30,"--",v); time.sleep(.1)
+    elif c=="F":  # fill the fields of a dialog whose OK button has the focus: OK, Reset, Cancel, then the fields; an empty value keeps what is there. Ends on the last field
+        x("key","--delay",40,*["Tab"]*int(os.environ.get("BTN",3))); time.sleep(.2)
+        for i,q in enumerate(v.split(",")):
+            if i: x("key","Tab"); time.sleep(.12)
+            if q: x("type","--delay",130 if HAND else 25,"--",q); time.sleep(.3 if HAND else .08)
+        time.sleep(.1)
+    elif c=="k": x("key","--delay",40,*v.split()); time.sleep(.1)
+    elif c=="v": x("key","End"); x("key","shift+Home"); x("type","--delay",140 if HAND else 30,"--",v); time.sleep(.1)
+    elif c=="d": mv(*P(v)); x("click","--repeat",2,"--delay",90,1); time.sleep(.3)
+    elif c=="r": mv(*P(v)); x("click",2); time.sleep(.4)
+    elif c=="r3": mv(*P(v)); x("click",3); time.sleep(.3)
+    elif c=="pop":  # the menu of the thing under x,y (middle button here, right button with a two-button mouse): pop:x,y:Direction|Angle|Velocity|Rotate|dx.dy
+        a,n=v.split(":"); X,Y=P(a); mv(X,Y); x("mousedown",2); time.sleep(.4)
+        for q in {"Direction":[(15,5),(40,5),(60,5),(75,6),(90,7)],"Angle":[(15,5),(40,5),(60,5),(75,6),(90,8),(92,25)],"Velocity":[(15,5),(25,14),(30,23)],"Edit":[(8,3),(12,5)],"MDirection":[(15,5),(40,5),(70,5),(90,6),(105,7)],"MAngle":[(15,5),(40,5),(70,5),(90,6),(100,8),(105,25)],"MRotate":[(15,5),(40,5),(70,5),(90,6),(100,8),(105,25),(105,43)],"PDirection":[(15,5),(30,23),(70,23),(90,24),(105,25)],"PAngle":[(15,5),(30,23),(70,23),(90,24),(100,25),(105,43)],"MVelocity":[(15,5),(25,23),(30,41)],"MPlot":[(15,5),(25,23),(30,41),(30,59)]}.get(n) or [tuple(float(k) for k in e.split("_")) for e in n.split(";")]: mv(X+q[0],Y+q[1])
+        time.sleep(.2); x("mouseup",2); time.sleep(.6)
+    elif c in("dn2","dn3"): mv(*P(v)); x("mousedown",c[2]); time.sleep(.4)
+    elif c in("up2","up3"): mv(*P(v)); x("mouseup",c[2]); time.sleep(.3)
+    elif c=="cc": x("keydown","ctrl"); mv(*P(v)); x("click",1); time.sleep(.2); x("keyup","ctrl"); time.sleep(.2)
+    elif c=="mv": mv(*P(v))
+    elif c=="dn": mv(*P(v)); x("mousedown",1); time.sleep(.1)
+    elif c=="up": mv(*P(v)); x("mouseup",1); time.sleep(.2)
+    elif c=="drag":
+        q=[P(s) for s in v.split(":")]; mv(*q[0]); x("mousedown",1); time.sleep(.15)
+        for a,b in zip(q,q[1:]): glide(a,b,8,.03)
+        time.sleep(.15); x("mouseup",1); time.sleep(.3)
+    elif c=="shot": subprocess.run(["import","-window","root","+dither","-colors","64",f"PNG8:{H}shots/{v}.png"])
+    elif "," in w: mv(*P(w)); x("mousedown",1); time.sleep(.08); x("mouseup",1); time.sleep(.25)
+    else: raise SystemExit("what is "+w)
