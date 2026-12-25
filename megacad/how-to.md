@@ -7,7 +7,8 @@ Found out by running it. *(read)* marks what was only read on its screen or in i
 - MegaCAD Lt 1.5 PL, © 1987-1997 MegaTech Software GmbH, in Polish. A 32-bit Windows program.
 - From the cover CD of Chip Poland, June 1999, item 23109 on DiscMaster, `chip-cd_1999_06.zip/06/software/pelne/MEGACAD`. The whole folder, 10.4 MB.
 - It's a full version, given away for the fifth birthday of the Polish dealer.
-- The licence is a drawing, `PRT\LICENCJA.PRT`. It gives a right to use, and no ownership or liability. Using it for work needed a paid registration, which ended in 2000 *(read)*. All copies have the same serial number.
+- Using it for work needed a paid registration, which ended in 2000. That's from the text about it on the CD *(read)*.
+- The licence is a drawing, `PRT\LICENCJA.PRT`: a contract with blanks for that registration. It gives a right to use, and no ownership or liability. All copies have the same serial number *(read)*.
 - It asked for no key and no dongle at any time. The DXF, DWG and plot programs didn't either.
 
 ## 2. What is in it
