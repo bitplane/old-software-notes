@@ -1,4 +1,4 @@
 #!/bin/bash
 # cutit OUT.mp4 - makes the film on EMU_HOST and fetches it.  cutit OUT.png SECONDS... - stills
-cd ~/tmp/fastcad-32-film; S="ssh -o ClearAllForwardings=yes"; python3 timeline.py || exit 1; $S $EMU_HOST 'mkdir -p tmp/fastcad-32-film/final'; rsync -rq -e "$S" cut.py timeline.json voice brett:tmp/fastcad-32-film/
+cd ~/tmp/fastcad-32-film; S="ssh -o ClearAllForwardings=yes"; python3 timeline.py || exit 1; $S $EMU_HOST 'mkdir -p tmp/fastcad-32-film/final'; rsync -rq -e "$S" cut.py timeline.json voice $EMU_HOST:tmp/fastcad-32-film/
 $S $EMU_HOST "cd tmp/fastcad-32-film; nice python3 cut.py final/$*"; rsync -q -e "$S" "$EMU_HOST:tmp/fastcad-32-film/final/$1" final/
