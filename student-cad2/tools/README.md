@@ -9,4 +9,6 @@ Scripts that ran STudent-CAD2 3.5d in Hatari with EmuTOS on a hidden display, an
 | `r`, `b`, `x`, `bg`, `run1` | from the laptop: give single commands, run something there, run a script and fetch the results |
 | `d_NAME.py` | makes the drawing NAME. `d_name.py`, `d_name2.py` and `d_name3.py`, `d_als.py`, `d_five.py` and `d_pick.py` are tests of the save error, of five drawings and of clicking. `d_reopen1.py` to `d_reopen9.py`, with `reo.py`, open the drawings again after a restart, four at a time, take their pictures and print two |
 | `student-cad2.py` | lists `.ZEI` files, checks every byte and draws them. Run it with `python3 -I`. `-v` shows addresses and leftovers, `-o NAME.png` draws |
+| `hallbase.py`, `d_saal.py`, `d_fuellung.py`, `d_rea.py`, `d_reb.py` | the hall with one row, the chair, table and row as files, the three missing fillings, and opening all of them again |
+| `film/` | the film of the hall. See `../film-steps.md` |
 | `prn2png.py` | draws a print file for the Taxan KP-810 |

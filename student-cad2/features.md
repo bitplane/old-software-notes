@@ -15,7 +15,7 @@
 | Angles | Stellen > Winkel | 5 | 2 | yes | |
 | 6 line types, 5 widths, arrows, round ends | Stellen > Linie | 5 | 4 | yes | |
 | 6 text styles, 6 sizes, 4 directions | Stellen > Text | 5 | 4 | care | the free size can't be typed |
-| 24 patterns, 12 hatchings | Stellen > Muster | 4 | 5 | care | the eleventh gives the twelfth |
+| 24 patterns, 12 hatchings | Stellen > Muster | 4 | 5 | care | the squares are close together, so check what you hit |
 | Guide lines, raster | Stellen | 6 | 3 | yes | raster is the only way to exact sizes |
 | Unit, scale | Stellen | 5 | 3 | care | only change the numbers shown |
 | Page, printer codes | Stellen | | 1 | | only A4. The codes were looked at, not changed |

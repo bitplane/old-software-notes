@@ -1,0 +1,29 @@
+# chapter|id|line|extra seconds
+The job|a1|Sixty people are coming to supper in a hall. Everybody needs a seat, room to push the chair back, and a clear way to both doors. The tables have to be borrowed, and I need to know which kind, round or long.|0
+The job|a2|This is STudent CAD two, for the Atari S T, from about nineteen ninety. The menus are in German. The screen is black and white, so patterns do the work of colors.|0
+Round tables|b1|You can't type in a size. Everything goes by the grid, which they call Raster. Make it fifteen centimeters. A person at a table gets sixty, which is about what kitchen planners allow, and that's four steps.|0
+Round tables|c1|Double click an empty spot, and there are the tools. A small circle is a stool. Eight of them go around.|0
+Round tables|c2|Then the table, a meter and a half across. Mark it all, and pick Erstellen. That makes it a macro, one piece with a name.|0
+Round tables|c3|Zoom out. Kopieren puts a copy down beside the first, but it leaves both of them marked. So click an empty place, then click the copy, and drag it over.|0
+Round tables|c4|Three tables can be a macro, too. One more copy, and there are six.|0
+The hall|d1|Now the walls. They come late because a click takes the oldest shape under the pointer. If a big one went in first, you couldn't get hold of anything inside it.|0
+The hall|d2|On the left is the kitchen. The gap in its wall is a doorway, and the thin box is a hatch, so the plates can come straight out. Then it gets a sink and a stove.|0
+The hall|d3|The food goes on a table by the hatch. The checks are a tablecloth. In front of it I've left two meters for the line.|0
+The hall|d4|Each door is a line and an arc, and they both open outward. Letters stay the same size on the screen, however far you zoom. So put the words in while you can see the whole hall.|0
+The hall|e1|Six tables of eight is forty-eight. That's twelve people standing. A fourth pair won't go in, even with the chairs back to back.|0
+The hall|e2|Ten to a table would make sixty, but then each one gets forty-seven centimeters. And there's a stool in front of the side door.|0
+Long tables|f1|So I'll try long ones. There's no undo, so save it first. When you save again, it keeps this one as a backup. Then mark the round tables, and Löschen takes them out.|0
+Long tables|g1|To get in close, choose the zoom. Seite shows the whole page. Then take Teil, for a part of it, and click where the corner should be.|0
+Long tables|g2|A chair needs a finer grid, three centimeters. Don't use that one zoomed out. One step is only one pixel out there, and the corners creep while you hold the button.|0
+Long tables|g3|A black bar for the back, and a box for the seat. Make those two a macro.|0
+Long tables|g4|Copy it, and drag the copy up beside the first. The line at the top shows how far you've dragged it. Two chairs make a macro. Copy that, and it's four.|0
+Long tables|g5|Four more go on the other side, and Spiegeln turns them to face the table.|0
+Long tables|g6|The table is two meters forty by seventy-five. With the eight chairs, that's one macro again.|0
+Long tables|h1|Back out, and back to the coarse grid. From here every copy doubles it. Sixteen.|0
+Long tables|h2|Thirty-two.|0
+Long tables|h3|Sixty-four. That's eight tables of eight, and four seats to spare.|0
+The way out|i1|The dots are the way out, ninety centimeters wide, past both doors. No chair stands on it. Behind the people sitting down there's a full meter to the wall, and the building code I read asks for ninety-one centimeters.|0
+The way out|i2|Where two people sit back to back, there are sixty-five centimeters between their chairs, enough to get through sideways.|0
+The way out|i3|There's no command for dimensions, so I'm drawing a bar to measure by. It's six meters long.|0
+The way out|j1|Save it. You can have four drawings open at once. Don't try a fifth. Both times I did, the program crashed, and took whatever I hadn't saved.|0
+The way out|j2|So it's eight long tables and sixty-four chairs. Whoever answers for fire safety should see this plan, and then it can hang by the door while they set up.|1

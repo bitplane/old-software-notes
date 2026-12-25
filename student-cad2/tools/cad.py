@@ -20,10 +20,13 @@ def dark(x,y,w=30,g=22):
     return float(r or 1)<.5
 def tool(n):
     'picks a tool in the chooser and looks whether its square went black'
-    hand(); do('d:%d,%d'%EMPTY,'w:1.2')
+    hand()
+    for i in range(3):      # the double-click is sometimes missed; then nothing opens, and it's done again
+        was=look(); do('d:%d,%d'%EMPTY,'w:.6'); settle()
+        if look()!=was: break
     for i in range(5):
         do('m:%d,%d'%T[n],'w:.2','l:%d,%d'%T[n],'w:.2')
-        if dark(*T[n]): break
+        if dark(T[n][0]-18,T[n][1],3,20): break
         if i==2: do('d:%d,%d'%EMPTY,'w:1.2')
     else: print('tool failed',n)
     do('k:Return','w:.7')
@@ -54,7 +57,16 @@ def text(forms=(),size=0,angle=0,own=None):
     if angle: do('l:411,%d'%(156+18*angle))
     do('k:Return','w:.6')
 def angles(a,b): hand(); do('i:S,1','w:.6','k:Escape','t:%03d'%a,'k:Tab','k:Escape','t:%03d'%b,'k:Return','w:1.2')
-def none(): hand(); do('c:%d,%d'%EMPTY,'w:.4')
+def look(): return subprocess.run(['import','-display',h.DISP,'-window','root','-crop','240x130+215+130','+repage','-depth','8','gray:-'],capture_output=True).stdout
+def settle(calm=.35,most=5):
+    'wait until the screen has been still for a moment, as a person would'
+    t0=time.time(); last=None; since=t0
+    while time.time()-t0<most:
+        p=subprocess.run(['import','-display',h.DISP,'-window','root','-crop','640x400+0+0','+repage','-depth','8','gray:-'],capture_output=True).stdout
+        if p!=last: last=p; since=time.time()
+        elif time.time()-since>=calm: return
+        time.sleep(.05)
+def none(): settle(); hand(); do('c:%d,%d'%EMPTY,'w:.15'); settle()
 def close(): hand(); do('c:11,30','w:1.5')
 def write(s,x,y,n=None):
     'the text tool asks for the text when drawing starts, and goes back to the hand by itself'
@@ -63,9 +75,9 @@ def write(s,x,y,n=None):
     do('k:Return','w:.8'); put0(x,y)
 def put0(x,y): at(x,y,'m'); do('w:.1','down','w:.2','up','w:.2'); at(x,y,'d'); do('w:.5')
 def ok(): do('k:Return','w:.8')
-def pick(x,y): hand(); at(x,y); do('w:.4')
+def pick(x,y): hand(); at(x,y); do('w:.15'); settle()
 def all_(): hand(); do('k:Control_L+a','w:.5')
-def macro(n): do('k:Control_L+e','w:.9','k:Escape','t:'+n,'k:Return','w:.8')
+def macro(n): do('i:M,7','w:.6','k:Escape','t:'+n,'k:Return','w:.3'); settle()
 FAC={'0.2':(231,197),'0.5':(231,213),'0.8':(231,229),'1.5':(352,197),'2.0':(352,213),'3.0':(352,229),'4.0':(352,245)}
 def size(f): do('i:E,8','w:.8','l:%d,%d'%FAC[f]); ok()
 def turn(): do('i:E,3','w:.8'); ok()
@@ -77,5 +89,5 @@ def drag(x,y,dx,dy):
     hand(); at(x,y,'m'); do('w:.3','down','w:.6'); at(x+dx,y+dy,'m'); do('w:.4','up','w:.6')
 def down(): do('i:M,9','w:.8')
 def up(): do('i:M,10','w:.8')
-def add(x,y): do('raw+Shift_L','w:.1'); at(x,y); do('w:.3','raw-Shift_L','w:.3')
+def add(x,y): do('raw+Shift_L','w:.1'); at(x,y); do('w:.3','raw-Shift_L','w:.1'); settle()
 def msave(n): do('i:M,2','w:1.5','k:Escape','t:'+n+'.ZEI','w:.3','k:Return','w:2.5')

@@ -80,3 +80,13 @@ Hatari with EmuTOS 1.3 (1024 KB, free), black and white, a folder as drive C:. S
 - It sends the screen to a Taxan KP-810 or Epson: 160 strips of 1600 dots, about 169 by 223 mm, turned a quarter. Dots are doubled, not drawn finer. `tools/prn2png.py` draws such a file.
 - Frames round marked shapes are printed too. Click an empty place first.
 - The window stays blank afterwards until the next click.
+
+## 8. Found while filming the hall
+
+- A click takes the oldest shape under the pointer. Draw small things first and the big ones that hold them last.
+- A grid step of one pixel is no use: a corner creeps while the button is held. Zoom in until a step is five pixels or more.
+- A copy lands 50 pixels to the right and 50 down, and the original stays marked too. Click an empty place, then the copy, and drag it.
+- Letters keep their size on the screen at every zoom. Place them at the zoom you want to look at.
+- The program opens a drawing in the full view and draws for a while. A command given before it's done gets lost, so wait for a still screen.
+- Zoom > Faktor 0.6, Seite, Teil and a click goes close to a place. Faktor 3, Seite, Teil goes back out.
+- A part of a macro can be saved as a file by itself: mark the macro, Zeigen <, mark the part, Macro > Sichern.
