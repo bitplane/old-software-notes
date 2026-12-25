@@ -52,9 +52,11 @@ Each program that `oldcad` supports gets all five:
 | [MTcad 2.22 (Japanese)](mtcad/) | no, layout known | yes | yes | | none planned, Jw_cad's covers it |
 | [CAD/DRAW 1.11a](cad-draw/) | no, layout known | yes | yes | dripping faucet, cut open | made, not uploaded |
 | [FastCAD 32 demo (1998)](fastcad-32/) | no, layout known | yes | yes | orchard for a school | being recorded |
+| CAD-3D 1.0 (Atari ST) | no, only version 2's layout known | being learned | | | |
+| MaxonCAD 2.5 demo (Amiga) | no, layout known | can't save | being learned | | |
 | [DANCAD3D 2.5G](dancad3d/) | no, layout known | yes | yes | gate on a slope | made, not uploaded |
 
-Next in line, checked and able to save: TurboCAD 4. The demos of MaxonCAD, EasyCAD and Generic CADD 6 can't save, so they'd give a guide and a film, but no test data. The shared drawing model has to be reviewed before more readers are written, and `oldcad` stays private until there is something to show.
+Next in line, checked and able to save: TurboCAD 4. The demos of EasyCAD and Generic CADD 6 can't save, so they'd give a guide and a film, but no test data. The shared drawing model has to be reviewed before more readers are written, and `oldcad` stays private until there is something to show.
 
 ## Drawing programs
 
