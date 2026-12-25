@@ -1,0 +1,21 @@
+t0=time.time()
+def mark(n): print('%5.0f s'%(time.time()-t0),n)
+s.fresh(); s.whole(); s.scale(50); s.lay(0); s.name('Centre lines'); s.pen(1,5); s.k('B'); s.R(110,110); s.R(240,190); s.k('X'); s.R(180,110); s.R(180,190); mark('centre lines')
+s.lay(1); s.name('Walls'); s.pen(2,1); s.k('W1'); s.num('75,75')
+def wall(line,a,b):
+    s.k('W'); s.L(*line); m=((a[0]+b[0])/2,(a[1]+b[1])/2)
+    s.R(*a); s.M(*m); time.sleep(.3); s.R(*b); s.M(*m); time.sleep(.3)
+wall((140,110),(110,110),(240,110)); wall((140,190),(110,190),(240,190)); wall((110,140),(110,110),(110,190)); wall((240,140),(240,110),(240,190)); wall((180,140),(180,110),(180,190)); mark('walls')
+s.k('h2')
+for x,y in ((110,110),(240,110),(110,190),(240,190),(180,110),(180,190)): s.L(x-6,y-6); s.L(x+6,y+6)
+mark('corners'); s.zoom(100,85,250,205)
+def opening(y,a,b):
+    for d in (-1.5,1.5):
+        s.k('D'); s.Lz((a+b)/2,y+d); s.Rz(a,y); s.Rz(b,y)
+    s.k('X')
+    for x in (a,b): s.Rz(x,y-1.5); s.Rz(x,y+1.5)
+opening(110,120,140); opening(190,130,160); opening(190,200,220); opening(110,200,220); mark('openings')
+s.lay(2); s.name('Doors and windows'); s.pen(3,1)
+for a,b,y in ((130,160,190),(200,220,190),(200,220,110)): s.k('X'); s.Rz(a,y); s.Rz(b,y)
+s.k('X'); s.Rz(120,110); s.Rz(120,90); s.k('N'); s.Rz(120,110); s.Rz(120,90); s.Rz(140,110); mark('door and glass')
+shot('a'); s.save('plan')

@@ -1,0 +1,4 @@
+#!/bin/bash
+# pcup CYCLES [DOS commands] - stops a running PC and starts a new one
+S="ssh -o ClearAllForwardings=yes -o ControlPath=$HOME/tmp/jw-cad-learn/work/ssh.sock"
+$S EMU_HOST "cd ~/tmp/jw-cad-learn; read a b < pids; [ -n \"\$b\" ] && { kill -CONT \$b; touch stop; for i in \$(seq 40); do [ -d /proc/\$a ] || break; sleep .3; done; }; CYCLES=$1 AUTO='${2:-cd JWC;JW_CADV}' nohup setsid ./boot.sh 20000 >boot.log 2>&1 </dev/null & sleep ${3:-10}; cat ~/tmp/jw-cad-learn/boot.log ~/tmp/jw-cad-learn/pids"

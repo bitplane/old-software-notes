@@ -1,0 +1,4 @@
+#!/bin/bash
+# get NAME... - fetches these drawings from the PC's folder JWC into data/ and lists them. V=-v for all settings
+cd ~/tmp/jw-cad-learn; ulimit -v 1000000
+for n; do scp -q -o ControlPath=$PWD/work/ssh.sock EMU_HOST:tmp/jw-cad-learn/c/JWC/"$n" data/"$n" && case $n in *.JWC) python3 -I tools/jwcread.py $V data/"$n";; esac; done
