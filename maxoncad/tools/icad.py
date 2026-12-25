@@ -15,11 +15,11 @@ class Icad(Hand):
             if item:
                 p=s.find(item)
                 if not p: raise Problem(f'no {item} in {top}: '+str([w[0] for w in s.words()][:40]))
-                s.move(bar[top],p[1]); s.move(p[0],p[1]); time.sleep(.35)
+                s.move(bar[top],p[1],1,0); s.move(p[0],p[1],1,0); time.sleep(.35)
                 if sub:
                     q=s.find(sub)
                     if not q: raise Problem(f'no {sub} in {item}: '+str([w[0] for w in s.words()][:60]))
-                    s.move(p[0]+20,p[1]); s.move(q[0],p[1]); s.move(*q); time.sleep(.35)
+                    s.move(q[0],p[1],1,0); s.move(q[0],q[1],.8,0); time.sleep(.35)
             if shot: shot()
             if not go: s.move(300,480); time.sleep(.2)
         finally: s.up(3); time.sleep(.3)

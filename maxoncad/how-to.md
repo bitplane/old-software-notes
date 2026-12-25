@@ -112,9 +112,15 @@ Holes inside stay empty if their outline is picked too. `st` chooses the pattern
 | Along a slope | `bp` | the same |
 | Diameter, radius | `bd` `br` | circle, place |
 | Angle | `bw` | tip, two points, place |
-| Pointer with an arrow | `pf` | tip, corner, end |
+| Pointer with an arrow | `pf` | tip, end. Its words are a separate text |
 
-The program writes the figure. The extra field T is text that goes in front of it, and it stays for the next dimensions too. The samples use the letter ø for a diameter. We couldn't type it through the emulator and wrote /O.
+The program writes the figure. The extra field T is text for the next dimensions, and it stays until it's changed. In it, `#` stands for the measured figure, so `ø# j6` gives ø95 j6. Click or type the two points first and fill in T after that: points typed after T aren't taken.
+
+The ø is Alt+O on the Amiga keyboard. The emulator doesn't pass Alt on by itself, so `tools/again` gives F9 that job.
+
+Bemaßung > Format der Maßzahl sets the decimals. "keine 0en hinter dem Komma" (no zeros after the point) turns 20.0 into 20. It's a switch, and it stays on for the next drawing.
+
+**Take the two points of a level dimension at the same height.** From 241,-60 to 245,-45 the program wrote 4.4 instead of 4, every time, with points clicked or typed. At the same height, or taken from right to left, it wrote 4. We didn't find out why.
 
 ## 6. Changing
 

@@ -28,7 +28,7 @@
 | Dimension | `bv` `bp` | 5 to 12 | 4 | yes | |
 | Diameter, radius | `bd` `br` | ~5 | 4 | yes | |
 | Angle | `bw` | ~6 | 4 | care | three of its four clicks tried |
-| Pointer | `pf` | ~4 | 3 | care | the last click wasn't tried |
+| Pointer | `pf` | ~4 | 2 | yes | tip and end, no words |
 | Look of dimensions | `bf` | ~10 | 2 | yes | arrow, slash, dot or none. Window only |
 | Measure distance, angle, area | `ms` `mw` `mf` | ~5 | 3 | yes | |
 | Points: crossing, centre, side of a circle, middle, square to | `ps` `pz` `pq` `pm` `pl` | 2 | 4 | yes | |
