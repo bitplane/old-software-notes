@@ -105,3 +105,4 @@ HP-GL as plain text, in steps of 0.001 inch, wide enough to fill the driver's pa
 - Camera: turns, vanishing point, viewing distance and a clipping distance in front of the eye.
 - An unfinished surface at the end, which is drawn as lines.
 - Bright and dark, light and hidden-line pictures aren't stored. They're a command.
+- The last row of the page comes after a form feed (`0C 0A`) and not a new line. Seen in three files from two drivers. A reader that waits for `0D 0A` drops it.

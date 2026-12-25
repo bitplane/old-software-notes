@@ -1,0 +1,32 @@
+# chapter|id|line|extra seconds
+The job|a1|I won't lay a brick of my new oven until the sizes are settled. It's a round one, and the size I'm not sure of is the door.|0
+The job|a2|There's a rule of thumb for old bread ovens. The door should be at least sixty-three percent as high as the dome is inside. So I'll draw mine, and see if it keeps to that.|0
+The job|a3|This is PrintCADD 3-D, for DOS, from nineteen ninety-two.|1
+A spare copy|b1|As it comes, it writes every line straight into your drawing. Turn on Optimise, and it works on a copy. Then you can still throw your changes away when you quit.|0
+A spare copy|b2|But don't take the folder it suggests. In that one, your drawing is deleted when you quit, even if you tell it to save. Give the copy a folder of its own.|0
+The base|c1|A new drawing asks for its units, and how big an area you need. I'll take inches, and a hundred and thirty of them.|0
+The base|c2|You can type a point as three numbers. How far right, how far back, and how high. Three angles turn the view, so you see it from a corner.|0
+The base|c3|The base starts out as a flat rectangle, sixty by sixty-four. Thickness makes it a block, forty inches high. The top of it is the floor of the oven.|0
+The front|d1|Draw the front from the front. Go around the outside, and around the doorway. The top of the doorway is half a circle, and I'm guessing at ten inches high.|0
+The front|d2|So far that's only lines. Surf Last makes a face out of them, and a face can hide what's behind it.|0
+The front|d3|Make it ten inches thick, and it comes toward you.|0
+The front|d3b|A face keeps the fill color you had when you drew it, so choose that first. I've got gray for the base, red for the front, and brown for the dome.|0
+The front|d4|The chimney is drawn from above, one rectangle inside another. It asks where to fill, so point between the two. That leaves a hole, and it goes all the way up. The flue has to come down through the front as well. That part isn't drawn here.|0
+The dome|e1|The dome is drawn from the side. All it takes is the edge of the wall, inside and out. That's two quarter circles, four inches apart.|0
+The dome|e2|Revolve swings them around an upright line in the middle, a step at a time. So it's never really round. It's a lot of flat faces.|0
+The dome|e3|You can't cut a doorway out of a dome afterward. So I stop short of the front on both sides, and only put the top part over the gap. The front covers the rest.|0
+The dome|e4|On the open side goes one red face, the shape of the wall if you sawed it through. The other half gets a layer of its own, so I can turn it off.|0
+Solid|f1|All of that is wires, and you see right through it. Quickhide fills the faces, and covers up what's behind them.|0
+Solid|f2|It asks how to sort them. Centresort is quick, but it gets the inside of the doorway wrong. Take Truesort, and wait a while.|1.5
+The door|g1|Now for the door. Turn off the layer with the near half of the dome, and look from the side. There's the wall in red, and the room inside.|0
+The door|g2|Dims takes two points, and measures between them. From the floor to the top, it's twenty inches.|0
+The door|g3|Sixty-three percent of twenty is twelve and six tenths. That's the least the door should be.|0
+The door|g4|And from the front, the doorway is ten. That's only half as high as the dome, so it's too low.|0
+Higher|h1|There's no undo, but a point can still be moved. Turn the whole dome off first, so none of it gets moved by mistake.|0
+Higher|h2|Stretch wants a box around the points. That's the top of the doorway. Move them up three inches, and the doorway gets higher all the way through.|0
+Higher|h3|The number still says ten. Sizes don't follow when you change something. So delete it, and measure again.|0
+Higher|h4|Thirteen. That's sixty-five percent of the dome, and it keeps to the rule.|1.5
+Four views|i1|With the dome back on, split the screen in four. There's the plan, the front, and the side, and each has its own zoom. The last one is in perspective, so what's farther off looks smaller.|0
+Four views|i2|It's one drawing in all four. The sizes come off the first three, and the last one shows what I'm building.|1
+Keeping it|j1|To save it, quit, and say Yes. Then start again and load it, and the oven's still there.|0
+Keeping it|j2|So the dome is twenty inches high inside, and the door is thirteen. That was the last size I needed.|3

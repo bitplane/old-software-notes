@@ -14,3 +14,4 @@ Scripts that ran PrintCADD 3-D 1.09 in DOSBox-X on a hidden display, and read it
 | `pfl.py` | draws a print file |
 | `hpgl.py` | draws a plot file |
 | `steps/` | the lines that drew our drawings, for `p`. Some have false starts in them |
+| `film/` | the film: `take.txt` is the whole recording as lines for `p`, `ovenlib.py` the shapes of the oven, `low.txt` the oven with the low door, `timeline.py` which moment goes with which sentence |

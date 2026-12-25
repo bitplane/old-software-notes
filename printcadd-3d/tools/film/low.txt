@@ -1,0 +1,10 @@
+HOW[0]='d'; NAME='OVENLOW'
+s.new(NAME,area=130); s.edit(); s.cad('v','b'); s.still(); s.key('o'); s.still(); s.font('STANDARD'); s.scale('t','t',3,3); s.scale('d','s',1.5,1.5)
+s.pen('f','i'); s.shape('r',(-30,-36,0),(30,28,0)); s.rotate(*iso(30,25)); zoom('1.1',(0,0,42)); s.thick((0,-36,0),40); print(ext(6)); tick('base')
+s.pen('f','e'); s.view('f','y'); zoom('1.1',(0,0,42)); s.line((-8,-20,42),(-8,-20,40),(-18,-20,40),(-18,-20,56),(-10,-20,66),(10,-20,66),(18,-20,56),(18,-20,40),(8,-20,40),(8,-20,42)); s.curve('r',(0,-20,42),(8,-20,42),s=8,t=0,e=180); s.last('c',(0,-20,60)); s.thick((-18,-20,48),10); print(ext(12)); tick('front')
+s.rotate(*iso(30,25)); zoom('1.1',(0,0,42)); s.view('t','y'); tube((-7,-30),(7,-20),66,16,(1.5,-27,66)); tube((-9,-32),(9,-18),82,3,(5,-32,82)); s.rotate(*iso(30,25)); zoom('1.1',(0,0,42)); tick('chimney')
+s.pen('f','g'); layer('Far half'); side(); zoom('1.1',(0,0,42)); arcs(); top6(); s.redraw(); turn((0,22.17,49.18),7,157.5,*UP); print(ext(60)); turn(TOP,1,22.5,*DN); print(ext(6)); tick('far half')
+s.pen('f','e'); cut(); s.redraw(); s.pen('f','g'); layer('Near half'); turn((0,22.17,49.18),7,157.5,*DN); print(ext(60)); turn(TOP,1,22.5,*UP); print(ext(6)); tick('near half')
+sel(1,'No name'); s.redraw(); s.cad('d','a'); s.at((0,0,40),(0,0,60)); s.at((0,3,60)); s.still(); s.out()
+s.view('f','y'); zoom('1.1',(0,0,42)); s.cad('d','a'); s.at((8,-30,40),(8,-30,50)); s.at((28,-30,50)); s.still(); s.out(); s.rotate(*iso(30,25)); zoom('1.1',(0,0,42)); s.look('low'); tick('sizes')
+s.cad('e'); s.quit(True); tick('saved')

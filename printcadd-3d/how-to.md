@@ -46,6 +46,8 @@ The `.LYR` is written beside the drawing. `Load` looks for it in the program's o
 
 A new drawing that's dropped with No leaves its `.LYR` behind. The next new drawing with that name then starts with those layers, and a layer made again is in the list twice.
 
+Turning a layer off goes into the `.LYR` at once. After `Quit` and No the drawing was as before, but the layer was still off in the `.LYR`. We saw it with two drawings.
+
 ## 4b. Seen while planning the film
 
 - `3ptArc` through three points with the same x wrote dots of the screen into the file as coordinates. `ptRadcirc` with the axes set to the view was right.
@@ -69,11 +71,13 @@ A new drawing that's dropped with No leaves its `.LYR` behind. The next new draw
 - Perspective makes a point at z after the turns d / (d - z) times as large, d being the viewing distance. 200 inches for a thing of 80 looks natural.
 - Clipping distance is from the eye. 10 cut nothing.
 - The dotted white line is the edge of the drawing's limits, and it shows after zooming.
-- Up to four windows. They lie on top of each other, and `Rdrw`, `regenAll` tidies them **[read only]**.
+- Up to four windows. They lie on top of each other, and `Rdrw`, `regenAll` tidies them (seen).
+- Setting the zoom with a new centre left a dotted white line from the old edge on the screen. `Redraw` kept it, and `regenAll` removed it.
 
 ## 7. Shapes
 
 - `Thickness` makes one face for each edge and a copy on top. All are separate afterwards.
+- `Stretch` takes every corner in its box, at any depth, also the letters and lines of sizes. Ours moved the digits of a size inside the oven and left its inch mark behind.
 - `Revolve` leaves the outline as lines at each step, as well as the faces. 16 steps of a line with 7 pieces gave 112 faces.
 - `2ptCirc` with ends at different heights gives a circle whose radius is half of the distance in space.
 - Circles start at the right and go counter-clockwise, seen from above.
@@ -89,6 +93,10 @@ A new drawing that's dropped with No leaves its `.LYR` behind. The next new draw
 
 - `printFile`, `Touchup`: after the second piece the program flicked between two menu lines and took no key. We had to stop the emulator. We had pressed keys while it was saving, which may be the reason.
 - `printFile`, `Continuous`: fine, with `Linehide` and `Truesort`. 219 KB at 180 dots per inch, and about two minutes. A few short stray lines are left in the picture.
+- The list of printers was empty until the maker's `.PRD` files lay in the program's folder.
+- `printFile` asks for `Nohide`, `Shadehide` or `Linehide`, then for the sorting, like `Quickhide`. `Shadehide` with no shading set gave a solid black oven.
+- It redraws the picture 8 or 9 times and prints a part each time. With `Linehide`, the parts of the oven didn't fit each other: some lines were missing and some that should be hidden were there. A plot has all lines, with nothing hidden.
+- `Touchup`, the first choice after the size of the file, wasn't tried again.
 - `.PFL` holds the printer's own codes. `tools/pfl.py` draws it.
 - `Output`, `Driver` makes a new printer driver. Escape goes through all of its questions, one by one.
 

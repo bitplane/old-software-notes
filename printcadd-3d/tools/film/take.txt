@@ -1,0 +1,52 @@
+MK=[]; TN=os.environ.get('LIST') or 'x'
+def mark(n):
+    MK.append((time.time(),n)); json.dump(MK,open(f'{D}/rec/{TN}.json','w')); print(f'{time.time()-t0:7.1f}',n,flush=True)
+_raw=s.raw
+def raw(k,on):
+    if on: MK.append((time.time(),'k:'+k))
+    _raw(k,on)
+s.raw=raw
+def pic(n): s.cad('i','o'); time.sleep(.2); s.still(); mark(n+'>'); time.sleep(2.5); mark(n+'<'); grab().save(f'{D}/shots/{n}.png'); print(n,file=open(D+'/shots/new.txt','a')); s.key('Escape'); s.still()
+HOW[0]='d'
+s.type('PRCAD\n'); time.sleep(5); s.key('Return'); time.sleep(2); s.key('Return'); time.sleep(2); s.key('v'); time.sleep(3)
+for i in range(240):
+    if any('Press any key' in l or 'Press Any Key' in l for l in grid()): break
+    time.sleep(.3)
+mark('title'); time.sleep(3); s.key('Return')
+for i in range(60):
+    if any('Press Any Key' in l for l in grid()): break
+    time.sleep(.2)
+mark('ver'); time.sleep(4); shot('ver'); s.start(); s.key('Escape'); s.still(); mark('empty'); time.sleep(2)
+mark('b1'); s.k('Alt_L+s',.9); s.still(); s.key('d'); s.still(); time.sleep(.9); s.key('o'); s.still(); mark('b1sug'); shot('b1sug'); time.sleep(3); mark('b2type'); s.type('C:\\COPY'); s.still(); mark('b2copy'); time.sleep(1.5); s.key('Return'); s.still(); mark('b2end')
+for i in range(4): s.key('Escape'); s.still()
+mark('c1'); s.new(NAME,area=130); mark('c1end'); s.edit(); s.cad('v','b'); s.still(); s.key('o'); s.still(); s.font('STANDARD'); s.scale('t','t',3,3); s.scale('d','s',1.5,1.5); s.redraw(); s.pen('f','i'); mark('c2'); s.shape('r',(-30,-36,0),(30,28,0)); s.redraw(); mark('c2flat'); time.sleep(1); mark('c2r'); s.rotate(*iso(30,25)); mark('c2rot'); zoom('1.1',(0,0,42)); pic('c3a'); mark('c3th'); s.thick((0,-36,0),40); print(ext(6)); mark('c3done'); s.redraw(); pic('c3b')
+s.pen('f','e'); mark('d1'); s.view('f','y'); mark('d1v'); zoom('1.1',(0,0,42)); mark('d1line'); s.line((-8,-20,42),(-8,-20,40),(-18,-20,40),(-18,-20,56),(-10,-20,66),(10,-20,66),(18,-20,56),(18,-20,40),(8,-20,40),(8,-20,42)); mark('d1arc'); s.curve('r',(0,-20,42),(8,-20,42),s=8,t=0,e=180); mark('d1end'); time.sleep(1.5); mark('d2'); s.last('c',(0,-20,60)); mark('d2end'); pic('d2')
+mark('d3'); s.thick((-18,-20,48),10); print(ext(12)); mark('d3end'); s.rotate(*iso(30,25)); mark('d3rot'); zoom('1.1',(0,0,42)); pic('d3')
+mark('d3b'); s.cad('o','f'); s.still(); time.sleep(2.5); shot('fill'); s.key('e'); s.still(); mark('d3bend')
+s.view('t','y'); s.redraw(); mark('d4'); s.line(*[(x,y,66) for x,y in((-7,-30),(7,-30),(7,-20),(-7,-20),(-7,-30))]); mark('d4in'); s.line(*[(x,y,66) for x,y in((-4,-27),(4,-27),(4,-23),(-4,-23),(-4,-27))]); time.sleep(1); mark('d4last'); s.last('c',(0,-29,66)); mark('d4th'); s.thick((1.5,-27,66),16); print(ext(10)); mark('d4thend')
+tube((-9,-32),(9,-18),82,3,(5,-32,82)); mark('d4cap'); s.rotate(*iso(30,25)); zoom('1.1',(0,0,42)); pic('d4')
+s.pen('f','g'); mark('e1'); s.cad('a','c'); s.type('Far half\n'); s.still(); mark('e1lay'); side(); mark('e1v'); zoom('1.1',(0,0,42)); mark('e1arc'); arcs(); mark('e1end'); pic('e1')
+top6(); s.redraw(); mark('e2'); turn((0,22.17,49.18),7,157.5,*UP); print(ext(60)); mark('e2end'); s.redraw(); pic('e2')
+mark('e3'); turn(TOP,1,22.5,*DN); print(ext(6)); mark('e3end'); s.redraw(); s.rotate(*iso(30,25)); zoom('1.1',(0,0,42)); pic('e3'); side(); zoom('1.1',(0,0,42)); s.redraw()
+s.pen('f','e'); mark('e4'); cut(); mark('e4cut'); s.redraw(); hid('q'); mark('e4hid'); pic('e4'); s.redraw(); s.pen('f','g')
+mark('e4lay'); s.cad('a','c'); s.type('Near half\n'); s.still(); mark('e4turn'); turn((0,22.17,49.18),7,157.5,*DN); print(ext(60)); mark('e4turned'); turn(TOP,1,22.5,*UP); print(ext(6)); mark('e5')
+s.rotate(*iso(30,25)); zoom('1.1',(0,0,42)); pic('f1')
+mark('f1q'); s.cad('r','q'); s.wait('Newsort'); s.key('n'); s.still(); mark('f2ask'); time.sleep(2.5); shot('sort'); mark('f2c'); s.key('c'); time.sleep(1); busy(); mark('f2cend'); pic('f2c')
+s.cad('r','q'); s.wait('Newsort'); s.key('n'); s.still(); time.sleep(.6); mark('f2t'); s.key('t'); time.sleep(1); busy(); mark('f2tend'); pic('f2t')
+sel(1,'No name'); s.redraw(); mark('g1'); lock(3); mark('g1lock'); side(); mark('g1v'); zoom('1.1',(0,0,42)); mark('g1q'); hid('q'); mark('g1hid'); pic('g1')
+mark('g2'); s.cad('d','a'); s.at((0,0,40),(0,0,60)); s.at((0,3,60)); s.still(); s.out(); mark('g2end'); pic('g2')
+mark('g4'); s.view('f','y'); zoom('1.1',(0,0,42)); mark('g4dim'); s.cad('d','a'); s.at((8,-30,40),(8,-30,50)); s.at((28,-30,50)); s.still(); s.out(); mark('g4end'); pic('g4')
+mark('h1'); lock(2); mark('h1lock'); s.cad('r','a'); s.still(20,.4); s.redraw(); pic('h1'); mark('h2'); s.cad('m','s'); s.still(); mark('h2box'); box3(fx(-10,51.5),fx(10,41)); s.still(); mark('h2boxed'); time.sleep(.8); s.at((0,-30,50),(0,-30,53)); s.still(); mark('h2moved'); s.key('r'); s.still(); s.out(); mark('h2end'); pic('h2')
+mark('h3'); undo(3); s.redraw(); mark('h3del'); s.cad('d','a'); s.at((8,-30,40),(8,-30,53)); s.at((28,-30,53)); s.still(); s.out(); mark('h3end'); pic('h3')
+mark('i0'); lock(2,3); s.rotate(*iso(30,25)); zoom('1.1',(0,0,42)); hid('q'); mark('i0end'); pic('final'); s.redraw()
+mark('i1'); s.cad('w','r'); s.window2((0,16),(312,240)); s.still(20,.4); s.view('t','n'); mark('i1plan')
+s.cad('w','c'); s.window2((320,16),(632,240)); s.still(20,.4); s.view('f','n'); zoom('1.1',(0,0,42)); mark('i1front')
+s.cad('w','c'); s.window2((320,248),(632,464)); s.still(20,.4); s.view('i','n'); zoom('1.1',(0,0,42)); mark('i1side')
+s.cad('w','c'); s.window2((0,248),(312,464)); s.still(20,.4); s.rotate(*iso(30,25)); zoom('1',(0,0,38)); mark('i1p'); s.cad('w','p'); s.key('p'); s.still(); s.at((0,0,42)); s.still(); s.type('250'); time.sleep(.3); s.key('Return'); s.still(); s.type('10'); time.sleep(.3); s.key('Return'); s.still(); s.key('a'); s.still(20,.4); mark('i1persp')
+s.cad('r','a'); s.still(20,.5); mark('i1all'); pic('i1'); mark('i2'); hid('q'); mark('i2end'); pic('i2')
+mark('j1'); s.cad('e'); s.k('Alt_L+f',.6); s.key('q'); s.wait('you wish'); s.key('y'); time.sleep(.4)
+for i in range(30):
+    if 'ave Current' in top(): break
+    time.sleep(.1)
+mark('j1ask'); shot('ask'); time.sleep(2); s.key('y'); s.dos(); mark('j1dos'); time.sleep(1); s.type('DIR OVEN.*\n'); time.sleep(3); mark('j1dir'); shot('dir'); s.type('CLS\n'); time.sleep(1)
+s.dos(); mark('j1run'); s.type('PRCAD\n'); time.sleep(1.5); s.start(); mark('j1load'); s.load(NAME); mark('j1loaded'); s.edit(); s.redraw(); mark('j1end'); pic('j1'); time.sleep(1)

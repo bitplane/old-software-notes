@@ -35,5 +35,6 @@ Positions are x,y,z. x right, y up in the plan, z towards you. In inches, except
 | POST | Practice piece. The line 0,0,0 6,0,0 6,0,2 4,0,3 3.5,0,14 5,0,15 5,0,17 0,0,18.5 turned round z in 16 steps |
 | PLATE.MAC | Macro that draws the rectangle -8,-6 to -3,-2 |
 | SOLIDS.PFL, SOLIDS3D.HPG | SOLIDS as a print file for an 8-pin printer, in the plan, and as a plot, turned |
+| OVEN, OVENLOW | The oven of the film: a base, a front with a doorway, a chimney and a dome in two halves. The door is 13 high in OVEN, with four windows, and 10 in OVENLOW, with one. Both need their `.LYR`. All places are in the README of oldcad's `tests/data/printcadd-3d` |
 
 Only LAYERS, LINES and STILE have their `.LYR` here. The others would all be the 16 bytes that LINES has: `No name` and `X`. The letters in TEXT, DIMS and DUAL are the program's strokes for a few short words.
