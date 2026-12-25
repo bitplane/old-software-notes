@@ -120,7 +120,7 @@ The ø is Alt+O on the Amiga keyboard. The emulator doesn't pass Alt on by itsel
 
 Bemaßung > Format der Maßzahl sets the decimals. "keine 0en hinter dem Komma" (no zeros after the point) turns 20.0 into 20. It's a switch, and it stays on for the next drawing.
 
-**Take the two points of a level dimension at the same height.** From 241,-60 to 245,-45 the program wrote 4.4 instead of 4, every time, with points clicked or typed. At the same height, or taken from right to left, it wrote 4. We didn't find out why.
+**Start a dimension away from hatching.** Beside a hatched area, `bv` can move its first point to the end of a hatching line, even when the point is typed. A 4 mm step came out as 4.4 that way: on the printed page the dimension began exactly where a hatching line ended, 0.4 mm from the corner. Taken from the other side, with the hatched corner as the second point, it was 4. Look at every figure before printing.
 
 ## 6. Changing
 
