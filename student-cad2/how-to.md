@@ -41,8 +41,12 @@ Hatari with EmuTOS 1.3 (1024 KB, free), black and white, a folder as drive C:. S
 5. Settings stay until the program ends. Raster, unit and scale belong to each open drawing.
 6. Control and S does nothing in Zeichnen.
 7. **A click marks the oldest shape whose box is under the pointer.** Boxes of arcs are those of the whole circle. Tried with a small box in a big one, both ways round. In our first shed the wall got into the socket that way, and a macro stayed empty because Shift and a second click had hit the same arc again.
-8. Zoom > Teil: the line says "Teilaus." and waits for one click, which becomes the upper left corner of a view at factor 1.
-9. After dialogs and moves there are remains on the screen. Control and X, whole page, cleans up.
+8. Zoom > Teil only works from the whole page (Seite). The line says "Teilaus." and waits for one click, which becomes the upper left corner. It goes to the last factor chosen. From another view it did nothing, five times.
+9. A bigger zoom factor shows more. A dot is 10 units at 1.0, 30 at 3.0, 4 at 0.4. Changing it keeps the upper left corner.
+10. The grid is rounded to whole dots of the screen, and counted from the corner of the view. When a step is a single dot, a corner creeps up and to the left for as long as the button is held: at factor 3 with a 3 cm grid, by 12 cm after a moment and by 39 cm after 2 seconds. With 15 cm, 5 dots, it was exact.
+11. Hidden macros still catch clicks, and nothing shows it. Tried with a hidden row of tables: a new box in the same place couldn't be picked.
+12. A macro is picked over one of its parts, not in the gaps between them.
+13. After dialogs and moves there are remains on the screen. Control and X, whole page, cleans up.
 
 ## 5. Tools box
 

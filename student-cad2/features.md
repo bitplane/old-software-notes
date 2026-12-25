@@ -31,7 +31,7 @@
 | Take a macro apart | Macro | 3 | 2 | yes | asks first |
 | Hide, show | Macro | 2 | 3 | yes | |
 | Save and load a macro | Macro | 8 | 3 | yes | worked with every file name |
-| Zoom part, page, last, factor | Zoom | 2 to 4 | 4 | care | part takes one click, the new upper left corner, and goes to factor 1. From the menu it worked, with Control and Z it didn't, twice |
+| Zoom part, page, last, factor | Zoom | 2 to 4 | 4 | care | part only works from the whole page, takes one click for the new upper left corner, and goes to the last factor |
 | Four drawings at once | Extra | 1 | 3 | care | a fifth crashes the program |
 | Ask before changes, information line | Extra | 1 | 1 | yes | |
 | Photo to a file | Extra | ~8 | 1 | yes | Doodle, DEGAS, NEOchrome. GEM is grey |
