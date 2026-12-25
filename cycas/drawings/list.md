@@ -1,6 +1,6 @@
 # Our drawings for CYCAS
 
-All made by us. The other 148, with a picture of each and the exact contents, are in oldcad's test data, under `tests/data/cycas`. All were opened in a fresh start of the program and saved again, and came out with the same contents.
+All made by us. The other 151, with a picture of each and the exact contents, are in oldcad's test data, under `tests/data/cycas`. All were opened in a fresh start of the program. The older ones were also saved again, and came out with the same contents. That wasn't done with the porch roof.
 
 Lengths are in metres, x to the right, y up.
 
@@ -21,3 +21,5 @@ Lengths are in metres, x to the right, y up.
 | Spotlight | 3,-10,9 to 0,0,1 |
 
 **`301-workshop-hidden`.** The same, with the hidden-line perspective stored as lines. It lands on top of the plan.
+
+**`porch-roof`.** The drawing from the film, a small roof on two posts over a side door, with the side view, six dimensions and a camera. `film-steps.md` has the steps. Three stages before it are in oldcad.

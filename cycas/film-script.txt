@@ -1,0 +1,38 @@
+# chapter|id|line|extra seconds
+The question|a1|The side door of this house gets all the rain. It needs a small roof on two posts. But there's a window above the door, and the roof mustn't cover it.|0
+The question|a2|So how steep can that roof be? And what can you cover it with, so it still sheds water?|0
+The question|a3|This is CYCAS, version two point oh eight, for Linux. It came out in Germany in two thousand, and it was made for house plans. It's free, as long as you don't make money with it.|0
+The house|b1|It counts in meters. This box says how thick a wall is, where it starts, and how high it goes. Thirty centimeters, from the ground up, two meters seventy.|0
+The house|b2|Then one corner and the opposite one. Type how far across, and how far up the sheet. That's the front, downstairs.|0
+The house|b3|A window asks four things. Which wall, where it begins, which way it runs, and which side is outdoors.|0
+The house|c1|The next one goes right above the door, and that's a catch here. One wall won't take one opening over another. It doesn't complain. It just leaves the second one out.|0
+The house|c2|So upstairs gets a wall of its own, standing on the first. A window's height counts from the foot of its own wall. Up there, that's forty-five centimeters.|0
+The house|c3|Profile puts in the frames and the bars.|1
+The house|d1|The walls overlap now, and a click gets the one drawn first. That's downstairs, where the door belongs. It also asks for the hinge side.|0
+The house|d2|Two side walls make a corner, and then it looks like a house.|0
+The porch|e1|Everything else is blocks. The program calls them cuboids. You type two opposite corners, each with its height. The yard, the windowsills, the door, and a step.|1
+The porch|e2|A post is fourteen centimeters square, and two meters ten high. The second one is a copy, moved to the right.|0
+The porch|e3|A beam goes across the top. So there's two meters ten to walk under, or six foot ten.|0
+The porch|e4|I lay the roof on flat to begin with. It comes two meters forty out from the wall, nearly eight feet. It's twenty centimeters thick, for the rafters, the boards, and whatever goes on top.|0
+Slate|f1|Now look at it from the side. The underside of that windowsill is three meters ten above the yard.|0
+Slate|f2|I'd like slate. Seattle's building code won't have slate on anything flatter than four in twelve. That's four up for every twelve across.|0
+Slate|f3|So two meters forty across takes eighty centimeters up. Choose Edit, Move, and then Point. That moves only the corners you catch, and the rest stays put.|0
+Slate|f4|I catch the top edge in one small box, and the bottom edge in another. The top of the door lies between them. With one big box, I pulled that up too.|0
+Slate|f5|Now up eighty.|2
+Slate|f6|That's too steep. The roof runs right into the sill, and there has to be a strip of metal above it, to keep water out of the wall. With twelve centimeters for that, it's seventeen too high.|0
+Metal|g1|Undo lays it flat again. It only goes back one step, so use it before you do anything else.|0
+Metal|g2|Slate would fit if the roof came out only a meter eighty-nine. I'd rather keep the shelter, and change the covering.|0
+Metal|g3|Overlapping metal sheets, with no sealant between them, can go down to three in twelve. That's the same code. So it's sixty centimeters up.|0
+Metal|g4|The sheets have ribs. Draw one from above, and Series makes it seven, thirty centimeters apart.|0
+Metal|g5|Back to the side, the same two boxes, and up sixty. The ribs go with it.|2
+Metal|g6|Here's the strip. It stops three centimeters under the sill.|2
+The sheet|h1|The builder needs a flat drawing. Hidden takes out the lines you couldn't see, and offers to store the rest. It lands on top of the plan.|0
+The sheet|h2|All of it's one group. So choose Group, click on any line, and move it off to the right.|0
+The sheet|h3|For a size, you say where the line goes, and then the two points. The program works out the number. Under a meter, it writes centimeters.|0
+The sheet|h4|Two forty out, two forty wide, and two ten to walk under. Sixty up.|1
+The sheet|h5|The roof meets the wall at two ninety-five, and the sill's at three ten. That leaves fifteen, and the strip takes twelve.|0
+From the yard|i1|Now for how it looks. A camera needs a place to stand and a spot to look at. This one stands out in the yard, with its eye a meter sixty-five up.|0
+From the yard|i2|Perspective shows every line there is. Hidden leaves the ones you'd see.|1
+From the yard|i3|Nothing's in front of the upper window, and nobody has to duck.|1
+From the yard|i4|The footings, and the snow it has to carry, depend on where the house is. Somebody has to check those there.|0
+From the yard|i5|But that's the roof. Three in twelve, in metal. In slate, it would have stood in the window.|2
