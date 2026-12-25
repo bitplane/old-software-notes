@@ -105,6 +105,10 @@ Printing the picture on paper didn't work here. That is Wine's printer, not the 
 
 ## Traps
 
+- **The mass form ticks only one direction if the model had a load before**, the one of the load. The other swings are then left out without a word. That's how we first missed the slowest one. Tick X, Y and Z.
+- The centre of a new mass can be at 0, 0, 0. Press Locate at Node.
+- After Ctrl+T and back, the picture is squashed.
+- Solving again without a change asks whether to save the first results.
 - **Home and End jump to the first and last page of a form**, and forget what was just typed on this one. Next and Back keep it. Use Backspace in a box, not Home.
 - F5, F8 and F9 did nothing in Wine. The menus work.
 - File, 1 (the last model) opened it **without asking about an unsaved new model**. That was lost.

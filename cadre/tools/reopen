@@ -1,0 +1,8 @@
+#!/bin/bash
+# reopen NAME - (EMU_HOST) open c:\work\NAME.FEM again, saying No to every question about saving
+export PATH=$HOME/tmp/cadre-learn/tools:$PATH DISPLAY=:401; cd ~/tmp/cadre-learn; W=box/pfx/drive_c/work; v(){ xdotool search --onlyvisible --name "$1" >/dev/null 2>&1; }
+n=$(ls $W | grep -i '\.fem$' | LC_ALL=C sort -f | grep -n -i "^$1.fem$" | cut -d: -f1); [ -n "$n" ] && [ $n -le 20 ] || { echo "no $1"; exit 1; }
+[ -e master/$1.FEM ] && cp master/$1.FEM $W/$1.FEM; m k:ctrl+o w:1 settle; for i in 1 2 3 4; do v "^Open File" && break; if v "^Save"; then m 733,501; else m k:n; fi; m w:.8 settle; done
+v "^Open File" || { echo "no Open window"; exit 1; }
+m 400,243 k:Home k:shift+End k:Delete 't:c:\work\*.fem' 585,243 w:.8 settle 300,$((299+13*n)) w:.4 585,243 w:1.2 settle
+[ "$2" = fast ] && m 1001,92 w:.3   # untick the box for big steps, which stays on from one model to the next

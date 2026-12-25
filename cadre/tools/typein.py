@@ -29,7 +29,7 @@ def done(s):
     mark(s)
     if stop==s: flush(); sys.exit()
 if stop!="from-elements":
-    key("ctrl+n"); settle(1); (os.path.exists("fresh") or key("Return")); settle(1)
+    if not os.environ.get("READY"): key("ctrl+n"); settle(1); (os.path.exists("fresh") or key("Return")); settle(1)   # READY=1: the form for the title is open already
     if M.get("fromopen"): key("Return"); settle(1)
     text(M["title"]); key("Tab"); key("Home","shift+End"); text(M["name"]); click(322,523); settle(); key("Return"); settle(1); done("nodes")
     for i,n in enumerate(M["nodes"]): fields(map(fmt,n) if 0 else [fmt(q) for q in n],last=i<len(M["nodes"])-1); nap(.25)

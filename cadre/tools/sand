@@ -1,10 +1,10 @@
 #!/bin/bash
-# sand CMD... - run CMD boxed in: no network, no home but this folder, own pid space not used (so pids can be stopped)
+# sand CMD... - run CMD boxed in, with our own copy of 32-bit Wine 9: no network, no home but this folder, own pid space not used (so pids can be stopped)
 B=$HOME/tmp/cadre-learn; . $B/tools/hidden-display.sh; hidden_ready 401 || exit 1
-exec nice bwrap --ro-bind /usr /usr --ro-bind /opt/wine-stable /opt/wine-stable --ro-bind /etc /etc --ro-bind $B/tools/passwd /etc/passwd \
+exec nice bwrap --ro-bind /usr /usr --ro-bind $B/wine9 /opt/wine-stable --ro-bind /etc /etc --ro-bind $B/tools/passwd /etc/passwd \
  --symlink usr/lib /lib --symlink usr/lib64 /lib64 --symlink usr/bin /bin --symlink usr/sbin /sbin \
- --ro-bind /dev/null /usr/lib/x86_64-linux-gnu/libcups.so.2 --ro-bind $B/box/winevdm.exe /opt/wine-stable/lib/wine/i386-windows/winevdm.exe --proc /proc --dev /dev --bind $B/box/tmp /tmp --bind /tmp/.X11-unix/X401 /tmp/.X11-unix/X401 \
- --tmpfs $HOME --bind $B/box $HOME/box --unshare-net --unshare-ipc --die-with-parent \
- ${FEWFONTS:+--tmpfs /usr/share/fonts --ro-bind /usr/share/fonts/truetype/liberation /usr/share/fonts/truetype/liberation --ro-bind /usr/share/fonts/truetype/dejavu /usr/share/fonts/truetype/dejavu --ro-bind /usr/share/fonts/truetype/msttcorefonts /usr/share/fonts/truetype/msttcorefonts} --unsetenv WAYLAND_DISPLAY --unsetenv XDG_RUNTIME_DIR --unsetenv SSH_AUTH_SOCK \
+ --proc /proc --dev /dev --bind $B/box/tmp /tmp --bind /tmp/.X11-unix/X401 /tmp/.X11-unix/X401 \
+ --tmpfs $HOME --bind $B/box $HOME/box --ro-bind $B/lib32 /lib32x --unshare-net --unshare-ipc --die-with-parent \
+ --unsetenv WAYLAND_DISPLAY --unsetenv XDG_RUNTIME_DIR --unsetenv SSH_AUTH_SOCK --setenv LD_LIBRARY_PATH /lib32x --setenv WINEARCH win32 \
  --setenv HOME $HOME/box --setenv USER user --setenv LOGNAME user --setenv DISPLAY :401 --setenv WINEPREFIX $HOME/box/pfx --setenv WINEDEBUG "${WINEDEBUG:-err+all,fixme-all}" \
  --setenv WINEDLLOVERRIDES "winemenubuilder.exe=d;mscoree=d;mshtml=d" --chdir $HOME/box "$@"
