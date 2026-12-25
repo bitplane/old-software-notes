@@ -2,7 +2,9 @@
 
 The demo of MaxonCAD can't save, so there are no drawings of ours in its format. The demo's own samples and the ones on DiscMaster belong to other people and stay out of this repo.
 
-We drew one practice piece, a flange with six bolt holes, and printed it from the demo. The page is `../pictures/flange-print.png`, and the steps are in `../tools/practice.py`.
+`ring.pdf` is the page from the film, an adapter ring for a motor, at full size. It's a picture of what the program sent to the printer, 300 dots an inch, not a drawing file. Its steps are in `../film-steps.md`.
+
+We also drew a practice piece, a flange with six bolt holes, and printed it from the demo. The page is `../pictures/flange-print.png`, and the steps are in `../tools/practice.py`.
 
 | Part | Where, in mm |
 |---|---|

@@ -12,4 +12,5 @@ Scripts that ran the MaxonCAD 2.5 demo on a hidden display. `EMU_HOST` stands fo
 | `practice.py` | the flange, with the time of each part |
 | `cable.py`, `ptyup`, `pcl2png.py` | catch what the Amiga prints, and draw an HP DeskJet print file as a picture |
 | `mcd.py`, `cnt.py`, `old.py` | list a drawing or library, count its objects as the program does, and list a frame in the older format. Run them with `python3 -I` |
+| `film/` | what made the film, see `film-steps.md` |
 | `build.py`, `view.py` | write small test files with one number changed from line to line, and open them in the program |

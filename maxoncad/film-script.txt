@@ -1,0 +1,29 @@
+# chapter|id|line|extra seconds
+Opening|a1|The motor on a machine burned out, and the new one is a size bigger. The gearbox is still good, but the bolts don't line up anymore.|0
+Opening|a2|A steel ring can go in between, with one set of holes for the gearbox and another for the motor. The two sets fall close together. I want to know if there's enough steel left between them.|0
+Opening|a3|This is MaxonCAD two point five, for the Amiga, from nineteen ninety-four. It's in German, and this is the demo. It draws and it prints, but it won't save.|0
+Circles|b1|Commands can be typed. K one is a circle. Give it the middle, and then how big. A hundred and sixty-five millimeters outside, a hole of eighty, and ninety-five for a rim that centers it in the gearbox.|0
+Circles|b2|Then two circles in broken lines, to put the bolts on. A hundred and fifteen is what the gearbox has. The new motor takes a hundred and thirty.|0
+Circles|b3|Every screw is eight millimeters thick. The green one is a threaded hole, for the gearbox. The yellow one is for the motor. It's opened up to fifteen at the top, so the head of the screw can sink in.|0
+Circles|b4|With both on the same line, they run into each other. It's seven and a half from center to center, and that's nowhere near enough.|0
+Turning|c1|I want at least eight millimeters of steel between two holes, as much as a screw is thick. I picked that for this ring. It isn't out of a book.|0
+Turning|c2|The two sets don't have to start at the same place. Drehen is German for turn. I pick the yellow hole, then the middle of the ring, and type fifteen degrees.|0
+Turning|c3|Now measure. Seventeen point six from center to center. Half the yellow hole is seven and a half, half the green one is four. Take those off, and it leaves about six. That's too thin.|0
+Turning|c4|Another five degrees makes it twenty-two and a half. Take off the same eleven and a half, and there's eleven left.|0
+Turning|c5|Nothing else gets as close as those two. So I copy the pair three times around the middle, ninety degrees apart, and that's all eight holes.|0
+Cut|d1|From the front you can't see how deep anything goes. So I'll cut the ring from the top to the middle, and from there down through a yellow hole. The thick marks show where.|0
+Cut|d2|The outline goes around corner by corner, and closes where it began. The gearbox is on the left, the motor on the right. This threaded hole goes in eleven, and stops before it comes out the other side.|0
+Cut|d3|The lower half has the hole for the motor screw. The wide part is nine deep. The head is eight high, so it ends up one below the face, and the gearbox can sit flat.|0
+Cut|d4|That low rim fits into the gearbox, where the old motor used to sit. On the other side there's a shallow pocket, and the new motor fits into that.|0
+Cut|d5|For the hatching, pick an outline and click inside it. The slanted lines are where the saw would go through steel.|0
+Sizes|e1|A dimension wants two ends, and a place to put the number. Twenty thick, three for the rim, four for the pocket.|0
+Sizes|e2|In the text box, a number sign stands for whatever it measures. That way I can put the sign for diameter in front, and the fit behind. J six and H seven say how close those two sizes have to be.|0
+Sizes|e3|Now the two holes again. A thin line from center to center, and the program measures it from edge to edge. Eleven. I get the same with a pencil.|0
+Sizes|e4|The angle goes on too. Twenty degrees, or the holes get drilled in the wrong place.|0
+Fitting|f1|It has to go together, too. The ring goes on the motor first, on the bench. Those four screws go in from the gearbox side, with nothing in the way of the wrench.|0
+Fitting|f2|Then the motor goes up to the gearbox with the ring on it. The other four screws come through the gearbox flange from behind, the way they held the old motor.|0
+Fitting|f3|Two things to watch. The whole motor sits twenty degrees around, and the cable box goes with it. And its shaft is thicker, and ends a little farther back, so it needs a new coupling half.|0
+Fitting|f4|The rest is lettering. How many holes, how wide, and how deep.|0
+Paper|g1|Since the demo won't save, this has to go on paper before I quit. I turn it sideways, and it fits the sheet at full size.|0
+Paper|g2|This is the page, just as the printer got it. You could lay the ring on top of it and check it that way.|0
+Paper|g3|I asked for eight millimeters between the holes, and there's eleven. The ring can be made, and the gearbox stays where it is.|3

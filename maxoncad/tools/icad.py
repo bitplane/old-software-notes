@@ -91,10 +91,21 @@ class Icad(Hand):
         s.closeall(); s.menu('Zeichnung','Neue Zeichnung'); time.sleep(1)
         if name: s.key('Super_R+x'); s.type(name); s.key('Return'); time.sleep(.3)
         p=s.find('OK',exact=True); p and s.click(*p); time.sleep(1.2)
+    def typed(s,t,box):
+        """types into the field that was just clicked, and reads it back; types it again if a key got lost"""
+        import re
+        for n in range(5):
+            s.key('Super_R+x'); s.type(str(t)); time.sleep(.15)
+            for _ in range(3):
+                w=[re.sub(r'^[A-Z]:','',p[0]).split() for p in read(None,box)]; w=[q[0] for q in w if q]
+                if str(t) in w: return
+                time.sleep(.2)
+            print('typed',t,'but the field says',w,'- again',flush=True)
+        raise Problem(f'cannot type {t}')
     def pt(s,x=None,y=None,r=None,w=None):
-        """types a point into the number fields"""
-        for v,a,b in((x,120,52),(y,240,52),(r,120,70),(w,240,70)):
-            if v is not None: s.click(a,b); s.key('Super_R+x'); s.type(str(v)); last=1
+        """types a point into the number fields. The pointer stays left of the numbers, so they can be read"""
+        for v,a,b in((x,52,52),(y,172,52),(r,52,70),(w,172,70)):
+            if v is not None: s.click(a,b); s.typed(v,(a-14,b-10,a+90,b+8))
         s.key('Return'); time.sleep(.3)
     def status(s): return ' '.join(w[0].strip() for w in s.words((0,40,548,82)))
     def xy(s):

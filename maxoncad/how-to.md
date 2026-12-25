@@ -122,6 +122,8 @@ Bemaßung > Format der Maßzahl sets the decimals. "keine 0en hinter dem Komma" 
 
 **Start a dimension away from hatching.** Beside a hatched area, `bv` can move its first point to the end of a hatching line, even when the point is typed. A 4 mm step came out as 4.4 that way: on the printed page the dimension began exactly where a hatching line ended, 0.4 mm from the corner. Taken from the other side, with the hatched corner as the second point, it was 4. Look at every figure before printing.
 
+**The place for the number is pulled the same way.** The click that places a dimension also jumps to a line end nearby. A 3 mm step beside the arrow of a finished 20 came out as an upright 35, though the preview was right until the click. In a view of about 0.2 mm to a screen point, a click 1.5 mm from the arrow's end gave the upright 35 each time, and one 1.7 mm or more away gave the level 3. Stay well clear of other line ends, or undo with right Amiga+U and place it again.
+
 ## 6. Changing
 
 | What | Where | Remark |
