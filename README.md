@@ -48,7 +48,7 @@ Each program that `oldcad` supports gets all five:
 | [Jw_cad 2.22B for DOS](jw-cad/) | no, layout known | yes | yes | shadow on a vegetable bed | made, not uploaded |
 | [FloorPlan 3D 7 trial](floorplan-3d/) | no, layout mostly known | yes, without the maker's shapes | yes | bathroom for a wheelchair, being planned | being planned |
 | MegaCAD 1.5 Lt (Polish) | no, layout known | being learned | | | |
-| Easy Draft 2.6 | no, layout known | being learned | | | |
+| [Easy Draft 2.6](easy-draft/) | no, layout known | yes | yes | small stage in frames, being planned | being planned |
 | MTcad 2.22 (Japanese) | no, layout known | being learned | | | |
 | [DANCAD3D 2.5G](dancad3d/) | no, layout known | yes | yes | gate on a slope | made, not uploaded |
 
