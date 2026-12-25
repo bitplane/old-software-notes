@@ -28,7 +28,9 @@ A tool that's on blocks the menus. Click it again to put it away. The program it
 | Zeichnung laden is grey | there's something in memory |
 | Bildebene laden: all buttons grey | all six layers are used |
 | Symbols missing | their symbol file isn't loaded |
-| A symbol isn't where we clicked | it lands where it stood on its page. Move it from there |
+| A symbol isn't where we want it | it lands with its middle where we clicked on its page. Move it from there |
+| A copy is half a dot off | the copy button moves it by 30 units, 7.5 dots. Copy and move it zoomed in. Marks stay when you zoom |
+| The program hangs when zooming in | a fill inside a dashed outline, type 5, under EmuTOS |
 | File not saved | "Eine Datei mit diesem Namen ist schon vorhanden" waits for an answer |
 | Whole sheet full of bricks | a gap in the outline, or one of its lines was deleted later. It shows at the next redraw |
 

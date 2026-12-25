@@ -50,7 +50,7 @@ A header of 80 bytes, 20 longs:
 | 44 to 67 | the lengths of layers 1 to 6 in words **[checked]** |
 | 68 to 79 | the lengths of symbol files 1 to 3 in words **[checked for 1]** |
 
-Then come the symbol files, then the layers, with nothing between. The file ends with the last one.
+Then come the parts, one after another with nothing between, and the file ends with the last one. **Their order isn't fixed, so go by the header.** The makers' sample has its symbol file first. `symbole` has it after layer 1, and `kasten` has layer 1, the symbol file, layer 2, layer 3. **[checked]** That looks like the order in which they came into the memory: in both of ours the symbol was made after layer 1 was begun. **[guess]**
 
 The program won't save a drawing while two or three symbol files are loaded, and it has a message for drawings with too many of them. So we never saw a second one in a `.ZNG`. **[seen]**
 
@@ -93,6 +93,15 @@ All **[checked, `linien`, `formen`, `muster`]**. A line that goes on is several 
 **Pattern** is 0 to 35, down the columns of the program's box: 0 white, 1 to 7 greys, 8 black, 9 to 23 pictures such as bricks and scales, 24 to 35 hatchings. **[checked, `muster`]** They fit the fill patterns of the Atari's own graphics (VDI): 1 to 24 are fill style 2 with index 1 to 24, 25 to 35 are fill style 3 with index 1 to 11. **[guess, by eye]** A pattern belongs to the screen, so its dots don't grow when you zoom. The outline of a filled shape is thin and black.
 
 **Flood fill** is only a point. The fill isn't in the file, neither as dots nor as an outline: it goes from the point to whatever was drawn before, as in a paint program. If the outline has a gap, it fills the whole sheet. **[checked, `fuell`, `fuellauf`]** To draw it you need a picture of everything before it.
+
+**The fill is worked out from the dots on the screen, at the zoom of the moment.** Whether it leaks isn't settled by the file.
+
+- **A dashed or dotted outline doesn't hold it.** It leaks between the dashes with every line type from 2 to 6 in the normal view, and zoomed in with types 2, 3 and 4. **[checked, `strich`, `strich2`]**
+- **A gap leaks when there's at least one empty dot in it.** `spalt` has gaps of 1, 2, 3, 4, 6 and 8 units. In the normal view, 4 units to a dot, only 8 leaks. Zoomed in once, 4, 6 and 8 leak. Zoomed in twice, one unit to a dot, all but 1 leak. So the same drawing looks different at each zoom. **[checked, `spalt`]** This fits only if positions are rounded down to dots: 296 and 302 are then dots 74 and 75. **[guess, from that one drawing]**
+
+A reader that wants the picture as it was drawn should fill at the normal view, 4 units to a dot, with positions rounded down. A reader that wants an area has to follow the lines and close gaps of less than 8 units, and there's no right answer when an outline is dashed.
+
+Zoomed in once, `strich` stopped the program for good at the fill in the outline of type 5. It happened every time, under EmuTOS. We don't know if Atari's own system does the same.
 
 ### Text, kind 6
 
