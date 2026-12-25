@@ -1,0 +1,26 @@
+#!/bin/bash
+# m WORDS... - small mouse and key language for FloorPlan 3D on :451
+# "x,y" click; "r:x,y" right click; "d:x,y" double; "m:x,y" move; "drag:x,y:x,y[:x,y...]" press, move through the points, let go;
+# "t:text"; "k:key"; "w:secs"; "in:TITLE:x,y" click inside a window (from its corner); "ind:" double, "inr:" right; "wait:TITLE"; "wins"; "shot:name";
+# "z:WxH+X+Y:name" part of the screen; "f:text" replace a field's text; "quiet" wait until the program is idle
+export DISPLAY=:451 LC_ALL=C.UTF-8; D=$HOME/tmp/floorplan-3d-learn
+geo() { xwininfo -root -tree | grep -F "\"$1" | grep -iv 'Default IME' | head -1 | grep -oE '[+]-?[0-9]+[+]-?[0-9]+$' | tr '+' ' '; }
+mv() { xdotool mousemove $(($1-2)) $(($2-1)); sleep .06; xdotool mousemove $1 $2; sleep .12; }
+[ "${1%%:*}" = wait ] || xwininfo -root -tree | grep -q "Wine Desktop" || { echo "the program is not running" >&2; exit 1; }
+for a in "$@"; do case $a in
+ in:*|ind:*|inr:*) IFS=: read v T c <<<"$a"; g=$(geo "$T"); [ "$g" ] || { echo "no window $T" >&2; exit 1; }; read gx gy <<<"$g"; mv $((gx+${c%,*})) $((gy+${c#*,}))
+   case $v in in) xdotool click 1;; ind) xdotool click --repeat 2 --delay 80 1;; inr) xdotool click 3;; esac;;
+ r:*) c=${a#r:}; mv ${c/,/ }; xdotool click 3;;
+ d:*) c=${a#d:}; mv ${c/,/ }; xdotool click --repeat 2 --delay 80 1;;
+ m:*) c=${a#m:}; mv ${c/,/ };;
+ drag:*) IFS=: read -ra q <<<"${a#drag:}"; mv ${q[0]/,/ }; xdotool mousedown 1; sleep .15; for p in "${q[@]:1}"; do c=${p/,/ }; read cx cy <<<"$c"; xdotool mousemove $((cx-4)) $((cy-4)); sleep .1; xdotool mousemove $c; sleep .15; done; xdotool mouseup 1;;
+ f:*) xdotool key Home shift+End; sleep .05; xdotool type --delay 25 -- "${a#f:}";;
+ t:*) xdotool type --delay 30 -- "${a#t:}";;
+ k:*) xdotool key ${a#k:};;
+ w:*) sleep ${a#w:};;
+ wait:*) ok=; for i in $(seq ${WAIT:-60}); do [ "$(geo "${a#wait:}")" ] && { ok=1; break; }; sleep .5; done; [ $ok ] || { echo "never saw ${a#wait:}" >&2; exit 1; }; sleep .4;;
+ wins) xwininfo -root -tree | grep -iE '\("(fp3d7|start|frontline|explorer)[^"]*\.exe"' | grep -v -E 'Default IME|1x1' | sed 's/^ *//';;
+ z:*) c=${a#z:}; import -window root -crop ${c%%:*} +repage +dither -colors 200 PNG8:$D/shots/${c#*:}.png;;
+ shot:*) import -window root +dither -colors 200 PNG8:$D/shots/${a#shot:}.png;;
+ *,*) mv ${a/,/ }; xdotool click 1;;
+ *) echo "what is $a?" >&2; exit 1;; esac; sleep .15; done

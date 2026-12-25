@@ -1,0 +1,6 @@
+#!/bin/bash
+# up - start the hidden display and a small window manager
+cd $HOME/tmp/floorplan-3d-learn; export PATH=$HOME/tmp/floorplan-3d-learn/tools:$PATH; . tools/hidden-display.sh
+[ -S /tmp/.X11-unix/X451 ] || { nice setsid Xvfb :451 -screen 0 ${GEO:-1440x960}x24 -nolisten tcp </dev/null >xvfb.log 2>&1 & echo $! > xvfb.pid; }
+hidden_ready 451 || exit 1
+[ -f wm.pid ] && kill -0 $(cat wm.pid) 2>/dev/null || { DISPLAY=:451 nice setsid openbox --sm-disable </dev/null >wm.log 2>&1 & echo $! > wm.pid; }

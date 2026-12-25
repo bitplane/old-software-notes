@@ -1,0 +1,4 @@
+#!/bin/bash
+# mont OUT COLS PIC... - put several pictures from shots/ on one sheet (runs on the emulator machine) and fetch it
+E=${EMU_HOST:-EMU_HOST}; D=tmp/floorplan-3d-learn; o=$1; c=$2; shift 2
+ssh $E "cd $D/shots && montage $(printf '%s.png ' "$@") -tile ${c}x -geometry +4+4 +dither -colors 200 PNG8:$o.png" 2> >(grep -v -E '8756|setlocale' >&2); scp -q $E:$D/shots/$o.png ~/$D/shots/ 2>/dev/null; true

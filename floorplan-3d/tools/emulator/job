@@ -1,0 +1,4 @@
+#!/bin/bash
+# job FILE [PIC...] - run a drawing script on the emulator machine, then fetch the named pictures as one sheet x.png
+E=${EMU_HOST:-EMU_HOST}; D=tmp/floorplan-3d-learn; f=$1; shift
+ssh $E "bash -s" < $f 2>&1 | grep -vE '8756|setlocale|comfyui|local forwarding'; [ "$1" ] && ~/$D/tools/mont x ${COLS:-2} "$@"; true

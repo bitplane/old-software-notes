@@ -1,0 +1,5 @@
+#!/bin/bash
+# r WORDS... - run m on the emulator machine; then fetch every picture that was named with shot: or z:
+E=${EMU_HOST:-EMU_HOST}; D=tmp/floorplan-3d-learn; q=$(printf '%q ' "$@")
+ssh $E "cd $D && tools/m $q" 2> >(grep -v -E '8756|setlocale' >&2)
+for a in "$@"; do case $a in shot:*|z:*) n=${a##*:}; scp -q $E:$D/shots/$n.png ~/$D/shots/ 2>/dev/null;; esac; done; true

@@ -1,0 +1,6 @@
+#!/bin/bash
+# quit - leave the program by its own menu (answering No to saving), then end what Wine left behind on :451
+cd $HOME/tmp/floorplan-3d-learn; export DISPLAY=:451
+tools/m k:Escape k:Escape k:alt+f w:.4 k:x w:1.5
+for i in $(seq 8); do tools/m wins 2>/dev/null | grep -q 'FloorPlan 3D' || break; tools/m wins | grep -qE '"FloorPlan 3D"' && tools/m k:n; sleep 1; done; tools/m wins 2>/dev/null | grep fp3d7 && echo "still open"
+for i in $(seq 25); do [ "$(tools/mine)" ] || exit 0; sleep 1; done; echo "had to stop:" $(tools/mine); tools/stop; tools/mine
