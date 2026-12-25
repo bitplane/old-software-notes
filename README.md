@@ -59,7 +59,7 @@ Each program that `oldcad` supports gets all five:
 | [CYCAS 2.08 (Linux, 2000)](cycas/) | no, layout known | yes | yes | small roof over a side door | being recorded |
 | [STudent-CAD2 3.5d (Atari ST)](student-cad2/) | no, layout known | yes | yes | supper in a hall | being recorded |
 | [3D Editor 2.16 (Acorn)](3d-editor/) | no, layout known | yes | yes | | being planned |
-| KOMPAS-3D LT V8 (Russian) | no, layout partly known | being learned | | | |
+| [KOMPAS-3D LT V8](kompas/) (Russian) | no, layout partly known | yes | yes | | being planned |
 | PC-DOGS 3.1B (DOS, 1988) | no, layout not known yet | being learned | | | |
 | Sheet Lightning 3.60 (DOS) | no, layout not known yet | being learned | | | |
 | [DANCAD3D 2.5G](dancad3d/) | no, layout known | yes | yes | gate on a slope | made, not uploaded |
