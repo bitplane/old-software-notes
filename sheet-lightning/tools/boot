@@ -1,0 +1,5 @@
+#!/bin/bash
+# boot - at home: restarts the PC with the program at its design screen, ORTHOG on
+scp -q ~/tmp/sheet-lightning-learn/tools/sl.py EMU_HOST:tmp/sheet-lightning-learn/tools/
+ssh -q EMU_HOST 'cd ~/tmp/sheet-lightning-learn; tools/pc stop; sleep 1; CYCLES=60000 tools/pc start 100 "cd SHEET;SHEET"; python3 tools/sl.py boot s:boot; tools/pc nap'
+scp -q EMU_HOST:tmp/sheet-lightning-learn/shots/boot.png ~/tmp/sheet-lightning-learn/shots/

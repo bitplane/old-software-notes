@@ -1,0 +1,3 @@
+#!/bin/bash
+# get FILES - fetches files the program saved into f/
+cd ~/tmp/sheet-lightning-learn/f; for n in "$@"; do scp -q "EMU_HOST:tmp/sheet-lightning-learn/c/SHEET/$n" .; done

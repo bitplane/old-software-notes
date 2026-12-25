@@ -1,0 +1,5 @@
+#!/bin/bash
+# go NAME WORDS - at home: wakes the PC, does the WORDS of sl.py, takes the picture NAME, freezes the PC, fetches the picture
+n=$1; shift; q=$(printf '%q ' "$@")
+timeout 280 ssh -q EMU_HOST "cd ~/tmp/sheet-lightning-learn; tools/pc wake; python3 tools/sl.py $q s:$n; tools/pc nap"
+scp -q EMU_HOST:tmp/sheet-lightning-learn/shots/$n.png ~/tmp/sheet-lightning-learn/shots/$n.png

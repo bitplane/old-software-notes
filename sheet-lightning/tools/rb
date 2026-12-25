@@ -1,0 +1,5 @@
+#!/bin/bash
+# rb FILE - at home: sends the tools and FILE, runs the batch on the emulator host, fetches designs and pictures
+B=$(realpath "$1"); set -- "$B"; cd ~/tmp/sheet-lightning-learn; chmod +x tools/batch; scp -q tools/{sl.py,batch} "$1" EMU_HOST:tmp/sheet-lightning-learn/tools/
+timeout 3000 ssh -q EMU_HOST "~/tmp/sheet-lightning-learn/tools/batch ~/tmp/sheet-lightning-learn/tools/$(basename "$1")"
+for n in $(sed 's/^+ *//;/^#/d' "$1" | cut -d' ' -f1); do tools/get $n.GRD; scp -q EMU_HOST:tmp/sheet-lightning-learn/shots/r_$n.png shots/; echo "== $n"; tools/flat f/$n.GRD; done
