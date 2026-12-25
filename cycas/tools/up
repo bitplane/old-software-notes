@@ -1,0 +1,8 @@
+#!/bin/bash
+# up - hidden display :571 with a small window manager
+cd ~/tmp/cycas-learn; . tools/hidden-display.sh
+if ! xdpyinfo -display :571 >/dev/null 2>&1; then
+ nice setsid Xvfb :571 -screen 0 1280x960x24 -nolisten tcp </dev/null >xvfb.log 2>&1 & echo $! > xvfb.pid
+ hidden_ready 571 || exit 1
+[ -n "$WM" ] && { DISPLAY=:571 nice setsid openbox --sm-disable </dev/null >wm.log 2>&1 & echo $! > wm.pid; sleep 1; }; true
+fi

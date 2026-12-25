@@ -1,0 +1,5 @@
+#!/bin/bash
+# py < script - run a piece of python with cy.py's functions on the emulator machine; then fetch the pictures named as arguments
+{ echo 'from cy import *; import cy,h'; cat; } > /tmp/cyc-job.py; scp -q /tmp/cyc-job.py ~/tmp/cycas-learn/tools/cy.py EMU_HOST:tmp/cycas-learn/tools/ 2>/dev/null
+ssh EMU_HOST "cd ~/tmp/cycas-learn/tools; timeout -s INT ${T:-560} python3 cyc-job.py" </dev/null
+for n in "$@"; do scp -q EMU_HOST:tmp/cycas-learn/shots/$n.png ~/tmp/cycas-learn/shots/ 2>/dev/null; done

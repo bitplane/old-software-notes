@@ -1,0 +1,10 @@
+#!/bin/bash
+# run [PROGRAM...] - start CYCAS in a box on the hidden display: no network, no home folder but work/. The pid goes into emu.pid. SECS = life
+B=~/tmp/cycas-learn; cd $B; tools/up || exit 1; . tools/hidden-display.sh
+p=$(cat emu.pid 2>/dev/null); [ -n "$p" ] && kill -0 $p 2>/dev/null && { echo "running: $p"; exit 1; }
+[ $# = 0 ] && set -- ./cycas.real
+nice setsid timeout -k 5 ${SECS:-20000} bwrap --ro-bind /usr /usr --ro-bind /etc /etc --ro-bind /var/lib /var/lib --symlink usr/lib /lib --symlink usr/lib64 /lib64 --symlink usr/bin /bin --symlink usr/sbin /sbin \
+ --proc /proc --dev /dev --tmpfs /tmp --bind /tmp/.X11-unix/X571 /tmp/.X11-unix/X571 --ro-bind ${ROOT32:-$B/root} /r --bind $B/work /w \
+ --unshare-net --unshare-ipc --unshare-pid --unshare-uts --hostname box --die-with-parent --clearenv --setenv PATH /w/bin:/usr/bin --setenv HOME /w/home --setenv USER user --setenv LOGNAME user --setenv DISPLAY :571 \
+ --setenv LANG C --chdir /w/cycas/cycas2 "$@" </dev/null >emu.log 2>&1 &
+echo $! > emu.pid; for i in $(seq ${BOOT:-5}); do sleep 1; kill -0 $(cat emu.pid) 2>/dev/null || { echo died; tail -5 emu.log; exit 1; }; done; true

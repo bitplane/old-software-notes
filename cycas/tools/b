@@ -1,0 +1,3 @@
+#!/bin/bash
+# b CMD - run a shell command on the emulator machine in the work folder
+ssh EMU_HOST "cd ~/tmp/cycas-learn; $1" </dev/null
