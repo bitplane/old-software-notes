@@ -1,0 +1,5 @@
+#!/bin/bash
+# ac CMD... - from the laptop: run a.py on $EMU_HOST and fetch the last picture (named in s:NAME) into shots/
+ssh -o ClearAllForwardings=yes $EMU_HOST "cd ~/tmp/3d-editor-learn && python3 tools/a.py $(printf '%q ' "$@")" || exit 1
+mkdir -p ~/tmp/3d-editor-learn/shots
+for a in "$@"; do case $a in s:*) n=${a#s:}; n=${n%%,*}; scp -q -o ClearAllForwardings=yes $EMU_HOST:tmp/3d-editor-learn/shots/$n.png ~/tmp/3d-editor-learn/shots/;; esac; done

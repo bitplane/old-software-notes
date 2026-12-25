@@ -1,0 +1,3 @@
+#!/bin/bash
+# pause [cont] - freeze my emulator, or thaw it
+cd ~/tmp/3d-editor-learn; p=$(cat emu.pid); [ -n "$p" ] && kill -$([ "$1" = cont ] && echo CONT || echo STOP) -- -$p

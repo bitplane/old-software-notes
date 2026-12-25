@@ -1,0 +1,4 @@
+#!/bin/bash
+# mk SCENE... - from the laptop: run make.py on $EMU_HOST, then pull and list
+O='-o ClearAllForwardings=yes'; cd ~/tmp/3d-editor-learn; rsync -aq -e "ssh $O" tools/ $EMU_HOST:tmp/3d-editor-learn/tools/ && ssh $O $EMU_HOST "cd ~/tmp/3d-editor-learn && timeout 1800 python3 tools/make.py $*" || exit 1
+rsync -aq -e "ssh $O" $EMU_HOST:tmp/3d-editor-learn/shots/ shots/; tools/pull "$@" | grep -v "  colour [0-3] '\(Chalk\|Rust\|Moss\|Slate\)'"

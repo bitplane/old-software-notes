@@ -1,0 +1,5 @@
+#!/bin/bash
+# e 'python statements' [PICTURE...] - from the laptop: send my tools to $EMU_HOST, run ed.py there, fetch pictures and join them into shots/mm.png
+O='-o ClearAllForwardings=yes'; cd ~/tmp/3d-editor-learn; s=$1; shift
+rsync -aq -e "ssh $O" tools/ $EMU_HOST:tmp/3d-editor-learn/tools/ && ssh $O $EMU_HOST "cd ~/tmp/3d-editor-learn && timeout 580 python3 tools/ed.py $(printf %q "$s")" || exit 1
+[ $# = 0 ] && exit; cd shots; for n in "$@"; do F="$F $EMU_HOST:tmp/3d-editor-learn/shots/$n.png"; G="$G $n.png"; done; scp -q $O $F . ; montage $G -tile ${T:-2x} -geometry +3+3 mm.png

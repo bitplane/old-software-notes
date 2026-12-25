@@ -1,0 +1,14 @@
+#!/bin/bash
+# run - hidden display :591 and one boxed RPCEmu on it (no network, no home folder but work/). SECS = longest life (default 7200)
+B=~/tmp/3d-editor-learn; cd $B; . tools/hidden-display.sh
+if ! xdpyinfo -display :591 >/dev/null 2>&1; then nice setsid Xvfb :591 -screen 0 1024x800x24 -nolisten tcp </dev/null >xvfb.log 2>&1 & echo $! >xvfb.pid; hidden_ready 591 || exit 1; fi
+p=$(cat emu.pid 2>/dev/null); [ -n "$p" ] && kill -0 $p 2>/dev/null && { echo "running: $p"; exit 1; }
+mkdir -p work/home
+nice setsid timeout -k 5 ${SECS:-7200} bwrap --ro-bind /usr /usr --ro-bind /etc /etc --ro-bind /var/lib /var/lib --symlink usr/lib /lib --symlink usr/lib64 /lib64 --symlink usr/bin /bin --symlink usr/sbin /sbin \
+ --proc /proc --dev /dev --tmpfs /tmp --bind /tmp/.X11-unix/X591 /tmp/.X11-unix/X591 --ro-bind $B/root /r --bind $B/work /w \
+ --unshare-net --unshare-ipc --unshare-pid --die-with-parent --clearenv --setenv PATH /r/usr/bin:/usr/bin --setenv LD_LIBRARY_PATH /r/usr/lib/x86_64-linux-gnu:/r/usr/lib/x86_64-linux-gnu/pulseaudio \
+ --setenv HOME /w/home --setenv USER user --setenv DISPLAY :591 --setenv QT_QPA_PLATFORM xcb --setenv LANG C.UTF-8 --chdir /w/rpc ./rpcemu-recompiler </dev/null >emu.log 2>&1 &
+echo $! >emu.pid
+for i in $(seq 20); do sleep .5; kill -0 $(cat emu.pid) 2>/dev/null || { echo died; tail -5 emu.log; exit 1; }
+ w=$(DISPLAY=:591 xdotool search --onlyvisible --name RPCEmu 2>/dev/null | tail -1); [ -n "$w" ] && break; done
+sleep 1; DISPLAY=:591 xdotool windowmove $w 0 0 windowfocus $w; echo "window $w"

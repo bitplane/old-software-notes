@@ -1,0 +1,4 @@
+#!/bin/bash
+# pull - fetch the Drawings folder from $EMU_HOST into drawings/ and check every scene with the reader
+cd ~/tmp/3d-editor-learn; mkdir -p drawings; rsync -aq --delete -e 'ssh -o ClearAllForwardings=yes' $EMU_HOST:tmp/3d-editor-learn/work/rpc/hostfs/Drawings/ drawings/ || exit 1
+ulimit -v 1000000; ls -la drawings | tail -n +4 | awk '{print $5,$9}' | paste -sd' ' ; [ $# = 0 ] || python3 -I tools/3d-editor.py $(printf 'drawings/%s,050 ' "$@" | sed 's/-v,050/-v/;s#drawings/-v#-v#')

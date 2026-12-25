@@ -1,0 +1,3 @@
+#!/bin/bash
+# fresh - on $EMU_HOST: restart the emulator and wait until 3D Editor stands on the icon bar
+cd ~/tmp/3d-editor-learn; tools/stop; tools/run || exit 1; sleep 32

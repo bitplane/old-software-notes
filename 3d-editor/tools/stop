@@ -1,0 +1,6 @@
+#!/bin/bash
+# stop [all] - end my emulator by its process id; "all" ends the display too. pause / cont freeze and thaw it
+cd ~/tmp/3d-editor-learn; p=$(cat emu.pid 2>/dev/null)
+mine() { tr '\0' ' ' </proc/$1/cmdline 2>/dev/null | grep -q -e 3d-editor-learn -e 'Xvfb :591'; }
+if [ -n "$p" ] && mine $p; then kill -CONT -- -$p 2>/dev/null; kill -- -$p 2>/dev/null; sleep 2; kill -0 $p 2>/dev/null && kill -9 -- -$p; fi; : >emu.pid
+if [ "$1" = all ]; then q=$(cat xvfb.pid 2>/dev/null); [ -n "$q" ] && mine $q && kill $q; : >xvfb.pid; fi; true
