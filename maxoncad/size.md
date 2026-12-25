@@ -4,7 +4,7 @@
 
 ## Counts
 
-About 170 commands in 8 menus, counting the items of submenus and not the colours, widths and patterns. The program's `shortcuts` file has two-letter names for most.
+About 200 commands in 8 menus. That's how many the program's `shortcuts` file names, without the colours, widths, patterns and arrow keys.
 
 | Menu | What's in it | Must show | Worth showing |
 |---|---|---|---|
@@ -35,7 +35,7 @@ Measured on the practice flange, about 52 objects, at 1.2 times an easy hand spe
 
 60 objects would take about 5 minutes. The print of the whole page took under 95 seconds at 300 dots an inch, so cut it.
 
-The program stayed up. One session lasted about 50 minutes, with many drawings opened and closed, two rounds of the flange and a print, and it never crashed. Before that it crashed once with the wrong printer driver, and it hung on two damaged files that we had made ourselves.
+The program stayed up. One session lasted about an hour by the clock, with many drawings opened and closed, two rounds of the flange and a print, and it never crashed. We froze the emulator between the steps, so the longest unbroken stretch was about two minutes. A film should do a full run once before recording. Before that it crashed once with the wrong printer driver, and it hung on two damaged files that we had made ourselves.
 
 ## What looks good
 

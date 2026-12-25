@@ -5,7 +5,7 @@
 - Seconds are at hand speed. "~" is worked out from the number of clicks.
 - Works: yes = did its job each time, care = works, and the trap is in the last column, no = the demo refuses.
 - Most were tried a few times. It isn't a long test.
-- Keys are typed over the drawing. Commands without keys here are in the menus.
+- Keys are typed over the drawing. Commands without keys here are in the menus. We used most of the keys. Those for groups, layers, colours, fonts, attributes and files are from the program's `shortcuts` file, and we used the menus instead.
 
 | Feature | Keys | Seconds | Film | Works | Remark |
 |---|---|---|---|---|---|
@@ -13,7 +13,7 @@
 | Parallel, square to a line | `l3` `l4` | ~5 | 4 | yes | `l5` asks for the line first |
 | Tangents | `l6` `l7` `l8` | ~4 | 4 | yes | `l8` for two circles was only started |
 | Circle | `k1` `k2` `k3` | 4 | 3 | yes | |
-| Circle fitted between others | `k4` `k5` `k6` | | 4 | | only its question seen |
+| Circle fitted between others | `k4` `k5` `k6` | | 4 | | not tried, except for the question that `k6` asks |
 | Arc | `b1` `b2` `b3` | ~5 | 3 | yes | |
 | Ellipse, turned, arc of one | `e1` `e2` `e3` `eb` | ~5 | 4 | yes | |
 | Rectangle | `re` `rm` | 3 | 3 | yes | take it apart before rounding |

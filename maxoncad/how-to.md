@@ -12,7 +12,7 @@ MaxonCAD is a flat drafting program for the Amiga, by MAXON Computer GmbH in Ger
 ## 1. Terms
 
 - The text `lies mich` (read me) calls it the current demo version for people who are interested in the product. Copyright 1991 to 1994, all rights reserved. It may not be copied, passed on or translated without permission. Nothing in it limits how long the demo may be used.
-- The text gives DM 348 as the price of the full version, DM 198 for students.
+- A second text, `vollversion` (full version), gives DM 348 as the price of the full version, DM 198 for students.
 - Nothing of the program is in this repo, and none of its sample drawings.
 
 ## 2. Setting up
