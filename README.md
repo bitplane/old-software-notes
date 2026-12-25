@@ -67,7 +67,7 @@ Each program that `oldcad` supports gets all five:
 | [SuperCAD (Atari ST, 1989)](supercad/) | no, layout known | yes | yes | | being planned |
 | Isoptikon 2.0 (Windows, 1999) | no, layout not known yet | being learned | | | |
 | bCAD 1.00 (DOS, 1993) | no, layout not known yet | being learned | | | |
-| ST CAD 1.2 (Atari ST, not the DOS one) | no, layout not known yet | being learned | | | |
+| ST CAD 1.2 by Yaron Kidron (Atari ST, not ST-CAD) | no, layout not known yet | being learned | | | |
 | [DANCAD3D 2.5G](dancad3d/) | no, layout known | yes | yes | gate on a slope | made, not uploaded |
 
 Next in line, all able to save: Cascade DRAW and PD CADD. The demos of EasyCAD and Generic CADD 6 can't save, so they'd give a guide and a film, but no test data. The shared drawing model has to be reviewed before more readers are written, and `oldcad` stays private until there is something to show.
