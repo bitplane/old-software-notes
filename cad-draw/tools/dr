@@ -1,0 +1,4 @@
+#!/bin/bash
+# dr NAME... - draw plans d_NAME from plans.sh, each in a fresh start, again after a hang (3 tries); picture shots/NAME.png, file w/NAME.MPG
+. $HOME/tmp/cad-draw-learn/tools/lib.sh; . tools/plans.sh
+for n in "$@"; do ok=; for t in 1 2 3; do ( fresh; d_$n || exit 1; pic $n; f=$(ls w | grep -i "^$n\.mpg$"); [ "$f" ] && { mkdir -p old; mv "w/$f" old/$n-$(date +%s).mpg; }; save $n ) && { ok=1; break; }; import -window root PNG8:shots/fail-$n.png; done; [ $ok ] || echo "GAVE UP: $n"; done; stop

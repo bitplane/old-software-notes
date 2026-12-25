@@ -1,0 +1,14 @@
+#!/usr/bin/python3 -I
+# mn Menu.Item[.Sub] - choose a command of CAD/DRAW by its name in menu.txt: a click opens the menu, arrow keys and Return do the rest
+import sys, re, subprocess, time
+T = sys.argv[1].split('.'); import os
+for l in open(os.path.dirname(os.path.realpath(__file__)) + '/menu.txt'):
+    h, items = l.split(':'); name, x = h.split()
+    if name != T[0]: continue
+    its = re.findall(r'(\w+)(?:\(([^)]*)\))?', items); names = [i[0] for i in its]
+    n = names.index(T[1]); keys = ['Down'] * (n + 1)
+    if len(T) > 2: s = its[n][1].split(',').index(T[2]); keys += ['Right'] + ['Down'] * s
+    elif its[n][1]: sys.exit('needs a sub item: ' + its[n][1])
+    subprocess.run(['xdotool', 'mousemove', x, '37', 'sleep', '.05', 'click', '1', 'sleep', '.25', 'key', '--delay', '45'] + keys + ['sleep', '.15', 'key', 'Return'])
+    time.sleep(.5); sys.exit()
+sys.exit('no menu ' + T[0])

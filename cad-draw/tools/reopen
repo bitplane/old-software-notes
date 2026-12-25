@@ -1,0 +1,4 @@
+#!/bin/bash
+# reopen NAME... - open each saved drawing in a fresh start of the program, picture shots/re-NAME.png
+. $HOME/tmp/cad-draw-learn/tools/lib.sh
+for n in "$@"; do ( fresh "c:\\tscadraw\\drawing\\cdw\\$n.mpg"; M m:1100,30 w:.3 k:space w:.8 z:1280x960+0+0:re-$n; echo "$n $(xwininfo -root -tree | grep -oE 'VERSION - [^"]*')" ); done; stop

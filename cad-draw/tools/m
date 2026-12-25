@@ -1,0 +1,29 @@
+#!/bin/bash
+# m WORDS... - small mouse and key language for CAD/DRAW on :491
+# "x,y" click; "r:x,y" right click; "d:x,y" double; "m:x,y" move; "drag:x,y:x,y[:x,y...]" press, move through the points, let go;
+# "t:text"; "k:key"; "w:secs"; "in:TITLE:x,y" click inside a window (from its corner); "ind:" double, "inr:" right; "wait:TITLE"; "wins"; "shot:name";
+# "p:x,y" type a point in the F8 box ("p:n" a radius or an angle); "z:WxH+X+Y:name" part of the screen; "f:text" replace a field's text; "quiet" wait until the program is idle
+export DISPLAY=:491 LC_ALL=C.UTF-8; D=$HOME/tmp/cad-draw-learn
+geo() { xwininfo -root -tree | grep -F "\"$1" | grep -iv 'Default IME' | head -1 | grep -oE '[+]-?[0-9]+[+]-?[0-9]+$' | tr '+' ' '; }
+mv() { xdotool mousemove $(($1-2)) $(($2-1)); sleep .06; xdotool mousemove $1 $2; sleep .12; }
+dlg() { xwininfo -root -tree | grep '"winevdm.exe"' | grep -q " $1+"; }
+[ "${1%%:*}" = wait ] || xwininfo -root -tree | grep -q "Wine Desktop" || { echo "the program is not running" >&2; exit 1; }
+for a in "$@"; do case $a in
+ in:*|ind:*|inr:*) IFS=: read v T c <<<"$a"; g=$(geo "$T"); [ "$g" ] || { echo "no window $T" >&2; exit 1; }; read gx gy <<<"$g"; mv $((gx+${c%,*})) $((gy+${c#*,}))
+   case $v in in) xdotool click 1;; ind) xdotool click --repeat 2 --delay 80 1;; inr) xdotool click 3;; esac;;
+ r:*) c=${a#r:}; mv ${c/,/ }; xdotool click 3;;
+ d:*) c=${a#d:}; mv ${c/,/ }; xdotool click --repeat 2 --delay 80 1;;
+ m:*) c=${a#m:}; mv ${c/,/ };;
+ drag:*) IFS=: read -ra q <<<"${a#drag:}"; mv ${q[0]/,/ }; xdotool mousedown 1; sleep .15; for p in "${q[@]:1}"; do c=${p/,/ }; read cx cy <<<"$c"; xdotool mousemove $((cx-4)) $((cy-4)); sleep .1; xdotool mousemove $c; sleep .15; done; xdotool mouseup 1;;
+ f:*) xdotool key Home shift+End; sleep .05; xdotool type --delay 25 -- "${a#f:}";;
+ t:*) xdotool type --delay 30 -- "${a#t:}";;
+ p:*) IFS=, read -r px py <<<"${a#p:}"; ok=; for try in 1 2 3; do xdotool mousemove $((1100+try*3)) 800; sleep .06; xdotool key 74; for i in 1 2 3 4 5 6 7 8 9 10 11 12; do dlg 340x330 && { ok=1; break 2; }; sleep .08; done; done; [ $ok ] || { echo "no point box for $a" >&2; exit 1; }; sleep .1; if [ "$py" ]; then xdotool key --delay 25 alt+a Home shift+End; xdotool type --delay 12 -- "$px"; xdotool key Tab Home shift+End; xdotool type --delay 12 -- "$py"; else xdotool key Home shift+End; xdotool type --delay 12 -- "$px"; fi; sleep .05; xdotool key Return; for i in 1 2 3 4 5 6 7 8 9 10; do dlg 340x330 || break; sleep .08; done; sleep .1; continue;;
+ k:F[0-9]*) n=${a#k:F}; xdotool key $((n>10 ? 84+n : 66+n));;
+ k:*) xdotool key ${a#k:};;
+ w:*) sleep ${a#w:};;
+ wait:*) ok=; for i in $(seq ${WAIT:-60}); do [ "$(geo "${a#wait:}")" ] && { ok=1; break; }; sleep .5; done; [ $ok ] || { echo "never saw ${a#wait:}" >&2; exit 1; }; sleep .4;;
+ wins) xwininfo -root -tree | grep -iE '\("(tscadraw|dxf_mpg|notepad|winhlp32|start|explorer)[^"]*\.exe"' | grep -v -E 'Default IME|1x1' | sed 's/^ *//';;
+ z:*) c=${a#z:}; import -window root -crop ${c%%:*} +repage +dither -colors 200 PNG8:$D/shots/${c#*:}.png;;
+ shot:*) import -window root +dither -colors 200 PNG8:$D/shots/${a#shot:}.png;;
+ *,*) mv ${a/,/ }; xdotool click 1;;
+ *) echo "what is $a?" >&2; exit 1;; esac; sleep .15; done

@@ -1,0 +1,4 @@
+#!/bin/bash
+# run NAME... - send the plans over and start dr detached on the emulator machine (30 min limit), log in dr.log
+cd ~/tmp/cad-draw-learn; scp -q tools/plans.sh EMU_HOST:tmp/cad-draw-learn/tools/ 2>/dev/null
+ssh EMU_HOST "cd ~/tmp/cad-draw-learn; [ -f dr.pid ] && kill -0 \$(cat dr.pid) 2>/dev/null && { echo busy; exit 1; }; PATH=\$PWD/tools:\$PATH DISPLAY=:491 setsid timeout 1800 tools/dr $* </dev/null >dr.log 2>&1 & echo \$! > dr.pid" 2>/dev/null

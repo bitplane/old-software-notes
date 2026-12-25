@@ -1,0 +1,3 @@
+#!/bin/bash
+# stop - end every process that uses this folder's Wine prefix on :491 (nothing else)
+cd $HOME/tmp/cad-draw-learn; export PATH=$HOME/tmp/cad-draw-learn/tools:$PATH; p=$(tools/mine 2>/dev/null); [ "$p" ] && kill -CONT $p; [ "$p" ] && kill $p; sleep 2; p=$(tools/mine 2>/dev/null); [ "$p" ] && kill -9 $p; true

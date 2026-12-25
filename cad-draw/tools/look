@@ -1,0 +1,5 @@
+#!/bin/bash
+# look [SECS] [NAMES...] - wait for the batch (at most SECS), show its log, fetch files, make a contact sheet s.png of NAMES
+cd ~/tmp/cad-draw-learn; n=${1:-100}; shift
+ssh EMU_HOST "cd ~/tmp/cad-draw-learn; for i in \$(seq $n); do kill -0 \$(cat dr.pid) 2>/dev/null || break; sleep 1; done; kill -0 \$(cat dr.pid) 2>/dev/null && echo still running; cat dr.log; l=(); for f in $*; do [ -f shots/\$f.png ] && l+=(-label \$f shots/\$f.png); done; [ \${#l[@]} -gt 0 ] && montage \"\${l[@]}\" -crop ${CROP:-620x480+350+100} +repage -tile 4x -geometry ${G:-460x}+3+3 PNG8:shots/s.png" 2>/dev/null
+scp -q 'EMU_HOST:tmp/cad-draw-learn/w/*' w/ 2>/dev/null; ./f s

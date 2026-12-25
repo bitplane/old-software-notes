@@ -1,0 +1,6 @@
+#!/bin/bash
+# go - start CAD/DRAW on :491 in the one box where its trial runs, and keep a picture of what it says at the start
+cd $HOME/tmp/cad-draw-learn; export DISPLAY=:491; [ "$(tools/mine)" ] && { echo running; exit 1; }
+for p in /proc/[0-9]*; do grep -q "cad-screen/box" $p/mountinfo 2>/dev/null && { echo "somebody uses the box: $p"; exit 1; }; done
+BOOT=${BOOT:-6} tools/start 'C:\TSCADRAW\TSCADRAW.EXE' "$@"
+n=shots/notice-$(date +%d-%H%M).png; import -window root +dither -colors 64 PNG8:$n; echo $n; xwininfo -root -tree | grep -v 'Default IME' | grep '"' | head -20
