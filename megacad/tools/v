@@ -1,0 +1,3 @@
+#!/bin/bash
+# v OUT CROP TILE NAMES... - (laptop) montage on the emulator machine and fetch it
+o=$1 c=$2 t=$3; shift 3; ssh -o ClearAllForwardings=yes EMU_HOST "cd ~/tmp/megacad-learn; T=$t tools/mont $o $c $*"; ~/tmp/megacad-learn/tools/pull $o

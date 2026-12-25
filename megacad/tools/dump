@@ -1,0 +1,3 @@
+#!/bin/bash
+# dump NAMES... [-s|-x] - (laptop) lists what is in our saved drawings on the emulator machine
+ssh -o ClearAllForwardings=yes EMU_HOST "cd ~/tmp/megacad-learn/box/pfx2/drive_c/D && python3 -I ~/tmp/megacad-learn/tools/mcdump.py $*"

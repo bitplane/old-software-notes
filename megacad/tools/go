@@ -1,0 +1,5 @@
+#!/bin/bash
+# go [NAMES] - (laptop) runs the Python lines on standard input with mc.py on the emulator machine, then fetches the named pictures; if the lines failed, only "lost"
+{ echo 'import sys; sys.path.insert(0,__import__("os").path.expanduser("~/tmp/megacad-learn/tools")); from mc import *'; cat; } | ssh -o ClearAllForwardings=yes EMU_HOST 'cat > ~/tmp/megacad-learn/job.py; timeout ${T:-570} python3 -I ~/tmp/megacad-learn/job.py' 2>&1; r=${PIPESTATUS[1]}
+[ $r = 0 ] || { echo "FAILED, see lost.png"; ~/tmp/megacad-learn/tools/pull lost; cp ~/tmp/megacad-learn/shots/lost.png ~/tmp/megacad-learn/shots/mm.png; exit 1; }
+[ $# -gt 0 ] && ~/tmp/megacad-learn/tools/pull "$@"; true

@@ -1,0 +1,3 @@
+#!/bin/bash
+# pull NAMES... - fetch screenshots
+cd ~/tmp/megacad-learn; for n in "$@"; do scp -q -o ClearAllForwardings=yes EMU_HOST:tmp/megacad-learn/shots/$n.png shots/ 2>/dev/null; done
