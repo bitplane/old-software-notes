@@ -5,7 +5,7 @@
 ## Counts
 
 - 30 commands in two columns, all visible at once.
-- About 115 choices one level down, in the message bar. The program's own list of everything is longer.
+- About 100 choices one level down, in the message bar (a rough count). The program's own list of everything is longer.
 - 256 layers in 16 groups, 6 pens, 9 line types, 10 text sizes.
 
 | Must show | Worth showing | Leave out |
