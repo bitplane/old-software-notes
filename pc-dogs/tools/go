@@ -1,0 +1,5 @@
+#!/bin/bash
+# go NAME WORDS - on the laptop: wakes the PC, does the WORDS of dogs.py, takes the picture NAME, freezes the PC, fetches the picture
+n=$1; shift; q=$(printf '%q ' "$@")
+timeout 280 ssh -q EMU_HOST "cd ~/tmp/pc-dogs-learn; tools/pc wake; python3 tools/dogs.py $q s:$n; tools/pc nap"
+scp -q EMU_HOST:tmp/pc-dogs-learn/shots/$n.png ~/tmp/pc-dogs-learn/shots/$n.png

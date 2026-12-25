@@ -1,0 +1,3 @@
+#!/bin/bash
+# conf [KEY=VALUE ...] - on EMU_HOST: writes the settings file CONDOG of my copy: the three usual lines and the ones given
+cd ~/tmp/pc-dogs-learn/c/PCDOGS; printf '%s\r\n' TER=VGA MOU=2 'DRA=C:\DRAWINGS' "$@" > CONDOG

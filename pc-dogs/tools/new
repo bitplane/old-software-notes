@@ -1,0 +1,5 @@
+#!/bin/bash
+# new NAME WORDS - on EMU_HOST: restarts the PC, creates the drawing NAME, and does WORDS of dogs.py from the drawing screen
+cd ~/tmp/pc-dogs-learn; n=$1; shift; tools/pc stop; sleep 1; tools/pc start 60 D >/dev/null; sleep 4
+xdotool >/dev/null 2>&1; export DISPLAY=:611; xdotool mousemove 600 400 click 1; sleep .3
+python3 tools/dogs.py l:XX w:2.5 60,74 w:.6 "l:$n" w:1.5 60,413 w:1.5 "$@"

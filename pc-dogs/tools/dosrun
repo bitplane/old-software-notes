@@ -1,0 +1,3 @@
+#!/bin/bash
+# dosrun NAME "cmd;cmd" [WORDS] - on EMU_HOST: starts the PC with DOS commands, then keys, a picture, stop
+cd ~/tmp/pc-dogs-learn; n=$1; tools/pc stop; sleep 1; tools/pc start 10 "$2" >/dev/null; sleep 3; export DISPLAY=:611; shift 2; [ "$1" ] && python3 tools/dogs.py "$@"; sleep 2; tools/pc shot $n; tools/pc stop

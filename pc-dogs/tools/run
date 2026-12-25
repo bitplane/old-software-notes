@@ -1,0 +1,6 @@
+#!/bin/bash
+# run [-c] [-k] NAMES - on the laptop: sends par/name.par, runs the batch on EMU_HOST, fetches the drawings into f/ and the pictures into shots/
+cd ~/tmp/pc-dogs-learn; o=(); N=(); P=(); for a in "$@"; do case $a in -*) o+=($a);; *) N+=(${a^^}); P+=(par/$a.par);; esac; done
+tools/putpar "${P[@]}"; scp -q tools/*.py EMU_HOST:tmp/pc-dogs-learn/tools/
+timeout 580 ssh -q EMU_HOST "cd ~/tmp/pc-dogs-learn; python3 tools/batch.py ${o[*]} ${N[*]}; tools/pc nap"
+for n in ${N[*]}; do scp -q "EMU_HOST:tmp/pc-dogs-learn/c/DRAWINGS/$n" f/; scp -q "EMU_HOST:tmp/pc-dogs-learn/c/DRAWINGS/$n.CPS" f/ 2>/dev/null; scp -q EMU_HOST:tmp/pc-dogs-learn/shots/r_${n,,}.png shots/; done
