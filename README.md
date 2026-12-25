@@ -44,7 +44,7 @@ Each program that `oldcad` supports gets all five:
 | [Rad CAD 1.01](rad-cad/) | no, layout known | yes | yes | hand pump that moves | made, not uploaded |
 | [CADRE 1.02](cadre/) | no, layout known | yes | yes | shaking fan arm | made, not uploaded |
 | [PV Elite demo](pv-elite/) | no, layout known | yes | yes | column of a still | made, not uploaded |
-| PrintCADD 3-D 1.09 | no, layout known | being learned | | | |
+| [PrintCADD 3-D 1.09](printcadd-3d/) | no, layout known | on its way | yes | brick bread oven, being planned | being planned |
 | [Jw_cad 2.22B for DOS](jw-cad/) | no, layout known | yes | yes | shadow on a vegetable bed, being planned | being planned |
 | FloorPlan 3D 7 trial | no, layout partly known | being learned | | | |
 | MegaCAD 1.5 Lt (Polish) | no, layout known | being learned | | | |
