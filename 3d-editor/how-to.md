@@ -86,11 +86,11 @@ Copy `!3DEditor` from it into `hostfs/`. A folder whose name starts with `!` is 
 ## 5. Axes, numbers and turning
 
 - x right, y up, z away from you. All whole numbers, without a unit. At 100 % two units are one dot.
-- The view window shows x -215 to 215 and y -128 to 128 at first, at 100 % in the XY view.
+- The view window shows x -430 to 430 and y -258 to 258 at first, at 100 % in the XY view.
 - In the Rotate box, X, Y and Z are directions, not axes. X turns about the y axis, Y about the x axis, Z about the z axis. The manual says so too.
 - 35 in Z turns anticlockwise in the front view. 35 in X brings the right end towards you. 35 in Y brings the top towards you.
 - Scale is a factor, such as 0.85. Mirror just makes one of them negative.
-- The viewer's distance is in tenths of a unit: -7000 is 700 in front.
+- The viewer's distance is in units, like everything else: -7000 is 7000 in front. It always looks at 0,0,0. From so far off there's little perspective, so type a smaller number to see any.
 
 ## 6. The tools, one by one
 
