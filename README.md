@@ -55,7 +55,7 @@ Each program that `oldcad` supports gets all five:
 | [TurboCAD 4 trial (1997)](turbocad-4/) | no, layout mostly known | yes | yes | | being planned |
 | [CAD-3D 1.0 (Atari ST)](cad-3d/) | no, layout known | yes | yes | | being planned |
 | [MaxonCAD 2.5 demo (Amiga)](maxoncad/) | no, layout known | can't save | yes | | being planned |
-| [Varkon 1.15 (Linux, 1997)](varkon/) | no, layout known | yes | yes | | being planned |
+| [Varkon 1.15 (Linux, 1997)](varkon/) | no, layout known | yes | yes | pantry shelves | being recorded |
 | [CYCAS 2.08 (Linux, 2000)](cycas/) | no, layout known | yes | yes | | being planned |
 | [STudent-CAD2 3.5d (Atari ST)](student-cad2/) | no, layout known | yes | yes | | being planned |
 | [3D Editor 2.16 (Acorn)](3d-editor/) | no, layout known | yes | yes | | being planned |
