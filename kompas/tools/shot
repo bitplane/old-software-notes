@@ -1,0 +1,3 @@
+#!/bin/bash
+# shot NAME [WxH+X+Y] - picture of the hidden display into shots/NAME.png
+cd $HOME/tmp/kompas-learn; import -display :601 -window root ${2:+-crop $2 +repage} +dither -colors 200 PNG8:shots/$1.png

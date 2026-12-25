@@ -1,0 +1,26 @@
+start(); var i,p,s,t,g,a,q;
+function arr(n){ return k.GetDynamicArray(n); }
+function strs(a,z){ var c=P(111); for(var i=0;i<z.length;i++){ c.str=z[i]; a.ksAddArrayItem(-1,c);} return a; }
+function item(x,h,fl){ var t=P(31); t.s=x; if(h||fl){ var f=t.GetItemFont(); f.Init(); if(h) f.height=h; if(fl) for(var i=0;i<fl.length;i++) f.SetBitVectorValue(fl[i],true); t.SetItemFont(f);} return t; }
+function ldim(o,dr,tx,strl){ p=P(45); s=p.GetSPar(); s.Init(); set(s,{ps:0,basePoint:1}); set(s,o); g=p.GetDPar(); g.Init(); set(g,{pl1:false,pl2:false,pt1:1,pt2:1,textPos:0,textBase:0,shelfDir:0,ang:0,lenght:0}); set(g,dr||{}); t=p.GetTPar(); t.Init(false); set(t,{style:3,sign:0,bitFlag:1}); set(t,tx||{}); if(strl) strs(t.GetTextArr(),strl); return R("dim",d.ksLinDimension(p)); }
+job("dim-linear",function(){ d.ksLineSeg(0,0,40,15,1); ldim({x1:0,y1:0,x2:40,y2:15,dx:0,dy:-12,ps:0}); ldim({x1:0,y1:0,x2:40,y2:15,dx:55,dy:0,ps:1}); ldim({x1:0,y1:0,x2:40,y2:15,dx:-5,dy:20,ps:2}); });
+job("dim-one",function(){ ldim({x1:0,y1:0,x2:40,y2:15,dx:0,dy:-12,ps:0}); });
+job("dim-one-b",function(){ ldim({x1:0,y1:0,x2:42,y2:15,dx:0,dy:-12,ps:0}); });
+job("dim-tolerance",function(){ ldim({x1:0,y1:0,x2:40,y2:0,dx:0,dy:10},{},{bitFlag:1+16}); ldim({x1:0,y1:0,x2:40,y2:0,dx:0,dy:25},{},{bitFlag:1+32}); ldim({x1:0,y1:0,x2:40,y2:0,dx:0,dy:40},{},{bitFlag:1+16+32}); });
+job("dim-text",function(){ for(i=0;i<12;i++) ldim({x1:0,y1:0,x2:40,y2:0,dx:0,dy:12*(i+1)},{},{bitFlag:1<<i,sign:0},["L1","H7","+0,02","-0,01","mm","x"]); });
+job("dim-arrows",function(){ for(i=0;i<6;i++) ldim({x1:0,y1:0,x2:40,y2:0,dx:0,dy:12*(i+1)},{pt1:i,pt2:0}); });
+job("dim-diameter",function(){ d.ksCircle(20,10,12,1); p=P(54); s=p.GetSPar(); s.Init(); set(s,{xc:20,yc:10,rad:12}); g=p.GetDPar(); g.Init(); set(g,{pt1:1,pt2:1,textPos:0,ang:30,shelfDir:0}); t=p.GetTPar(); t.Init(false); set(t,{style:3,sign:1,bitFlag:1}); R("dia",d.ksDiamDimension(p)); });
+job("dim-radius",function(){ d.ksArcByAngle(20,10,12,10,130,1,1); p=P(54); s=p.GetSPar(); s.Init(); set(s,{xc:20,yc:10,rad:12}); g=p.GetDPar(); g.Init(); set(g,{pt1:1,pt2:0,textPos:0,ang:60,shelfDir:0}); t=p.GetTPar(); t.Init(false); set(t,{style:3,sign:3,bitFlag:1}); R("rad",d.ksRadDimension(p)); });
+job("dim-angle",function(){ d.ksLineSeg(0,0,40,0,1); d.ksLineSeg(0,0,25,30,1); p=P(50); s=p.GetSPar(); s.Init(); set(s,{xc:0,yc:0,x1:40,y1:0,x2:25,y2:30,ang1:0,ang2:50.194,dir:1,rad:30}); g=p.GetDPar(); g.Init(); set(g,{pl1:false,pl2:false,pt1:1,pt2:1,textPos:0,textBase:0}); t=p.GetTPar(); t.Init(false); set(t,{style:3,sign:0,bitFlag:1}); R("ang",d.ksAngDimension(p)); });
+job("dim-height",function(){ d.ksLineSeg(0,0,40,0,1); p=P(117); try{p.Init();}catch(e){} s=p.GetSPar(); set(s,{x0:0,y0:0,x1:20,y1:15,x2:30,y2:20}); g=p.GetDPar(); set(g,{type:0}); t=p.GetTPar(); t.Init(false); set(t,{style:3,bitFlag:1}); R("ord",d.ksOrdinatedDimension(p)); });
+job("roughness",function(){ d.ksLineSeg(0,0,60,0,1); for(i=0;i<3;i++){ p=P(59); q=p.GetrPar(); q.Init(); set(q,{style:0,type:i,around:0,x:20*i+5,y:0,ang:90,cText0:0,cText1:1,cText2:0,cText3:0}); strs(q.GetpText(),["Ra 3,2"]); R("r"+i,d.ksRough(p)); } });
+job("leader",function(){ p=P(60); set(p,{x:30,y:20,arrowType:1,dirX:1,signType:0,around:0,cText0:1,cText1:0,cText2:0,cText3:0}); strs(p.GetpTextline(),["2 holes"]); var pl=p.GetpPolyline(); var mp=arr(2); q=P(14); q.x=5;q.y=3; mp.ksAddArrayItem(-1,q); R("pl",pl.ksAddArrayItem(-1,mp)); R("l",d.ksLeader(p)); });
+job("leader-position",function(){ p=P(61); set(p,{x:30,y:20,arrowType:2,dirX:1,dirY:1,style:0}); strs(p.GetpTextline(),["7"]); var pl=p.GetpPolyline(); var mp=arr(2); q=P(14); q.x=5;q.y=3; mp.ksAddArrayItem(-1,q); pl.ksAddArrayItem(-1,mp); R("l",d.ksPositionLeader(p)); });
+job("base",function(){ d.ksLineSeg(0,0,40,0,1); p=P(64); set(p,{style:0,x1:10,y1:0,x2:10,y2:-12,type:true,str:"A"}); R("b",d.ksBase(p)); });
+job("tolerance-frame",function(){ d.ksLineSeg(0,0,60,0,1); p=P(68); set(p,{tBase:0,style:0,x:20,y:20,type:0}); var br=p.GetBranchArr(); q=P(67); set(q,{arrowType:1,tCorner:4}); var mp=q.GetpMathPoint(); var m=P(14); m.x=10;m.y=0; mp.ksAddArrayItem(-1,m); br.ksAddArrayItem(-1,q); R("t",d.ksTolerance(p)); d.ksLineSeg(0,0,10,0,1); });
+job("cut-line",function(){ p=P(65); set(p,{style:0,right:0,x1:0,y1:0,x2:0,y2:0,type:0,str:"A"}); var mp=p.GetpMathPoint(); q=P(14); q.x=0;q.y=30; mp.ksAddArrayItem(-1,q); q.x=0;q.y=-10; mp.ksAddArrayItem(-1,q); R("c",d.ksCutLine(p)); });
+job("view-arrow",function(){ p=P(66); set(p,{style:0,x1:10,y1:5,x2:25,y2:5,xt:20,yt:8,type:0,str:"B"}); R("v",d.ksViewPointer(p)); });
+job("axis-line",function(){ p=P(123); q=p.GetBegPoint(); q.x=0;q.y=0; q=p.GetEndPoint(); q.x=50;q.y=10; R("a",d.ksAxisLine(p)); });
+job("text-paragraph",function(){ p=P(27); set(p,{style:1,x:10,y:40,ang:0,width:0,height:0,vFormat:0,hFormat:0}); d.ksParagraph(p); t=item("First line"); d.ksTextLine(t); t=item("Second line, 7 high",7); d.ksTextLine(t); t=item("Bold and slanted",5,[1,4]); d.ksTextLine(t); R("e",d.ksEndObj()); });
+job("text-turned",function(){ d.ksText(10,5,30,7,0.8,0,"Turned 30"); });
+job("text-styles",function(){ d.ksText(0,0,0,5,1,0x1,"Italic 1"); d.ksText(0,10,0,5,1,0x2,"Flag 2"); d.ksText(0,20,0,5,1,0x4,"Flag 4"); d.ksText(0,30,0,5,1,0x8,"Flag 8"); d.ksText(0,40,0,5,1,0x10,"Flag 16"); d.ksText(0,50,0,5,1,0x20,"Flag 32"); });

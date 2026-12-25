@@ -1,0 +1,5 @@
+#!/bin/bash
+# k NAME WORDS... - do WORDS with tools/m on EMU_HOST, then picture NAME, fetched here. CROP=WxH+X+Y
+n=$1; shift; q=""; for a in "$@"; do q+=" $(printf %q "$a")"; done
+ssh -o ClearAllForwardings=yes EMU_HOST "cd ~/tmp/kompas-learn; export PATH=\$PWD/tools:\$PATH; ${q:+tools/m $q;} tools/shot $n ${CROP}; [ \$(tools/mine | wc -l) -gt 3 ] || echo DEAD" 2>&1 | grep -v 'bind\|channel_setup'
+scp -o ClearAllForwardings=yes -q EMU_HOST:tmp/kompas-learn/shots/$n.png ~/tmp/kompas-learn/shots/$n.png

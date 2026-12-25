@@ -1,0 +1,3 @@
+#!/bin/bash
+# go [FILE] - start KOMPAS (with a file) on the hidden display
+cd ~/tmp/kompas-learn; [ "$(tools/mine 2>/dev/null | wc -l)" -gt 3 ] || echo $(( $(date +%s) - $(date -u -d "2006-06-01 09:00" +%s) )) > shift; BOOT=${BOOT:-10}; LC_ALL=ru_RU.UTF-8 exec tools/startd 'C:\Program Files (x86)\ASCON\KOMPAS-3D LT V8 Plus\Bin' KOMPASLT.Exe "$@" 2>/dev/null

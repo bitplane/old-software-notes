@@ -1,0 +1,16 @@
+start(); var e,q,s,b,pl;
+job3("solid-turned",function(){ turn(27,sketch(1,function(){ d.ksLineSeg(-10,0,60,0,3); d.ksLineSeg(0,0,0,20,1); d.ksLineSeg(0,20,15,20,1); d.ksLineSeg(15,20,40,8,1); d.ksLineSeg(40,8,50,8,1); d.ksLineSeg(50,8,50,0,1); }),360); });
+job3("solid-turned-part",function(){ turn(27,sketch(1,function(){ d.ksLineSeg(-10,0,60,0,3); rect(0,10,30,8); }),120); });
+job3("solid-ball",function(){ turn(27,sketch(1,function(){ d.ksLineSeg(-20,0,20,0,3); d.ksArcByAngle(0,0,12,0,180,1,1); }),360); });
+job3("solid-ring",function(){ turn(27,sketch(1,function(){ d.ksLineSeg(-20,0,20,0,3); d.ksCircle(0,25,6,1); }),360); });
+job3("solid-draft",function(){ extr(24,sketch(1,function(){ rect(5,0,30,20); }),12,{draft:10}); });
+job3("solid-thin",function(){ extr(24,sketch(1,function(){ rect(5,0,30,20); }),12,{thin:2}); });
+job3("solid-middle",function(){ extr(24,sketch(2,function(){ rect(5,0,30,20); }),12,{dir:3}); });
+job3("solid-add-cut",function(){ plate(); extr(25,sketch(at(20,15,10),function(){ d.ksCircle(15,20,8,1); }),18); extr(26,sketch(at(50,10,10),function(){ d.ksCircle(45,10,4,1); }),10,{end:1}); });
+job3("solid-fillet",function(){ plate(); e=PT.NewEntity(34); q=e.GetDefinition(); q.radius=3; q.tangent=false; q.array().Add(at(30,0,10,7)); q.array().Add(at(60,0,5,7)); R("fillet",e.Create()); });
+job3("solid-chamfer",function(){ plate(); e=PT.NewEntity(33); q=e.GetDefinition(); q.tangent=false; q.SetChamferParam(true,2,4); q.array().Add(at(30,0,10,7)); R("chamfer",e.Create()); });
+job3("solid-shell",function(){ plate(); e=PT.NewEntity(43); q=e.GetDefinition(); q.thickness=1.5; q.thinType=true; q.FaceArray().Add(at(20,15,10)); R("shell",e.Create()); });
+job3("solid-pattern",function(){ plate(); s=extr(26,sketch(at(20,15,10),function(){ d.ksCircle(6,6,2,1); }),10,{end:1}); e=PT.NewEntity(35); q=e.GetDefinition(); q.SetCopyParamAlongAxis(true,0,4,9,false); q.SetCopyParamAlongAxis(false,90,2,12,false); q.OperationArray().Add(s); R("pattern",e.Create()); });
+job3("solid-pattern-round",function(){ extr(24,sketch(1,function(){ d.ksCircle(0,0,30,1); }),8); s=extr(26,sketch(at(5,5,8),function(){ d.ksCircle(20,0,4,1); }),10,{end:1}); e=PT.NewEntity(36); q=e.GetDefinition(); q.SetAxis(at(30,0,4)); q.SetCopyParamAlongDir(5,60,false,false); q.SetCopyParamAlongDir(1,1,false,true); q.GetOperationArray().Add(s); L("n "+q.count1+" "+q.count2+" "+q.step1+" "+q.step2); R("round",e.Create()); });
+job3("solid-colour",function(){ extr(24,sketch(1,function(){ rect(5,0,30,20); }),12); PT.SetAdvancedColor(0x2060F0,0.5,0.6,0.7,0.8,0.5,0.4); PT.SetMaterial("Oak",0.7); PT.Update(); });
+job3("solid-plane",function(){ e=PT.NewEntity(14); q=e.GetDefinition(); q.SetPlane(PT.GetDefaultEntity(1)); q.direction=true; q.offset=15; R("plane",e.Create()); extr(24,sketch(e,function(){ rect(5,0,30,20); }),12); });

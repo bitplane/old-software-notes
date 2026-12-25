@@ -1,0 +1,2 @@
+#!/bin/bash
+rsync -a -e "ssh -o ClearAllForwardings=yes" --exclude '_run.js' --exclude 'log.txt' EMU_HOST:tmp/cad-screen-2/boxes/kompas/pfx/drive_c/draw/ ~/tmp/kompas-learn/new/

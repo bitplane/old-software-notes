@@ -1,0 +1,7 @@
+#!/bin/bash
+# up - start the hidden display and a small window manager
+cd $HOME/tmp/kompas-learn; export PATH=$HOME/tmp/kompas-learn/tools:$PATH; . tools/hidden-display.sh
+[ -S /tmp/.X11-unix/X601 ] || { nice setsid Xvfb :601 -screen 0 ${GEO:-1450x1000}x24 -nolisten tcp +bs </dev/null >xvfb.log 2>&1 & echo $! > xvfb.pid; }
+hidden_ready 601 || exit 1
+[ -f wm.pid ] && kill -0 $(cat wm.pid) 2>/dev/null || { DISPLAY=:601 nice setsid openbox --sm-disable </dev/null >wm.log 2>&1 & echo $! > wm.pid; }
+[ -f keepwin.pid ] && kill -0 $(cat keepwin.pid) 2>/dev/null || { DISPLAY=:601 nice setsid tools/keepwin </dev/null >keepwin.log 2>&1 & echo $! > keepwin.pid; }

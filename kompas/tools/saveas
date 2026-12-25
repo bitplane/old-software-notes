@@ -1,0 +1,3 @@
+#!/bin/bash
+# saveas NAME - Файл > Сохранить как... under NAME (after the first dialog the name is preselected oddly: End, Shift+Home)
+cd ~/tmp/kompas-learn; CROP=1026x792+0+0 ./k ${2:-sv} 48,60 w:0.6 98,180 w:1.5 450,567 w:0.2 k:End k:shift+Home w:0.2 "t:$1" w:0.4 k:Return w:2

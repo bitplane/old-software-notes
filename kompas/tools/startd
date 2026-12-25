@@ -1,0 +1,5 @@
+#!/bin/bash
+# startd "C:\DIR" EXE ARGS - like start, but in the folder of the program
+cd $HOME/tmp/kompas-learn; export PATH=$HOME/tmp/kompas-learn/tools:$PATH; up; d=$1; shift
+setsid sand /opt/wine-stable/bin/wine explorer /desktop=cad,1024x768 start /wait /d "$d" "$@" </dev/null >>wine.log 2>&1 &
+sleep ${BOOT:-8}

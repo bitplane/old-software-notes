@@ -1,0 +1,5 @@
+#!/bin/bash
+# js FILE.js [SECS] - lib.js + FILE.js through Wine's script host beside the running program; waits for the line END in the log
+cd ~/tmp/kompas-learn; f=$(basename $1); { cat js.d/lib.js js.d/lib3.js; echo "try{"; cat $1; echo '}catch(e){L("ERR "+e.number+" "+e.message);} L("END"); LOG.Close();'; } | iconv -f utf8 -t cp1251 > js.d/_$f
+scp -q -o ClearAllForwardings=yes js.d/_$f EMU_HOST:tmp/cad-screen-2/boxes/kompas/pfx/drive_c/work/_run.js
+./r "wake; : > \$P/work/log.txt; LC_ALL=ru_RU.UTF-8 timeout ${2:-60} tools/sand /opt/wine-stable/bin/wine explorer /desktop=cad wscript 'C:\\work\\_run.js' >/dev/null 2>&1; for i in \$(seq ${2:-60}); do iconv -f utf-16 -t utf8 \$P/work/log.txt 2>/dev/null | grep -q '^END' && break; [ \$(mine | wc -l) -gt 0 ] || { echo dead; break; }; sleep 1; done; iconv -f utf-16 -t utf8 \$P/work/log.txt" 2>&1 | grep -v setlocale

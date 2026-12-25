@@ -1,0 +1,11 @@
+start();
+job("empty",function(){});
+job("line",function(){ R("line",d.ksLineSeg(0,0,30,10,1)); });
+job("line2",function(){ R("line",d.ksLineSeg(0,0,30,20,1)); });
+job("line3",function(){ d.ksLineSeg(0,0,30,10,1); d.ksLineSeg(5,20,25,40,1); });
+job("line-s2",function(){ d.ksLineSeg(0,0,30,10,2); });
+job("circle",function(){ d.ksCircle(12,7,5,1); });
+job("arc",function(){ R("arc",d.ksArcByAngle(12,7,5,30,120,1,1)); });
+job("arc-cw",function(){ R("arc",d.ksArcByAngle(12,7,5,30,120,-1,1)); });
+job("point",function(){ R("pt",d.ksPoint(12,7,0)); });
+job("text",function(){ R("text",d.ksText(12,7,0,0,0,0,"Pipe 25")); });

@@ -1,0 +1,6 @@
+#!/bin/bash
+# menus.sh OUT WxH X,Y... - click each place, picture the menu that opens there, put them side by side
+export DISPLAY=:601; cd ~/tmp/kompas-learn; o=$1; g=$2; shift 2; L=()
+for p in "$@"; do x=${p%,*}; y=${p#*,}; xdotool mousemove $x $y; sleep .1; xdotool click 1; sleep .8; xdotool mousemove $x $((y-8)); sleep .4
+ cx=$((x-25)); ((cx<0))&&cx=0; import -window root -crop $g+$cx+$((y-10)) +repage shots/_m$x.png; L+=(shots/_m$x.png); xdotool key Escape; sleep .2; xdotool key Escape; sleep .3; done
+convert "${L[@]}" +append +dither -colors 64 PNG8:shots/$o.png

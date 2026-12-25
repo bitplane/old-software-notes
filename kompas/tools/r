@@ -1,0 +1,4 @@
+#!/bin/bash
+# r "COMMANDS" [PICTURE] - run in ~/tmp/kompas-learn on EMU_HOST, then fetch one picture
+ssh -o ClearAllForwardings=yes EMU_HOST "cd ~/tmp/kompas-learn; export DISPLAY=:601 PATH=\$PWD/tools:\$PATH; P=~/tmp/cad-screen-2/boxes/kompas/pfx/drive_c; K=\"\$P/Program Files (x86)/ASCON/KOMPAS-3D LT V8 Plus\"; $1"
+[ "$2" ] && scp -o ClearAllForwardings=yes -q EMU_HOST:tmp/kompas-learn/shots/$2.png ~/tmp/kompas-learn/shots/$2.png
