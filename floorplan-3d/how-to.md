@@ -78,6 +78,14 @@ The library is in inches. A `30x80 Door` is 762 x 2032 mm.
 
 Escape twice puts the tool away.
 
+**A typed length** runs from the middle of the first wall to the outside of the next one. With 4 inch walls, 4000 typed gave a line of 3949.2. So for 4 inch walls that close, type the inside size and 152.4 more: 4052.4 by 2352.4 gives 3900 by 2200 inside.
+
+**The program doesn't let things overlap.** A thing from the library doesn't go down where another one is, or where a door swings, and there's no message. While you move the mouse there, the thing stays at the last free place, and that is where a click puts it. A basin for a counter needs a closed cabinet under it. On a bare counter it was refused.
+
+**The list changes its order.** Types that were used go to the top, in yellow. A tool goes back to its first group after another tool was used.
+
+**A door's side is picked when the door first touches the wall.** Come to the wall from the side that it should open to, with a quick last step. In our runs a slow slide put the frame about 100 mm beside the wall.
+
 **A room makes itself** when walls close. The plan shows its name and area.
 
 **Properties** are at Ctrl+F for the thing picked, or in the right-click menu. In a thing from the library, name and main sizes are grey: choose another type instead. What can be changed is the place, height above the floor, colours, percentage open and so on.
@@ -89,6 +97,17 @@ Escape twice puts the tool away.
 - Furniture: the angle is in the bar at the bottom.
 
 **Drag a door across its wall** and it opens to the other side.
+
+A wall or door that's picked shows its distance to the neighbours, and while you drag it, the bar at the bottom shows how far.
+
+## 5a. Types of your own
+
+The size fields are grey for the maker's types. The yellow folder with a plus under the list, Add New, makes a copy that you can change: name, sizes, materials, leaf of a door. **Click the new type in the list before you draw.** A slab came out in the old thickness without that.
+
+- A round column 1525 across and 5 high makes a circle on the floor, such as a turning circle. Take the tick off Auto Adjust first.
+- Custom Furniture takes a shape of your own from a `.3ds` file. The import window asks for the unit, which axis is up, the edge that snaps to walls, and the distance off the floor. Our box of 600 x 400 x 450, written by `tools/box3ds.py`, came in with the right size in millimetres.
+- Tools > Style Manager deletes types, and that changes the list for all plans. We did it in a copy of the folder `DataBase`, which was put over the real one only while the program ran.
+- Without the entry doors in the list, a plan with a hinged door holds no shape of the maker's.
 
 ## 6. Roofs
 
@@ -124,7 +143,8 @@ The 3D View tab. The big button changes between two states, and the program keep
 
 - In the small plan, press where you want to stand and drag to where you look.
 - The three buttons with a picture set the height: bird's eye, standing (1829), ground.
-- Lens angle, tilt and height can be typed.
+- Lens angle, tilt and height can be typed. A tilt of 90 is level, and less looks down. A height of 1200 is about where a seated person's eyes are.
+- A thing picked in the 3D view has its properties at Ctrl+F too. We lowered a mirror that way. Ctrl+A in the camera's fields picks the whole house.
 - Three looks: shaded, rendered with textures and a sky, wire frame.
 - You walk through walls.
 - View > Save View keeps the camera in the plan by a name.
@@ -163,4 +183,4 @@ ArCon+ has windows and roofs with any typed size, raytraced pictures and exports
 
 ## 12. Not tried
 
-Printing, the Style Manager beyond a look, adding types to the database, colours and textures of our own, shaping the terrain, aligning and grouping, Find File, and the Internet tab, which needs a network. "Prepared Site" took the dimensions and room names away until we chose something else, and we didn't find out more.
+Printing, new groups in the Style Manager, textures of our own, shaping the terrain, aligning and grouping, Find File, and the Internet tab, which needs a network. "Prepared Site" took the dimensions and room names away until we chose something else, and we didn't find out more.

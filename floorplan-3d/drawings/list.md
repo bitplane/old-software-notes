@@ -1,6 +1,6 @@
 # FloorPlan 3D test plans
 
-We drew all of these for this purpose, in FloorPlan 3D 7.0.289, the trial. There are no names in them. The only paths are the program's own folders, the maker's paths inside its library shapes, and `C:\fw\in.dxf` in 18.
+We drew all of these for this purpose, in FloorPlan 3D 7.0.289, the trial. There are no names in them. The only paths are the program's own folders, `C:\fw\in.dxf` in 18 and `C:\fw\box.3ds` in `52-plain-box`.
 
 Most are pairs: one plan, and the same plan with one thing changed. The scripts in `../tools` read them. `plan.py` prints walls and openings.
 
@@ -17,7 +17,7 @@ The plans in this table aren't in this repository, because the maker's shapes ar
 | Plan | From the library |
 |---|---|
 | 20 | the entry door |
-| 21 to 27, 91 | an entry door shape that isn't used. The program adds the first door of its list to every plan with a door. The hinged doors themselves are only sizes |
+| 91, and a first set of 21 to 27 | an entry door shape that isn't used. The program adds the first door of its list to every plan with a door. The hinged doors themselves are only sizes. The 21 to 27 that are here were made again without it |
 | 46 | the skylight |
 | 52, 54 | night table, and a dressing table that isn't used |
 | 53 | bathtub |
@@ -47,22 +47,30 @@ These shapes belong to the maker. The other plans have only sizes and the names 
 | `15-second-floor-at-3000` | 02, with the second floor's level at 3000 |
 | `16-loft-added` | 15, and a third storey "Loft" at 5500 |
 | `17-wall-not-packed` | 02 saved with Write compression off |
+| `19-wall-2500` | 02, and then the ground floor's Wall Height set to 2500. The wall that was there keeps its 2438.4 |
+| `19-head-2100` | the same with Head Height 2100 |
+| `19-ceiling-2600` | the same with Ceiling Height 2600 |
+| `19-wall-2500-room` | Wall Height 2500 first, then four walls from 1000,500 to 6000,3500. Their tops are at 2500 |
+| `19-ceiling-2600-room` | the same with Ceiling Height 2600. The walls are 2438.4 high |
 | `18-dxf-traced` | an empty plan with `18-dxf-source.dxf` read in, in millimetres. It has two lines on the layer WALLS and a circle of radius 600 on ROUND |
 
-## Doors and windows, all in the wall of 02
+## Doors and windows, in the wall of 02
 
-| File | Type | Middle at x | |
-|---|---|---|---|
-| `20-door` | 69x94 Solid Door with Transom and Sidelights | 2493.8 | |
-| `21-hinged` | 72x80 Door - double | 2455.7 | |
-| `22-door-right` | 30x80 Door - right swing, 762 wide | 2455.7 | the pairs below start from this one |
-| `23-door-left` | 30x80 Door - left swing | 2455.7 | |
-| `24-door-moved` | as 22 | 3478.1 | |
-| `25-door-wider` | 36x80 Door - right swing, 914.4 wide | 2455.7 | |
-| `26-door-open60` | as 22 | 2455.7 | drawn open by 60 percent, not 15 |
-| `27-door-turned` | as 22 | 3293.9 | opens to the other side of the wall. It moved along the wall too |
-| `30-window` | 30x48 Awning-2p window, 762 wide | 2493.8 | sill at 812.8 |
-| `31-window-sill900` | as 30 | 2493.8 | sill at 900 |
+The door types are our own, made with Add New: a flat leaf, 2050 high, in a frame 38.1 x 101.6. The maker's entry door, which the program otherwise puts into every plan with a door, was deleted from our copy of the list first. So these plans hold no shape of the maker's.
+
+"Along" is the number in the file, the distance from the wall's start to the outer edge of the frame. The middle of the door is 38.1 and half the door's width further.
+
+| File | Type | Along | Middle at x | |
+|---|---|---|---|---|
+| `21-door-double` | Plain double door 1500 | 705.8 | 2493.9 | |
+| `22-door-right` | Plain door 900 right | 1005.8 | 2493.9 | the pairs below start from this one |
+| `23-door-left` | Plain door 900 left | 1005.8 | 2493.9 | hinged on the other side |
+| `24-door-moved` | as 22 | 2028.2 | 3516.3 | |
+| `25-door-wider` | Plain door 1000 right | 955.8 | 2493.9 | |
+| `26-door-open60` | as 22 | 1005.8 | 2493.9 | open by 60 percent, not 15 |
+| `27-door-turned` | as 22 | 1981.8 | 2493.7 | dragged across the wall, so it opens to the other side. Angle 180, and it runs back from its edge |
+| `30-window` | 30x48 Awning-2p window, 762 wide | | 2493.8 | sill at 812.8 |
+| `31-window-sill900` | as 30 | | 2493.8 | sill at 900 |
 
 ## Roofs, all on the room of 10
 
@@ -88,6 +96,9 @@ There is no 45. Its dormer was refused, so the plan showed nothing.
 | `63-stairs-L` | the same, 1000,500 to 3000,500 to 3000,2500, two flights |
 | `62-stairs-round` | "Circular without pole-4'w" at 1000,500 |
 | `51-column` | "Concrete, 12x12" at 1000,500 |
+| `51-flat-column` | our type "Turning circle 1525", a round column 1525 across and 5 high, blue, at 2500,-500 |
+| `52-plain-box` | our type "Plain box 600x400x450", a box of 8 points that we wrote as a `.3ds` file (`52-plain-box.3ds`) and imported as furniture. At 1000,500, which is on its back edge |
+| `56-slab-250` | 56 with our type "Slab 250", 250 thick and not 304.8 |
 | `52-night-table` | "Night Table - 2 Drawer" at 1000,500 |
 | `54-night-table-turned30` | the same, turned by 30 degrees |
 | `53-bathtub` | "Vintage Bathtub" at 1000,500 |

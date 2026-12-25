@@ -22,6 +22,12 @@
 | Two slopes on an edge | 4 | care | type the height of the first one first |
 | Dormers, 13 types | 5 | care | refused without a word if they don't fit |
 | Skylights, 7 types | 4 | yes | |
+| Types of your own, Add New | 3 | care | click the new type in the list before drawing |
+| Own shape from a `.3ds` file | 2 | yes | tried with a box |
+| Style Manager: delete a type | 1 | care | changes the list for all plans |
+| Things don't overlap | 4 | yes | refused without a word |
+| Camera at a typed height, tilt and lens | 5 | yes | 1200 shows a room from a seat |
+| Properties of a thing picked in the 3D view | 4 | yes | tried with a mirror |
 | Stairs: straight, L, round | 5 | care | the storey above needs walls |
 | Balustrade, column | 3 | yes | |
 | Slab, balcony, deck | 3 | yes | close the outline by a click on the first corner |
@@ -44,7 +50,7 @@
 
 ## Opened only
 
-Style Manager, Database (repair, compact), Sun Position (city, date, hour, north), Photorealistic settings, Print Filter **[from the help]**.
+Database (repair, compact), Sun Position (city, date, hour, north), Photorealistic settings, Print Filter **[from the help]**.
 
 ## Failed under our Wine
 
