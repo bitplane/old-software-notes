@@ -42,7 +42,7 @@ Each program that `oldcad` supports gets all five:
 | [VariCAD 9 trial](varicad/) | no, layout known | yes, but they stay private | yes | hand crank of a winch | made, not uploaded |
 | [CC-SURVeyor 4](cc-surveyor/) | no, layout known | yes | yes | field divided by a fence, being planned | being planned |
 | [Rad CAD 1.01](rad-cad/) | no, layout known | yes | yes | hand pump that moves | made, not uploaded |
-| [CADRE 1.02](cadre/) | no, layout known | yes | yes | shaking fan arm, being planned | being planned |
+| [CADRE 1.02](cadre/) | no, layout known | yes | yes | shaking fan arm | being recorded |
 | [PV Elite demo](pv-elite/) | no, layout known | yes | yes | column of a still | being recorded |
 | PrintCADD 3-D 1.09 | no, layout known | being learned | | | |
 | Jw_cad 2.22B for DOS | no, layout known | being learned | | | |
