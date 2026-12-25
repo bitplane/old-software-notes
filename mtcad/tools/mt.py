@@ -37,6 +37,7 @@ def menu(m,*i):
         if not nag(): return
     raise SystemExit('nag')
 def sub(m,i,dx,j):                                      # a submenu: item i, then j-th line dx pixels to the right
+    if m==1 and dx==160: dx=215                          # the list of recent files makes the menu wider
     for _ in range(3):
         click((MX[m],37)); nap(.15); y=57+17*(i-1); click((MX[m]+20,y)); nap(.35); x('mousemove',dx-30,y); nap(.1); click((dx,y+17*(j-1))); nap(.5)
         if not nag(): return

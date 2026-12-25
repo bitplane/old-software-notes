@@ -22,7 +22,7 @@
 | Walls | double lines, joined and opened | yes |
 | Doors | single, double, sliding. No windows | single |
 | Parts | own files, scale and angle | yes |
-| Live copies | copies of a group in rows, turned | yes, but not changing the original |
+| Live copies | copies of a group in rows, turned | yes, with 実体更新 after a change |
 | Links | other drawings, text files, pictures | yes |
 | Overlay | 8 drawings at once | one |
 | Measuring | distance, length, area, angle, sums | area |

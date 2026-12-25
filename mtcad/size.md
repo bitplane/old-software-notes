@@ -15,7 +15,7 @@
 | live copies changing with their original | overlay | extra commands |
 | dimension chain | | |
 
-Jw_cad has nothing like the live copies, the linked drawings and the overlay. Those are the only reason for a film. We made live copies but didn't change their original, so that has to be tried first.
+Jw_cad has nothing like the live copies, the linked drawings and the overlay. Those are the only reason for a film. Changing the original of live copies works, but takes the extra command 実体更新.
 
 ## Times
 

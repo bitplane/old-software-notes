@@ -7,7 +7,7 @@ How it was run and what it did. The page for users, with its menus in English, i
 - `mtcw222.exe`, sha256 `f0d52a158b778eac...`, found on DiscMaster. Files inside are from December 1997 to February 1998. It has the program, the manual and an installer.
 - Shareware, 4,000 yen a user. 28 days to try it, with nothing locked. A password box, which we left alone.
 - It may be passed on unchanged and complete. Except for private passing on without profit, the author wants to be told first.
-- The notice MTcadご利用にあたって came up four times in about eight starts, at or soon after the start. 試用 goes on. All our use was on one day.
+- The notice MTcadご利用にあたって came up seven times in about ten starts, at or soon after the start. 試用 goes on. All our use was on one day.
 - No field for a name, office or date in drawings. The comment in the header stayed empty.
 
 ## Running it
@@ -44,8 +44,13 @@ How it was run and what it did. The page for users, with its menus in English, i
 - **面積**: corners anticlockwise, and the first again. The result is in the message line.
 - **ﾌﾟﾛｯﾀ**: two corners of the paper, OK. The file gets the drawing's name and `.plw`, in the program's folder.
 
+- **実体更新**: a copy, picked with the snap "on a line" a little inside its corner, then two corners round the original. With "end", or a typed place, it doesn't take the copy.
+- **ｸﾞﾙｰﾌﾟ削除**: the group, then a second click to confirm.
+- **要素移動**: the object, base, target.
+
 ## Checked
 
 - Every drawing was opened again after a restart. 23 of them were then saved under another name without the small picture, and nothing else in them changed.
 - Its DXF of our text drawing was read back in. Letter gaps and vertical writing were lost, the rest came back.
 - The area of a trapezoid of 1000 and 2000 by 1000 mm came out as 15000 cm², which is right.
+- With one more line in it, `s100.dra` changed in `links.dra` too, when that was opened again. Without it there was a crossed red box.
