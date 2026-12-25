@@ -60,7 +60,7 @@ Each program that `oldcad` supports gets all five:
 | [STudent-CAD2 3.5d (Atari ST)](student-cad2/) | no, layout known | yes | yes | supper in a hall | made, not uploaded |
 | [3D Editor 2.16 (Acorn)](3d-editor/) | no, layout known | yes | yes | lampshade over a kitchen table | being recorded |
 | [KOMPAS-3D LT V8](kompas/) (Russian) | no, layout partly known | yes | yes | | being planned |
-| [PC-DOGS 3.1B (DOS, 1988)](pc-dogs/) | no, layout known | yes | yes | | being planned |
+| [PC-DOGS 3.1B (DOS, 1988)](pc-dogs/) | no, layout known | yes | yes | gear for a laundry mangle | being recorded |
 | Sheet Lightning 3.60 (DOS) | no, layout not known yet | being learned | | | |
 | freeCAD 1 (Windows, 2000, not today's FreeCAD) | no, layout not known yet | being learned | | | |
 | MINOS 2.2 (Windows, 1998) | no, layout not known yet | being learned | | | |
