@@ -58,7 +58,7 @@ Each program that `oldcad` supports gets all five:
 | [Varkon 1.15 (Linux, 1997)](varkon/) | no, layout known | yes | yes | pantry shelves | made, not uploaded |
 | [CYCAS 2.08 (Linux, 2000)](cycas/) | no, layout known | yes | yes | small roof over a side door | made, not uploaded |
 | [STudent-CAD2 3.5d (Atari ST)](student-cad2/) | no, layout known | yes | yes | supper in a hall | being recorded |
-| [3D Editor 2.16 (Acorn)](3d-editor/) | no, layout known | yes | yes | | being planned |
+| [3D Editor 2.16 (Acorn)](3d-editor/) | no, layout known | yes | yes | lampshade over a kitchen table | being recorded |
 | [KOMPAS-3D LT V8](kompas/) (Russian) | no, layout partly known | yes | yes | | being planned |
 | [PC-DOGS 3.1B (DOS, 1988)](pc-dogs/) | no, layout known | yes | yes | | being planned |
 | Sheet Lightning 3.60 (DOS) | no, layout not known yet | being learned | | | |
