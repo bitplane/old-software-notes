@@ -1,0 +1,5 @@
+#!/bin/bash
+# rt NAME STEP... : restarts the Acorn and records these steps of film.py at hand speed
+O='-o ClearAllForwardings=yes'; cd ~/tmp/3d-editor-film; rsync -aq -e "ssh $O" steps/ $EMU_HOST:tmp/3d-editor-film/steps/
+ssh $O $EMU_HOST "cd ~/tmp/3d-editor-learn; mkdir -p work/rpc/hostfs/Kitchen; tools/fresh; SPEED=1 timeout ${T:-1500} python3 ~/tmp/3d-editor-film/steps/take.py $*; ls -la ~/tmp/3d-editor-film/rec"
+mkdir -p rec; scp -q $O "$EMU_HOST:tmp/3d-editor-film/rec/$1.json" rec/

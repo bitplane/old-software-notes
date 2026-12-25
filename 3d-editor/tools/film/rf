@@ -1,0 +1,6 @@
+#!/bin/bash
+# rf [STEP...] : runs film.py on the emulator's machine, after a restart when no step is named, and fetches the pictures
+O='-o ClearAllForwardings=yes'; cd ~/tmp/3d-editor-film; rsync -aq -e "ssh $O" steps/ $EMU_HOST:tmp/3d-editor-film/steps/
+[ $# = 0 ] && F='tools/fresh;'
+ssh $O $EMU_HOST "cd ~/tmp/3d-editor-learn; mkdir -p work/rpc/hostfs/Kitchen; $F SPEED=${SPEED:-4} timeout ${T:-1500} python3 ~/tmp/3d-editor-film/steps/film.py $*"
+rsync -aq -e "ssh $O" --include='k-*' --exclude='*' $EMU_HOST:tmp/3d-editor-learn/shots/ shots/

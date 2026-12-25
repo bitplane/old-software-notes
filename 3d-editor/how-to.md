@@ -117,6 +117,17 @@ Copy `!3DEditor` from it into `hostfs/`. A folder whose name starts with `!` is 
 
 **Lamp.** It has a place and an aim in its info box, and the rest behind Lamp Data. On the screen it's a small crossed square. When it's selected, a line shows where it points.
 
+**Preview.** In the View menu. It fills the faces, on a black screen of its own, and any key goes back. It shows the view that's active.
+
+- Without a lamp every face has its plain colour. With one, faces get darker the more they slant away from its light. Only the first lamp counts, we read that in the program's listing, and nothing throws a shadow.
+- The black behind the drawing can't be changed. A plane as a floor helps.
+- Faces are painted from the back to the front, sorted by their middle. So a floor has to go far enough back for its middle to be behind everything that stands on it. Otherwise it covers the feet.
+- With the viewer among the faces, the picture ends up as giant faces, one over the other. What's behind the viewer isn't cut off. Delete an object for a moment to look past it.
+
+**Lines in colour.** F6. In a screen mode with 256 colours, percentages in steps of 20 come out right. 75,75,70 was pink.
+
+**Moving everything.** Ctrl-A, then the button with the numbers, and type how far.
+
 **Objects.** Return in the name field makes the object and goes into it. To get out, choose Root from the arrow and press Edit. The Place button puts one at 0,0,0, and then its position can be typed.
 
 ## 7. A clean empty scene
@@ -146,8 +157,11 @@ The maker's empty scene has pieces of the program's own code in its spare bytes,
 - A deleted colour leaves an empty line in the table, and adds a stray record at the end.
 - Double-clicking a scene while another is open starts a second copy of the program, with a second cube on the bar.
 - Barndoors can't have numbers below 0.
+- With the viewer inside the drawing, the menu didn't open while the program was still drawing its lines. Wait a few seconds.
 - A lamp's aim box starts with the lamp's own position in it, not the last aim.
 
 ## 9. Our tools
 
-They are in `tools/`. `make.py` draws all the test scenes by mouse and keyboard, `stools.py` the practice piece, `tries.py` the smaller questions. `3d-editor.py` reads a scene, and `compare.py` and `exports.py` check it against the screen and the exports. In every view of every scene the reader's picture and the screen had the same lines.
+They are in `tools/`. `make.py` draws all the test scenes by mouse and keyboard, `stools.py` the practice piece, `tries.py` the smaller questions. `3d-editor.py` reads a scene, and `compare.py` and `exports.py` check it against the screen and the exports. The reader's picture and the screen had the same lines, but for one view: the perspective of `lampdeep`, where the viewer is inside the drawing.
+
+`film-script.txt` and `film-steps.md` are for our film about the lampshade, and `film-picture.md` has its sizes. The tools for it are in `tools/film/`.

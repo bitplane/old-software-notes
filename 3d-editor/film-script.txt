@@ -1,0 +1,31 @@
+# chapter|id|line|extra seconds
+The question|a1|A metal shop is going to make a new shade for the lamp over a kitchen table. It has to be deep enough that nobody at the table looks into the bulb. And it can't hang so low that people can't see each other.|0
+The question|a2|This is 3D Editor, for the Acorn, a British computer, from nineteen ninety-four. The mouse has three buttons. The left one picks things, and the middle one brings up the menu. I won't need the third.|0
+The lamp|b1|The black arrow in the corner turns an outline around the middle line. The little lock keeps every point on a grid, and the steps are fifty.|0
+The lamp|b2|I'll let each step be an inch. So the edge of the shade is eight steps out, and three below the middle of the bulb. Then up to the top, three steps out, and end in the middle. Sixteen sides, and Go.|0
+The lamp|b3|That's five times too big for this room. So scale it by two tenths. Now ten units are an inch.|0
+The lamp|b4|The bulb is made the same way, two inches across. Its middle is at zero, zero, zero, and there's a reason for that.|0
+The lamp|b5|It needs a color. The others are in there already. Click the name, and New Color. Red, green and blue go in as percentages. Then pick it from the same list.|0
+The table|c1|Next, a stool. Give it a name first, and it's an object. Whatever I draw now belongs to it.|0
+The table|c2|The table is one outline, too, forty inches across and thirty high. That goes in an object called Kitchen.|0
+The table|c3|Now place the stool, and type where it goes. I only drew one, and I can place it as often as I like.|0
+The eyes|d1|There are tables of how people are built. Sitting down, a small woman's eyes are twenty-seven and a half inches above the seat. A tall man's are almost thirty-four.|0
+The eyes|d2|The seat is eighteen inches high. So the eyes are between forty-five and fifty-two inches off the floor, and I say they're two feet from the middle of the table.|0
+The eyes|d3|There's no tool for a line. But a plane has four corners, and with two of them at each end, it is one. This goes from the low eyes to the bottom of the bulb.|0
+The eyes|d4|The other runs level, from one pair of tall eyes to another.|0
+Too short|e1|Back in the main drawing, there they are. The low line goes right under the edge of the shade. Those eyes are looking at a bare bulb.|0
+Too short|e2|From there up to the bulb is fourteen inches. And the edge is eight inches out of twenty-four, a third of the way. So it has to come down a third of fourteen, a bit less than five inches below the bulb.|0
+Too short|e3|That's six below its middle, to be on the safe side. But I'd like to see it before I believe it.|0
+From the stool|f1|The viewer always looks at zero, and that's why the bulb is there. The kitchen comes out for now. With it in, all I'd get from here is a screen full of one color. It's one object, so that's one key.|0
+From the stool|f2|Ninety degrees around, thirty-two below level, and twenty-eight point three inches away. That's where the low eyes are.|0
+From the stool|f3|Preview fills in the faces. It wants a lamp to shade by, so I've put one up high. And there's the bulb.|0
+Deeper|g1|Any key brings you back. Pick the shade, and the same tool opens its outline again. Pull the edge down three steps.|0
+Deeper|g2|It has forgotten the sixteen sides, the scale and the color. So those go in again.|0
+Deeper|g3|Sit down on that stool once more. No bulb.|0
+Deeper|g4|That's for somebody sitting up straight. Lean in more than an inch, and you'll see a little of it.|0
+How low|h1|The kitchen goes back where it was. The low line runs into the shade now, just above the edge.|0
+How low|h2|And the level one passes two inches under it. So tall people can still look each other in the eye. That edge is two feet above the table. I wouldn't hang it any lower.|0
+The picture|i1|The lines have done their work, so I take them out, and one plane makes a floor. Nothing has to sit at zero now, so I lift it all to fill the screen. Then the viewer goes back a way, and up a little.|0
+The picture|i2|Preview again, and that's the whole kitchen.|0
+Keeping it|j1|To save on an Acorn, press F three, type a name, and drag the little picture into a folder.|0
+Keeping it|j2|So this is what the shop gets. Six inches across the top, sixteen across the bottom, and twelve deep. And the edge hangs two feet over the table.|2

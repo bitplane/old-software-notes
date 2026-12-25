@@ -15,3 +15,20 @@ Scripts that ran 3D Editor 2.16 on RISC OS 5.30 in RPCEmu, on a hidden display, 
 | `stools.py` | the practice piece, with the time of every step |
 | `tries.py` | smaller questions: merging, picking, previewing, what makes it hang, opening everything again |
 | `pull`, `collect.py` | fetch the files, and put them together for the test data |
+
+`film/` has what made the film, in `~/tmp/3d-editor-film` on both machines. `f.py` to `sim.py` belong in its folder `steps/`, and the script in `plan/`. The voice isn't here.
+
+| Script | What it does |
+|---|---|
+| `f.py` | the helpers: outlines, planes, colours, the viewer, Preview |
+| `film.py`, `rf` | one function for each step of `film-steps.md`, and how to run them |
+| `take.py`, `recorder.py`, `rt` | a take at hand speed, with the hidden screen filmed and the time of every key |
+| `data.py`, `refs.py` | the two scenes on the way, and the pictures and exports of a saved scene |
+| `check.py` | compares a saved scene with the plan |
+| `sim.py` | what Preview will show, worked out before drawing it |
+| `sums.py` | the sizes, the eyes and what they see |
+| `mksteps.py` | writes `film-steps.md` |
+| `timeline.py`, `cut.py`, `cutit` | which piece of which take goes with which sentence, and the film from it |
+| `flash.py`, `thin.py`, `white.py` | look for flashes: per place, for small spots, and for the whole screen |
+| `distinct.py` | every different picture in a stretch of film |
+| `hear.py` | compares what's heard with the script |
