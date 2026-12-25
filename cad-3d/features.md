@@ -41,7 +41,6 @@
 ## Not tried
 
 - A computer with 512 KB, and a real Atari system. The program's own limits by Join > Info were 15000 points and 30000 faces with 4 MB.
-- A join that is too complex for it.
 - The black background.
 - Files from version 2. The article says that version 1 can't read them.
 - Quit from the menu.

@@ -44,7 +44,7 @@ Keys that we tried: `W` wires, `S` solid, `Esc`, Backspace, 1 to 4, arrows, `Alt
 
 Generate > Spin or Extrude opens a drawing page.
 
-1. `Alt G` for the grid (0.8 units), `Alt S` to keep to it. Each of the two tools has its own.
+1. `Alt G` for the grid (0.8 units), `Alt S` to keep to it. Each of the two tools has its own. In colour the rows are 0.88 units apart, so draw to size in black and white.
 2. Set the segments with the slider at the bottom.
 3. Click the points, **clockwise**. A line follows the pointer (Rubberband).
 4. `Alt D` makes the solid. A box asks for a shade from 1 to 7, colour 1 or 2, and a name of up to 8 characters.
@@ -69,11 +69,12 @@ Ready-made: Sphere 1, 2, 3 with 48, 224 and 960 faces, radius 9. Torus with 1024
 Join > Do Join shows the names. Click the first object, the second, one of the four ways, and type a name for the result.
 
 - **Add**: one solid of both. **Subtract**: the first without the second. **And**: what both have in common. **Stamp**: the second's shape printed on the first in its colour.
-- The originals are gone afterwards, and the result is last in the list. There's no undo.
+- The originals are gone afterwards, and the result is first in the list. There's no undo.
 - Each face keeps the colour of the object it came from. Holes take the colour of what cut them.
 - If the two don't touch, it asks whether you want an "object" that's really a group.
 - The second object is moved by 0.005 before the join. So two ends in the same plane leave a skin 0.01 thick. **Let the cutting solid stick out.**
-- Results are rounded to hundredths. After several cuts some triangles no longer fit exactly. We saw thin slivers in the files, but nothing of it on the screen.
+- Results are rounded to hundredths. After several cuts some triangles no longer fit exactly. Usually nothing of it shows, but now and then a triangle is missing from a cut face, and a dark line shows there. That happened when a corner of the hole and a corner of the outline were nearly level. Moving the cutter or a point of the outline helps.
+- **"This join is too complex for CAD-3D to execute"** came up when the cut ran exactly through corners, such as through the middle of a spun solid. 0.8 to 1 unit beside it worked. A few cuts in another order worked as well.
 
 ## 6. Changing objects
 
@@ -97,7 +98,7 @@ The space goes from -45 to 45. Rotate and Scale refuse to go past it. Drag goes 
 - At the start light A is on, from the top right.
 - Camera: at first it looks from the right side (from +X). Zoom 200, perspective 350. Load sets it back to that.
 
-Solids are painted from back to front. Two that cut into each other come out wrong until they are joined.
+Solids are painted from back to front. Two that cut into each other come out wrong until they are joined. A screw inside a hole can be painted over by the back of the hole when seen from above. With the camera at 0 up, it came out right.
 
 ## 8. Files
 
