@@ -77,3 +77,13 @@ That's about 5 minutes of drawing without mistakes.
 - The dialog boxes open at the top left, over the sheet.
 - After loading, the scale is 1:500. Go to 1:100 before recording.
 - Type positions rather than click them, and give each its Return.
+
+## Subjects for a film
+
+Each has a question that the drawing answers. None is in the list of reasons already used. None has been drawn.
+
+1. **A lean-to roof over a side door.** The house has a window above the door. How steep can the roof be before it covers the sill? Draw the wall, the door and the window, then lift the roof's points in the side view and look from the front. This is our first choice, because it uses the best step of the program.
+2. **A goat shed with three pens.** Each pen needs a certain floor area. Move an inner wall and its door until all three rooms show enough.
+3. **A bed under a sloping roof.** Where can a grown person stand up in the loft? Draw the gable and the roof, put a line at 1.90 m, and set the low wall there.
+4. **A windbreak porch.** Two doors, one after the other, must not hit each other, and one must be shut before the next opens. The signs of the doors show how far they swing. Move the wall between until they clear.
+5. **Bricking up a barn door.** The big opening becomes a small door and a window. What does the front look like, and how many square metres of wall have to be built?

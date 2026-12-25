@@ -7,6 +7,7 @@ Copies for reference. They expect a folder `~/tmp/cycas-learn` on both machines,
 | `cycas.py` | **the reader.** Lists every chunk of a drawing, symbol or settings file, and complains about anything that it doesn't know. `--quiet` only complains, `--svg` draws the plan. Needs only Python |
 | `svgpng.py` | makes a PNG of an SVG with librsvg. ImageMagick's own SVG reader lost the lines and turned texts wrongly |
 | `cmp.sh` | puts our picture beside the program's screen |
+| `epscheck.py` | counts how many strokes of the program's EPS are in our picture, and the other way round, to 0.1 mm |
 | `diff.py` | says which bytes of which chunk differ between two drawings |
 | `run`, `stop`, `up`, `hidden-display.sh` | start and stop the sandbox, the hidden display and the window manager, by process id |
 | `h.py` | mouse and keys on the hidden display |

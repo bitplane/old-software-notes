@@ -3,8 +3,8 @@
 
   cycas.py FILE...            list everything in the files
   cycas.py --quiet FILE...    only say what is not understood
-  cycas.py --svg [--view X0,Y0,X1,Y1] FILE...   the plan of each into FILE.svg here; dimensions, texts and the signs
-                              of doors and windows are worked out, and only near to the program's
+  cycas.py --svg [--view X0,Y0,X1,Y1] FILE...   the plan of each into FILE.svg here; signs of doors, marks of dimensions
+                              and hatchings are worked out as the program does, and letters come from another font
 """
 import math, os, struct, sys
 
@@ -102,7 +102,7 @@ def viewing(r): return dict(zip('exact_thickness all_black patterns guide_points
 def room_units(r): return dict(area_unit=r.u32(), area_text=r.text(40), volume_unit=r.u32(), volume_text=r.text(40))
 
 def various(r):
-    return dict(scale=r.d(), unknown=[r.u32(), r.u32()], angle_unit=r.u32(), figure_unit=r.u32(), link_dimensions=r.u32(), move_figures=r.u32())
+    return dict(scale=r.d(), unknown=r.u32(), view=r.one_of(r.u32(), range(10), 'view'), angle_unit=r.u32(), figure_unit=r.u32(), link_dimensions=r.u32(), move_figures=r.u32())
 
 def colours(r): return dict(background=r.d(3), active=r.d(3), guide=r.d(3))
 
@@ -259,39 +259,51 @@ class Plan:
         if not w or not deep: return
         u = ((b[0] - a[0]) / w, (b[1] - a[1]) / w); v = ((c[0] - b[0]) / deep, (c[1] - b[1]) / deep); k, n = o['kind'], o['symbol']; st = self.style(e, 0, 0); dash = self.style(e, 0, 1)
         at = lambda i, j: (a[0] + u[0] * i + v[0] * j, a[1] + u[1] * i + v[1] * j)
+        F = .08   # width and depth of a frame
         if k == 1:
-            if n in (1, 3, 4): self.path([at(0, 0), at(w, 0)], st)
+            if n in (1, 2, 3, 4): self.path([at(0, 0), at(w, 0)], st)
             if n in (3, 4): self.path([at(0, deep), at(w, deep)], st)
             if n in (5, 6): self.path([at(0, 0), at(w, 0)], dash); self.path([at(0, deep), at(w, deep)], dash)
-            if n in (2, 4, 6): self.path([at(-.12, deep / 2), at(w + .12, deep / 2)], self.style(e, 1, 7))
+            if n in (2, 4, 6): self.path([at(-.1, deep / 2), at(w + .1, deep / 2)], self.style(e, 1, 3))
+        def frame(panes, y=0, more=0):   # two lines, posts between the panes, and a line for each pane; behind a stop it's wider at both ends
+            self.path([at(0, 0), at(w, 0)], st); self.path([at(0, y), at(w, y)], st); self.path([at(-more, y + F), at(w + more, y + F)], st)
+            edges = [F - more] + [w * i / panes + d for i in range(1, panes) for d in (-F / 2, F / 2)] + [w + more - F]
+            for i in edges: self.path([at(i, y), at(i, y + F)], st)
+            for a, b in zip(edges[::2], edges[1::2]): self.path([at(a, y + F / 2), at(b, y + F / 2)], st)
         if k == 3 and n:
-            f = .08; panes = (n + 1) // 2; inner = w - .1 * (panes + 1)
-            for j in (0, f): self.path([at(0, j), at(w, j)], st)
-            for i in range(panes):
-                l = .1 + i * (inner / panes + .1); self.path([at(l, f * .4), at(l + inner / panes, f * .4), at(l + inner / panes, f * .8), at(l, f * .8)], st, True)
-            if n % 2 == 0: self.path([at(0, deep), at(w, deep)], st)
+            more = o['stop_width'] if o['stop_depth'] else 0; frame((n + 1) // 2, o['stop_depth'], more)
+            if n % 2 == 0: self.path([at(-more, deep), at(w + more, deep)], st)
         if k == 2 and n:
-            hinge, out = o['leaf'] & 1, o['leaf'] & 2; y0 = o['stop_depth'] or (0 if out else deep); m = -1 if out else 1
-            def leaf(i, r, s, y, m, st=st):   # hinge at i, leaf r long, closing towards s
-                self.path([at(i, y), at(i, y + m * r)], st)
-                self.path([at(i + s * r * math.sin(t * math.pi / 24), y + m * r * math.cos(t * math.pi / 24)) for t in range(13)], self.style(e, 0, 0))
+            hinge, out = o['leaf'] & 1, o['leaf'] & 2; y0 = 0 if out else o['stop_depth'] or deep; m = -1 if out else 1
+            def leaf(i, r, s, y, m, kind=0):   # hinge at i, leaf r long, closing towards s
+                t = self.style(e, 0, kind); self.path([at(i, y), at(i, y + m * r)], t)
+                self.path([at(i + s * r * math.sin(a * math.pi / 48), y + m * r * math.cos(a * math.pi / 48)) for a in range(25)], t)
             side = lambda i: w - i if hinge else i
             s = -1 if hinge else 1
             if n == 1: leaf(side(0), w, s, y0, m)
             elif n == 2: leaf(0, w / 2, 1, y0, m); leaf(w, w / 2, -1, y0, m)
-            elif n == 3: leaf(side(0), w / 2, s, y0, m); leaf(side(w), w / 2, -s, deep if out else 0, -m)
-            else:   # the three with a glazed frame are drawn roughly
-                for j in (0, .08): self.path([at(0, j), at(w, j)], st)
-                if n == 5: leaf(.08, w / 2 - .12, 1, .08, 1); leaf(w - .08, w / 2 - .12, -1, .08, 1)
-                else: leaf(w - .08, w - .16, -1, .08, 1, dash if n == 4 else st)
+            elif n == 3: leaf(side(0), w / 2, s, y0, m); leaf(side(w), w / 2, -s, deep if out else 0, -m); self.path([at(w / 2, 0), at(w / 2, deep)], st)
+            elif n == 4: frame(1); leaf(w - F, w - 2 * F, -1, F, 1, 1)   # seen only with the hinge at corner 1
+            elif n == 5: frame(2); leaf(F, w / 2 - 1.5 * F, 1, F, 1, 1); leaf(w - F, w / 2 - 1.5 * F, -1, F, 1, 1)
+            else:   # a leaf wider than the opening: the other post is 0.07 outside of it
+                self.path([at(0, 0), at(w, 0)], st); self.path([at(w - F, F), at(w, F)], st)
+                for j in (0, F): self.path([at(-.07, j), at(0, j)], st)
+                for i in (F, w - F, -.07, -.15): self.path([at(i, 0), at(i, F)], st)
+                self.path([at(-.15, F / 2), at(F, F / 2)], st); leaf(w - F, w - .01, -1, F, 1)
 
     def dimension(self, e):
-        st = self.style(e); q = e['points']; pen = e['figure_pen']; gap = e['gap'] / 1000 * self.scale; k = self.scale / 1000
+        st = self.style(e); q = e['points']; pen = e['figure_pen']; k = self.scale / 1000; gap = e['gap'] * e['size_mm'] * k; high = e['hline'] * e['size_mm'] * k   # both count in heights of the figures
         put = lambda p, t, a, m=(0, 0): self.words((p[0] - math.sin(a) * gap + m[0], p[1] + math.cos(a) * gap + m[1]), t, e['size_mm'], a, 'middle', e, pen)
         if e['kind'] == 0:
             cs, sn = math.cos(e['angle']), math.sin(e['angle'])
             self.path([q[0]['chain'], q[-1]['chain']], st)
-            for p in q: x, y = p['chain']; self.path([(x - sn * 1.6 * k, y + cs * 1.6 * k), (x + sn * 1.6 * k, y - cs * 1.6 * k)], st)
+            to = lambda p, i, j: (p[0] + (i * cs - j * sn) * k, p[1] + (i * sn + j * cs) * k)   # millimetres along and across the line
+            for i, p in enumerate(p['chain'] for p in q):
+                self.path([to(p, 0, high / k), to(p, 0, -high / k)], st)
+                if e['mark'] == 0: self.path([to(p, .707, .707), to(p, -.707, -.707)], st)
+                elif e['mark'] == 1: self.ellipse(p, (.335 * k, .335 * k), 0, 2 * math.pi, 0, st)
+                else:
+                    for d in [1] * (i < len(q) - 1) + [-1] * (i > 0): self.path([p, to(p, 1.21 * d, .32), to(p, 1.21 * d, -.32)], st, True)
             for a, b in zip(q, q[1:]):
                 m = [(a['chain'][i] + b['chain'][i]) / 2 for i in (0, 1)]
                 put(m, '*' + figure(b['altered'], e['display']) if b['altered'] else figure(b['length'], e['display']), e['angle'], b['figure_moved'])
@@ -304,9 +316,12 @@ class Plan:
             c, a, b = (p['chain'] for p in q); r = math.dist(c, a); s0 = math.atan2(a[1] - c[1], a[0] - c[0]); sw = (math.atan2(b[1] - c[1], b[0] - c[0]) - s0) % (2 * math.pi)
             if r: self.ellipse(c, (r, r), s0, sw, 0, st); m = s0 + sw / 2; put((c[0] + r * math.cos(m), c[1] + r * math.sin(m)), f'{math.degrees(sw):.2f}°', m - math.pi / 2 + (math.pi if math.sin(m) < -1e-9 else 0))
         else:
+            r = e['size_mm'] / 2 * k; up = r * math.sqrt(3)   # a triangle that stands on the point, as wide as the figures are high
             for p in q[1:]:
-                x, y = p['chain']; v = y - q[0]['chain'][1]; self.path([(x, y), (x + (6 * k if v else 0), y)], st)
-                if v: self.words((x, y + gap), '+-'[v < 0] + ' ' + figure(abs(v), e['display']), e['size_mm'], 0, 'start', e, pen)
+                x, y = p['chain']; v = y - q[0]['chain'][1]
+                if not v: continue
+                self.path([(x + r, y + up), (x, y), (x - r, y + up), (x + 9 * r, y + up)], st)
+                self.words((x - r, y + up + gap), '+-'[v < 0] + ' ' + figure(abs(v), e['display']), e['size_mm'], 0, 'start', e, pen)
 
     def fill(self, e):
         rings = e['outlines']; d = ' '.join('M' + ' L'.join(self.mm(p) for p in q) + ' Z' for q in rings); pts = [p for q in rings for p in q]
@@ -322,11 +337,11 @@ class Plan:
             while i * sp <= max(t):
                 self.path([(ox + nx * i * sp + ny * j, oy + ny * i * sp - nx * j) for j in (min(l), max(l))], self.style(e, pen, ln)); i += 1
         if kind == 2:
-            sp = e['space1'] or .1; cs, sn = math.cos(e['angle1']), math.sin(e['angle1']); ox, oy = e['origin1']; c = self.style(e, None, 0).split('"')[1]
+            sp = e['space1'] or .1; cs, sn = math.cos(e['angle1']), math.sin(e['angle1']); ox, oy = e['origin1']
             u = [((x - ox) * cs + (y - oy) * sn) / sp for x, y in pts]; v = [((y - oy) * cs - (x - ox) * sn) / sp for x, y in pts]
             for i in range(math.ceil(min(u)), math.floor(max(u)) + 1):
                 for j in range(math.ceil(min(v)), math.floor(max(v)) + 1):
-                    x, y = self.mm((ox + (i * cs - j * sn) * sp, oy + (i * sn + j * cs) * sp)).split(); self.add(f'<circle cx="{x}" cy="{y}" r=".15" fill="{c}" stroke="none"/>')
+                    x, y = self.mm((ox + (i * cs - j * sn) * sp, oy + (i * sn + j * cs) * sp)).split(); self.add(f'<path d="M{x} {y} L{float(x) + .01:.6g} {y}" ' + self.style(e, None, 0) + '/>')
         self.box = box; self.out.append('</g>')
 
     def element(self, tag, e):

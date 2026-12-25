@@ -1,6 +1,6 @@
 # Our drawings for CYCAS
 
-All made by us. The other 146, with a picture of each and the exact contents, are in oldcad's test data, under `tests/data/cycas`. All were opened in a fresh start of the program and saved again, and came out the same, byte for byte.
+All made by us. The other 148, with a picture of each and the exact contents, are in oldcad's test data, under `tests/data/cycas`. All were opened in a fresh start of the program and saved again, and came out with the same contents.
 
 Lengths are in metres, x to the right, y up.
 

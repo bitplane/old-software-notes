@@ -151,7 +151,7 @@ The nine small arrows are the plan, four sides and four corners. In a side view 
 | Settings | Project, Settings. Most of them go into each drawing. *Save* there makes them the start for new ones *(not tried)* |
 | Symbols | Symbol, Load: place, then a second place for the direction. Save asks for the origin. They're copies, so a change to the symbol file changes no drawing |
 
-An EPS has the whole path of its file inside, as the title.
+An EPS has the whole path of its file inside, as the title. It's cut off at 576 points, so at 1:100 what lies more than 20 m to the right is missing. Figures at the left edge can lose a part too. A whole circle that starts somewhere else than at 0 is missing in it.
 
 ## 11. Traps
 
@@ -161,4 +161,5 @@ An EPS has the whole path of its file inside, as the title.
 - A list that's still open keeps its box from closing. Press Escape.
 - *Help* wants a browser from 2000 and does nothing without it.
 - Edited elements go to the top of the drawing order.
+- Bytes after the end of a name can be left over from another drawing, one that was open before. Restart the program before saving something that shouldn't have them.
 - The long menu for the way of writing dimensions goes over the top of the screen on small screens.

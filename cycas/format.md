@@ -6,7 +6,7 @@ Worked out from drawings only, by saving pairs that differ in one thing. We didn
 - **Seen** means that it's in the files, but no pair shows it.
 - **Guess** means what it says.
 
-The drawings are in `tests/data/cycas/` in oldcad, with a list of what is in each. `tools/cycas.py` in `old-software-notes/cycas/` reads every byte described here and complains about anything else. It has no complaints about our 148 drawings, the maker's 16 samples, the 33 symbols that come with it, one symbol of ours and the settings file.
+The drawings are in `tests/data/cycas/` in oldcad, with a list of what is in each. `tools/cycas.py` in `old-software-notes/cycas/` reads every byte described here and complains about anything else. It has no complaints about our 150 drawings, the maker's 16 samples, the 33 symbols that come with it, one symbol of ours and the settings file.
 
 ## Where the program comes from
 
@@ -29,7 +29,7 @@ There's no file ending. A drawing, a symbol and a settings file all start with t
 - Texts have a fixed length and end at the first zero byte. What stands after it is left over from an earlier text and means nothing. Letters are Latin-1. Seen in the samples, which have umlauts.
 - Colours are three `d` from 0 to 1, red, green, blue.
 
-Loading a drawing and saving it again gives the same file, byte for byte. We did that with all 148 drawings after a restart. So nothing is worked out again on loading, and there's no date, name or path in a drawing.
+Loading a drawing and saving it again gives the same file. We did that with 148 drawings after a restart. 135 came out the same byte for byte. In the other 13 the only differences were bytes after the end of a text, in names of rooms, materials and fonts, and once the number of the view. So nothing is worked out again on loading, and there's no date or path in a drawing. The bytes after a text can come from a drawing that was open before, so they can give away a word from it.
 
 ## The order
 
@@ -126,7 +126,8 @@ Checked (172).
 | At | Type | What |
 |---|---|---|
 | 0 | d | scale of the drawing. 100 is 1:100. **Texts, dimensions and symbols of openings need it.** Checked (170) |
-| 8 | 2 u32 | not known, always the same |
+| 8 | u32 | not known, always 0 |
+| 12 | u32 | the view when it was saved: 0 the plan, 5 the perspective, the others as on a number pad with north at the top, so 2 is from the south and 9 from the north-east. Loading always goes back to the plan. Checked (110, 116, 192, 193) |
 | 16 | u32 | angles typed in degrees 1, radians 0. Checked (180) |
 | 20 | u32 | lengths typed in m 0, cm 1, mm 2, inches 3, feet 4. Checked (179) |
 | 24 | u32 | dimensions follow points. Checked (70 and 78) |
@@ -228,8 +229,31 @@ An opening:
 
 - Corners 0 and 1 are on the outer side that was shown when the opening was made.
 - The corners are real places, not distances along the wall. Base and height are only a note: after "Alter height" on a window the corners changed and the two numbers didn't (145). Use the corners.
-- Signs, checked with 33. Openings: 0 none, 1 a line on the outer side, 2 a middle line, 3 both edges, 4 both edges and the middle line, 5 both edges dashed, 6 dashed and the middle line. Doors: 0 none, 1 one leaf, 2 two leaves, 3 two leaves that open opposite ways, 4 a glazed frame with a dashed leaf, 5 a glazed frame with two leaves, 6 a glazed frame with a leaf. Windows: 1 and 2 one pane, 3 and 4 two, 5 and 6 three. The even ones also have the inner line.
-- The sign's lines aren't in the file. A reader has to draw them.
+- The sign's lines aren't in the file. A reader has to draw them, as below.
+
+The signs, measured in the EPS of 33, 44 and 45. i runs from corner 0 to corner 1 and has the length w. j runs from the outer side inwards, and d is the depth of the wall. All in metres. Pen 0 and full lines, unless it says otherwise.
+
+| Kind | Sign | Lines |
+|---|---|---|
+| any | 0 | nothing |
+| opening | 1 | along j 0 |
+| | 2 | the middle line: j d/2, from i -0.10 to w + 0.10, pen 1, line type 3. And along j 0 |
+| | 3 | along j 0 and j d |
+| | 4 | the same and the middle line |
+| | 5 | along j 0 and j d, line type 1 |
+| | 6 | the same and the middle line |
+| door | 1 | one leaf as long as the opening is wide, and a quarter circle |
+| | 2 | two leaves of w/2 |
+| | 3 | a leaf of w/2 at the hinge side, one of w/2 at the other side that opens the other way, and a line across at w/2 |
+| | 4 | a frame with one pane. A leaf with its quarter circle, line type 1, from i w - 0.08, j 0.08, length w - 0.16 |
+| | 5 | a frame with two panes. Two leaves, line type 1, from i 0.08 and w - 0.08, length w/2 - 0.12 |
+| | 6 | posts from i w - 0.08 to w, and from -0.15 to -0.07. A leaf of w - 0.01 from i w - 0.08, j 0.08, full lines |
+| window | 1, 3, 5 | a frame with one, two or three panes |
+| | 2, 4, 6 | the same and a line along j d |
+
+A frame is 0.08 deep: lines along j 0 and 0.08, posts of 0.08 at both ends and at w/2 or w/3 and 2w/3, and a line at j 0.04 for each pane. Doors 4 to 6 were only drawn with the hinge at corner 1.
+
+A leaf that opens past the outer side starts at j 0. The others start at j d, or at the depth of the stop. A window with a stop has its frame behind the stop, longer by the width of the stop at both ends, and a line along j 0. The corners of the stop in the wall are in the wall's own lines (45).
 
 **`ROO2`.** A room. Checked (60 to 69).
 
@@ -262,10 +286,10 @@ An opening:
 | 27 | u8 | how the figure is written: 0 architects', 1 m, 2 cm, 3 mm, 4 inches, 5 feet, 6 to 11 feet and inches to 1/2, 1/4, 1/8, 1/16, 1/32, 1/64 (80) |
 | 28 | u8 | end marks: 0 line, 1 circle, 2 arrow |
 | 29 | d | angle |
-| 37 | 4 d | figures: height in mm, width, space, gap above the line |
+| 37 | 4 d | figures: height in mm, width, space, gap above the line, counted in heights of the figures |
 | 69 | u8 | pen of the figures |
 | 70 | u8 | line type of the figures |
-| 71 | d | length of the upright lines, by its name in the window |
+| 71 | d | how far the upright lines go up and down from the line, in heights of the figures |
 | 79 | u32 | number of points |
 | 83 | u8 | 0 chain, 1 radius, 2 diameter, 3 heights, 4 angle |
 | 84 | 80 bytes each | points |
@@ -275,8 +299,10 @@ A point has 10 d: place on the dimension line x, y, the place that was measured 
 - **Chain.** The points in order. The first has length 0.
 - **Radius.** Centre, point on the circle, end of the line.
 - **Diameter.** Centre, then the two ends of the dimension line. Their distance is the diameter.
-- **Heights.** The zero point, then one or more points.
+- **Heights.** The zero point, then one or more points. At each stands a triangle on its tip, with sides as long as the figures are high. The line on top of it goes on to the right, and the figure with its sign is above that (73).
 - **Angle.** Centre, start, end, counter-clockwise. The start is drawn at the radius of the end (82).
+
+The figure stands in the middle between its points. With figures of 2.5 mm, the slanted mark is 2 mm long at 45 degrees, the circle has a radius of 0.335 mm, and the arrow is 1.21 mm long and 0.64 mm wide. The gap, the upright lines and the marks were measured in the EPS of 80.
 
 Only chains use the last eight numbers. The architects' figure has centimetres below one metre and metres above it, and the millimetres stand high and small behind it: 3.527 m is written as 3.52 with a high 7. The word for a typed figure starts with a star, such as `*3.55`.
 
@@ -329,14 +355,20 @@ The file has only a name of up to 39 letters. What it looks like is in a small t
 - Which walls meet, which room is between which walls, and which wall a dimension measures.
 - The lines of the signs of doors and windows, the letters, the figures of areas and volumes, and the lines of hatchings.
 - Symbols. A placed symbol is copied into the drawing with a group number (120).
-- The place that was in view.
+- The place and the zoom that were in view.
 
 ## Not worked out
 
-- `PMSC` at 8 and 12, the last 8 bytes of `LAYR`, `PDXF`, and the three numbers at the start of `PHPG`
+- `PMSC` at 8, the last 8 bytes of `LAYR`, `PDXF`, and the three numbers at the start of `PHPG`
 - the eighth number of a dimension point, always 0
 - what the program does with an element that is longer than 65,535 bytes
 - the layouts of versions before 1.93 and after 2.08
+
+## How we checked the reader
+
+- It reads all files listed above to the last byte.
+- We laid its picture over the program's screen for doors, windows, dimensions, patterns, rooms and texts. The places agree. The letters don't, as the file has only the name of the font.
+- We compared it with the program's own EPS of 101 drawings, stroke by stroke, to 0.05 mm on paper (`tools/epscheck.py`). In 69 of them every stroke of the EPS is in our picture. In 31 only letters are left over, and all our strokes are in the EPS, apart from what the EPS cut off at its right edge. The last one, 50, has nothing but letters.
 
 ## The other files that it writes
 
