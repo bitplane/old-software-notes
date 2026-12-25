@@ -1,5 +1,5 @@
 """sync.py FILM - is the picture where the timeline says? Takes moments when something moves, and looks for each film frame in the raw recording around the planned place"""
-import subprocess,sys; sys.path.insert(0,os.path.expanduser('~/tmp/jw-cad-film/film'))
+import os,subprocess,sys; sys.path.insert(0,os.path.expanduser('~/tmp/jw-cad-film/film'))
 import numpy as np, plan, stills
 f=sys.argv[1]; tl,v,T=stills.whole_film(); W,H=320,240; lap={}
 def get(path,a,n,vf): 
