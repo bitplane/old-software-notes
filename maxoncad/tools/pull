@@ -1,0 +1,3 @@
+#!/bin/bash
+# pull NAME... - fetches pictures from shots/ on the emulator machine into work/
+cd ~/tmp/maxoncad-learn; for n in "$@"; do rsync -q -e "ssh -o ClearAllForwardings=yes -o ControlPath=$PWD/work/ssh.sock" "$EMU_HOST:tmp/maxoncad-learn/shots/$n.png" work/; done

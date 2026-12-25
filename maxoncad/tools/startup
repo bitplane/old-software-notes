@@ -1,0 +1,19 @@
+C:SetPatch QUIET
+FailAt 21
+C:MakeDir RAM:T RAM:Clipboards RAM:ENV RAM:ENV/Sys
+C:Copy >NIL: ENVARC: RAM:ENV ALL NOREQ
+C:Assign ENV: RAM:ENV
+C:Assign T: RAM:T
+C:Assign CLIPS: RAM:Clipboards
+C:Assign REXX: S:
+C:Assign LIBS: SYS:Classes ADD
+C:Assign FONTS: SYS:Fonts
+C:Assign PRINTERS: DEVS:Printers
+C:Assign CAD: SYS:MaxonCAD
+C:Assign CADFONTS: CAD:cadfonts
+C:IPrefs
+C:MakeDir >NIL: RAM:Env/Sys
+Path RAM: C: SYS:Rexxc SYS:System S:
+Run >NIL: Execute S:watch
+C:LoadWB
+EndCLI >NIL:

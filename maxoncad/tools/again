@@ -1,0 +1,3 @@
+#!/bin/bash
+# again - restarts the Amiga with the serial cable (serial.out), and starts the program
+cd ~/tmp/maxoncad-learn; PT=$(./r './ptyup serial.out'); NOFLOPPY=1 EXTRA="--serial_port=$PT" BOOT=${BOOT:-22} ./up

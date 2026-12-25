@@ -1,0 +1,4 @@
+#!/bin/bash
+# ptyup OUT - on the emulator machine: starts the serial cable; its process id goes into pty.pid and the terminal's name into pty.name
+cd ~/tmp/maxoncad-learn; [ -s pty.pid ] && kill -0 $(cat pty.pid) 2>/dev/null && { cat pty.name; exit; }
+: > pty.name; setsid nohup python3 -u cable.py "${1:-serial.out}" > pty.name 2>pty.err </dev/null & echo $! > pty.pid; sleep 1; cat pty.name

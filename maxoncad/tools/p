@@ -1,0 +1,27 @@
+#!/bin/bash
+# p < python - runs python on the emulator machine with h = the hand (emulator awake), then fetches pictures taken with shot('x'). T=seconds allowed, SPEED=how fast the mouse moves
+cd $HOME/tmp/maxoncad-learn; mkdir -p work/run; { cat <<'P'
+import sys,time,math,os; sys.path.insert(0,os.path.expanduser('~/tmp/maxoncad-learn'))
+from amiga import *
+import glob
+def dbl(x,y):
+    h.goto(x,y); h.pause()
+    for _ in range(2): h.down(); time.sleep(.06); h.up(); time.sleep(.09)
+if os.path.exists(D+'/icad.py'): from icad import *
+T0=time.time(); awake(1); h=(Icad if 'Icad' in globals() else Hand)(speed=float(os.environ.get("SPEED","2.5")))
+open(D+'/shots/new.txt','w').close()
+def shot(n,box=(OX,OY,OX+640,OY+512)):
+    im=grab(); (im if box is None else im.crop(box)).save(f'{D}/shots/{n}.png'); print(n+'.png',file=open(D+'/shots/new.txt','a'))
+import builtins; builtins.shot=shot
+try:
+P
+sed 's/^/    /'; cat <<'P'
+    pass
+except Problem as e: print('PROBLEM',e); shot('problem')
+finally: h.close(); awake(0)
+P
+} > work/run/run.py
+S="ssh -o ClearAllForwardings=yes -o ControlPath=$PWD/work/ssh.sock"
+rsync -q -e "$S" amiga.py $(ls icad.py 2>/dev/null) work/run/run.py $EMU_HOST:tmp/maxoncad-learn/
+./r ". ./env.sh; F=$F A=${A:-0} SPEED=${SPEED:-3} timeout ${T:-110} python3 -u run.py"; rc=$?
+rsync -q -e "$S" $EMU_HOST:tmp/maxoncad-learn/shots/new.txt work/; for f in $(cat work/new.txt 2>/dev/null); do rsync -q -e "$S" $EMU_HOST:tmp/maxoncad-learn/shots/$f work/; done; exit $rc

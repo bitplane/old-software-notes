@@ -1,0 +1,4 @@
+#!/bin/bash
+# up [STATE] - (re)starts the emulator on the emulator machine, from saved memory STATE if given, otherwise boots to the Workbench
+cd $HOME/tmp/maxoncad-learn; rsync -q -e "ssh -o ClearAllForwardings=yes -o ControlPath=$PWD/work/ssh.sock" env.sh boot.sh go.sh $EMU_HOST:tmp/maxoncad-learn/
+./r "[ -s pids ] && { read _ u < pids; [ -n \"\$u\" ] && kill -CONT \$u; touch stop; sleep 3; }; rm -f pos.txt; (EXTRA=\"$EXTRA\" NOFLOPPY=$NOFLOPPY STATE=$1 JIT=${JIT:-1} WARP=${WARP:-0} setsid nohup ./boot.sh ${T:-14400} > live.log 2>&1 < /dev/null &); sleep ${BOOT:-$([ -n "$1" ] && echo 6 || echo 16)}; cat live.log pids"

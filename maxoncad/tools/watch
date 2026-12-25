@@ -1,0 +1,9 @@
+FailAt 30
+Lab loop
+C:Wait 1
+If EXISTS SYS:cmd/go
+  C:Copy SYS:cmd/go RAM:job
+  C:Delete >NIL: SYS:cmd/go
+  Run >NIL: Execute RAM:job
+EndIf
+Skip loop BACK

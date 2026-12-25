@@ -1,0 +1,1 @@
+rsync -rq -e "ssh -o ClearAllForwardings=yes -o ControlPath=$HOME/tmp/maxoncad-learn/work/ssh.sock" ~/tmp/maxoncad-learn/probe/ $EMU_HOST:tmp/maxoncad-learn/sys/MaxonCAD/test/

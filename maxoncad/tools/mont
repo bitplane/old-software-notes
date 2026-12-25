@@ -1,0 +1,14 @@
+#!/bin/bash
+# mont OUT A B ... - joins pictures in work/ into one, two across (COLS=n), cut with BOX=x,y,x2,y2
+cd ~/tmp/maxoncad-learn/work; ulimit -v 1500000; python3 - "$@" <<'E'
+import sys,os
+from PIL import Image
+o,*n=sys.argv[1:]; b=os.environ.get('BOX'); C=int(os.environ.get('COLS','2'))
+import os.path as q
+n=[x for x in n if q.exists(x+".png")]
+i=[Image.open(x+'.png').convert('RGB') for x in n]
+if b: i=[x.crop(tuple(map(int,b.split(',')))) for x in i]
+w=max(x.width for x in i); H=max(x.height for x in i); c=Image.new('RGB',((w+4)*min(C,len(i)),(H+4)*((len(i)+C-1)//C)),(255,0,255))
+for k,x in enumerate(i): c.paste(x,((k%C)*(w+4),k//C*(H+4)))
+c.save(o+'.png')
+E

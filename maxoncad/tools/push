@@ -1,0 +1,3 @@
+#!/bin/bash
+# push FILE... - copies scripts to the work folder on the emulator machine; pull PATTERN fetches pictures
+cd ~/tmp/maxoncad-learn; rsync -q -e "ssh -o ClearAllForwardings=yes -o ControlPath=$PWD/work/ssh.sock" "$@" $EMU_HOST:tmp/maxoncad-learn/
