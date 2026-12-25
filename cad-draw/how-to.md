@@ -47,6 +47,7 @@ CAD/DRAW is a 2D drawing program for Windows 3.1 by TommySoftware, Berlin. We us
 - F8 opens a window for the next point: absolute, relative or polar, and a radius or an angle where one is wanted. It has nine buttons for the corners, edge middles and centre of the sheet.
 - Alt+Backspace takes back, Ctrl+Backspace repeats. Ctrl+Insert and Shift+Insert copy and paste.
 - F7 makes a copy instead of moving, turning or mirroring. It stays on until pressed again.
+- **Select** goes by the frame around a shape. A click anywhere in the frame picks it, and where frames overlap it can be the wrong one.
 - **Outline:** start point, then Polyline or Bézier chain. Right-click: New contour, Polyline, Bézier chain, Accept, Return, Cancel. A Bézier piece takes control point, control point, end. With "Tangent, equal" or "any" in its parameters, the same clicks mean something else, see `tangeq` in the drawings.
 - **Fill:** Mode field, Both, then the background colour. A solid fill takes the background colour, not the foreground.
 - **Hatch:** select, then Union. Intersection and Difference need some shapes in the second kind of selection, or they do nothing useful.
@@ -57,14 +58,15 @@ CAD/DRAW is a 2D drawing program for Windows 3.1 by TommySoftware, Berlin. We us
 ## 5. Traps
 
 1. **Scale and origin are lost on opening** unless MPI was ticked at saving and is ticked again at loading. Dimensions work themselves out again, so 4609.77 at 1:50 turns into 92.2.
-2. Lines all look thin until Display modes is set to Line width: Original. That setting isn't kept in the drawing.
+2. Lines all look thin until Display modes is set to Line width: Original. That setting is kept in the `.MPI` file, not in the drawing.
+   The MPI box remembers its last state while the program runs, so look before clicking it. The scale is only lost after a new start.
 3. After changing scale or units it warns that the grid may not be sensible. Choose Edit, Off or Ignore.
 4. Space redraws, but in an open window it presses the marked button. Close first.
 5. Colours go from 0 to 100.
 6. A new fill covers what's below. Draw spars, edges and labels last.
 7. Round and Chamfer want exactly two single lines. Use Resolve on a rectangle first.
 8. A hidden layer can't be the chosen one.
-9. Text turns into loose lines, ungrouped. Select them right away and group them.
+9. Shapes hatched together get one hatch, which doesn't join a group with only one of them. Text turns into loose lines, ungrouped. Select them right away and group them.
 10. After mirroring with F7, only the copy is selected. Select both before hatching.
 11. Selecting and unselecting leaves white gaps. Press Space.
 12. Polylines are never filled.
