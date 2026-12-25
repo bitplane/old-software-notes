@@ -14,6 +14,7 @@ Scripts that ran CC-SURVeyor 4 on a hidden display and checked its sums. `EMU_HO
 | `check.py` | compares the points in the saved surveys with those sums. `python3 check.py ../drawings` needs the file names in capitals |
 | `dxf.py` | lists what is in a DXF file of CC-PLOT |
 | `contours.py` | writes `CONTOURS.NET` and `CONTOURS.TIC` by hand |
+| `film/` | the film: `take.sh` starts `drive.txt`, which does all the work and times it by the voice, with `recorder.py` filming. `cut.py` puts the film together and `checkfilm.py` measures it |
 | `draw/` | what made the surveys in `../drawings`. `practice` is the practice piece, `plots` plots and exports every survey, `reopen` opens each from its file and compares the pictures |
 
 `SPEED=1` gives the keys the pace of a hand. 12 was used for the test surveys.

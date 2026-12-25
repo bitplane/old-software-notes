@@ -1,0 +1,90 @@
+# drive.txt - the whole film's work in one go, timed by the voice. V() says when a sentence starts, till() waits for a moment in it, rate() says how much faster the film shows what follows (0 leaves it out), view() how close the picture is
+import json,subprocess
+VL=json.load(open(D+'/voice/list.json')); key=s.key; pick=s.pick; esc=s.esc; quiet=s.quiet
+C=dict(k=0,film=0.,real=time.time(),vs=0.,ve=0.); RATE=[]; VOICE=[]; VIEW=[]
+FULL=(0,0,720); NUM=(0,96,504); NUM2=NUM; HELP=(135,58,410); BAR=(280,156,440); CAP=(0,156,440); SAVE=(0,0,688); MODS=(300,0,420); LIST=(330,40,390)
+WHOLE=(0,0,640); STAKE=(300,0,320); GATE=(20,225,300); LAST=(410,60,220); MID=(170,70,120)
+def ft():
+    n=time.time(); return C['film']+((n-C['real'])/C['k'] if C['k'] else 0)
+def rate(k): f=ft(); C.update(film=f,real=time.time(),k=k); RATE.append((C['real'],f,k))
+def wait(f):
+    if C['k']: time.sleep(max(0,(f-ft())*C['k']))
+def V(i,gap=.2):
+    wait(C['ve']+gap); C['vs']=ft(); 
+    if C['vs']-C['ve']>1.2 and VOICE: print('  silence %.1f before %s'%(C['vs']-C['ve'],i),flush=True)
+    C['ve']=C['vs']+VL[i]; VOICE.append((i,round(C['vs'],3)))
+def L(i,gap=.4): print('= %s %.1f'%(i,ft()),flush=True); V(i+'.0',gap)
+def till(x): wait(C['vs']+x)
+def end(x=0): wait(C['ve']+x)
+def at(x,*a): till(x); say(*a)
+def view(v,ease=.5): VIEW.append((round(ft(),3),v,ease))
+def faster(k):
+    old=C['k']
+    if 0<old<k: rate(k)
+    return old
+def say(*a): o=faster(1.25); s.say(*a); C['k']!=o and rate(o)
+def menu(sub,item):
+    """opens a menu, goes to the item by its letter, the capital one in its name, and presses Return"""
+    for _ in range(6):
+        s.key('Escape'); time.sleep(.1)
+        if s.bar() is None and 'Select Function' in '\n'.join(lines()): break
+    s.key(sub); quiet(.15); c=[q for q in item if q.isupper()][0].lower(); o=faster(1.3); time.sleep(.25)
+    for q in [c]*4+['Down']*30:
+        if (s.bar() or '').startswith(item): break
+        s.key(q); quiet(.1)
+    else: raise Problem(f'no {item} in {sub}')
+    time.sleep(.3); s.key('Return'); quiet(.2); C['k']!=o and rate(o)
+def film():
+    rate(1); C['ve']=ft()+.3
+    L('a2'); till(1.6); key('f'); V('a2.1'); till(.3); key('Escape'); quiet(.2); key('c'); till(2.4); key('Escape'); quiet(.2); key('r'); V('a2.2'); till(.8); key('Escape'); quiet(.2)
+    L('a3'); till(.3); key('f'); quiet(.2)
+    for _ in range(9):
+        if s.bar().startswith('Capacity'): break
+        key('Down'); quiet(.1)
+    view(CAP); key('Return'); V('a3.1'); end(); esc(2); view(FULL)
+    L('b1'); V('b1.1'); till(1.4); view(BAR); end(-.2); view(FULL); V('b1.2'); till(.2); menu('s','Set cur'); till(2.5); pick('BOUNDARY'); time.sleep(.5); esc()
+    L('b2'); rate(2.5); menu('s','reName'); view(LIST); rename('EASEMENT','FENCE'); rename('UTILITY','POSTS'); time.sleep(.6); pick('< OK'); esc(); V('b2.1'); menu('s','linetY'); pick('FENCE'); time.sleep(.6); key('Down'); quiet(.2); rate(1); time.sleep(.3); key('Return'); quiet(.4); time.sleep(.8); esc(2); view(FULL)
+    L('c1'); till(.2); menu('c','Traverse'); V('c1.1'); view(NUM); at(1.8,1); V('c1.2'); V('c1.3'); at(.3,1000); at(1.5,1000)
+    L('c2'); till(.4); key('F1'); quiet(.15); view(HELP,1.0); quiet(.3); shot('help'); V('c2.1',.35); V('c2.2',.35); end(.3)
+    V('c3.0',.3); print('= c3'); view(NUM); key('Escape'); quiet(.2); at(.95,1); at(1.75,'10.30'); V('c3.1'); V('c3.2'); at(.8,'104.5'); at(2.2,2)
+    L('c4'); V('c4.1'); at(.2,'-'); V('c4.2'); at(.2,58); at(2.6,190); V('c4.3'); at(.9,3); V('c4.4'); till(.5); say(4)
+    L('c5'); at(.1,0); key('Return'); quiet(); rate(1.8); say('322.4',5); rate(1)
+    L('c6'); till(.1); key('F10'); view(WHOLE,0); quiet(.5); shot('grow'); end(.3); key('Escape'); view(NUM,0); quiet(.2)
+    L('c7',.3); rate(2.5); say(2,'14.15','284.7',6); rate(1); end(-.35); key('F10'); view(WHOLE,0); V('c7.1'); till(1.9); key('Home'); quiet(.5); end(.3); key('Escape'); view(NUM,0); quiet(.2); V('c7.2'); rate(3); say(3,'31.20','172.3',7,4,'81.49',421,8); rate(1); key('F10'); view(WHOLE,0); quiet(.4); key('Home'); quiet(.5); shot('eight')
+    L('c8',.3); till(.9); view((20,340,130)); V('c8.1'); end(.1); view(WHOLE); time.sleep(.2); rate(2); key('Escape'); view(FULL,0); quiet(.2); esc(2); rate(1); V('c8.2'); menu('c','Inverse'); view(NUM); say(8,1); time.sleep(.2); V('c8.3'); shot('miss'); V('c8.4'); end(.2); view(FULL); esc(2)
+    L('c9',.35); rate(1.6); menu('e','Delete'); say(8,8); rate(1); V('c9.1'); end(-.4); esc(2); rate(1.3); menu('c','Inverse'); rate(1); V('c9.2'); at(.8,7); say(1); till(2.5); key('F10'); view(WHOLE,0); quiet(.5); time.sleep(.9); key('Escape'); view(FULL,0); quiet(.15)
+    rate(0); esc(2); key('Alt_L+l'); quiet(.3); rate(1)
+    L('d1',.35); V('d1.1'); V('d1.2'); till(2.6); menu('c','Area'); till(4.4); menu('c','Inverse'); view(NUM2); say(1,2); V('d1.3'); at(1.0,'-3'); rate(2.4); say(4,5,6,7,1); rate(1)
+    L('d2',.35); till(.3); key('F4'); quiet(.3); shot('area'); V('d2.1'); V('d2.2'); V('d2.3'); end(.4); view(FULL); esc(2)
+    L('e1',.45); end(-.3); key('F10'); view(WHOLE,0); V('e1.1'); end(.3); key('Escape'); view(FULL,0); quiet(.2); V('e1.2'); menu('c','Inverse'); view(NUM2); till(2.4); say(1); V('e1.3'); rate(1.6); say(2,'-3',4,5,1); end(-1.0); rate(1); key('F4'); quiet(.3); time.sleep(.2)
+    L('e2',.3); V('e2.1'); end(.4); view(FULL); esc(2)
+    rate(0); key('Alt_L+l'); menu('s','Set cur'); pick('FENCE'); quiet(.4); esc(); rate(1)
+    L('e3',.35); till(.3); menu('r','area/Rot'); view(NUM); V('e3.1',.3); at(2.7,1); V('e3.2',.35); at(.8,5); V('e3.3',.45); at(.5,5); V('e3.4',.45); at(2.1,5); till(2.75); say(6)
+    L('e4',.6); at(.3,34970); at(2.3,9); time.sleep(1.2); shot('nine'); view(FULL); esc(2)
+    key('F10'); view(WHOLE,0); L('e5',.3); V('e5.1'); till(2.3); view(STAKE,.8); V('e5.2'); end(.3); view(WHOLE); time.sleep(.6); key('Escape'); view(FULL,0); quiet(.2)
+    rate(0); esc(2); menu('s','Set cur'); pick('POSTS'); quiet(.4); esc(); rate(1)
+    L('f1',.35); V('f1.1'); menu('u','Station line'); view(NUM); rate(2.2); say(1,0,5,1,9); rate(1); V('f1.2'); rate(1.5); say('a',25,'523.4'); rate(1.9); say(0,0,25,11); rate(1); time.sleep(.1)
+    key('F10'); view(WHOLE,0); L('f2',.4); V('f2.1'); till(.3); view(LAST,.8); V('f2.2'); end(.2); view(WHOLE); time.sleep(.6); key('Escape'); view(FULL,0); quiet(.2); rate(0); esc(3); rate(1)
+    L('f3',.3); V('f3.1'); view(BAR); till(.7); key('Alt_L+p'); end(-.3); view(FULL); V('f3.2'); till(.4); menu('u','Radial stake'); view(NUM)
+    L('f4',.4); at(.75,1); at(2.1,2); V('f4.1'); rate(1.6); say(11,30,600); rate(1); quiet(.4); V('f4.2'); end(.4); view(FULL)
+    rate(0); esc(3); menu('c','Area'); key('Alt_L+l'); quiet(.3); rate(1)
+    L('g1',.35); V('g1.1'); menu('c','Inverse'); view(NUM2); rate(3); say(1,2,'-3',4,5,9,1); key('F4'); quiet(.3); esc(2); menu('c','Inverse'); say(1,9,6,7,1); key('F4'); quiet(.3); rate(1); time.sleep(.3)
+    L('g2',.35); V('g2.1'); shot('halves'); end(.5); esc(2)
+    view(SAVE); L('h1',.6); rate(1.7); menu('f','Save'); say('FIELD'); quiet(.2); rate(1); V('h1.1'); view(FULL); V('h1.2'); till(.5); key('m'); view(MODS); quiet(.2); V('h1.3'); end(.1); view(SAVE); time.sleep(.6)
+    for _ in range(5):
+        if s.bar().startswith('Plot'): break
+        key('Down'); quiet(.1)
+    key('Return'); quiet(.2); time.sleep(.3); key('Escape'); rate(3); time.sleep(1.5); quiet(.8); rate(1); view(FULL)
+    key('F10'); view(WHOLE,0); quiet(.3); L('h2',.3); till(.6); view((90,150,300),.8); V('h2.1'); end(.2); view(WHOLE); time.sleep(.5); key('Escape'); view(FULL,0); quiet(.2); V('h2.2'); rate(2.4); menu('s','Change'); pick('CONTROL',key='Up'); time.sleep(.3); say(3,3); esc(3); menu('p','Layer disp'); pick('CONTROL',key='Up'); time.sleep(.6); esc(1); rate(1); key('F10'); view(WHOLE,0); quiet(.3); time.sleep(.8); L('h3',.3); till(.5); key('Escape'); view(FULL,0); quiet(.2); menu('p','Scale'); at(2.2,80); V('h3.1'); rate(1.8); menu('p','Origin'); pick('A ',key='Up'); view(WHOLE,0); quiet(.4); rate(1)
+    for _ in range(3): key('Next'); quiet(.3); time.sleep(.15)
+    end(-.2); key('space'); view(FULL,0); quiet(.3); V('h3.2'); menu('p','plot to File'); time.sleep(1.0); shot('plf'); end(.2); rate(3); key('y'); quiet(.8); time.sleep(.6); esc(); rate(1); view(SAVE)
+    L('h4',.4); till(1.3); menu('f','Save ccc'); key('Return'); quiet(.4); shot('ow'); key('y'); quiet(.5); V('h4.1'); till(.6); menu('f','Save dxf'); V('h4.2'); till(.3); pick('Object'); quiet(.3); rate(2.2); say(2); quiet(.2); key('Return'); quiet(.6); rate(1); view(FULL); 
+    key('F10'); view(WHOLE,0); quiet(.3); key('Home'); quiet(.4); shot('final'); V('h4.3',.2); till(.1); view((60,100,240),.7); V('h4.4'); view(WHOLE); L('h5',.5); V('h5.1')
+    L('h6',.6); till(.7); view(GATE,.8); till(2.4); view(STAKE,1.2); V('h6.1',.75); view(WHOLE,1); V('h6.2',.3); end(.5)
+def rename(old,new): pick(old); time.sleep(.2); key('Alt_L+c'); say(new); quiet(.3)
+quiet(1); s.toggles('L'); quiet(1); subprocess.run(['rm','-f',D+'/rec/stop'])
+R=subprocess.Popen(['python3',D+'/recorder.py',NAME],cwd=D); time.sleep(1.5); ok=False
+try: film(); ok=True; time.sleep(1.5)
+finally:
+    F=ft(); rate(0); open(D+'/rec/stop','w').close(); R.wait(60); json.dump(dict(ok=ok,length=F,t0=float(open(f'{D}/rec/{NAME}.t0').read()),rate=RATE,voice=VOICE,view=VIEW),open(f'{D}/rec/{NAME}.json','w')); print('OK' if ok else 'BROKE','film %d:%04.1f'%divmod(F,60))
+s.log()

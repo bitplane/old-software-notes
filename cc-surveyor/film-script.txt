@@ -1,0 +1,34 @@
+# chapter|id|line|extra seconds
+The job|a1|A field is being shared, half each, with a fence between. It has to start at the gate post. I'm putting it up, so I need to know where it comes out on the far side, and where every post goes.|0
+The job|a2|This is CC-SURVeyor four, for DOS, from nineteen ninety. You type in what was measured on the ground, and it works out the rest. The field is made up.|0
+The job|a3|It's the shareware copy, and that stops at ninety-nine points. This job takes fewer than thirty.|0
+Layers|b1|Do the layers first. If you don't pick one, everything goes on layer one, and that draws dark blue on black. Go to Settings, Set current layer, and pick Boundary.|0
+Layers|b2|Two more get names of their own, one for the fence and one for the posts. And the fence gets a dashed line.|0
+Around the field|c1|Cogo, Traverse, and go around the field. Every corner has a number, and one is the gate post. Where you put it is up to you. A thousand north and a thousand east will do.|0
+Around the field|c2|A bearing starts out facing north or south, and says how far to turn toward east or west. One is north and east. Two is south and east, three is south and west, and four is north and west.|0
+Around the field|c3|So this is one, and ten point three oh. That means ten degrees and thirty minutes, not ten and three tenths. Then a hundred and four and a half feet, to corner two.|0
+Around the field|c4|There's a lane along this side, and here it bends. A minus sign makes a curve. Fifty-eight degrees to the right, on a radius of a hundred and ninety feet. The middle of it gets a number, too. That's three.|0
+Around the field|c5|Zero means keep going the way you were headed.|0
+Around the field|c6|F ten shows what you've got so far.|0
+Around the field|c7|Then down the far side. When the field runs off the edge, press Home, and it all fits again. And back along the bottom to the gate post.|0
+Around the field|c8|That last corner ought to be the gate post. I gave it a number of its own, eight, to see how close it comes. Inverse, from eight to one. It misses by an inch and a half. For a fence, that'll do.|0
+Around the field|c9|So number eight can go. Delete doesn't ask if you're sure, and there's no undo. Then run the last side from seven to one.|0
+How big it is|d1|Now the area. Inverse goes around the corners again. The program has been adding up area all along, so pick Area first, to set it back to zero. For the curve, type minus three.|0
+How big it is|d2|F four gives the answer. A hundred and forty-two thousand, five hundred and sixty-nine square feet. That's a little over three and a quarter acres. So half is seventy-one thousand, two hundred and eighty-five.|0
+The cut|e1|One command cuts off as many square feet as you ask for. But it only cuts a triangle, and this field has six corners and a curve. So measure a piece that's sure to be in the first half. That's up the lane to corner five, and straight back.|0
+The cut|e2|Thirty-six thousand, three hundred and fifteen. That's short of half by thirty-four thousand, nine hundred and seventy, and that's the triangle.|0
+The cut|e3|Road and lot, area Rotate. The fence swings on the gate post, so the pivot is one. The other end is five. Code five takes a bearing that's already there. The new corner has to be on the side from five to six.|0
+The cut|e4|Type in the square feet, and call the new corner nine.|0
+The cut|e5|That's the fence. It's five hundred and twenty-three feet long, and it comes out a hundred and thirty-six and a half feet down from corner five. You can find that with a tape.|0
+The posts|f1|The posts go twenty-five feet apart. Utility, Station line, from one toward nine. Start at twenty-five, stop where the fence stops, and number them from eleven.|0
+The posts|f2|That makes twenty posts. From the last one to the far side is only twenty-three feet and some. A short step at the end does no harm.|0
+The posts|f3|Whoever sets the posts needs a list. With Alt P, everything goes to the printer from here on. Then it's Utility, Radial stakeout.|0
+The posts|f4|Stand at the gate post, sight on corner two, and turn right. It's the same angle for all of them, since the fence starts where you're standing. The distance goes up by twenty-five each time.|0
+Checking it|g1|Before anybody digs, check it. Go around the half by the lane, and then around the other one.|0
+Checking it|g2|Seventy-one thousand, two hundred and eighty-four point seven, both times. That's a little over an acre and six tenths apiece.|0
+The plot|h1|Save it. The plot is made in the other half of the program. That's under Modules, and it takes the field along. Balance and Contour were sold separately, so they're on the menu, but not in this copy.|0
+The plot|h2|Point three is only the middle of the curve. There's nothing there in the field. So put it on a layer by itself, and turn that one off.|0
+The plot|h3|Eighty feet to the inch fits the smallest sheet. Page Down until you see the frame, and press the space bar. Plot to File writes it for a pen plotter.|0
+The plot|h4|Three is on another layer now, so save it once more. The D X F file is for other drawing programs. Pick Object, and the colors and the dashes go along. The curve is still a curve. What you turned off is left out.|0
+The plot|h5|This is good enough to put up a fence. A legal boundary takes a surveyor.|0
+The plot|h6|The fence runs from the gate post to a stake a hundred and thirty-six and a half feet down from corner five, with twenty posts between, and it's half each.|1.5

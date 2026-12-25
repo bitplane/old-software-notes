@@ -3,7 +3,7 @@
 CC-SURVeyor is a land-surveying program for MS-DOS by CIVILcomp. We used the shareware version, CC-COGO and CC-PLOT of 13 December 1990, unchanged and with the real date.
 
 - Everything here was tried on the real program, except lines marked **[read only]**, which come from its manual.
-- The feature table is `features.md`, counts and film length are in `size.md`, the files are in `format.md`, and our test surveys are in `drawings/`.
+- The feature table is `features.md`, counts and film length are in `size.md`, the files are in `format.md`, and our test surveys are in `drawings/`. The film's words are in `film-script.txt`, and how it was made is in `film-steps.md`.
 - The guide for users is `docs/cc-surveyor.md` in `oldcad`. It has the commands and the traps in general. This page has what a film maker needs on top.
 
 ## 1. Terms and limits
@@ -66,6 +66,8 @@ This is the practice piece, `drawings/practice.ccc`: a field divided in two equa
 - F10 keeps the view of the last look, also after zooming. Home shows everything again.
 - Layer display switches layers off, separately in COGO and in PLOT. A layer that's off in PLOT is left out of the DXF too.
 - The title screen has a person's name and address on it. Leave it out of a film.
+- While it saves or asks for a file name, the program shows the folder's path in a grey box at the bottom left. Plot to File doesn't.
+- File > Capacity says how many points the copy can hold: 99 here.
 - The DXF was read back with a script of ours, and all points were right.
 
 ## 6. Not tried
