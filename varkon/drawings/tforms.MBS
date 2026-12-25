@@ -1,0 +1,7 @@
+LOCAL GEOMETRY MODULE tforms();
+BEGINMODULE
+  tform_move(#1,vec(0,0,0),vec(30,10,5));
+  tform_rotl(#2,vec(0,0,0),vec(0,0,1),30);
+  tform_mirr(#3,vec(0,0,0),vec(0,1,0),vec(0,0,1));
+  lin_free(#4,vec(0,0,0),vec(50,20,0));
+ENDMODULE

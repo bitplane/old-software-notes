@@ -1,0 +1,6 @@
+#!/bin/bash
+# start [ARGS] - start Varkon in the box on :561; pid in emu.pid
+B=~/tmp/varkon-learn; cd $B; tools/up || exit 1
+p=$(cat emu.pid 2>/dev/null); [ -n "$p" ] && kill -0 $p 2>/dev/null && { echo "running: $p"; exit 1; }
+nice setsid timeout -k 5 ${SECS:-7200} tools/box /bin/bash /varkon.sh xvarkon "$@" -i/w/ini/linux </dev/null >emu.log 2>&1 &
+echo $! > emu.pid; for i in $(seq ${BOOT:-5}); do sleep 1; kill -0 $(cat emu.pid) 2>/dev/null || { echo died; tail -15 emu.log; exit 1; }; done; true

@@ -1,0 +1,7 @@
+LOCAL GEOMETRY MODULE surcyl2();
+BEGINMODULE
+  arc_1pos(#1,vec(30,30),20,10,120);
+  sur_cyl(#2,#1,50,1,vec(10,5,40));
+  lin_free(#3,vec(70,0,0),vec(110,20,0));
+  sur_cyl(#4,#3,-30);
+ENDMODULE

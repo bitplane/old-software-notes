@@ -1,0 +1,6 @@
+#!/bin/bash
+# box CMD... - run a command in the box: 1998 C library as /lib, no network, no home, neutral names from uname. Sees only work/ as /w and the program as /varkon
+B=~/tmp/varkon-learn
+exec bwrap --ro-bind /usr /usr --ro-bind /etc /etc --ro-bind $B/old/lib /lib --ro-bind $B/old/usr /oldusr --symlink usr/lib64 /lib64 --symlink usr/bin /bin \
+ --proc /proc --dev /dev --tmpfs /tmp --bind /tmp/.X11-unix/X561 /tmp/.X11-unix/X561 --bind $B/varkon_1.15B /varkon --bind $B/work /w --ro-bind $B/tools/uname5.so /uname5.so --ro-bind $B/tools/varkon.sh /varkon.sh \
+ --unshare-net --unshare-ipc --unshare-pid --unshare-uts --hostname localhost --die-with-parent --clearenv --setenv PATH /varkon/bin:/usr/bin --setenv HOME /w/home --setenv DISPLAY :561 --setenv USER user --setenv TZ UTC0 --setenv LANG C --chdir /w "$@"

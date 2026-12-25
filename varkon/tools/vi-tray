@@ -1,0 +1,4 @@
+export DISPLAY=:561; W=$(xdotool search --onlyvisible --name '^MBS-Edit' | tail -1); xdotool windowfocus $W; sleep .4
+date +%T; ty() { xdotool type --delay ${D:-120} -- "$1"; xdotool key Return; sleep .2; }
+xdotool type --delay 120 '/BEGIN'; xdotool key Return; xdotool type O; ty '  INT i;'; xdotool type '  INT n;'; xdotool key Escape; xdotool type --delay 120 '/ENDM'; xdotool key Return; xdotool type O
+ty '  n:=trunc(w/40)-1;'; ty '  for i:=0 to n do'; ty '    arc_1pos(#20,vec(w/2+(i-n/2)*40,10),4);'; xdotool type --delay 120 '  endfor;'; xdotool key Escape; sleep .5; date +%T; import -window $W shots/vi.png

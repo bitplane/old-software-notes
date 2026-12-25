@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<openbox_config xmlns="http://openbox.org/3.4/rc">
+<focus><focusNew>yes</focusNew><followMouse>no</followMouse></focus>
+<placement><policy>Smart</policy></placement>
+<theme><name>Clearlooks</name></theme>
+<desktops><number>1</number><popupTime>0</popupTime></desktops>
+<keyboard/>
+<applications>
+<application title="Input"><position force="yes"><x>4</x><y>420</y></position><focus>yes</focus></application>
+<application title="Select*"><position force="yes"><x>4</x><y>420</y></position><focus>yes</focus></application>
+<application title="Alternative*"><position force="yes"><x>4</x><y>620</y></position><focus>yes</focus></application>
+</applications>
+</openbox_config>

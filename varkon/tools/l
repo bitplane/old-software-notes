@@ -1,0 +1,5 @@
+#!/bin/bash
+# l "SCRIPT" [CROP] - from the laptop: run g, fetch the picture as shots/now.png, list the windows and any new error output
+mkdir -p ~/tmp/varkon-learn/shots
+ssh EMU_HOST "cd ~/tmp/varkon-learn; D=${D:-.25} tools/g \"$1\" now $2; p=\$(cat emu.pid); kill -0 \$p 2>/dev/null || echo 'NOT RUNNING'; DISPLAY=:561 xwininfo -root -tree | grep -E '^ +0x[4-9a-f][0-9a-f]{5,} \"' | sed 's/^ *0x\([0-9a-f]*\) /\1 /;s/: (.*) */ /' ; tail -n +4 emu.log | grep -v -E 'preload|ld.so.cache' | tail -5" 2>/dev/null
+scp -q EMU_HOST:tmp/varkon-learn/shots/now.png ~/tmp/varkon-learn/shots/now.png 2>/dev/null

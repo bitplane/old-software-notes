@@ -1,0 +1,18 @@
+#!/bin/bash
+# g "SCRIPT" [PICTURE [CROP]] - mouse and keys on :561, a word at a time (_ is a space in text), then a picture to shots/
+# c:X,Y click  3:X,Y right click  m:X,Y move  t:TEXT type  k:KEY key  w:SEC wait
+# n:N click item N of the menu  p:X,Y click at X,Y in the drawing  o:NAME click Ok (or n for Reject) in the Input window
+# v:N choose the Nth view in the View window (row by row)
+# i:A|B|C fill the fields of the Input window and press Ok
+cd ~/tmp/varkon-learn; export DISPLAY=:561; D=${D:-.25}
+input() { for _ in $(seq 40); do W=$(xdotool search --onlyvisible --name '^Input$' 2>/dev/null | tail -1); [ -n "$W" ] && break; sleep .1; done
+ [ -z "$W" ] && { echo "no Input window at $a"; exit 1; }; xdotool windowmove $W 4 420 windowraise $W windowfocus $W; sleep .15; eval $(xdotool getwindowgeometry --shell $W); X=5; Y=442; }
+at() { xdotool mousemove $1 $2; sleep .08; xdotool click ${3:-1}; }
+for a in $1; do v=${a#*:}; case $a in c:*) at ${v/,/ };; 3:*) at ${v/,/ } 3;; m:*) xdotool mousemove ${v/,/ };; n:*) at 50 $((63+25*(v-1)));;
+ p:*) at $((291+${v%,*})) $((27+${v#*,}));;
+ t:*) xdotool type --delay 25 -- "${v//_/ }";; k:*) xdotool key $v;; w:*) sleep $v;;
+ v:*) at 316 143; for _ in $(seq 30); do W=$(xdotool search --onlyvisible --name '^View$' 2>/dev/null | tail -1); [ -n "$W" ] && break; sleep .1; done; sleep .2; X=$(xwininfo -id $W | sed -n "s/.*Absolute upper-left X: *//p"); Y=$(xwininfo -id $W | sed -n "s/.*Absolute upper-left Y: *//p"); at $((X+34+64*((v-1)%2))) $((Y+21+30*((v-1)/2)));;
+ i:*) input; n=0; IFS='|' read -ra F <<<"$v"; for f in "${F[@]}"; do at $((X+100)) $((Y+58+48*n)); sleep .1; [ "$f" != = ] && { xdotool key End; xdotool key --delay 8 $(yes BackSpace | head -${BS:-24}); xdotool type --delay 20 -- "${f//_/ }"; }; n=$((n+1)); sleep .1; done; at $((X+32)) $((Y+HEIGHT-19));;
+ o:*) input; at $((X+32)) $((Y+HEIGHT-19));; r:*) input; at $((X+86)) $((Y+HEIGHT-19));;
+ *) echo "? $a"; exit 1;; esac; sleep $D; done
+[ -n "$2" ] && { sleep .3; import -window root ${3:+-crop $3 +repage} -colors 64 png8:shots/$2.png; }; true

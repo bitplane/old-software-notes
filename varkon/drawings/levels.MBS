@@ -1,0 +1,7 @@
+LOCAL DRAWING MODULE levels();
+BEGINMODULE
+  lin_free(#1,vec(10,10),vec(60,15):LEVEL=0);
+  lin_free(#2,vec(10,20),vec(70,25):LEVEL=1);
+  lin_free(#3,vec(10,30),vec(80,35):LEVEL=250);
+  lin_free(#4,vec(10,40),vec(90,45):LEVEL=1999);
+ENDMODULE

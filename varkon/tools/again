@@ -1,0 +1,12 @@
+#!/bin/bash
+# again NAME... - after a restart of the program open each saved job from save/NAME, take a picture (again/NAME.png), leave without saving, and check that the three files are unchanged
+cd ~/tmp/varkon-learn; export DISPLAY=:561; mkdir -p again; J=work/app/test/job
+for N; do A=""; [ -e save/$N/$N.RIT ] && A="-r"
+ cp save/$N/$N.* $J/; tools/run $N $A >/dev/null; sleep .8
+ W=$(xdotool search --onlyvisible --name '^VARKON-3D' | tail -1); [ -z "$W" ] && { import -window root -colors 32 png8:again/$N-bad.png; echo "$N: did not open"; tools/stop; continue; }
+ import -window $W -colors 32 png8:again/$N.png
+ if [ -n "$A" ]; then M="n:8 n:5 n:2"; else M="n:10 n:7 n:2"; fi
+ xdotool windowfocus $W; D=.3 tools/g "k:Tab $M"; p=$(cat emu.pid); for i in $(seq 25); do kill -0 $p 2>/dev/null || break; sleep .2; done
+ kill -0 $p 2>/dev/null && { echo "$N: still open"; import -window root -colors 32 png8:again/$N-stuck.png; tools/stop; }
+ for x in save/$N/$N.*; do [ -e $J/$(basename $x) ] || continue; cmp -s $x $J/$(basename $x) || echo "$N: $(basename $x) changed by opening"; done
+done; echo done

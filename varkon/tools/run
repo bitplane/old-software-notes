@@ -1,0 +1,3 @@
+#!/bin/bash
+# run NAME [EXTRA ARGS] - start Varkon with job NAME of the project "test" and wait until its drawing window is up
+cd ~/tmp/varkon-learn; tools/stop; N=$1; shift; BOOT=1 tools/start test $N "$@"; for i in $(seq 40); do sleep .2; DISPLAY=:561 xdotool search --onlyvisible --name "^VARKON-3D" >/dev/null 2>&1 && break; done; sleep ${W:-.7}; tail -n +4 emu.log | grep -v -E 'preload|ld.so.cache'; true

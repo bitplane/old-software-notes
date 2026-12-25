@@ -1,0 +1,4 @@
+LOCAL GEOMETRY MODULE linepen();
+BEGINMODULE
+  lin_free(#1,vec(10,20,5),vec(90,60,35):PEN=5);
+ENDMODULE

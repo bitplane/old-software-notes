@@ -1,0 +1,3 @@
+#!/bin/bash
+# lib NAME... - compile mbs/lib_NAME.MBS as a part, and put it in the project's part folder
+cd ~/tmp/varkon-learn; mkdir -p work/p; for n; do cp mbs/lib_$n.MBS work/p/$n.MBS; timeout 30 tools/box /bin/bash /varkon.sh bash -c "cd /w/p && mbsc $n" 2>&1 | grep -E 'errors|E :|=>'; cp work/p/$n.MBO work/app/test/lib/; done

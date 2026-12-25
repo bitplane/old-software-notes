@@ -1,0 +1,6 @@
+#!/bin/bash
+# pic [WIDTH] - on the laptop: shots/now.png made small, as a.png
+python3 -I - ${1:-800} <<'P'
+import sys, os; from PIL import Image
+p=os.path.expanduser('~/tmp/varkon-learn/'); w=int(sys.argv[1]); Image.open(p+'shots/now.png').convert('RGB').crop((0,0,1200,790)).resize((w,w*79//120)).save(p+'a.png')
+P

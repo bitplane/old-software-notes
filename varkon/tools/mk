@@ -1,0 +1,16 @@
+#!/bin/bash
+# mk "ARGS" NAME... - from mbs/NAME.MBS: compile, start the job, let the program draw it, fit (view steps in $STEPS), keep the picture, save all, exit. Files end up in save/NAME/
+# ARGS are for xvarkon, such as "-DRAWING -LOCAL"
+cd ~/tmp/varkon-learn; export DISPLAY=:561; A=$1; shift; J=work/app/test/job
+for N; do
+ out=$(tools/mbsc mbs/$N.MBS); grep -q "No compiler detected errors" <<<"$out" || { echo "$N: compile failed"; echo "$out"; continue; }
+ mkdir -p old-jobs; for x in JOB MBO RES LOG; do [ -e $J/$N.$x ] && mv $J/$N.$x old-jobs/$N.$x; done; cp work/c/$N.MBO $J/
+ tools/run $N $A; for i in $(seq 20); do xdotool search --onlyvisible --name '^Alternative' >/dev/null 2>&1 && break; sleep .2; done
+ D=.2 tools/g "c:133,237 w:${RUN:-1}"
+ e=$(xdotool search --onlyvisible --name 'ERROR' 2>/dev/null | tail -1); [ -n "$e" ] && { import -window $e shots/$N-error.png; echo "$N: ERROR window, see shots/$N-error.png"; [ -n "$KEEP" ] && exit 1; xdotool windowfocus $e key Return; sleep .5; }
+ e=$(xdotool search --onlyvisible --name '^Listing' 2>/dev/null | tail -1); [ -n "$e" ] && { xdotool windowraise $e; sleep .3; import -window $e shots/$N-listing.png; echo "$N: stopped with a listing, see shots/$N-listing.png"; }
+ D=.3 tools/g "c:316,55 w:.4 $STEPS"
+ W=$(xdotool search --onlyvisible --name '^VARKON-3D' | tail -1); import -window $W -colors 32 png8:shots/$N.png; [ -n "$KEEP" ] && exit
+ D=.35 tools/g "n:10 n:7 n:1"; p=$(cat emu.pid); for i in $(seq 25); do kill -0 $p 2>/dev/null || break; sleep .2; done; kill -0 $p 2>/dev/null && { echo "$N: did not exit"; import -window root -colors 64 png8:shots/$N-stuck.png; exit 1; }
+ mkdir -p save/$N; for x in JOB MBO RES; do cp $J/$N.$x save/$N/; done; ls -l save/$N | awk -v n=$N 'NR>1{printf "%s %s  ",$5,$9}END{print ""}'
+done
