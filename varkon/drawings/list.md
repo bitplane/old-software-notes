@@ -12,7 +12,7 @@ Only here, and not in the test data:
 
 | Program | What's in it |
 |---|---|
-| `d2base` | the shapes that the first tests of a flat job started from |
+| `d2base` | the five-sided outline of `hatch`, without the hatch |
 | `levels` | the four lines of `levelset`, before the levels got names |
 | `lines2` | two lines in space |
 | `linepen`, `linelev`, `linedash`, `linecent`, `lineblnk` | the line of `line` with one thing changed: pen, level, dashed, dash-dot, hidden |
