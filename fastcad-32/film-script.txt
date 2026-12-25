@@ -1,0 +1,26 @@
+# chapter|id|line|extra seconds
+Fifteen trees|a1|A school has fifteen classrooms, and it wants an apple tree for each one. Before any get ordered, a plan has to show whether fifteen will fit, and how many to get of each kind.|0
+Fifteen trees|a2|This is FastCAD 32, for Windows. The year is nineteen ninety-eight.|0
+The ground|b1|Units is set to feet, so you type feet. BOX, and two corners. The plot is ninety-six by seventy-two.|0
+The ground|b2|A creek cuts off one corner. SPLINE bends a curve along your clicks. It passes near them, not through them. OFFSET lays the other bank, five feet away.|0
+The ground|b3|MPOLY2 makes one solid shape out of loose lines. Here the ends are open, so it runs straight across from one end to the other. Nobody's creek looks like that.|0.5
+The ground|b4|Take it back, and close both ends with a line. Type E P T ahead of each click, and you get the exact end. Now it fills between the banks.|0
+The ground|b5|The fence goes from one gate post, all the way around to the other. I made that line style ahead of time, eight-foot lengths with a gap. The gate is twelve feet, and the arc is the room it needs to swing.|0
+The tree|c1|The tree gets drawn close up. SPOLY is a smooth curve that closes. In and out, eighteen clicks, and that's the crown. It comes to fourteen feet wide. On a row of eighteen, that leaves four feet between branches.|0
+The tree|c2|Put seven circles on it, and use MPOLY2 again. Eight clicks this time, one for each piece. The outside is the edge, and the circles turn into holes.|0
+The tree|c3|Next, a plain disk in color thirty-one. That one means no color of its own. FRONT brings the leaves forward, and the disk shows through as apples.|0
+The tree|c4|ATTRIBM puts a blank under the tree, with a question to go with it. Which kind? Then DEFSYM takes it all in as a symbol. It goes off the sheet, and into the drawing's list.|0
+The rows|d1|These are semi-dwarf trees. They want eighteen feet in the row. I'm leaving twenty-four between rows, and twelve along the fence and the creek.|0
+The rows|d2|The grid can have those same numbers. Eighteen across, twenty-four up, starting twelve in from the corner. With Snap on, every tree lands on its spot.|0
+The rows|d3|Pick yellow, and place one. There's the question. Golden Delicious. The apples and the name both come in yellow.|0
+The rows|d4|An apple tree needs pollen from another kind. Golden and Red Delicious will do that for each other, so every Red gets a Golden next to it.|0
+The rows|d5|Winesap takes pollen, but its own is no good. So each one stands next to a Golden and a Red.|0
+The rows|d6|Three spots are too close to the water, and they stay empty. That leaves twelve trees. It's three short.|0.5
+More room|e1|Put some sizes on. DIMH takes two points, and a place for the line. Ninety-six feet over all. Twelve to the first trunk, and eighteen to the second.|0
+More room|e2|There's more field to the east. STRETCH wants a window over the end that moves. The grass, the fence and the end of the dimension are all in it. Move that eighteen feet, and the ninety-six turns into a hundred and fourteen.|0.5
+More room|e3|That makes one more column. A Golden at the bottom, a Red at the top, and a Winesap in the middle, so it has one of each beside it. Fifteen.|0
+More room|e4|DIMV does the ones that go up. Now there's a size for every hole that has to be dug.|0
+The order|f1|EXTRACT lists every answer you gave, one to a line. It won't total them, so do that yourself. Five Golden, and one farther down. That's six.|0
+The order|f2|Four Red and one is five. Three Winesap and one is four. Six, five and four make fifteen.|0
+The order|f3|The creek took that corner, but there's room in it for the numbers. Same colors as the apples, so it's easy to check. Then a title.|0
+The order|f4|Fifteen will fit, if the school gives up eighteen more feet of field. The nursery gets those three numbers. And ask for semi-dwarf, or the spacing is wrong.|1

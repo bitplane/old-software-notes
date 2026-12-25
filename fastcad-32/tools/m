@@ -22,6 +22,7 @@ for a in "$@"; do case $a in
  wait:*) ok=; for i in $(seq ${WAIT:-60}); do [ "$(geo "${a#wait:}")" ] && { ok=1; break; }; sleep .5; done; [ $ok ] || { echo "never saw ${a#wait:}" >&2; exit 1; }; sleep .4;;
  wins) xwininfo -root -tree | grep '"' | grep -v -E 'Default IME|1x1|openbox|has no name' | sed 's/^ *//';;
  z:*) c=${a#z:}; import -window root -crop ${c%%:*} +repage +dither -colors 200 PNG8:$D/shots/${c#*:}.png;;
+ png:*) import -window root -crop 1060x735+153+123 +repage PNG24:$D/shots/full-${a#png:}.png;;
  shot:*) import -window root +dither -colors 200 PNG8:$D/shots/${a#shot:}.png;;
  *,*) mv ${a/,/ }; xdotool click 1;;
  *) echo "what is $a?" >&2; exit 1;; esac; sleep .15; done

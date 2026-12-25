@@ -1,0 +1,8 @@
+#!/bin/bash
+# take NAME STEP... - on the emulator machine: loads the empty drawing, records the hidden screen, does the steps, stops the recording by its id
+cd $HOME/tmp/fastcad-32-learn; export PATH=$PWD/tools:$PATH DISPLAY=:501; N=$1; shift; R=$HOME/tmp/fastcad-32-film/rec; rm -f $R/marks-$N.txt
+[ "$SKIP" ] || FAST=1 python3 -I film.py plan.txt ${PRE:-fresh} || exit 1
+xdotool mousemove 1100 850; sleep 1
+nice -n 5 ffmpeg -y -loglevel info -thread_queue_size 512 -f x11grab -framerate 30 -video_size 1280x960 -draw_mouse 1 -i :501 -t 900 -c:v libx264rgb -preset ultrafast -threads 4 -qp 0 $R/$N.mkv </dev/null >$R/$N.log 2>&1 & P=$!
+for i in $(seq 200); do grep -q "Output #0" $R/$N.log && break; sleep .05; done; date +%s.%N > $R/$N.t0; sleep 1.5
+MARKS=$R/marks-$N.txt timeout 600 python3 -I film.py plan.txt "$@"; sleep 2; kill -INT $P; wait $P; ls -la $R/$N.mkv; echo finished

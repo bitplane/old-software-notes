@@ -45,10 +45,11 @@ def body(k, b, H=24):
     if k == 29: return kids(H + 108, [f'placed {zs(b[H+24:H+56])!r} box {fl(b[H:H+24])} u32 {b[H+56:H+60].hex()} matrix {fl(b[H+60:H+76])} | {fl(b[H+76:H+92])} | {fl(b[H+92:H+108])}'])
     if 20 <= k <= 23:
         d = b[H:]; f, ah, fl4 = U('HHH', d, 0); t = d[72:]
-        r = f"dimension font {f} arrow {ah} flags {fl4:04x} height {fl(d[6:10])} arrow {fl(d[10:14])} offset {fl(d[14:18])} past {fl(d[18:22])} arrow-h {fl(d[22:26])} tol {fl(d[26:34])} base {fl(d[34:38])} places {U('B',d,38)[0]} prefix {zs(d[39:55])!r} suffix {zs(d[55:71])!r}\n         "
+        r = f"dimension font {f} arrow {ah} flags {fl4:04x} height {fl(d[6:10])} arrow {fl(d[10:14])} offset {fl(d[14:18])} past {fl(d[18:22])} arrow-h {fl(d[22:26])} tol {fl(d[26:34])} base {fl(d[34:38])} places {U('B',d,38)[0]} prefix {zs(d[39:72])!r} suffix {zs(d[40+len(zs(d[39:72])):72])!r}\n         "
         if k == 20: return r + f"kind {t[0]:02x}{t[1]:02x} points {fl(t[2:34])} sep {t[34:42].hex()} fixed {fl(t[42:46])}"
         return r + f"rest {t.hex(' ', 4)}"
     if k == 30: a, p2, v, z = U('IIII', b, H + 0 if 0 else H - 0 + 2 - 2) if 0 else U('IIII', b, H + 2 - 0) if 0 else (U('H', b, H+2)[0], U('H', b, H+6)[0], U('H', b, H+10)[0], b[H:H+16].hex(' ', 2)); return f"attribute {z} at,h,stretch,angle,spacing {fl(b[H+16:H+40])} flags {b[H+40:H+46].hex(' ', 2)} tag {zs(b[a:])!r} prompt {zs(b[p2:])!r} value {zs(b[v:])!r}"
+    if k == 129: return f'note {zs(b[H+2:H+34])!r} text {zs(b[H+34:])!r}'
     if k == 14: return 'line3 ' + fl(b[H:])
     if k == 15: t, st, a, e, n, f, g = U('BBffHBB', b, H); return f'path3 type {t} steps {st} from {a:.6g} to {e:.6g} n {n} flags {f:02x},{g:02x} {fl(b[H+14:])}'
     if k == 17 and len(b) > H + 4 or k == 18:
