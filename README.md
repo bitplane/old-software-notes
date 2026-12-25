@@ -54,7 +54,7 @@ Each program that `oldcad` supports gets all five:
 | [FastCAD 32 demo (1998)](fastcad-32/) | no, layout known | yes | yes | orchard for a school | made, not uploaded |
 | [TurboCAD 4 trial (1997)](turbocad-4/) | no, layout mostly known | yes | yes | bench around an old tree | made, not uploaded |
 | [CAD-3D 1.0 (Atari ST)](cad-3d/) | no, layout known | yes | yes | knob for a pan lid | made, not uploaded |
-| [MaxonCAD 2.5 demo (Amiga)](maxoncad/) | no, layout known | can't save | yes | adapter ring for a motor | being recorded |
+| [MaxonCAD 2.5 demo (Amiga)](maxoncad/) | no, layout known | can't save | yes | adapter ring for a motor | made, not uploaded |
 | [Varkon 1.15 (Linux, 1997)](varkon/) | no, layout known | yes | yes | pantry shelves | made, not uploaded |
 | [CYCAS 2.08 (Linux, 2000)](cycas/) | no, layout known | yes | yes | small roof over a side door | made, not uploaded |
 | [STudent-CAD2 3.5d (Atari ST)](student-cad2/) | no, layout known | yes | yes | supper in a hall | made, not uploaded |
