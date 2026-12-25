@@ -51,10 +51,12 @@ FastCAD 32 is a flat drafting program for Windows 95 by Evolution Computing. We 
 - **Curves:** `SPLINE` passes near its points, `PSPLINE` through them. `BEZ` wants start, end, control, control.
 - **Solid shapes:** `FSTYLE Solid` and draw, or draw loose lines and arcs and then `MPOLY2`. What's inside becomes a hole.
 - **Widths** show as outlines until the fill is Solid.
-- **Symbols:** `DEFSYM` keeps the originals where they are. `ATTRIBM` before it adds a blank, and each placing then asks for it. `EXTRACT` lists all of them, one a line, without adding them up.
+- **Symbols:** `DEFSYM` takes the originals off the sheet, so don't erase anything afterwards. I did, with `ERASE` and Prior, and then the program said that no definition existed. `ATTRIBM` before it adds a blank, and each placing then asks for it. `EXTRACT` lists all of them, one a line, without adding them up.
 - **Rows:** `REPEAT` columns, rows, a point, and the same point in the second column and second row. **Round:** `CARY` spokes, rings, centre, a point.
 - **Dimensions** measure from their own points. They aren't tied to the thing, but follow if both are in the `STRETCH` window.
-- Colour 31 in a symbol takes the colour that the symbol is placed in.
+- Colour 31 means no change: it takes the colour of whatever was drawn just before it. First in a symbol, that's the colour the symbol is placed in. A blank from `ATTRIBM` is drawn before everything else in the symbol, so give it colour 31 as well. With a black blank, the rest comes out black.
+- **Grid:** `EGRID` takes different spacings across and up, and a starting point. With one snap division and Snap on, clicks land only on those places.
+- `STRETCH` and `FRONT` leave marks or old colours on the screen until `REDRAW`.
 
 ## 5. Traps
 
