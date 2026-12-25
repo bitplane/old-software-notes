@@ -52,7 +52,7 @@ Each program that `oldcad` supports gets all five:
 | [MTcad 2.22 (Japanese)](mtcad/) | no, layout known | yes | yes | | none planned, Jw_cad's covers it |
 | [CAD/DRAW 1.11a](cad-draw/) | no, layout known | yes | yes | dripping faucet, cut open | made, not uploaded |
 | [FastCAD 32 demo (1998)](fastcad-32/) | no, layout known | yes | yes | orchard for a school | made, not uploaded |
-| [TurboCAD 4 trial (1997)](turbocad-4/) | no, layout mostly known | yes | yes | bench around an old tree | being recorded |
+| [TurboCAD 4 trial (1997)](turbocad-4/) | no, layout mostly known | yes | yes | bench around an old tree | made, not uploaded |
 | [CAD-3D 1.0 (Atari ST)](cad-3d/) | no, layout known | yes | yes | | being planned |
 | [MaxonCAD 2.5 demo (Amiga)](maxoncad/) | no, layout known | can't save | yes | adapter ring for a motor | being recorded |
 | [Varkon 1.15 (Linux, 1997)](varkon/) | no, layout known | yes | yes | pantry shelves | made, not uploaded |
@@ -63,9 +63,10 @@ Each program that `oldcad` supports gets all five:
 | [PC-DOGS 3.1B (DOS, 1988)](pc-dogs/) | no, layout known | yes | yes | | being planned |
 | Sheet Lightning 3.60 (DOS) | no, layout not known yet | being learned | | | |
 | freeCAD 1 (Windows, 2000, not today's FreeCAD) | no, layout not known yet | being learned | | | |
+| MINOS 2.2 (Windows, 1998) | no, layout not known yet | being learned | | | |
 | [DANCAD3D 2.5G](dancad3d/) | no, layout known | yes | yes | gate on a slope | made, not uploaded |
 
-Next in line, all able to save: MINOS, Isoptikon, Cascade DRAW, PD CADD, bCAD, SuperCAD and ST CAD 1.2. The demos of EasyCAD and Generic CADD 6 can't save, so they'd give a guide and a film, but no test data. The shared drawing model has to be reviewed before more readers are written, and `oldcad` stays private until there is something to show.
+Next in line, all able to save: Isoptikon, Cascade DRAW, PD CADD, bCAD, SuperCAD and ST CAD 1.2. The demos of EasyCAD and Generic CADD 6 can't save, so they'd give a guide and a film, but no test data. The shared drawing model has to be reviewed before more readers are written, and `oldcad` stays private until there is something to show.
 
 ## Drawing programs
 
