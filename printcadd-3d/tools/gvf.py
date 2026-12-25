@@ -5,7 +5,7 @@ def header(b):
     H=dict(windows=[])
     for w in range(4):
         o=w*206; f=lambda a,n=1:[round(v,5) for v in struct.unpack_from('<%df'%n,b,o+a)]; h=lambda a,n=1:list(struct.unpack_from('<%dh'%n,b,o+a))
-        H['windows'].append(dict(edge=f(0,4),avail=h(16)[0],active=h(18)[0],cursor=h(20)[0],routine=h(22)[0],hilite=h(24,4),pix=h(32,4),clip=h(40,4),rot=f(48,3),sincos=f(60,6),curucs=f(84,3),curxyz=f(96,3),proj=h(108)[0],view=f(110,3),zoom=f(122)[0],origin=f(126,3),x=f(138,3),y=f(150,3),z=f(162,3),aspect=f(174)[0],prevzoom=f(178)[0],vanish=f(182,2),centre=f(190,3),override=f(202)[0]))
+        H['windows'].append(dict(edge=f(0,4),avail=h(16)[0],active=h(18)[0],cursor=h(20)[0],routine=h(22)[0],hilite=h(24,4),pix=h(32,4),clip=h(40,4),rot=f(48,3),sincos=f(60,6),curxyz=f(84,3),curucs=f(96,3),proj=h(108)[0],view=f(110,3),zoom=f(122)[0],origin=f(126,3),x=f(138,3),y=f(150,3),z=f(162,3),aspect=f(174)[0],prevzoom=f(178)[0],vanish=f(182,2),centre=f(190,3),override=f(202)[0]))
     h=lambda a,f:[round(v,5) if isinstance(v,float) else v for v in struct.unpack_from('<'+f,b,a)]
     H['general']=dict(video=h(824,'h')[0],suf=(b[826:829],b[829:832]),div=h(832,'iff'),units=h(844,'h')[0],limits=h(846,'4f'),step=h(862,'3f'),text=h(874,'2f'),arrow=h(882,'2f'),layer=h(890,'h')[0],pad=b[892:898].hex())
     return H

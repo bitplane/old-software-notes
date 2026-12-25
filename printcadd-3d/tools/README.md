@@ -12,4 +12,5 @@ Scripts that ran PrintCADD 3-D 1.09 in DOSBox-X on a hidden display, and read it
 | `gvf.py` | lists a `.GVF`. `-h` adds the header |
 | `proj.py` | works out from a file where its lines are on the screen, and compares that with a picture of the program |
 | `pfl.py` | draws a print file |
+| `hpgl.py` | draws a plot file |
 | `steps/` | the lines that drew our drawings, for `p`. Some have false starts in them |

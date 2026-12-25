@@ -2,7 +2,7 @@
 
 We drew all of these for this purpose in PrintCADD 3-D 1.09 (DOS, July 1992). There are no names in them. `.GVF` is the only drawing format that the program saves.
 
-The program opened all of them again, except AXES, POST and STILE, which were saved last. For the rest, what it showed matches the file, checked with `tools/proj.py`.
+The program opened all of them again after a restart, and what it showed matches the file, checked with `tools/proj.py`. They're also in oldcad, in `tests/data/printcadd-3d`, with pictures and plots.
 
 Positions are x,y,z. x right, y up in the plan, z towards you. In inches, except METRIC. Units are inches with 3 decimals, limits -10 to 10, grid 1, plan view, one window, line colour 14, solid, fill colour 4, pattern 0, layer 1, except where it says so.
 
@@ -11,6 +11,7 @@ Positions are x,y,z. x right, y up in the plan, z towards you. In inches, except
 | EMPTY | nothing. 930 bytes |
 | LINES | Closed: triangle -12,-8 -8,-8 -12,-5. Rectangles -6,-8,0 to -1,-6,0 and 1,-8,0 to 6,-6,3. Slanted 8,-8,0 12,-8,0 13,-5,2. Pentagon 1,1 6,1 6,5 3,7 1,5, with the centre that Escape gives. Rectangle 8,1 to 13,7 with the hole 10,3 to 11.5,5, centre 9,2. Open: -12,1,0 -7,1,0 -7,4,2 and -11,2,0 -9,3,5, centre -10,2,1. Not ended: -12,8,0 to -5,8,0 |
 | CURVES | Circle, centre -10,-6, edge -7,-6, 24 sides. Arc, centre -2,-6, edge 1,-6, 30 to 120 degrees, 16 sides. Two-point circle 3,-6,0 to 7,-6,2, 12 sides. Three-point circle 9,-6,0 13,-6,0 11,-3,1, 12 sides. Three-point arc -13,1 -10,4 -7,1, 10 sides. Ellipse, centre -1,2, corner 3,4, 20 sides. Smooth curve through 6,0,0 8,4,1 10,1,2 13,5,3, 6 chords each. Anchored curves -12,6,0 -6,6,2 -9,9,1 and, with `Altspline`, -2,6,0 1,9,2 4,6,0 |
+| PIECES | Outlines in pieces, fill 8. The line -12,0 -12,-6 -4,-6 -4,0 with the arc round -8,0 from -4,0 to -12,0. The rectangle 1,-7 to 13,7 with a doorway as its hole, the line 10,-1 10,-6 4,-6 4,-1 with the arc round 7,-1. The lines -12,4 -5,4 and -12,4 -9,8 -5,4 |
 | BLOCK | The L 0,0 5,0 5,2 2,2 2,3 0,3, centre 1,1, 2 thick. A peg 4,0.5,2 to 4.5,1.5,2, 3 thick. View turned 303.69, 334.341, 16.102 |
 | SURF | Rectangle -13,-9 to -11,-7 pushed along 2,1,3. Rectangle -6,-9 to -4,-8 cut by the plane -6,-9,2 -4,-9,4 -6,-8,2. Circles of 8 sides round 1,-7, radius 2 at z 0 and 1 at z 3, joined. The line 6,-5 8,-5 7,-3 6,-3 turned round x 6 in 12 steps. Triangle -8,3,0 -6,3,0 -6,4,1, 6 times round the upright axis at -10,3 |
 | SOLIDS | Plate -10,-6,0 to -2,-1,0, 1 thick, fill 2. Block -8,-5,1 to -4,-2,1, 3 thick, fill 4. Plate 0,-6 to 8,-2, 2 thick, fill 1, with the hole 2,-5 to 6,-3 all the way through |
