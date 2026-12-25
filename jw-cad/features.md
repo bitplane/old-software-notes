@@ -23,7 +23,7 @@
 | Doors, windows | plans, sections and fronts from its own data, any width | plan |
 | Figures | own symbols in folders, placed with scale and angle | yes |
 | Measuring | distance, angle, area, position, a small table calculator | distance, area |
-| Shadows | every hour or half hour, one time, equal-time curves, time at a point | hourly, equal-time |
+| Shadows | every hour or half hour, one time, equal-time curves, time at a point | hourly, half-hourly, equal-time, latitude 25 to 46, midwinter, equinox and midsummer, a pitched roof |
 | 2.5D | perspective, bird's-eye and isometric view from heights in the plan | yes |
 | Files | JWC, DXF both ways, plot to file, add a drawing to another | yes |
 | Printing | NM, PC-PR and ESC/P printers, plotters by a settings file | HP-GL to a file |

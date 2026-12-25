@@ -57,7 +57,7 @@ First settings line, counted from 0:
 
 There are three settings lines, at 200, 400 and 600, 200 bytes each and ended by byte 10. What follows at 800 isn't text.
 
-Line 3 has the latitude 36 and -23.45 for shadows: the sun's height at midwinter. Not changed as a test.
+Line 3 has the latitude and the season for shadows, fields 17 and 18. They're 36 and -23.45, the sun's height at midwinter, and the second is 0 in a drawing saved with the equinox.
 
 ### Marks on objects (checked by setting them with "change attributes")
 

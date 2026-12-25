@@ -37,6 +37,8 @@ Read from the bar while using it.
 - **S 1**: start of the end lines, height of the dimension line, first point, second point, then right clicks for a chain. Values are written with commas: 3,500.
 - **s 1** shows 16 doors and windows of set A, and there are more sets. The width is asked first, 1800 as set. Each is drawn as lines and arcs in the right size.
 - **s 5** marks heights with cyan texts at the line ends. The shadow for 8 to 16 o'clock was drawn at once, and the equal-time curves took a few seconds.
+- **Shadows were checked** with `tools/sun.py`: a shed with a 3 m ridge at 36 degrees north. Noon 5.082 m against 5.083. 9 and 15 o'clock agree to a centimetre, and so do the 2 and 3 hour edges with the hours worked out at their points. It uses solar time. Only layers that can be edited throw shadows, not those for looking only. The season goes back to midwinter at each start.
+- **A right click with no point near it** gives an error, and a text typed after that runs as commands. In the practice the grid was off once, and this happened.
 - **s 8** shows the view while you turn it. `1` asks which layer and then a place.
 - **d** warns that it can't be undone.
 - **q 5** and **q 1 2** ask before losing unsaved work.
