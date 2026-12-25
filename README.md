@@ -49,9 +49,10 @@ Each program that `oldcad` supports gets all five:
 | [FloorPlan 3D 7 trial](floorplan-3d/) | no, layout mostly known | yes, without the maker's shapes | yes | bathroom for a wheelchair, being planned | being planned |
 | MegaCAD 1.5 Lt (Polish) | no, layout known | being learned | | | |
 | Easy Draft 2.6 | no, layout known | being learned | | | |
+| MTcad 2.22 (Japanese) | no, layout known | being learned | | | |
 | [DANCAD3D 2.5G](dancad3d/) | no, layout known | yes | yes | gate on a slope | made, not uploaded |
 
-Next in line, all checked and able to save: CAD/DRAW, TurboCAD 4, FastCAD 32 and MTcad. The demos of MaxonCAD, EasyCAD and Generic CADD 6 can't save, so they'd give a guide and a film, but no test data. The shared drawing model has to be reviewed before more readers are written, and `oldcad` stays private until there is something to show.
+Next in line, all checked and able to save: CAD/DRAW, TurboCAD 4 and FastCAD 32. The demos of MaxonCAD, EasyCAD and Generic CADD 6 can't save, so they'd give a guide and a film, but no test data. The shared drawing model has to be reviewed before more readers are written, and `oldcad` stays private until there is something to show.
 
 ## Drawing programs
 
