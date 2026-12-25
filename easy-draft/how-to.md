@@ -65,6 +65,15 @@ A small flat drawing program for DOS, for decks, framing and house plans. We use
 
 The frame is exactly 24 by 16 feet in the file. The beam, the posts and the steps are 1 or 2 dots off. Four stray dots are left from the double clicks. It's the way to work in this program.
 
+**The stage in the film** (`stage`, DW20). Nothing slipped by more than a dot here:
+
+- A wider or narrower sheet comes from a sample: load it, New Drawing, and save under a new name. FRAMING DEMO is 20 feet wide, so 1 dot is 3/8 inch.
+- Only level and upright moves inside an object, also with the pen off. Going across and down at once put nine boards 8 dots out.
+- The first line of an object loses its second edge at the next redraw, so it's a dot.
+- On this sheet copies landed 2 dots left of the click, each time.
+- After Undo the pen is 1 dot higher.
+- With more than nine drawings the list has a second page, under MORE...
+
 ## 7. Errors we made happen
 
 - Saving with `DRAW.DAT` missing or empty: "File not found" or "Input past end of file", in module TTX2, and back to DOS.

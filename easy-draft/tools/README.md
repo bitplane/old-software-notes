@@ -10,3 +10,6 @@ Copies for reference. `EMU_HOST` stands for the machine the emulator ran on, and
 - `gets.sh`: fetches the saved files
 
 In `draw/`: `d1` to `d5` made the test drawings, `d6` the practice deck, `d8` the practice floor, and `f1` opened everything again.
+- `where.py`: lists every line of a `DW` file from its start to its end in dots, with objects at their places
+
+In `film/`: how the film of the stage was made. `fhead.txt` and `f1.txt` to `f7.txt` are the takes, and `recorder.py` films the hidden screen. `timeline.py` holds which moment of which take goes with which sentence, `cut.py` puts it together, and `flash.py` measures how often the picture changes.

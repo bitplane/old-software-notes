@@ -1,0 +1,15 @@
+import subprocess
+os.chdir(D); os.makedirs('rec',exist_ok=True); EV=[]; REC=None
+def T(n): EV.append((time.time(),n))
+def rec(n):
+    global REC,NAME
+    if os.path.exists('rec/stop'): os.remove('rec/stop')
+    NAME=n; EV.clear(); REC=subprocess.Popen(['python3','recorder.py',n]); time.sleep(1.2)
+def cut():
+    T('end'); time.sleep(.8); open('rec/stop','w').close(); REC.wait(); t0=float(open(f'rec/{NAME}.t0').read()); L=[(round(t-t0,2),n) for t,n in EV]; json.dump(L,open(f'rec/{NAME}.json','w')); print(NAME,L,flush=True)
+def walls(w,hold=0): s.option('WALLS'); s.asks(); T('menu'); time.sleep(hold); s.choose(w); time.sleep(.5); s.ready()
+def snap(n): pass
+B=328; A=72; L=64; R=192
+def go(x1,x2,y,wait=.35): s.move(x1,y); time.sleep(wait); T('gap %d'%y); s.tap(); s.move(x2,y); time.sleep(.35); T('across'); s.tap()
+left=lambda y,w=.35: go(R-4,L+4,y,w)
+right=lambda y,w=.35: go(L+4,R-4,y,w)

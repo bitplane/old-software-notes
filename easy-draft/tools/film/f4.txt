@@ -1,0 +1,5 @@
+rec('t4'); s.objf('STOP'); time.sleep(1); s.ready(); T('stopped'); time.sleep(.5)
+for i in (1,2,3):
+    s.option('OBJECT'); s.asks(); s.choose('COPY'); time.sleep(.8); s.asks(); T('which'); s.find('FRAME'); time.sleep(1); T('go'); s.move(L+128*i+2,B); time.sleep(.6); T('click'); s.tap(); time.sleep(.8); s.ready(); T(f'copy {i}'); time.sleep(.8)
+    if i==1: s.move(300,400); time.sleep(1.5); T('seen')
+s.move(600,440); time.sleep(2); cut(); s.ref('four')

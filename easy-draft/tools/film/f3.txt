@@ -1,0 +1,7 @@
+rec('t3'); s.color(14); T('b3 yellow'); walls('BOARD 1',1.5); T('b4 thick'); s.at((L,B)); T('corner'); time.sleep(.4); s.option('OBJECT'); s.asks(); T('object'); time.sleep(.4); s.choose('START'); time.sleep(.8); T('name')
+for c in 'FRAME': s.type(c); time.sleep(.12)
+time.sleep(.5); s.key('Return'); time.sleep(1); s.ready(); T('in object'); time.sleep(.5); s.at((L,B)); T('dot'); time.sleep(.3); s.move(96,300); T('dot seen'); time.sleep(2)
+s.at((L,B)); T('b5'); s.move(L,A); time.sleep(.6); T('up'); s.tap(); s.at((R,A)); s.move(R,B); time.sleep(.6); T('down'); s.tap(); time.sleep(.5); T('two')
+s.color(11); T('b6 blue'); left(B,.5); T('first'); time.sleep(1.2); right(292); left(264,1.3); T('third'); right(228); T('four'); time.sleep(.6)
+left(168); T('b8 wrong'); time.sleep(1.2); s.option('UNDO'); time.sleep(1); s.ready(); T('undone'); time.sleep(.6)
+left(199); right(163); left(135); right(99); left(A+3,1.3); T('b9 frame'); s.move(300,250); time.sleep(1.5); cut()

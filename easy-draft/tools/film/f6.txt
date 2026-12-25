@@ -1,0 +1,2 @@
+s.find('stage'); time.sleep(1); s.ready(); s.move(630,470); time.sleep(.5)
+rec('t6'); T('d3'); s.save(); T('saved'); s.option('DISK'); s.asks(); s.choose('LOAD DRAWING'); time.sleep(1); s.asks(); T('list'); s.choose('MORE'); time.sleep(.8); s.asks(); T('page 2'); s.choose('stage',press=False); T('lit'); time.sleep(.8); s.tap(); time.sleep(1.2); s.ready(); s.move(636,476); T('opened'); time.sleep(3); cut(); s.ref('stage')

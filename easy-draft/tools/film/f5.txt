@@ -1,0 +1,4 @@
+rec('t5'); s.color(15); walls('SINGLE'); T('single'); s.at((64,344),(64,360)); s.at((64,352)); s.move(576,352); time.sleep(.6); T('long'); s.tap(); s.at((576,344),(576,360)); T('ticks'); time.sleep(.3); s.at((290,376),(290,376)); T('twice'); s.text("16'-0\"",6); T('16'); s.move(600,400); time.sleep(.8)
+s.color(14); s.at((64,424),(64,424)); T('start long'); s.text("8 LONG 8'-0\"",7); T('8 long'); s.color(11); s.at((320,424),(320,424)); T('start short'); s.text("36 SHORT 3'-9\"",7); T('36 short')
+s.color(15); s.at((64,458),(64,458)); T('start all'); s.text("26 BOARDS IN ALL",7); T('all'); s.move(630,470); time.sleep(2); cut()
+rec('t6'); T('d3'); s.save(); T('saved'); s.option('DISK'); s.asks(); s.choose('LOAD DRAWING'); time.sleep(1); s.asks(); time.sleep(.5); T('list'); s.choose('stage',press=False); T('lit'); time.sleep(.8); s.tap(); time.sleep(1.2); s.ready(); s.move(636,476); T('opened'); time.sleep(3); cut(); s.ref('stage')

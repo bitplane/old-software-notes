@@ -1,0 +1,1 @@
+s.start(); s.load('FRAMING DEMO'); s.new(); s.color(14); walls('BOARD 1'); s.at((L,B)); s.objf('START'); s.type('FRAME'); s.key('Return'); time.sleep(1); s.ready(); s.move(L,A+80); rec('t7'); T('b4 why'); s.move(L,A); time.sleep(.4); s.tap(); T('board'); s.move(300,250); time.sleep(1.2); walls('BOARD 1'); T('redrawn'); s.move(300,250); time.sleep(1.5); cut()

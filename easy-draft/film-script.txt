@@ -1,0 +1,23 @@
+# chapter|id|line|extra seconds
+The door|a1|A hall is getting a low stage, sixteen feet by eight. It'll be built in a workshop, so every frame has to go in through a door. I need to know how many frames that takes, and how many boards.|0
+The door|a2|This is Easy Draft, for DOS, from nineteen ninety-three. The left button marks a point. The right one brings up the commands, one at a time, and the mouse runs through them.|0
+The door|a3|The door goes first. New Drawing gives you forty feet from side to side. Straight keeps every line level or upright.|0
+The door|a4|Mark a corner, and only then turn on Connected, or it starts from some old point. Now each line begins where the last one stopped.|0
+The door|a5|Two frames would be eight feet by eight. Stood on edge, that's eight feet tall, and the door is six foot eight. Tilting it won't help, either.|0
+The door|a6|Cut them in half, and they stand four feet tall. That goes through. So it's four frames, four feet by eight.|0
+One frame|b1|The stage needs a bigger scale. This version doesn't ask how wide the sheet should be. But open the sample that's twenty feet wide, choose New Drawing, and the width stays.|0
+One frame|b2|Save it under a new name, or you'll write over the sample. The list has room for twenty drawings, samples and all. After that, every new one goes into the same file, over the last, and nothing tells you.|0
+One frame|b3|The lumber is an inch and a half thick. Walls and Boards has a line that wide. There's no way to back out of these menus. If you open the wrong one, pick something harmless.|0
+One frame|b4|Make the frame an object, and you can copy it later. Mark a corner, choose Start New Object, and name it. The first line of an object loses its second edge, so make that one just a dot.|0
+One frame|b5|Two long boards, eight feet each. The second edge lands on the right as you go. So draw up the left side, and down the right.|0
+One frame|b6|The short ones get another color. They fit between the long boards. Four feet, less an inch and a half twice, is three foot nine. That's what it says at the top.|0
+One frame|b7|Leave ten and a half inches, and draw the next. With the board itself, that's a foot from one to the next.|0
+One frame|b8|That one's a foot too far. The Undo command takes off the last line.|0
+One frame|b9|The last gap is nine inches, and the frame comes out at eight feet even.|0
+Four frames|c1|Stop Editing, then Copy Object. The copy lands three quarters of an inch left of the spot you click. So click that much further right. That makes four.|0
+Four frames|c2|Each time it redraws, it rounds to whole dots. Here a dot is three eighths of an inch. That'll do for counting. For cutting, go by the tape measure.|0
+Four frames|c3|There's no command for sizes. Draw a line with a short mark at each end, click twice where the words go, choose Text, and type.|0
+The count|d1|Now count. A frame has two long boards and nine short ones. For four frames, that's eight long and thirty-six short.|0
+The count|d2|An eight-foot board makes two short ones, with six inches to spare. So that's eighteen boards, and eight more for the long ones.|0
+The count|d3|Save it, and open it again to make sure.|0
+The count|d4|What holds the stage up, and how much it can carry, has to be worked out separately. But the frames fit through the door, and the order for them is twenty-six boards, eight feet long.|2

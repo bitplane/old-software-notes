@@ -1,0 +1,5 @@
+s.move(200,200); rec('t2'); T('b1'); s.option('DISK'); s.asks(); T('disk'); s.choose('LOAD DRAWING'); time.sleep(1); s.asks(); T('list'); time.sleep(3); s.choose('FRAMING DEMO',press=False); T('lit'); time.sleep(1.2); s.tap(); time.sleep(1.2); s.ready(); T('sample')
+s.option('NEW'); time.sleep(1); s.ready(); s.move(300,200); T('sheet'); time.sleep(1.5)
+s.option('DISK'); s.asks(); T('disk2'); s.choose('SAVE DRAWING'); time.sleep(.6); s.ask('Y/N'); T('new name'); time.sleep(.8); s.key('y'); s.ask('DRAWING NAME'); time.sleep(.5)
+for c in 'stage': s.type(c); time.sleep(.12)
+time.sleep(.6); s.key('Return'); time.sleep(.8); s.ready(); T('b2 saved'); time.sleep(1); cut()
