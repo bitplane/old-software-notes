@@ -1,0 +1,4 @@
+#!/bin/bash
+# pc CYCLES [DOS commands] - stops a running PC and starts a new one in the folder WORK
+S="ssh -o ClearAllForwardings=yes -o ControlPath=$HOME/tmp/easy-draft-learn/work/ssh.sock"
+$S EMU_HOST "cd ~/tmp/easy-draft-learn; read a b < pids; [ -n \"\$b\" ] && { kill -CONT \$b; touch stop; while [ -d /proc/\$a ]; do sleep .3; done; }; CYCLES=$1 AUTO='${2:-cd ED;EDRAFT}' nohup setsid ./boot.sh 20000 >boot.log 2>&1 </dev/null & sleep 10"

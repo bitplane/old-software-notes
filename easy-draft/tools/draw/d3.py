@@ -1,0 +1,7 @@
+s.new(); s.done('empty'); shot('1')
+s.color(14); s.at((64,96)); s.option('CONN'); s.at((192,96),(256,160),(192,224),(64,224),(64,96)); s.option('CONN'); s.color(4); s.option('STRAIGHT'); s.at((320,96),(480,105)); s.at((320,160),(327,288)); s.option('STRAIGHT'); s.done('joined'); shot('2')
+s.new(); s.color(2); s.text('DECK 12',24,0,(64,112)); s.text('UP',12,-90,(320,160)); s.text('UP',12,90,(400,96)); s.text('UP',12,30,(480,112)); s.text("8'-6\"",6,0,(64,208)); s.color(11); s.at((64,304),(192,304)); s.done('text'); shot('3')
+s.new(); s.color(4)
+for i in range(4): s.at((64,96+32*i),(192,96+32*i))
+s.option('UNDO'); time.sleep(1.2); s.ready()
+s.option('ERASE'); time.sleep(.4); s.at((48,112)); s.move(208,144); time.sleep(.4); s.tap(hold=.12); time.sleep(.8); s.ready(); print('erase pen',s.pen()); s.color(2); s.at((256,96),(256,192)); s.done('erased'); shot('4')

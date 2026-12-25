@@ -1,0 +1,5 @@
+s.new(); s.color(4); s.at((96,96)); s.objf('START'); s.type('BOX'); s.key('Return'); time.sleep(1); s.ready(); s.option('CONN'); s.at((192,96),(192,160),(96,160),(96,96),(192,160)); s.option('CONN'); s.objf('STOP')
+s.objf('COPY'); s.find('BOX'); time.sleep(1); s.at((320,96)); time.sleep(.6); s.ready(); s.color(7); s.at((96,240),(480,240)); s.save('objects'); s.ref('objects'); shot('1')
+s.objf('ROTATE'); s.find('BOX'); s.ask('DEGREES'); s.type('30'); s.key('Return'); time.sleep(1); s.ready(); s.objf('CHANGE'); s.find('BOX'); time.sleep(.8); s.dial('COLOR = 14',lambda:line(0,None,0,24).strip(),116); time.sleep(1); s.ready(); s.save('turned'); s.ref('turned'); shot('2')
+s.objf('HIDE'); s.find('BOX'); time.sleep(1); s.ready(); s.save('hidden'); s.ref('hidden'); shot('3')
+s.load('1ST FLOOR PLAN'); s.new(); s.color(6); s.at((160,160),(480,160)); s.at((160,192),(224,240)); s.save('wide'); s.ref('wide'); shot('4')

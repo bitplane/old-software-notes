@@ -1,0 +1,6 @@
+s.at((400,400)) if s.pen()=='PEN ON' else s.at((100,96),(100,96))
+s.new(); s.color(4); s.at((96,96)); s.objf('START'); s.type('BOX'); s.key('Return'); time.sleep(1); s.ready(); s.option('CONN'); s.at((192,96),(192,160),(96,160),(96,96),(192,160)); s.option('CONN'); s.objf('STOP'); s.color(7); s.at((96,240),(480,240))
+s.objf('COPY'); s.find('BOX'); time.sleep(1); s.at((320,96)); time.sleep(.6); s.ready(); print(s.pen()); s.save('objects'); s.ref('objects'); shot('1')
+s.objf('ROTATE'); s.find('BOX'); s.ask('DEGREES'); s.type('30'); s.key('Return'); time.sleep(1); s.ready(); s.objf('CHANGE'); s.find('BOX'); time.sleep(.8); s.dial('COLOR = 14',lambda:line(0,None,0,24).strip(),116); time.sleep(1); s.ready(); s.save('turned'); s.ref('turned'); shot('2')
+s.objf('HIDE'); s.find('BOX'); time.sleep(1); s.ready(); s.save('hidden'); s.ref('hidden'); shot('3')
+s.new(); s.color(2); s.at((160,120),(224,120)); s.option('ZOOM IN'); s.ask('CORNER'); s.at((150,110)); s.move(246,182); time.sleep(.4); s.tap(hold=.12); time.sleep(1); s.ready(); s.move(100,100); time.sleep(.4); print(s.pos()); shot('4'); s.color(3); s.at((100,200),(203,200)); print(s.pos()); s.at((103,303),(207,253)); print(s.pos()); s.save('detail'); s.ref('detail'); shot('5'); s.setting('ORIGINAL'); s.ref('detail-out'); shot('6')
