@@ -1,0 +1,3 @@
+#!/bin/bash
+# g NAME... - fetch pictures
+mkdir -p ~/tmp/isoptikon-learn/shots; for n in "$@"; do scp -q EMU_HOST:tmp/isoptikon-learn/shots/$n.png ~/tmp/isoptikon-learn/shots/ 2>/dev/null; echo ~/tmp/isoptikon-learn/shots/$n.png; done

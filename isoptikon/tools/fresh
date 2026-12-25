@@ -1,0 +1,7 @@
+#!/bin/bash
+# fresh - end the program and start it again, empty and as large as it gets
+cd ~/tmp/isoptikon-learn; export BOX=free PATH=$HOME/tmp/isoptikon-learn/tools:$PATH DISPLAY=:651
+wake; stop; BOOT=1 timeout 60 startd "C:\ISOP" Isoptikon.exe
+for i in $(seq 60); do xdotool search --onlyvisible --name "Isoptikon$" >/dev/null 2>&1 && break; sleep .5; done; sleep 1.5
+xdotool search --onlyvisible --name "Isoptikon$" >/dev/null || { echo "did not start" >&2; exit 1; }
+m d:300,38 w:.8

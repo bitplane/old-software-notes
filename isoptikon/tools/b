@@ -1,0 +1,3 @@
+#!/bin/bash
+# b 'commands' - run on the emulator machine in the work folder with the tools in the path
+ssh EMU_HOST "cd ~/tmp/isoptikon-learn; export BOX=free PATH=\$HOME/tmp/isoptikon-learn/tools:\$PATH DISPLAY=:651; $1" 2> >(grep -v -E '8756' >&2)
