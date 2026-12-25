@@ -1,0 +1,4 @@
+#!/bin/bash
+# toolset X TABX,TABY [x,y=value ...] - right button on the tool button at X: set what it draws from now on
+m k:Escape w:.2 r:$1,33 w:.8 in:Properties:$2 w:.4; shift 2
+for a in "$@"; do case $a in *=*) m "in:Properties:${a%%=*}" w:.2 k:Home k:shift+End "t:${a#*=}" w:.2;; *) m "in:Properties:$a" w:.2;; esac; done; dlg toolset >/dev/null; m in:Properties:374,61 w:.5

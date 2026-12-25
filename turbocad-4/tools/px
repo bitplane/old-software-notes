@@ -1,0 +1,3 @@
+#!/bin/bash
+# px X Y - inches on the page at the opening zoom, to screen dots for m
+awk "BEGIN{printf \"%d,%d\", 233.6+89.5*$1+.5, 859.4-89.5*$2+.5}"

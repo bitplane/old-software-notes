@@ -1,0 +1,6 @@
+#!/bin/bash
+# svx NAME.EXT... - save the drawing on screen under each name through a script, the extension choosing the format
+cd $HOME/tmp/turbocad-4-learn; export DISPLAY=:551
+for f in "$@"; do [ -f w/$f ] && mv w/$f old/$(date +%s)-$f
+{ printf 'Sub Main()\r\n Dim r As Long\r\n Dim v As Long\r\n Dim lg As String\r\n Dim e As String\r\n r = TCWDrawingSaveAs("C:\\TCWORK\\%s", 0)\r\n v = TCWLastErrorGet(e)\r\n v = TCWOpenOutput("C:\\TCWORK\\done.txt")\r\n lg = "saved " & r & " " & e & " end"\r\n r = TCWWriteOutput(v, lg)\r\n r = TCWCloseOutput(v)\r\nEnd Sub\r\n' $f; } > w/sv.bas
+echo "$f: $(bas sv.bas 2>&1)"; ls -la w/$f 2>&1 | cut -c20-; done

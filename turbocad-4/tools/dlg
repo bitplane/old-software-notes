@@ -1,0 +1,6 @@
+#!/bin/bash
+# dlg NAME - picture of the topmost extra window only (shots/NAME.png), with its place and size
+cd $HOME/tmp/turbocad-4-learn; export DISPLAY=:551
+l=$(xwininfo -root -tree | grep '("tcw40.exe"' | grep -v -E 'Default IME|1x1|has no name|1280x938|8x26' | head -1); g=$(sed -E 's/.* ([0-9]+x[0-9]+)[+-].*  [+](-?[0-9]+)[+](-?[0-9]+)$/\1+\2+\3/' <<<"$l")
+[ "$l" ] || { echo "no dialog"; exit; }
+echo "$l"; import -window root ${g:+-crop $g +repage} +dither -colors 64 PNG8:shots/$1.png

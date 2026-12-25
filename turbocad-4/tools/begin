@@ -1,0 +1,6 @@
+#!/bin/bash
+# begin - start the program, press Try First, put the window at the corner of the screen, choose New from Scratch
+cd $HOME/tmp/turbocad-4-learn; export DISPLAY=:551; go; m in:TurboCAD:177,255; WAIT=40 m "wait:TurboCAD v4" || exit 1; sleep 2
+[ "$(xwininfo -root -tree | grep '"Tip of the Day"')" ] && m in:"Tip of the Day":336,24 w:1
+w=$(xdotool search --name '^TurboCAD v4' | head -1); xdotool windowsize $w 1280 938 windowmove $w 0 0; sleep 1.5
+m in:"New TurboCAD Drawing":27,174 w:2; m wins; shot s1

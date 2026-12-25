@@ -1,0 +1,5 @@
+#!/bin/bash
+# units [metric] [scale=1:50] [paper] - set the drawing on screen up in Options | Units and Scale
+m k:Escape 362,11 w:.4 400,227 w:1
+for a in "$@"; do case $a in metric) m in:"Drawing Setup":25,104 w:.5;; scale=*) m "set:Drawing Setup:215,176:${a#scale=}" w:.3 k:Tab w:.3;; paper) m in:"Drawing Setup":24,335 w:.3;; world=*) m "set:Drawing Setup:75,250:${a#world=}" k:Tab w:.3;; esac; done
+dlg units >/dev/null; cp shots/units.png shots/units-$(date +%s).png; m in:"Drawing Setup":53,394 w:.8; dlg box

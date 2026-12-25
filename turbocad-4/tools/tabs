@@ -1,0 +1,5 @@
+#!/bin/bash
+# tabs TITLE NAME x,y ... - click each tab in the window TITLE and put the pictures of it side by side, four in a row
+cd $HOME/tmp/turbocad-4-learn; export DISPLAY=:551; T=$1; N=$2; shift 2; l=(); i=0
+for p in "$@"; do m in:"$T":$p w:.8; w=$(xwininfo -root -tree | grep "\"$T\"" | head -1 | sed -E 's/.* ([0-9]+x[0-9]+)[+-].*  [+](-?[0-9]+)[+](-?[0-9]+)$/\1+\2+\3/'); import -window root -crop $w +repage PNG8:shots/_t$i.png; l+=(shots/_t$i.png); i=$((i+1)); done
+montage "${l[@]}" -tile 4x -geometry +4+4 +dither -colors 64 PNG8:shots/$N.png

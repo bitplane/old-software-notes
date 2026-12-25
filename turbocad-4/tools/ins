@@ -1,0 +1,3 @@
+#!/bin/bash
+# ins GROUP Y - choose a tool from the Insert menu: GROUP is the height of the group's entry, Y that of the tool in the submenu
+m k:Escape k:Escape 136,11 w:.3 136,$1 w:.4 ${2:+262,$2} w:.5

@@ -1,0 +1,5 @@
+#!/bin/bash
+# view NAME x,y x,y - make a named view of that part of the drawing (inches, clicked, at the opening zoom);  frame NAME x,y x,y - put a viewport there that shows it (same script, other name)
+px() { awk -F, '{printf "%d,%d", 233.6+89.5*$1+.5, 859.4-89.5*$2+.5}' <<<"$1"; }
+if [ "${0##*/}" = view ]; then m k:Escape 97,11 w:.3 97,142 w:.6 $(px $2) w:.4 $(px $3); m "wait:Create Named View" in:"Create Named View":110,44 "t:$1" in:"Create Named View":263,21 w:.8
+else m k:Escape 136,11 w:.3 136,184 w:.6; pts $2 $3; m "wait:Named View" in:"Named View":100,37 "t:$1" w:.3 in:"Named View":262,26 w:1; fi

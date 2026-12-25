@@ -1,0 +1,11 @@
+#!/bin/bash
+# sand CMD... - run CMD boxed in: no network, no home but this folder, own pid space not used (so pids can be stopped)
+B=$HOME/tmp/turbocad-4-learn; C=$HOME/tmp/cad-screen; . $B/tools/hidden-display.sh; hidden_ready 551 || exit 1
+exec nice bwrap --ro-bind /usr /usr --ro-bind /opt/wine-stable /opt/wine-stable --ro-bind /etc /etc --ro-bind $B/tools/passwd /etc/passwd \
+ --symlink usr/lib /lib --symlink usr/lib64 /lib64 --symlink usr/bin /bin --symlink usr/sbin /sbin \
+ --ro-bind /dev/null /usr/lib/x86_64-linux-gnu/libcups.so.2 --proc /proc --dev /dev --bind $C/box/tmp /tmp --bind /tmp/.X11-unix/X551 /tmp/.X11-unix/X551 \
+ --tmpfs $HOME --bind $C/box $HOME/box --bind $B/w $HOME/box/pfx/drive_c/TCWORK \
+ --ro-bind $C/dl/turbocad4/z/SHARE/MFC42.DLL $HOME/box/pfx/drive_c/windows/syswow64/MFC42.DLL ${OURINI---bind $B/tcw40.ini $HOME/box/pfx/drive_c/IMSI/TCW40/PROGRAM/TCW40.INI} --unshare-net --unshare-ipc --die-with-parent \
+ ${FEWFONTS:+--tmpfs /usr/share/fonts --ro-bind /usr/share/fonts/truetype/liberation /usr/share/fonts/truetype/liberation --ro-bind /usr/share/fonts/truetype/dejavu /usr/share/fonts/truetype/dejavu} --unsetenv WAYLAND_DISPLAY --unsetenv XDG_RUNTIME_DIR --unsetenv SSH_AUTH_SOCK \
+ --setenv HOME $HOME/box --setenv USER user --setenv LOGNAME user --setenv DISPLAY :551 --setenv WINEPREFIX $HOME/box/pfx --setenv WINEDEBUG "${WINEDEBUG:--all}" \
+ --setenv WINEDLLOVERRIDES "winemenubuilder.exe=d;mscoree=d;mshtml=d" --chdir $HOME/box "$@"

@@ -1,0 +1,3 @@
+#!/bin/bash
+# pts X,Y... - give points to the running tool by typing them into the coordinate fields at the bottom, each ended with Return
+export DISPLAY=:551; for p in "$@"; do xdotool mousemove 1010 926 click --repeat 2 --delay 60 1; sleep .15; xdotool key Home shift+End; xdotool type --delay 15 -- "${p%,*}"; xdotool key Tab; sleep .1; xdotool key Home shift+End; xdotool type --delay 15 -- "${p#*,}"; sleep .1; xdotool key Return; sleep .35; done

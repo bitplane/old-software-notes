@@ -1,0 +1,82 @@
+scale 20
+// new drawing in mm, 1 to 20
+k ctrl+n
+i New TurboCAD Drawing:27,174
+w 1
+c 362,11
+c 400,227
+i Drawing Setup:25,104
+w .4
+i Drawing Setup:215,176
+f 1:20
+k Tab
+i Drawing Setup:53,394
+w .5
+// walls 100 thick
+r 481,33
+w .5
+i Properties:180,18
+i Properties:180,53
+f 100
+i Properties:374,61
+w .3
+// outer walls
+c 136,11
+c 136,82
+m 235,82
+c 262,150
+P 800,700
+P 4400,3500
+k Escape
+// two inner walls
+c 136,11
+c 136,82
+m 235,82
+c 262,82
+P 2700,3500
+P 2700,1900
+k Escape
+c 136,11
+c 136,82
+m 235,82
+c 262,82
+P 2700,1900
+P 4400,1900
+k Escape
+// first T-meet
+c 268,11
+c 305,211
+M 2650,2600
+M 2000,3450
+w .4
+// second T-meet
+c 268,11
+c 305,211
+M 3600,1950
+M 4450,1300
+w .4
+// corner where the inner walls meet
+c 268,11
+c 305,82
+M 2650,2400
+M 3300,1850
+w .4
+// sizes for dimensions
+r 592,33
+w .5
+i Properties:84,18
+i Properties:260,62
+f 70
+i Properties:265,138
+f 110
+i Properties:374,61
+w .3
+// one dimension
+c 136,11
+c 136,167
+m 235,167
+c 262,167
+P 750,650
+P 4450,650
+M 2600,300
+k Escape

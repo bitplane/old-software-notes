@@ -1,0 +1,3 @@
+#!/bin/bash
+# b - run commands from stdin on the emulator machine, in the work folder, with a time limit
+ssh EMU_HOST "cd ~/tmp/turbocad-4-learn; export PATH=\$PWD/tools:\$PATH DISPLAY=:551; timeout ${T:-110} bash -s" 2>&1 | grep -v -E '^bind \[|^channel_setup'

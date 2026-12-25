@@ -1,0 +1,5 @@
+#!/bin/bash
+# svr NAME - save the drawing on screen as w/NAME.tcw through a script, and take its picture (shots/p-NAME.png)
+cd $HOME/tmp/turbocad-4-learn; export DISPLAY=:551; [ -f w/$1.tcw ] && mv w/$1.tcw old/$(date +%s)-$1.tcw
+printf 'Sub Main()\r\n Dim r As Long\r\n Dim v As Long\r\n Dim lg As String\r\n r = TCWDrawingSaveAs("C:\\TCWORK\\%s.tcw", 0)\r\n v = TCWOpenOutput("C:\\TCWORK\\done.txt")\r\n lg = "saved " & r & " end"\r\n r = TCWWriteOutput(v, lg)\r\n r = TCWCloseOutput(v)\r\nEnd Sub\r\n' $1 > w/sv.bas
+bas sv.bas; m m:1100,905 w:.2; import -window root -crop 1022x785+215+90 +repage -resize 60% +dither -colors 64 PNG8:shots/p-$1.png

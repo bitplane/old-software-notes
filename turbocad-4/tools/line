@@ -1,0 +1,3 @@
+#!/bin/bash
+# line X,Y X,Y - one line by typed points
+m k:Escape 459,33 w:.4; pts "$@"; m k:Escape

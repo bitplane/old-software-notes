@@ -1,0 +1,377 @@
+== empty
+r = 0
+== line
+g = TCWLineSingle(1, 1, 0, 4, 3, 0)
+== circle
+g = TCWCircleCenterAndPoint(3, 3, 0, 5, 3, 0)
+g = TCWCircleCenterAndPoint(7, 4, 0, 8, 5, 0)
+== arcs
+g = TCWArcCenterAndPoint(3, 3, 0, 5, 3, 0, pi/6, pi)
+g = TCWArcCenterAndPoint(7, 4, 0, 8, 4, 0, pi, pi/6)
+g = TCWArcTriplePoint(1, 6, 0, 2, 7, 0, 4, 6.5, 0)
+== ellipses
+g = TCWEllipse(1, 1, 0, 4, 3, 0)
+g = TCWEllipseRotatedEllipse(6, 3, 0, 8, 4, 0, 5.5, 4, 0)
+g = TCWArcElliptical(2, 4, 0, 5, 6, 0, 0, pi/2)
+g = TCWArcRotatedElliptical(7, 6, 0, 9, 7, 0, 6.5, 7, 0, pi/6, pi)
+== points
+g = TCWDot(1, 1, 0)
+g = TCWStar(2, 1, 0)
+g = TCWSquare(3, 1, 0)
+g = TCWCross(4, 1, 0)
+g = TCWCircle(5, 1, 0)
+== polygons
+g = TCWLinePolygon(2, 2, 0, 3, 2.5, 0, 5)
+g = TCWLineRectangle(4, 1, 0, 6, 2.5, 0)
+g = TCWLineRotatedRectangle(7, 1, 0, 9, 2, 0, 1.5)
+g = TCWLineMultiline(1, 5, 0)
+Pt 3, 6
+Pt 4, 4.5
+Pt 6, 5
+g = TCWLineIrregularPolygon(7, 4, 0)
+Pt 9, 4.5
+Pt 8.5, 6
+Pt 7.5, 5.5
+r = TCWGraphicClose(g)
+== relatives
+g = TCWLineSingle(1, 1, 0, 4, 3, 0)
+h = TCWLinePerpendicular(g, 2, 4, 0)
+h = TCWLineParallel(g, 6, 2, 0)
+== constr
+g = TCWConstructionAngularLine(1, 1, 0, 4, 3, 0)
+g = TCWConstructionHorizontalLine(2, 5, 0)
+g = TCWConstructionVerticalLine(6, 2, 0)
+g = TCWConstructionCenterAndPointCircle(8, 3, 0, 9, 3, 0)
+== double
+g = TCWDoubleLineSingle(1, 1, 0, 4, 2, 0)
+g = TCWDoubleLineRectangle(6, 1, 0, 9, 3, 0)
+g = TCWDoubleLineMultiline(1, 4, 0)
+Pt 3, 6
+Pt 5, 4.5
+Pt 6, 7
+== doublepoly
+g = TCWDoubleLineIrregularPolygon(1, 1, 0)
+Pt 5, 2
+Pt 4, 4
+r = TCWGraphicClose(g)
+g = TCWDoubleLinePolygon(8, 4, 0, 9.5, 4, 0, 6)
+== bezier
+g = TCWCurveBezier(1, 1, 0)
+Pt 2, 4
+Pt 5, 4.5
+Pt 6, 2
+== bezier7
+g = TCWCurveBezier(1, 1, 0)
+Pt 2, 4
+Pt 4, 5
+Pt 5, 2
+Pt 6, 1
+Pt 8, 3
+Pt 9, 6
+== spline
+g = TCWCurveSpline(1, 1, 0)
+Pt 2, 4
+Pt 5, 4.5
+Pt 6, 2
+Pt 9, 3
+== splineclosed
+g = TCWCurveSpline(1, 1, 0)
+Pt 2, 4
+Pt 5, 4.5
+Pt 6, 2
+r = TCWGraphicClose(g)
+== text
+g = TCWText(1, 1, 0, "Gate", 0.5, 0)
+g = TCWText(1, 3, 0, "Tilted", 0.4, pi / 6)
+g = TCWText(6, 3, 0, "Small", 0.2, 0)
+== dimh
+g = TCWDimensionHorizontal(1, 1, 0, 4, 2, 0, 2, 3, 0)
+== dimv
+g = TCWDimensionVertical(1, 1, 0, 4, 3, 0, 6, 2, 0)
+== dimp
+g = TCWDimensionParallel(1, 1, 0, 4, 3, 0, 2, 4, 0)
+== dimentity
+g = TCWLineSingle(1, 1, 0, 4, 3, 0)
+h = TCWDimensionHorizontalEntity(g, 2, 4, 0)
+h = TCWDimensionVerticalEntity(g, 6, 2, 0)
+h = TCWDimensionParallelEntity(g, 3, 1, 0)
+== pens
+g = TCWLineSingle(1, 1, 0, 9, 1.5, 0)
+PutP g, "PenColor", &H000000FF
+g = TCWLineSingle(1, 2, 0, 9, 2.5, 0)
+PutP g, "PenColor", &H00FF8040
+PutP g, "PenWidth", 1
+g = TCWLineSingle(1, 3, 0, 9, 3.5, 0)
+PutP g, "PenStyle", 2
+g = TCWLineSingle(1, 4, 0, 9, 4.5, 0)
+PutP g, "PenStyle", 2
+PutP g, "PenScale", 2
+g = TCWLineSingle(1, 5, 0, 9, 5.5, 0)
+PutP g, "PenColor", -3
+PutP g, "PenStyle", 4
+g = TCWLineSingle(1, 6, 0, 9, 6.5, 0)
+PutP g, "PenColor", -4
+== pstyles
+For i = 0 to 9
+ g = TCWLineSingle(1, 1 + i * 0.7, 0, 9, 1.2 + i * 0.7, 0)
+ PutP g, "PenStyle", i
+Next i
+== brushes
+For i = 0 to 12
+ g = TCWLineRectangle(0.5 + (i Mod 5) * 2, 0.5 + Int(i / 5) * 2.5, 0, 2.2 + (i Mod 5) * 2, 2.5 + Int(i / 5) * 2.5, 0)
+ PutP g, "BrushStyle", i
+Next i
+== fills
+g = TCWLineRectangle(1, 1, 0, 3, 2.5, 0)
+PutP g, "BrushStyle", 1
+PutP g, "BrushColor", &H0000FF00
+g = TCWLineRectangle(4, 1, 0, 6, 2.5, 0)
+PutP g, "BrushStyle", 2
+PutP g, "BrushColor", &H00FF0000
+PutP g, "BrushScale", 2
+PutP g, "BrushAngle", 1
+g = TCWCircleCenterAndPoint(8, 2, 0, 9, 2, 0)
+PutP g, "BrushStyle", 1
+PutP g, "BrushColor", -5
+PutP g, "PenColor", &H000000FF
+g = TCWLineRectangle(1, 4, 0, 3, 5.5, 0)
+PutP g, "BrushStyle", 3
+PutP g, "HatchCross", 1
+g = TCWLineRectangle(4, 4, 0, 6, 5.5, 0)
+PutP g, "BrushStyle", 1
+PutP g, "BrushColor", -3
+g = TCWLineRectangle(7, 4, 0, 9, 5.5, 0)
+PutP g, "BrushStyle", 4
+PutP g, "BrushDrawMode", 1
+== penalign
+g = TCWLineRectangle(1, 1, 0, 3, 3, 0)
+PutP g, "PenWidth", 1
+g = TCWLineRectangle(4, 1, 0, 6, 3, 0)
+PutP g, "PenWidth", 1
+PutP g, "PenAlignment", 1
+g = TCWLineRectangle(7, 1, 0, 9, 3, 0)
+PutP g, "PenWidth", 1
+PutP g, "PenAlignment", 2
+== info
+g = TCWLineSingle(1, 1, 0, 4, 3, 0)
+PutP g, "Info", "oak post"
+== layers
+lay = TCWLayerCreate("WALLS", 1, 0, 0, 255, 0)
+g = TCWLineSingle(1, 1, 0, 4, 3, 0)
+PutP g, "Layer", 1
+PutP g, "PenColor", -3
+lay = TCWLayerCreate("PIPES", 0, 0, 0, 16711680, 2)
+g = TCWLineSingle(1, 2, 0, 4, 4, 0)
+PutP g, "Layer", 2
+PutP g, "PenColor", -3
+lay = TCWLayerCreate("LOCKED", 1, 0, 1, 65280, 4)
+g = TCWLineSingle(1, 3, 0, 4, 5, 0)
+PutP g, "Layer", 3
+PutP g, "PenColor", -3
+lay = TCWLayerCreate("FROZEN", 1, 1, 0, 65535, 0)
+g = TCWLineSingle(1, 4, 0, 4, 6, 0)
+PutP g, "Layer", 4
+PutP g, "PenColor", -3
+== textstyles
+For i = 0 to 3
+ g = TCWText(1, 1 + i, 0, "Gate " & i, 0.4, 0)
+ PutP g, "TextStyle", i
+Next i
+g = TCWText(1, 5, 0, "Strike", 0.4, 0)
+PutP g, "TextStyle", 4
+g = TCWText(1, 6, 0, "Capital", 0.4, 0)
+PutP g, "TextStyle", 64
+g = TCWText(6, 2, 0, "Center", 0.4, 0)
+PutP g, "TextFormat", 1
+g = TCWText(6, 3, 0, "Right", 0.4, 0)
+PutP g, "TextFormat", 2
+g = TCWText(6, 4, 0, "Arial", 0.4, 0)
+PutP g, "TextFont", "Arial"
+g = TCWText(6, 5, 0, "Red", 0.4, 0)
+PutP g, "PenColor", 255
+== group
+g = TCWLineSingle(1, 1, 0, 4, 3, 0)
+PutP g, "Selected", 1
+h = TCWCircleCenterAndPoint(3, 1, 0, 3.5, 1, 0)
+PutP h, "Selected", 1
+r = TCWGroupCreate("gate")
+r = TCWDeselectAll()
+== block
+g = TCWLineSingle(1, 1, 0, 4, 3, 0)
+PutP g, "Selected", 1
+h = TCWCircleCenterAndPoint(3, 1, 0, 3.5, 1, 0)
+PutP h, "Selected", 1
+r = TCWBlockCreate("LATCH")
+r = TCWDeselectAll()
+g = TCWBlockInsert("LATCH", 7, 5, 0)
+== rotate
+g = TCWLineSingle(1, 1, 0, 4, 3, 0)
+g = TCWText(2, 1, 0, "Gate", 0.4, 0)
+g = TCWEllipse(5, 1, 0, 8, 2, 0)
+r = TCWSelectAll()
+r = TCWSelectionRotate("z", pi / 6, 1, 1, 0)
+r = TCWDeselectAll()
+== stretch
+g = TCWLineSingle(1, 1, 0, 2, 2, 0)
+g = TCWText(2, 1, 0, "Gate", 0.4, 0)
+g = TCWCircleCenterAndPoint(4, 1.5, 0, 4.5, 1.5, 0)
+r = TCWSelectAll()
+r = TCWSelectionScale(2, 1, 1, 1, 1, 0)
+r = TCWDeselectAll()
+== mirror
+g = TCWLineSingle(1, 1, 0, 2, 2, 0)
+g = TCWText(2, 1, 0, "Gate", 0.4, 0)
+g = TCWArcCenterAndPoint(4, 1.5, 0, 4.5, 1.5, 0, 0, pi / 3)
+r = TCWSelectAll()
+r = TCWSelectionScale(-1, 1, 1, 5, 1, 0)
+r = TCWDeselectAll()
+== hatchsel
+g = TCWLineRectangle(1, 1, 0, 6, 5, 0)
+PutP g, "Selected", 1
+h = TCWCircleCenterAndPoint(3, 3, 0, 4, 3, 0)
+PutP h, "Selected", 1
+h = TCWCreateHatch()
+r = TCWDeselectAll()
+== vpbase
+lay = TCWLayerCreate("WALLS", 1, 0, 0, 255, 1)
+lay = TCWLayerCreate("PIPES", 1, 0, 0, 255, 1)
+g = TCWLineIrregularPolygon(1, 1, 0)
+Pt 9, 1
+Pt 9, 4
+Pt 5, 7
+Pt 1, 7
+r = TCWGraphicClose(g)
+g = TCWLineSingle(2, 2, 0, 8, 3, 0)
+PutP g, "Layer", 1
+g = TCWCircleCenterAndPoint(3, 5, 0, 4, 5, 0)
+PutP g, "Layer", 2
+g = TCWText(5, 3, 0, "Yard", 0.5, 0)
+== dimbase
+g = TCWLineSingle(1, 1, 0, 6, 1, 0)
+g = TCWLineSingle(1, 1, 0, 5, 4, 0)
+g = TCWCircleCenterAndPoint(8, 5, 0, 9.5, 5, 0)
+== nested
+g = TCWLineIrregularPolygon(1, 1, 0)
+Pt 2, 1
+Pt 2, 1.25
+Pt 1, 1.75
+r = TCWGraphicClose(g)
+PutP g, "Selected", 1
+r = TCWBlockCreate("WEDGE")
+r = TCWSelectAll()
+r = TCWClearSelection()
+g = TCWBlockInsert("WEDGE", 2, 2, 0)
+PutP g, "Selected", 1
+g = TCWBlockInsert("WEDGE", 4, 3, 0)
+PutP g, "Selected", 1
+h = TCWCircleCenterAndPoint(3, 1, 0, 3.5, 1, 0)
+PutP h, "Selected", 1
+r = TCWBlockCreate("PAIR")
+r = TCWSelectAll()
+r = TCWClearSelection()
+g = TCWBlockInsert("PAIR", 3, 3, 0)
+g = TCWBlockInsert("PAIR", 7, 5, 0)
+PutP g, "Selected", 1
+r = TCWSelectionRotate("z", pi / 6, 7, 5, 0)
+r = TCWDeselectAll()
+== blockstretch
+g = TCWLineIrregularPolygon(1, 1, 0)
+Pt 2, 1
+Pt 2, 1.25
+Pt 1, 1.75
+r = TCWGraphicClose(g)
+PutP g, "Selected", 1
+r = TCWBlockCreate("WEDGE")
+r = TCWDeselectAll()
+g = TCWBlockInsert("WEDGE", 5, 2, 0)
+PutP g, "Selected", 1
+r = TCWSelectionRotate("z", pi / 6, 5, 2, 0)
+r = TCWSelectionScale(3, 1, 1, 5, 2, 0)
+r = TCWDeselectAll()
+g = TCWBlockInsert("WEDGE", 4, 5, 0)
+PutP g, "Selected", 1
+r = TCWSelectionScale(-1, 1, 1, 4, 5, 0)
+r = TCWDeselectAll()
+== groupnested
+g = TCWLineSingle(1, 1, 0, 4, 3, 0)
+PutP g, "Selected", 1
+h = TCWCircleCenterAndPoint(3, 1, 0, 3.5, 1, 0)
+PutP h, "Selected", 1
+r = TCWGroupCreate("gate")
+r = TCWDeselectAll()
+r = TCWSelectAll()
+g = TCWText(5, 4, 0, "Post", 0.4, 0)
+PutP g, "Selected", 1
+r = TCWGroupCreate("fence")
+r = TCWDeselectAll()
+== textbase
+g = TCWText(1, 5, 0, "Gate", 0.5, 0)
+g = TCWText(1, 2, 0, "Post", 0.5, pi / 6)
+== hatchlines
+g = TCWLineSingle(1, 1, 0, 6, 1.5, 0)
+g = TCWLineSingle(6, 1.5, 0, 5, 5, 0)
+g = TCWLineSingle(5, 5, 0, 1, 1, 0)
+== byblock
+g = TCWLineIrregularPolygon(1, 1, 0)
+Pt 2, 1
+Pt 2, 1.25
+Pt 1, 1.75
+r = TCWGraphicClose(g)
+== star
+g = TCWLineIrregularPolygon(1, 1, 0)
+Pt 3, 7
+Pt 5, 1
+Pt 0.5, 5
+Pt 5.5, 5
+r = TCWGraphicClose(g)
+g = TCWLineRectangle(7, 1, 0, 10, 4, 0)
+== orderbase
+g = TCWLineRectangle(1, 1, 0, 4, 4, 0)
+PutP g, "BrushStyle", 1
+PutP g, "PenColor", 255
+g = TCWLineRectangle(3, 3, 0, 6, 5, 0)
+PutP g, "BrushStyle", 1
+PutP g, "PenColor", 65280
+g = TCWLineRectangle(2, 2, 0, 3.5, 6, 0)
+PutP g, "BrushStyle", 1
+PutP g, "PenColor", 16711680
+== corner
+g = TCWLineSingle(1, 1, 0, 5, 1, 0)
+g = TCWLineSingle(5, 1, 0, 5, 5, 0)
+== walls
+g = TCWDoubleLineSingle(1, 1, 0, 8, 2, 0)
+g = TCWDoubleLineSingle(5, 7, 0, 4, 3, 0)
+== hrect
+g = TCWLineRectangle(7.13, 1.07, 0, 10, 4, 0)
+PutP g, "BrushStyle", 1
+== modebase
+g = TCWText(1, 7, 0, "Gate", 0.5, 0)
+g = TCWText(1, 5, 0, "Gate", 0.5, 0)
+g = TCWText(1, 3, 0, "Gate", 0.5, 0)
+g = TCWText(1, 1.5, 0, "Gate", 0.5, 0)
+g = TCWText(6, 7, 0, "Gate", 0.5, 0)
+g = TCWText(6, 5, 0, "Gate", 0.5, 0)
+g = TCWText(6, 3, 0, "Gate", 0.5, 0)
+== planA
+KEEP
+g = TCWLineRectangle(100, 100, 0, 900, 200, 0)
+PutP g, "BrushStyle", 1
+PutP g, "BrushColor", 16777215
+PutP g, "PenColor", 16777215
+PutP g, "Selected", 1
+g = TCWLineRectangle(100, 200, 0, 140, 1000, 0)
+PutP g, "Selected", 1
+g = TCWArcCenterAndPoint(100, 200, 0, 900, 200, 0, 0, pi / 2)
+PutP g, "Selected", 1
+g = TCWLineSingle(100, 100, 0, 100, 200, 0)
+PutP g, "Selected", 1
+g = TCWLineSingle(900, 100, 0, 900, 200, 0)
+PutP g, "Selected", 1
+r = TCWBlockCreate("DOOR")
+r = TCWClearSelection()
+g = TCWBlockInsert("DOOR", 1900, 1100, 0)
+g = TCWBlockInsert("DOOR", 3700, 2300, 0)
+r = TCWDeselectAll()
+g = TCWText(1100, 2700, 0, "Bench", 150, 0)
+g = TCWText(2900, 3100, 0, "Store", 150, 0)
+g = TCWText(2900, 1400, 0, "Wash", 150, 0)

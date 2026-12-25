@@ -1,0 +1,10 @@
+#!/bin/bash
+# bas FILE.bas - run a script from w/ in TurboCAD through Tools|Run Scripts; waits up to ${LIM:-20} s for w/done.txt, which the script writes as its last act
+cd $HOME/tmp/turbocad-4-learn; export DISPLAY=:551; [ "$(mine)" ] || { echo "not running" >&2; exit 1; }
+[ -f w/done.txt ] && mv w/done.txt old/done.txt
+m k:Escape k:Escape 225,11 w:.3 225,57; WAIT=20 m "wait:Run Script" || { import -window root PNG8:shots/err.png; exit 1; }
+m "set:Run Script:200,189:C:\\TCWORK\\$1" k:Return
+for i in $(seq $((${LIM:-20}*4))); do sleep .25; grep -q "end" w/done.txt 2>/dev/null && { cat w/done.txt; exit 0; }
+ [ $i -gt 6 ] && xwininfo -root -tree | grep '("tcw40.exe"' | grep -v -E 'Default IME|1x1|has no name|1280x938|8x26|Run Script' && { import -window root PNG8:shots/err.png; echo "a box is open" >&2; dlg box-${1%.bas} >/dev/null; xdotool key Return; sleep .5; exit 1; }
+ [ $((i%20)) = 0 ] && { [ "$(mine)" ] || { echo "it ended" >&2; exit 1; }; }; done
+import -window root PNG8:shots/err.png; echo "no end after ${LIM:-20} s" >&2; exit 1

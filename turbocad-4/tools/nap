@@ -1,0 +1,3 @@
+#!/bin/bash
+# nap - freeze our processes so that they use no processor; wake - the same script by another name - lets them go on
+p=$(mine 2>/dev/null); s=-STOP; [ "${0##*/}" = wake ] && s=-CONT; [ "$p" ] && kill $s $p; true

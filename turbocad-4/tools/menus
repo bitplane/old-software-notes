@@ -1,0 +1,5 @@
+#!/bin/bash
+# menus NAME x[,x...] - open each menu at that x on the menu bar, and put the pictures of them side by side
+cd $HOME/tmp/turbocad-4-learn; export DISPLAY=:551; n=$1; shift; l=()
+for x in "$@"; do m $x,11 w:.5; import -window root -crop 330x620+$((x-25))+0 +repage PNG8:shots/_m$x.png; l+=(shots/_m$x.png); xdotool key Escape; sleep .1; xdotool key Escape; sleep .2; done
+convert "${l[@]}" +append +dither -colors 32 PNG8:shots/$n.png

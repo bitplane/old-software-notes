@@ -1,0 +1,4 @@
+#!/bin/bash
+# trybas NAME - run w/NAME.bas and tell what box comes up, if any (picture of its text appended to shots/try.png)
+cd $HOME/tmp/turbocad-4-learn; export DISPLAY=:551; LIM=6 bas $1.bas > try.out 2>&1; cat try.out | head -3
+if grep -q "a box" try.out; then dlg _x >/dev/null; [ -f shots/try.png ] && convert shots/try.png shots/_x.png -append PNG8:shots/try.png || cp shots/_x.png shots/try.png; m k:Return w:.5; fi

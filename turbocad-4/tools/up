@@ -1,0 +1,6 @@
+#!/bin/bash
+# up - start the hidden display and a small window manager
+cd $HOME/tmp/turbocad-4-learn; export PATH=$HOME/tmp/turbocad-4-learn/tools:$PATH; . tools/hidden-display.sh
+[ -S /tmp/.X11-unix/X551 ] || { nice setsid Xvfb :551 -screen 0 ${GEO:-1280x960}x24 -nolisten tcp </dev/null >xvfb.log 2>&1 & echo $! > xvfb.pid; }
+hidden_ready 551 || exit 1
+[ -f wm.pid ] && kill -0 $(cat wm.pid) 2>/dev/null || { DISPLAY=:551 nice setsid openbox --sm-disable </dev/null >wm.log 2>&1 & echo $! > wm.pid; }

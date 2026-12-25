@@ -1,0 +1,7 @@
+#!/bin/bash
+# op NAME.EXT... - open each file from w/ through a script, count its objects, take a picture (shots/o-NAME-EXT.png), (the drawing that was on screen is closed first, unsaved)
+cd $HOME/tmp/turbocad-4-learn; export DISPLAY=:551
+for f in "$@"; do n=${f%.*}-${f##*.}
+printf 'Sub Main()\r\n Dim r As Long\r\n Dim v As Long\r\n Dim n As Long\r\n Dim lg As String\r\n if TCWDrawingCount() > 1 then r = TCWDrawingClose(0)\r\n r = TCWDrawingOpen("C:\\TCWORK\\%s")\r\n n = TCWGraphicCount()\r\n v = TCWOpenOutput("C:\\TCWORK\\done.txt")\r\n lg = "opened " & r & " objects " & n & " end"\r\n r = TCWWriteOutput(v, lg)\r\n r = TCWCloseOutput(v)\r\nEnd Sub\r\n' $f > w/op.bas
+echo "$f: $(bas op.bas 2>&1)"; m m:1100,905 w:.4; import -window root -crop 1022x785+215+90 +repage -resize 60% +dither -colors 64 PNG8:shots/o-$n.png
+done

@@ -1,0 +1,3 @@
+#!/bin/bash
+# fin [close] - finish the running tool from its right-button menu, or close the figure
+if [ "$1" = close ]; then m r:800,500 w:.4 840,589 w:.6; else m r:800,500 w:.4 840,606 w:.6; fi
