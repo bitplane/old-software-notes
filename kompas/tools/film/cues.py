@@ -1,0 +1,42 @@
+# the cues of every line; read by plan2.py. S(...) is a still, H(...) a word on the screen shown large while the pointer rests on it
+def S(ph,t,v,least=.1,src='main'): return (ph,t,t,v,least,src)
+def H(ph,s,xy,v,least=1.45): t=A(s,'m:'+xy,0,True); return (ph,t+.1,t+.75,v,.65/least)     # slowed, so that the word stays LEAST seconds
+SEC=V(704,178,304); NEAR=Z(530,470,480); SEC2=V(704,181,303); NEAR2=V(480,293,334); SP=F   # the second stop sits 3 dots further right and 1 higher
+ct=E('close1'); cz=E('first26'); c2=E('close2'); c3=E('close3')
+C=dict(
+a1=[S('A small',E('saved4'),F),S('I want',TURN['a2'][0],SP,.1,'spin'),('and a screw',TURN['a2'][0],TURN['a2'][0]+(TURN['a2'][1]-TURN['a2'][0])*.45,SP,3,'spin')],
+a2=[('Those two',TURN['a2'][0]+(TURN['a2'][1]-TURN['a2'][0])*.45,TURN['a2'][1],SP,4,'spin'),S('Do they',TURN['a2'][1],SP,.1,'spin')],
+a3=[S('This is',E('empty'),TOP,.1,'spin'),S("It's Russian",B('plane')+.3,V(512,0,48))],
+b1=[S('The list',B('plane')+.3,V(448,0,126)),('Pick the',B('plane')+.3,A('plane','m:229,111'),V(640,0,60),2),('and then',A('plane','m:229,111'),A('plane','m:229,111',0,True)+1.5,Z(229,111),1),(None,A('plane','229,111'),E('plane'),TOP,3)],
+b2=[('The outline',B('outline'),E('outline'),LOW,4)],
+b3=[('Now pull',B('pull'),A('pull','m:625,130',0,True),TOP,2),H(None,'pull','625,130',Z(625,130)),(None,A('pull','625,130'),A('middle','m:177,703'),LOW,3),H('I pick','middle','177,703',Z(177,703)),('so half',A('middle','177,703'),E('middle'),LOW,2.5)],
+b4=[('Until',B('solid'),A('solid','45,723'),LOW,1),('The arrow',A('solid','45,723'),E('solid'),TOP,2)],
+c1=[('Click the',B('socket1'),A('socket1','13,543'),TOP,2),("Once it's",A('socket1','13,543'),E('socket1'),LOW,2)],
+c2=[('This command',B('socket1cut'),A('socket1cut','440,150',0,True),TOP,2.5),(None,A('socket1cut','440,150',0,True)+.1,A('socket1cut','440,150',0,True)+.8,Z(440,150),.5),('Forty-eight',A('socket1cut','m:625,151'),E('socket1cut'),LOW,3)],
+c3=[('Then the',B('socket2'),E('socket2'),LOW,5)],
+d1=[S('The screws',E('socket2'),F),S('The two',E('socket2'),V(400,0,126))],
+d2=[('A quarter',B('hole1'),E('hole1'),LOW,3),('Fifty-two',B('hole1cut'),E('hole1cut'),LOW,3)],
+d3=[('The second',B('hole2'),E('hole2'),LOW,5),(None,B('hole2out'),E('hole2out'),TOP,3),S('It would',E('hole2out'),F),('So turn',B('hole2back'),A('hole2back','m:188,659',0,True),LOW,2),H(None,'hole2back','188,659',Z(188,659)),('and type',A('hole2back','188,659'),E('hole2back'),LOW,2.5)],
+d4=[('A radius',B('round'),A('round','15,320'),V(512,0,176),1),(None,A('round','15,320'),A('round','45,723'),LOW,3),("That's kinder",A('round','45,723'),E('round'),F,1)],
+d5=[('Right-click',B('named'),A('named','m:165,174',0,True),TOP,2),H(None,'named','165,174',Z(165,174)),(None,A('named','165,174'),A('named','d:'),LOW,3),('to say',A('named','d:'),E('named'),LOW,2),("There's a",B('metal'),A('metal2','45,723'),LOW,3)],
+e1=[S('Save it',A('metal2','45,723')-.1,LOW),S('and start',B('views'),F),('The views',B('views'),A('views','m:510,107',0,True),TOP,2),H(None,'views','510,107',Z(510,107)),('I can do',B('which')+.9,E('which'),V(859,165,308.8),2.5)],
+e2=[('Hidden',B('hidden'),A('hidden','m:441,727'),V(859,165,308.8),1),H('Switch',"hidden",'441,727',Z(441,727)),(None,A('hidden','441,727'),E('hidden'),V(859,165,308.8),2)],
+e3=[('One click',B('placed'),E('placed'),F,1.5),('The name',B('titleblock'),E('titleblock'),F,3)],
+e4=[(None,B('crossing'),E('crossing'),F,5),S('There are',E('crossing'),F),('So I',B('back'),E('back'),F,3)],
+f1=[('This draws',B('cutline'),A('cutline','m:490,299',0,True),TOP,2),H(None,'cutline','490,299',Z(490,299)),('I type',A('cutline','490,299'),E('cutline'),LOW,2.5),('The cut',B('section'),E('section'),F,1.5)],
+f2=[(None,B('close1'),E('close1'),F,3),S('One hole',ct,SEC),S('The little',ct,NEAR),S('Whichever',ct,SEC)],
+f3=[("I'll put",B('first26'),A('first26','k:Escape'),LOW,3),S('Keep that',cz,SEC)],
+g1=[S("There's nineteen",cz,SEC),S('I don',cz,SEC)],
+g2=[('So, back',B('low1'),A('low1','m:219,449',0,True),TOP,1.5),H(None,'low1','219,449',Z(219,449)),('Open its',A('low1','219,449'),A('low2','k:Return'),LOW,2),('That lowers',A('low2','k:Return'),E('low2'),LOW,1.5)],
+g3=[S('On the sheet',E('crossed1'),F),('Rebuild is',B('rebuilt1'),A('rebuilt1','m:290,270',0,True),TOP,2),H(None,'rebuilt1','290,270',Z(290,270)),(None,A('rebuilt1','290,270'),E('rebuilt1'),F,2)],
+g4=[(None,B('close2'),E('close2'),F,4),S('The hole',c2,SEC2),S('But count',c2,NEAR2),S('A drill',c2,V(256,393,376))],
+h1=[('The other',B('high1'),A('high1','m:219,429',0,True),TOP,3),('On this',A('high1','219,429'),E('high2'),LOW,3)],
+h2=[('Rebuild',B('rebuilt2'),E('rebuilt2'),TOP,3),(None,B('close3'),E('close3'),F,3),S('Sixteen',c3,SEC),S('The socket',c3,SEC),('*pair',)],
+i1=[S('Now look',c3,SEC),S('The circle',c3,Z(570,540,480)),S('The views',c3,SEC)],
+i2=[S('Drill by',c3,SEC),('So click',B('gone26'),A('gone26','m:290,292',0,True),TOP,2.5),H(None,'gone26','290,292',Z(290,292)),('and measure',A('gone26','290,292'),A('true18','w:0.8'),LOW,3),S('Eighteen',E('true18'),SEC)],
+i3=[('And this',B('nine'),A('nine','w:0.8'),LOW,3),S('Nine',E('nine'),SEC)],
+j1=[('The other',B('whole'),E('s48'),F,8),('Each hole',B('s18'),E('r12'),F,8),S(None,E('r12'),V(560,220,410),1.6)],
+j2=[('One note',B('note'),A('note','m:487,159',0,True),TOP,1.5),H(None,'note','487,159',Z(487,159)),('Both arms',A('note','487,159'),E('note3'),F,4.5)],
+k1=[S('Can you',TURN['k1'][0],SP,.1,'spin'),('Two of',TURN['k1'][0],TURN['k1'][1],SP,3,'spin')],
+k2=[S('All the',TURN['k3'][0],SP,.1,'spin')],
+k3=[S('The two',TURN['k3'][0],SP,.1,'spin'),('Give the',TURN['k3'][0],TURN['k3'][1],SP,3,'spin'),S(None,TURN['k3'][1],SP,.1,'spin')])

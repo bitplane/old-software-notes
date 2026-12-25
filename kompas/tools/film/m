@@ -1,0 +1,37 @@
+#!/usr/bin/env python3
+"""m WORDS... - the same small language as tools/m, but the pointer glides, and every word's time goes to $EVLOG (start, end, step, word)"""
+import sys,os,time,subprocess,json
+D=dict(os.environ,DISPLAY=':601'); LOG=os.environ.get('EVLOG'); STEP=os.environ.get('STEP','')
+def x(*a): subprocess.run(['xdotool',*map(str,a)],env=D,check=True)
+def where():
+    o=subprocess.run(['xdotool','getmouselocation'],env=D,capture_output=True,text=True).stdout.split(); return int(o[0][2:]),int(o[1][2:])
+def ease(p,q,s=.3):
+    n=max(2,round(s/.02)); c=[]
+    for i in range(1,n+1):
+        u=i/n; u=u*u*(3-2*u); c+=['mousemove',round(p[0]+(q[0]-p[0])*u),round(p[1]+(q[1]-p[1])*u),'sleep','.016']
+    x(*c)
+menu=[0]                                    # 1: a menu is open, 2: an item was picked and may have opened the next one
+def go(x1,y1):
+    p=where(); q=(x1,y1)
+    if p==q: return
+    if menu[0]==1: ease(p,(p[0],y1),.25); ease((p[0],y1),q,.1)      # down inside the menu
+    elif menu[0]==2: ease(p,(x1,p[1]),.2); ease((x1,p[1]),q,.2)     # across into the next menu, then down
+    else: ease(p,q,.35)
+def after(y1): menu[0]=1 if 55<=y1<=65 else (menu[0]+1 if 0<menu[0]<2 else 0)
+XY=lambda s: tuple(map(int,s.split(',')))
+def one(a):
+    k,_,v=a.partition(':')
+    if k=='r': go(*XY(v)); time.sleep(.1); x('click',3); menu[0]=0
+    elif k=='d': go(*XY(v)); time.sleep(.1); x('click','--repeat',2,'--delay',80,1); menu[0]=0
+    elif k=='m': go(*XY(v))
+    elif k=='dn': go(*XY(v)); x('mousedown',1)
+    elif k=='up': go(*XY(v)); time.sleep(.2); x('mouseup',1)
+    elif k=='t': x('type','--delay',70,'--',v)
+    elif k=='k': x('key',v); menu[0]=0 if v=='Escape' else menu[0]
+    elif k=='w': time.sleep(float(v))
+    elif ',' in a: q=XY(a); far=q[1]>700>where()[1]; go(*q); time.sleep(.55 if far else .15); x('click',1); after(q[1])   # rest first: the rubber line still has to catch up
+    else: sys.exit('what is '+a)
+for a in sys.argv[1:]:
+    t=time.time(); one(a)
+    if a[0]!='w': time.sleep(.12)
+    if LOG: print(json.dumps([round(t,3),round(time.time(),3),STEP,a],ensure_ascii=False),file=open(LOG,'a'))

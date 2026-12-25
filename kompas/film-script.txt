@@ -1,0 +1,37 @@
+# chapter|id|line|extra seconds
+The question|a1|A small greenhouse is getting a new base, four two-by-twos in a rectangle. I want a cast metal shoe at each corner, with a socket for each bar, and a screw through the solid part into the end of the wood.|0
+The question|a2|Those two screws come in at a right angle to each other. Do they hit, in there? You can't tell from the outside.|0
+The question|a3|This is KOMPAS three D L T, version eight, from two thousand six. It's Russian, and so are the menus. I'll tell you what things do, and show you the word for it.|0
+The block|b1|The list on the left holds everything the part is made of. Pick the X Y plane, and then the button for a sketch.|0
+The block|b2|The outline is an L. I type the corners in. A hundred millimeters along each side, about four inches, and fifty-two wide.|0
+The block|b3|Now pull it up into a solid. I pick the middle plane, so half of it goes up and half goes down, and zero stays in the middle. That'll be handy later.|0
+The block|b4|Until you press the bent arrow, it's only a net. The arrow makes it real.|0
+Sockets|c1|Click the end of an arm, and you can sketch right on it. Once it's planed, a two-by-two measures thirty-eight millimeters, or an inch and a half. The socket gets forty, so the wood has room to swell.|0
+Sockets|c2|This command cuts. Forty-eight deep, and it leaves a wall of six all around.|0
+Sockets|c3|Then the other arm. It still remembers the forty-eight.|0
+Screw holes|d1|The screws go in from the back. I don't have to turn the part around for that. The two outside faces lie on planes that are already in the list.|0
+Screw holes|d2|A quarter-inch lag screw gets a hole of seven. It goes in the middle, twenty-six from either side. Fifty-two deep brings it out in the socket.|0
+Screw holes|d3|The second one is drawn the same way, but look at the arrow. It would cut the air. So turn it around first, and type the depth after that, because turning it sets the depth back to ten.|0
+Screw holes|d4|A radius of twelve takes the sharp edge out of the inside corner. That's kinder to a casting.|0
+Screw holes|d5|Right-click the top of the list to say what it's called, and what it's made of. There's a casting aluminum in here.|0
+The sheet|e1|Save it, and start a new sheet. The views come out of the part. I can do without the one from the side.|0
+The sheet|e2|Hidden lines are off to begin with. Switch them on, or the holes won't show.|0
+The sheet|e3|One click puts them down. The name, the metal and the weight have filled themselves in. It's six hundred and fifty grams, a bit under a pound and a half.|0
+The sheet|e4|There are the two holes, in dashes. They cross, but on a flat view they'd cross even if one went over the other. So I'll cut it open.|0
+Cut open|f1|This draws a cutting line. I type both ends, so it goes dead through the middle of one hole, and then click on the side to look from. The cut view hangs on the pointer until I put it down.|0
+Cut open|f2|One hole runs up the middle. The little circle is the other one, seen from the end, and it's right in the way. Whichever screw goes in second won't get past the first.|0
+Cut open|f3|I'll put one size on now. It's twenty-six from the outside to the middle of that circle. Keep that number in mind.|0
+One moves|g1|There's nineteen from the middle of a bar to its edge. If a screw moves eight, it still has eleven of wood beside it. I don't want less than that.|0
+One moves|g2|So, back to the part. Right-click a step, and it lights up, so you know you've got the right one. Open its sketch, double-click the circle, and type eight. That lowers it by eight.|0
+One moves|g3|On the sheet there's a cross through every view now. It means the part has changed since. Rebuild is in the view menu.|0
+One moves|g4|The hole moved, and the hatching closed up behind it. But count it. Eight from middle to middle. Half of each hole comes off that, seven in all, and one millimeter of metal is left. A drill could break right through.|0
+Both move|h1|The other one goes up by eight, then. On this plane, up is to the left, so I type minus eight.|0
+Both move|h2|Rebuild again. Sixteen, less seven, is nine. The socket walls are only six, so that'll do.|0
+The wrong number|i1|Now look at the size I put on. The circle has moved, and it still says twenty-six. The views follow the part, but a size stays where you left it.|0
+The wrong number|i2|Drill by that, and you're back to one millimeter. So click it, press Delete, and measure again. Eighteen.|0
+The wrong number|i3|And this is the one I came for. Nine, from edge to edge.|0
+Ready for the shop|j1|The other sizes go on last, when nothing's going to move anymore. Each hole is eighteen from an outside face, one from the top and one from the bottom.|0
+Ready for the shop|j2|One note for the foundry. Both arms are the same, and the holes get drilled after it's cast.|0
+Ready for the shop|k1|Can you put it together? Two of the bars get a shoe on each end. The other two bars slide into one pair, and then the second pair gets pushed on.|0
+Ready for the shop|k2|All the screw heads are on the outside, where a wrench can reach. Four inches is long enough, two through the metal and most of two in the wood.|0
+Ready for the shop|k3|The two holes miss each other by nine millimeters. Give the shoe a quarter turn, and it fits the next corner, so one pattern makes all four.|2

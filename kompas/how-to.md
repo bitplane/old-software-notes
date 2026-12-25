@@ -66,6 +66,8 @@ XY has Y up. On ZX, and faces parallel to it, the second direction is minus Z.
 
 To change a step: right button on it, Редактировать элемент. From R10 to R20 took 10 seconds and looks very good.
 
+To turn a part like on a turntable: Повернуть (613,85), click an upright edge, then drag in a circle round the middle of the view. The part turns by the same angle as the pointer, about that edge. In Ориентация (528,85), Изометрия YZX has Z up.
+
 ## A sheet from it
 
 1. Файл > Создать > Чертеж. A4 upright, with frame.
@@ -102,6 +104,10 @@ With the part missing, a window asks: Заменить, Игнорировать
 | A slanted size | the two points aren't level. Use the buttons beside Тип |
 | Picture small after the window is made large | the first click in the tree puts it right |
 | Double click on a step | renames it. Use the right button |
+| A size is set before its button is pressed | the pointer came to the button quickly and the program was still redrawing. Rest half a second before the click |
+| An old state of a part comes up | the program doesn't load a file again while one of that name is open. Open something else first |
+| Crosses on a sheet though nothing changed | the part's file has another date, after copying for example. Вид > Перестроить |
+| Black around the part after making the window large | Вид > Обновить изображение, or type the scale again |
 | Minimise is beside maximise | look first; they move with the window |
 | A script can not open parts | `Open` gave false for all parts. By hand they open |
 
