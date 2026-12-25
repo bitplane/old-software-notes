@@ -60,15 +60,16 @@ Each program that `oldcad` supports gets all five:
 | [STudent-CAD2 3.5d (Atari ST)](student-cad2/) | no, layout known | yes | yes | supper in a hall | made, not uploaded |
 | [3D Editor 2.16 (Acorn)](3d-editor/) | no, layout known | yes | yes | lampshade over a kitchen table | made, not uploaded |
 | [KOMPAS-3D LT V8](kompas/) (Russian) | no, layout partly known | yes | yes | corner shoe for a greenhouse | being recorded |
-| [PC-DOGS 3.1B (DOS, 1988)](pc-dogs/) | no, layout known | yes | yes | gear for a laundry mangle | being recorded |
+| [PC-DOGS 3.1B (DOS, 1988)](pc-dogs/) | no, layout known | yes | yes | gear for a laundry mangle | made, not uploaded |
 | Sheet Lightning 3.60 (DOS) | no, layout not known yet | being learned | | | |
 | [freeCAD 1](freecad-1/) (Windows, 2000, not today's FreeCAD) | no, layout known | yes | yes | | being planned |
 | MINOS 2.2 (Windows, 1998) | no, layout not known yet | being learned | | | |
 | SuperCAD (Atari ST, 1989) | no, layout not known yet | being learned | | | |
 | Isoptikon 2.0 (Windows, 1999) | no, layout not known yet | being learned | | | |
+| bCAD 1.00 (DOS, 1993) | no, layout not known yet | being learned | | | |
 | [DANCAD3D 2.5G](dancad3d/) | no, layout known | yes | yes | gate on a slope | made, not uploaded |
 
-Next in line, all able to save: Cascade DRAW, PD CADD, bCAD and ST CAD 1.2. The demos of EasyCAD and Generic CADD 6 can't save, so they'd give a guide and a film, but no test data. The shared drawing model has to be reviewed before more readers are written, and `oldcad` stays private until there is something to show.
+Next in line, all able to save: Cascade DRAW, PD CADD and ST CAD 1.2. The demos of EasyCAD and Generic CADD 6 can't save, so they'd give a guide and a film, but no test data. The shared drawing model has to be reviewed before more readers are written, and `oldcad` stays private until there is something to show.
 
 ## Drawing programs
 
