@@ -52,7 +52,7 @@ Each program that `oldcad` supports gets all five:
 | [MTcad 2.22 (Japanese)](mtcad/) | no, layout known | yes | yes | | none planned, Jw_cad's covers it |
 | [CAD/DRAW 1.11a](cad-draw/) | no, layout known | yes | yes | dripping faucet, cut open | made, not uploaded |
 | [FastCAD 32 demo (1998)](fastcad-32/) | no, layout known | yes | yes | orchard for a school | made, not uploaded |
-| [TurboCAD 4 trial (1997)](turbocad-4/) | no, layout mostly known | yes | yes | | being planned |
+| [TurboCAD 4 trial (1997)](turbocad-4/) | no, layout mostly known | yes | yes | bench around an old tree | being recorded |
 | [CAD-3D 1.0 (Atari ST)](cad-3d/) | no, layout known | yes | yes | | being planned |
 | [MaxonCAD 2.5 demo (Amiga)](maxoncad/) | no, layout known | can't save | yes | | being planned |
 | [Varkon 1.15 (Linux, 1997)](varkon/) | no, layout known | yes | yes | pantry shelves | being recorded |
