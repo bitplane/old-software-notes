@@ -1,0 +1,20 @@
+# Tools
+
+Scripts that ran the demo of FastCAD 32 5.16 in Wine on a hidden display, and read its files. `EMU_HOST` stands for the machine it ran on, with the user if needed. They work in `~/tmp/fastcad-32-learn` on both machines, and expect the Wine box in `~/tmp/cad-screen/box`. The program isn't here.
+
+| Script | What it does |
+|---|---|
+| `b`, `f` | run a command there, fetch a picture |
+| `up`, `start`, `sand`, `go`, `stop`, `mine` | hidden display, boxed-in Wine, start the program, stop it by its process ids, list them |
+| `hidden-display.sh`, `passwd` | keep windows off the real screen, and give the box a user without a name |
+| `nap`, `wake`, `shot` | freeze, go on, take a picture |
+| `m`, `ask`, `dlg`, `scr` | mouse and keys, a command with a picture after each step, a picture of a window, a script file |
+| `run`, `draw.py`, `plans.txt` | draw and save the named plans. `plans.txt` has all of our drawings |
+| `hand.py`, `gasket-by-hand.txt`, `orchard-by-hand.txt` | the practice pieces, at the speed of a hand, with a clock |
+| `fcw.py`, `dump` | read and list a drawing, or show what differs between two. Run it with `python3 -I` |
+| `blast.py` | unpacks the compressed drawings of version 6, for `fcw.py` |
+| `curves.py`, `dxf.py` | compare our formulas for the curves with a DXF, list what a DXF holds |
+| `k603.py` | counts the kinds of things in unpacked drawings of version 6 |
+| `strays.py` | lists all text in a file, to find left-over memory |
+| `mk.py` | turns plans into script files |
+| `colours.txt` | the 256 colours, read from the screen |

@@ -1,0 +1,1052 @@
+// The plans of all our drawings, for run. The ones under edim and coords are tests and save nothing.
+== line
+LINE 1,2 7,3;
+== path
+PATH 1,1 3,2 2.5,4 6,3.5 8,5;
+== poly
+POLY 1,1 3,2 2.5,4 6,3.5 8,5;
+== spline
+SPLINE 1,1 3,2 2.5,4 6,3.5 8,5;
+== pspline
+PSPLINE 1,1 3,2 2.5,4 6,3.5 8,5;
+== spoly
+SPOLY 1,1 3,2 2.5,4 6,3.5 8,5;
+== pspoly
+PSPOLY 1,1 3,2 2.5,4 6,3.5 8,5;
+== bezier
+BEZ 1,1 2,5 6,6 8,2;;
+== circle
+CIRR 1.5 4,3;
+== arc3
+ARC3 1,2 3,4 6,1
+== arcs
+ARCS 4,3 6,4 200
+== ellipse
+ELIPP 4,3 7,4 3.5,4
+== ellarc2
+! ELIPA 4,3 7,4 3.5,4 6,4 <200,2
+== donut
+DONUT 1 2.5 4,3;
+== point
+POINT 2,3;
+== trimpath
+PATH 1,1 3,2 2.5,4 6,3.5 8,5;
+TRIM 2,1.5 4.25,3.75
+== trimspl
+SPLINE 1,1 3,2 2.5,4 6,3.5 8,5;
+TRIM 1,1 5,3.6
+== breakspoly
+SPOLY 1,1 3,2 2.5,4 6,3.5 8,5;
+BREAK 5,3.6 3,3.5 5,3.6
+== offsetsp
+SPLINE 1,1 3,2 2.5,4 6,3.5 8,5;
+OFFSET1 .4 1,1 3,1;
+== fillsolid
+FSTYLE Solid
+BOX 1,1 6,4
+== fdots
+! FSTYLEDLG
+@ w:.3 "in:Properties for Fill Style:50,18" w:.3 "in:Properties for Fill Style:329,50" w:.5 k:Home k:shift+End "t:Our dots" k:Return w:.4 "in:Properties for Fill Style:346,262" w:.3 "in:Properties for Fill Style:286,115" "in:Properties for Fill Style:302,131" "in:Properties for Fill Style:318,147" "in:Properties for Fill Style:334,163" "in:Properties for Fill Style:286,179" "in:Properties for Fill Style:302,179" "in:Properties for Fill Style:318,179" "in:Properties for Fill Style:334,179" "in:Properties for Fill Style:350,179" "in:Properties for Fill Style:366,179" "in:Properties for Fill Style:382,179" "in:Properties for Fill Style:398,179" "in:Properties for Fill Style:286,195" "in:Properties for Fill Style:286,211" "in:Properties for Fill Style:286,227" "in:Properties for Fill Style:302,227" "in:Properties for Fill Style:307,262" w:.3 z:460x390+395+230:f1 "in:Properties for Fill Style:320,345" w:.4
+FSTYLE Our dots
+POLY 1,1 7,2 6,5 2,4;
+== fhatch
+! FSTYLEDLG
+@ w:.3 "in:Properties for Fill Style:150,18" w:.3 "in:Properties for Fill Style:329,50" w:.5 k:Home k:shift+End "t:Slope" k:Return w:.4 "in:Properties for Fill Style:47,134" w:.2 "in:Properties for Fill Style:233,162" w:.2 "in:Properties for Fill Style:170,177" w:.2 "set:Properties for Fill Style:178,188:30" "set:Properties for Fill Style:178,213:0.5" "set:Properties for Fill Style:178,239:0.1" "set:Properties for Fill Style:178,265:0.2" "in:Properties for Fill Style:100,134" w:.2 "set:Properties for Fill Style:178,188:0" "set:Properties for Fill Style:178,213:0" "set:Properties for Fill Style:178,239:0" "set:Properties for Fill Style:178,265:0" "in:Properties for Fill Style:154,134" w:.2 "set:Properties for Fill Style:178,188:0" "set:Properties for Fill Style:178,213:0" "set:Properties for Fill Style:178,239:0" "set:Properties for Fill Style:178,265:0" "in:Properties for Fill Style:205,134" w:.2 "set:Properties for Fill Style:178,188:0" "set:Properties for Fill Style:178,213:0" "set:Properties for Fill Style:178,239:0" "set:Properties for Fill Style:178,265:0" "in:Properties for Fill Style:47,134" z:460x390+395+230:f2 "in:Properties for Fill Style:320,345" w:.4
+FSTYLE Slope
+POLY 1,1 7,2 6,5 2,4;
+== fhatch2
+! FSTYLEDLG
+@ w:.3 "in:Properties for Fill Style:150,18" w:.3 "in:Properties for Fill Style:329,50" w:.5 k:Home k:shift+End "t:Slope two" k:Return w:.4 "in:Properties for Fill Style:47,134" w:.2 "in:Properties for Fill Style:233,162" w:.2 "in:Properties for Fill Style:170,177" w:.2 "set:Properties for Fill Style:178,188:30" "set:Properties for Fill Style:178,213:0.5" "set:Properties for Fill Style:178,239:0.1" "set:Properties for Fill Style:178,265:0.2" "in:Properties for Fill Style:100,134" w:.2 "in:Properties for Fill Style:233,162" w:.2 "in:Properties for Fill Style:170,177" w:.2 "set:Properties for Fill Style:178,188:100" "set:Properties for Fill Style:178,213:1" "set:Properties for Fill Style:178,239:0" "set:Properties for Fill Style:178,265:0" "in:Properties for Fill Style:154,134" w:.2 "set:Properties for Fill Style:178,188:0" "set:Properties for Fill Style:178,213:0" "set:Properties for Fill Style:178,239:0" "set:Properties for Fill Style:178,265:0" "in:Properties for Fill Style:205,134" w:.2 "set:Properties for Fill Style:178,188:0" "set:Properties for Fill Style:178,213:0" "set:Properties for Fill Style:178,239:0" "set:Properties for Fill Style:178,265:0" "in:Properties for Fill Style:47,134" z:460x390+395+230:f3 "in:Properties for Fill Style:320,345" w:.4
+FSTYLE Slope two
+POLY 1,1 7,2 6,5 2,4;
+== hatchrot
+FROM FHATCH
+SELBYA
+! ROTATE 40 4,3
+SELBYD
+== fpictile
+! FSTYLEDLG
+@ w:.3 "in:Properties for Fill Style:250,18" w:.3 "in:Properties for Fill Style:329,50" w:.5 k:Home k:shift+End "t:Our picture" k:Return w:.4 "set:Properties for Fill Style:193,124:C:\\FCWORK\\OURPIC.BMP" "in:Properties for Fill Style:49,182" w:.2 "in:Properties for Fill Style:49,211" w:.3 z:460x390+395+230:f4 "in:Properties for Fill Style:320,345" w:.4
+FSTYLE Our picture
+POLY 1,1 7,2 6,5 2,4;
+== fsym
+PATH 0,0 0,.4 .3,.2 0,0;
+SELBYA
+! DEFSYM TICK 0,0
+SELBYD
+! FSTYLEDLG
+@ "in:Properties for Fill Style:322,18" w:.3 "in:Properties for Fill Style:329,50" w:.5 k:Home k:shift+End "t:Our ticks" k:Return w:.5 "in:Properties for Fill Style:248,124" w:.3 k:Down k:Return w:.3 "set:Properties for Fill Style:170,155:.8" "set:Properties for Fill Style:170,184:.5" "set:Properties for Fill Style:170,213:1" "set:Properties for Fill Style:170,242:1.5" "set:Properties for Fill Style:170,271:20" z:460x390+395+230:fs "in:Properties for Fill Style:320,345" w:.4
+FSTYLE Our ticks
+POLY 1,1 7,2 6,5 2,4;
+== fsymno
+FROM FSYM
+! FSTYLEDLG
+@ "in:Properties for Fill Style:322,18" w:.4 "in:Properties for Fill Style:229,75" w:.3 z:460x390+395+230:fs "in:Properties for Fill Style:320,345" w:.4
+REDRAW
+== fhole
+FSTYLE Solid
+BOX 1,1 7,5
+CIRR 1 3,3;
+SELBYA
+! MPOLY2 -
+SELBYD
+== lstyle1
+! LSTYLEDLG
+@ "in:Select Line Style:222,77" w:.5 "in:Edit line style:200,14" k:Home k:shift+End "t:Long short" "in:Edit line style:107,97" k:Home k:shift+End t:.6 "in:Edit line style:249,160" w:.2 "in:Edit line style:107,97" k:Home k:shift+End t:.1 "in:Edit line style:249,191" w:.2 "in:Edit line style:107,97" k:Home k:shift+End t:.2 "in:Edit line style:249,191" w:.2 "in:Edit line style:107,97" k:Home k:shift+End t:.1 "in:Edit line style:249,191" w:.2 "in:Edit line style:138,260" k:Home k:shift+End t:1.5
+@ w:.3 z:340x380+480+300:ls1
+@ "in:Edit line style:249,324" w:.4 z:340x380+480+300:ls2 "in:Select Line Style:222,24" w:.4
+LINE 1,2 7,3;
+BOX 1,4 4,6
+== lsnodraw
+! LSTYLEDLG
+@ "in:Select Line Style:222,77" w:.5 "in:Edit line style:200,14" k:Home k:shift+End "t:Long short" "in:Edit line style:107,97" k:Home k:shift+End t:.6 "in:Edit line style:249,160" w:.2 "in:Edit line style:107,97" k:Home k:shift+End t:.1 "in:Edit line style:249,191" w:.2 "in:Edit line style:107,97" k:Home k:shift+End t:.2 "in:Edit line style:249,191" w:.2 "in:Edit line style:107,97" k:Home k:shift+End t:.1 "in:Edit line style:249,191" w:.2 "in:Edit line style:138,260" k:Home k:shift+End t:1.5 "in:Edit line style:48,284" w:.2 z:340x380+480+300:lsx "in:Edit line style:249,324" w:.4 "in:Select Line Style:222,24" w:.4
+LINE 1,2 7,3;
+BOX 1,4 4,6
+== lsnofit
+! LSTYLEDLG
+@ "in:Select Line Style:222,77" w:.5 "in:Edit line style:200,14" k:Home k:shift+End "t:Long short" "in:Edit line style:107,97" k:Home k:shift+End t:.6 "in:Edit line style:249,160" w:.2 "in:Edit line style:107,97" k:Home k:shift+End t:.1 "in:Edit line style:249,191" w:.2 "in:Edit line style:107,97" k:Home k:shift+End t:.2 "in:Edit line style:249,191" w:.2 "in:Edit line style:107,97" k:Home k:shift+End t:.1 "in:Edit line style:249,191" w:.2 "in:Edit line style:138,260" k:Home k:shift+End t:1.5 "in:Edit line style:48,307" w:.2 z:340x380+480+300:lsx "in:Edit line style:249,324" w:.4 "in:Select Line Style:222,24" w:.4
+LINE 1,2 7,3;
+BOX 1,4 4,6
+== lsnopaper
+! LSTYLEDLG
+@ "in:Select Line Style:222,77" w:.5 "in:Edit line style:200,14" k:Home k:shift+End "t:Long short" "in:Edit line style:107,97" k:Home k:shift+End t:.6 "in:Edit line style:249,160" w:.2 "in:Edit line style:107,97" k:Home k:shift+End t:.1 "in:Edit line style:249,191" w:.2 "in:Edit line style:107,97" k:Home k:shift+End t:.2 "in:Edit line style:249,191" w:.2 "in:Edit line style:107,97" k:Home k:shift+End t:.1 "in:Edit line style:249,191" w:.2 "in:Edit line style:138,260" k:Home k:shift+End t:1.5 "in:Edit line style:48,327" w:.2 z:340x380+480+300:lsx "in:Edit line style:249,324" w:.4 "in:Select Line Style:222,24" w:.4
+LINE 1,2 7,3;
+BOX 1,4 4,6
+== lswide
+FROM LSTYLE1
+LWIDTH .2
+LINE 1,1 8,1;
+CIRR 1 7,5;
+PATH 5,1.5 7,3 9,1.5 9,4;
+== lwidth
+LWIDTH .3
+LINE 1,1 7,2;
+PATH 1,3 4,5 7,3;
+LWIDTH .1
+CIRR 1 8,5;
+== widthfill
+FSTYLE Solid
+LWIDTH .3
+LINE 1,1 7,2;
+PATH 1,3 4,5 7,3;
+LWIDTH .1
+CIRR 1 8,5;
+ARCS 8,2 9,2 90
+== layers
+LINE 1,1 7,1.5;
+! LAYERDLG
+@ "in:Select Layer:296,51" w:.4 t:WALLS k:Return w:.3 "in:Select Layer:296,51" w:.4 t:PIPES k:Return w:.3 "in:Select Layer:296,51" w:.4 "t:Side notes" k:Return w:.3 "in:Select Layer:157,240" w:.4
+SETLAYER WALLS
+BOX 1,2 5,4
+SETLAYER PIPES
+CIRR 1 7,3;
+SETLAYER Side notes
+LINE 1,5 6,6;
+SETLAYER STANDARD
+HIDE PIPES
+FREEZE Side notes
+== pal
+FSTYLE Solid
+COLOR 0
+BOX 0.50,0.5 1.00,0.9
+COLOR 1
+BOX 1.00,0.5 1.50,0.9
+COLOR 2
+BOX 1.50,0.5 2.00,0.9
+COLOR 3
+BOX 2.00,0.5 2.50,0.9
+COLOR 4
+BOX 2.50,0.5 3.00,0.9
+COLOR 5
+BOX 3.00,0.5 3.50,0.9
+COLOR 6
+BOX 3.50,0.5 4.00,0.9
+COLOR 7
+BOX 4.00,0.5 4.50,0.9
+COLOR 8
+BOX 4.50,0.5 5.00,0.9
+COLOR 9
+BOX 5.00,0.5 5.50,0.9
+COLOR 10
+BOX 5.50,0.5 6.00,0.9
+COLOR 11
+BOX 6.00,0.5 6.50,0.9
+COLOR 12
+BOX 6.50,0.5 7.00,0.9
+COLOR 13
+BOX 7.00,0.5 7.50,0.9
+COLOR 14
+BOX 7.50,0.5 8.00,0.9
+COLOR 15
+BOX 8.00,0.5 8.50,0.9
+COLOR 16
+BOX 0.50,0.9 1.00,1.3
+COLOR 17
+BOX 1.00,0.9 1.50,1.3
+COLOR 18
+BOX 1.50,0.9 2.00,1.3
+COLOR 19
+BOX 2.00,0.9 2.50,1.3
+COLOR 20
+BOX 2.50,0.9 3.00,1.3
+COLOR 21
+BOX 3.00,0.9 3.50,1.3
+COLOR 22
+BOX 3.50,0.9 4.00,1.3
+COLOR 23
+BOX 4.00,0.9 4.50,1.3
+COLOR 24
+BOX 4.50,0.9 5.00,1.3
+COLOR 25
+BOX 5.00,0.9 5.50,1.3
+COLOR 26
+BOX 5.50,0.9 6.00,1.3
+COLOR 27
+BOX 6.00,0.9 6.50,1.3
+COLOR 28
+BOX 6.50,0.9 7.00,1.3
+COLOR 29
+BOX 7.00,0.9 7.50,1.3
+COLOR 30
+BOX 7.50,0.9 8.00,1.3
+COLOR 31
+BOX 8.00,0.9 8.50,1.3
+COLOR 32
+BOX 0.50,1.3 1.00,1.7
+COLOR 33
+BOX 1.00,1.3 1.50,1.7
+COLOR 34
+BOX 1.50,1.3 2.00,1.7
+COLOR 35
+BOX 2.00,1.3 2.50,1.7
+COLOR 36
+BOX 2.50,1.3 3.00,1.7
+COLOR 37
+BOX 3.00,1.3 3.50,1.7
+COLOR 38
+BOX 3.50,1.3 4.00,1.7
+COLOR 39
+BOX 4.00,1.3 4.50,1.7
+COLOR 40
+BOX 4.50,1.3 5.00,1.7
+COLOR 41
+BOX 5.00,1.3 5.50,1.7
+COLOR 42
+BOX 5.50,1.3 6.00,1.7
+COLOR 43
+BOX 6.00,1.3 6.50,1.7
+COLOR 44
+BOX 6.50,1.3 7.00,1.7
+COLOR 45
+BOX 7.00,1.3 7.50,1.7
+COLOR 46
+BOX 7.50,1.3 8.00,1.7
+COLOR 47
+BOX 8.00,1.3 8.50,1.7
+COLOR 48
+BOX 0.50,1.7 1.00,2.1
+COLOR 49
+BOX 1.00,1.7 1.50,2.1
+COLOR 50
+BOX 1.50,1.7 2.00,2.1
+COLOR 51
+BOX 2.00,1.7 2.50,2.1
+COLOR 52
+BOX 2.50,1.7 3.00,2.1
+COLOR 53
+BOX 3.00,1.7 3.50,2.1
+COLOR 54
+BOX 3.50,1.7 4.00,2.1
+COLOR 55
+BOX 4.00,1.7 4.50,2.1
+COLOR 56
+BOX 4.50,1.7 5.00,2.1
+COLOR 57
+BOX 5.00,1.7 5.50,2.1
+COLOR 58
+BOX 5.50,1.7 6.00,2.1
+COLOR 59
+BOX 6.00,1.7 6.50,2.1
+COLOR 60
+BOX 6.50,1.7 7.00,2.1
+COLOR 61
+BOX 7.00,1.7 7.50,2.1
+COLOR 62
+BOX 7.50,1.7 8.00,2.1
+COLOR 63
+BOX 8.00,1.7 8.50,2.1
+COLOR 64
+BOX 0.50,2.1 1.00,2.5
+COLOR 65
+BOX 1.00,2.1 1.50,2.5
+COLOR 66
+BOX 1.50,2.1 2.00,2.5
+COLOR 67
+BOX 2.00,2.1 2.50,2.5
+COLOR 68
+BOX 2.50,2.1 3.00,2.5
+COLOR 69
+BOX 3.00,2.1 3.50,2.5
+COLOR 70
+BOX 3.50,2.1 4.00,2.5
+COLOR 71
+BOX 4.00,2.1 4.50,2.5
+COLOR 72
+BOX 4.50,2.1 5.00,2.5
+COLOR 73
+BOX 5.00,2.1 5.50,2.5
+COLOR 74
+BOX 5.50,2.1 6.00,2.5
+COLOR 75
+BOX 6.00,2.1 6.50,2.5
+COLOR 76
+BOX 6.50,2.1 7.00,2.5
+COLOR 77
+BOX 7.00,2.1 7.50,2.5
+COLOR 78
+BOX 7.50,2.1 8.00,2.5
+COLOR 79
+BOX 8.00,2.1 8.50,2.5
+COLOR 80
+BOX 0.50,2.5 1.00,2.9
+COLOR 81
+BOX 1.00,2.5 1.50,2.9
+COLOR 82
+BOX 1.50,2.5 2.00,2.9
+COLOR 83
+BOX 2.00,2.5 2.50,2.9
+COLOR 84
+BOX 2.50,2.5 3.00,2.9
+COLOR 85
+BOX 3.00,2.5 3.50,2.9
+COLOR 86
+BOX 3.50,2.5 4.00,2.9
+COLOR 87
+BOX 4.00,2.5 4.50,2.9
+COLOR 88
+BOX 4.50,2.5 5.00,2.9
+COLOR 89
+BOX 5.00,2.5 5.50,2.9
+COLOR 90
+BOX 5.50,2.5 6.00,2.9
+COLOR 91
+BOX 6.00,2.5 6.50,2.9
+COLOR 92
+BOX 6.50,2.5 7.00,2.9
+COLOR 93
+BOX 7.00,2.5 7.50,2.9
+COLOR 94
+BOX 7.50,2.5 8.00,2.9
+COLOR 95
+BOX 8.00,2.5 8.50,2.9
+COLOR 96
+BOX 0.50,2.9 1.00,3.3
+COLOR 97
+BOX 1.00,2.9 1.50,3.3
+COLOR 98
+BOX 1.50,2.9 2.00,3.3
+COLOR 99
+BOX 2.00,2.9 2.50,3.3
+COLOR 100
+BOX 2.50,2.9 3.00,3.3
+COLOR 101
+BOX 3.00,2.9 3.50,3.3
+COLOR 102
+BOX 3.50,2.9 4.00,3.3
+COLOR 103
+BOX 4.00,2.9 4.50,3.3
+COLOR 104
+BOX 4.50,2.9 5.00,3.3
+COLOR 105
+BOX 5.00,2.9 5.50,3.3
+COLOR 106
+BOX 5.50,2.9 6.00,3.3
+COLOR 107
+BOX 6.00,2.9 6.50,3.3
+COLOR 108
+BOX 6.50,2.9 7.00,3.3
+COLOR 109
+BOX 7.00,2.9 7.50,3.3
+COLOR 110
+BOX 7.50,2.9 8.00,3.3
+COLOR 111
+BOX 8.00,2.9 8.50,3.3
+COLOR 112
+BOX 0.50,3.3 1.00,3.7
+COLOR 113
+BOX 1.00,3.3 1.50,3.7
+COLOR 114
+BOX 1.50,3.3 2.00,3.7
+COLOR 115
+BOX 2.00,3.3 2.50,3.7
+COLOR 116
+BOX 2.50,3.3 3.00,3.7
+COLOR 117
+BOX 3.00,3.3 3.50,3.7
+COLOR 118
+BOX 3.50,3.3 4.00,3.7
+COLOR 119
+BOX 4.00,3.3 4.50,3.7
+COLOR 120
+BOX 4.50,3.3 5.00,3.7
+COLOR 121
+BOX 5.00,3.3 5.50,3.7
+COLOR 122
+BOX 5.50,3.3 6.00,3.7
+COLOR 123
+BOX 6.00,3.3 6.50,3.7
+COLOR 124
+BOX 6.50,3.3 7.00,3.7
+COLOR 125
+BOX 7.00,3.3 7.50,3.7
+COLOR 126
+BOX 7.50,3.3 8.00,3.7
+COLOR 127
+BOX 8.00,3.3 8.50,3.7
+COLOR 128
+BOX 0.50,3.7 1.00,4.1
+COLOR 129
+BOX 1.00,3.7 1.50,4.1
+COLOR 130
+BOX 1.50,3.7 2.00,4.1
+COLOR 131
+BOX 2.00,3.7 2.50,4.1
+COLOR 132
+BOX 2.50,3.7 3.00,4.1
+COLOR 133
+BOX 3.00,3.7 3.50,4.1
+COLOR 134
+BOX 3.50,3.7 4.00,4.1
+COLOR 135
+BOX 4.00,3.7 4.50,4.1
+COLOR 136
+BOX 4.50,3.7 5.00,4.1
+COLOR 137
+BOX 5.00,3.7 5.50,4.1
+COLOR 138
+BOX 5.50,3.7 6.00,4.1
+COLOR 139
+BOX 6.00,3.7 6.50,4.1
+COLOR 140
+BOX 6.50,3.7 7.00,4.1
+COLOR 141
+BOX 7.00,3.7 7.50,4.1
+COLOR 142
+BOX 7.50,3.7 8.00,4.1
+COLOR 143
+BOX 8.00,3.7 8.50,4.1
+COLOR 144
+BOX 0.50,4.1 1.00,4.5
+COLOR 145
+BOX 1.00,4.1 1.50,4.5
+COLOR 146
+BOX 1.50,4.1 2.00,4.5
+COLOR 147
+BOX 2.00,4.1 2.50,4.5
+COLOR 148
+BOX 2.50,4.1 3.00,4.5
+COLOR 149
+BOX 3.00,4.1 3.50,4.5
+COLOR 150
+BOX 3.50,4.1 4.00,4.5
+COLOR 151
+BOX 4.00,4.1 4.50,4.5
+COLOR 152
+BOX 4.50,4.1 5.00,4.5
+COLOR 153
+BOX 5.00,4.1 5.50,4.5
+COLOR 154
+BOX 5.50,4.1 6.00,4.5
+COLOR 155
+BOX 6.00,4.1 6.50,4.5
+COLOR 156
+BOX 6.50,4.1 7.00,4.5
+COLOR 157
+BOX 7.00,4.1 7.50,4.5
+COLOR 158
+BOX 7.50,4.1 8.00,4.5
+COLOR 159
+BOX 8.00,4.1 8.50,4.5
+COLOR 160
+BOX 0.50,4.5 1.00,4.9
+COLOR 161
+BOX 1.00,4.5 1.50,4.9
+COLOR 162
+BOX 1.50,4.5 2.00,4.9
+COLOR 163
+BOX 2.00,4.5 2.50,4.9
+COLOR 164
+BOX 2.50,4.5 3.00,4.9
+COLOR 165
+BOX 3.00,4.5 3.50,4.9
+COLOR 166
+BOX 3.50,4.5 4.00,4.9
+COLOR 167
+BOX 4.00,4.5 4.50,4.9
+COLOR 168
+BOX 4.50,4.5 5.00,4.9
+COLOR 169
+BOX 5.00,4.5 5.50,4.9
+COLOR 170
+BOX 5.50,4.5 6.00,4.9
+COLOR 171
+BOX 6.00,4.5 6.50,4.9
+COLOR 172
+BOX 6.50,4.5 7.00,4.9
+COLOR 173
+BOX 7.00,4.5 7.50,4.9
+COLOR 174
+BOX 7.50,4.5 8.00,4.9
+COLOR 175
+BOX 8.00,4.5 8.50,4.9
+COLOR 176
+BOX 0.50,4.9 1.00,5.3
+COLOR 177
+BOX 1.00,4.9 1.50,5.3
+COLOR 178
+BOX 1.50,4.9 2.00,5.3
+COLOR 179
+BOX 2.00,4.9 2.50,5.3
+COLOR 180
+BOX 2.50,4.9 3.00,5.3
+COLOR 181
+BOX 3.00,4.9 3.50,5.3
+COLOR 182
+BOX 3.50,4.9 4.00,5.3
+COLOR 183
+BOX 4.00,4.9 4.50,5.3
+COLOR 184
+BOX 4.50,4.9 5.00,5.3
+COLOR 185
+BOX 5.00,4.9 5.50,5.3
+COLOR 186
+BOX 5.50,4.9 6.00,5.3
+COLOR 187
+BOX 6.00,4.9 6.50,5.3
+COLOR 188
+BOX 6.50,4.9 7.00,5.3
+COLOR 189
+BOX 7.00,4.9 7.50,5.3
+COLOR 190
+BOX 7.50,4.9 8.00,5.3
+COLOR 191
+BOX 8.00,4.9 8.50,5.3
+COLOR 192
+BOX 0.50,5.3 1.00,5.7
+COLOR 193
+BOX 1.00,5.3 1.50,5.7
+COLOR 194
+BOX 1.50,5.3 2.00,5.7
+COLOR 195
+BOX 2.00,5.3 2.50,5.7
+COLOR 196
+BOX 2.50,5.3 3.00,5.7
+COLOR 197
+BOX 3.00,5.3 3.50,5.7
+COLOR 198
+BOX 3.50,5.3 4.00,5.7
+COLOR 199
+BOX 4.00,5.3 4.50,5.7
+COLOR 200
+BOX 4.50,5.3 5.00,5.7
+COLOR 201
+BOX 5.00,5.3 5.50,5.7
+COLOR 202
+BOX 5.50,5.3 6.00,5.7
+COLOR 203
+BOX 6.00,5.3 6.50,5.7
+COLOR 204
+BOX 6.50,5.3 7.00,5.7
+COLOR 205
+BOX 7.00,5.3 7.50,5.7
+COLOR 206
+BOX 7.50,5.3 8.00,5.7
+COLOR 207
+BOX 8.00,5.3 8.50,5.7
+COLOR 208
+BOX 0.50,5.7 1.00,6.1
+COLOR 209
+BOX 1.00,5.7 1.50,6.1
+COLOR 210
+BOX 1.50,5.7 2.00,6.1
+COLOR 211
+BOX 2.00,5.7 2.50,6.1
+COLOR 212
+BOX 2.50,5.7 3.00,6.1
+COLOR 213
+BOX 3.00,5.7 3.50,6.1
+COLOR 214
+BOX 3.50,5.7 4.00,6.1
+COLOR 215
+BOX 4.00,5.7 4.50,6.1
+COLOR 216
+BOX 4.50,5.7 5.00,6.1
+COLOR 217
+BOX 5.00,5.7 5.50,6.1
+COLOR 218
+BOX 5.50,5.7 6.00,6.1
+COLOR 219
+BOX 6.00,5.7 6.50,6.1
+COLOR 220
+BOX 6.50,5.7 7.00,6.1
+COLOR 221
+BOX 7.00,5.7 7.50,6.1
+COLOR 222
+BOX 7.50,5.7 8.00,6.1
+COLOR 223
+BOX 8.00,5.7 8.50,6.1
+COLOR 224
+BOX 0.50,6.1 1.00,6.5
+COLOR 225
+BOX 1.00,6.1 1.50,6.5
+COLOR 226
+BOX 1.50,6.1 2.00,6.5
+COLOR 227
+BOX 2.00,6.1 2.50,6.5
+COLOR 228
+BOX 2.50,6.1 3.00,6.5
+COLOR 229
+BOX 3.00,6.1 3.50,6.5
+COLOR 230
+BOX 3.50,6.1 4.00,6.5
+COLOR 231
+BOX 4.00,6.1 4.50,6.5
+COLOR 232
+BOX 4.50,6.1 5.00,6.5
+COLOR 233
+BOX 5.00,6.1 5.50,6.5
+COLOR 234
+BOX 5.50,6.1 6.00,6.5
+COLOR 235
+BOX 6.00,6.1 6.50,6.5
+COLOR 236
+BOX 6.50,6.1 7.00,6.5
+COLOR 237
+BOX 7.00,6.1 7.50,6.5
+COLOR 238
+BOX 7.50,6.1 8.00,6.5
+COLOR 239
+BOX 8.00,6.1 8.50,6.5
+COLOR 240
+BOX 0.50,6.5 1.00,6.9
+COLOR 241
+BOX 1.00,6.5 1.50,6.9
+COLOR 242
+BOX 1.50,6.5 2.00,6.9
+COLOR 243
+BOX 2.00,6.5 2.50,6.9
+COLOR 244
+BOX 2.50,6.5 3.00,6.9
+COLOR 245
+BOX 3.00,6.5 3.50,6.9
+COLOR 246
+BOX 3.50,6.5 4.00,6.9
+COLOR 247
+BOX 4.00,6.5 4.50,6.9
+COLOR 248
+BOX 4.50,6.5 5.00,6.9
+COLOR 249
+BOX 5.00,6.5 5.50,6.9
+COLOR 250
+BOX 5.50,6.5 6.00,6.9
+COLOR 251
+BOX 6.00,6.5 6.50,6.9
+COLOR 252
+BOX 6.50,6.5 7.00,6.9
+COLOR 253
+BOX 7.00,6.5 7.50,6.9
+COLOR 254
+BOX 7.50,6.5 8.00,6.9
+COLOR 255
+BOX 8.00,6.5 8.50,6.9
+SAVEASM C:\FCWORK\E_PAL.DXF
+== bkgnd
+BKGND 4
+LINE 1,1 5,2;
+== symdef
+PATH 0,0 0,3 2,2.5 0,2;
+CIRR .25 .5,.25;
+SELBYA
+! DEFSYM FLAG 0,0
+== sym1
+PATH 0,0 0,3 2,2.5 0,2;
+CIRR .25 .5,.25;
+SELBYA
+! DEFSYM FLAG 0,0
+! SYMBOL FLAG 1 1 0 3,2 -
+== symrot
+PATH 0,0 0,3 2,2.5 0,2;
+CIRR .25 .5,.25;
+SELBYA
+! DEFSYM FLAG 0,0
+! SYMBOL FLAG 1 1 30 3,2 -
+== symall
+PATH 0,0 0,3 2,2.5 0,2;
+CIRR .25 .5,.25;
+SELBYA
+! DEFSYM FLAG 0,0
+! SYMBOL FLAG 1.5 .5 30 3,2 -
+== symmir
+PATH 0,0 0,3 2,2.5 0,2;
+CIRR .25 .5,.25;
+SELBYA
+! DEFSYM FLAG 0,0
+! SYMBOL FLAG 1 1 0 3,2 -
+SELBYA
+MIRROR 4,1 4.5,5
+== symshear
+PATH 0,0 0,3 2,2.5 0,2;
+CIRR .25 .5,.25;
+SELBYA
+! DEFSYM FLAG 0,0
+! SYMBOL FLAG 1 1 30 3,2 -
+SELBYA
+SCALEXY 1.5 .5 0,0
+== symnest
+PATH 0,0 0,3 2,2.5 0,2;
+CIRR .25 .5,.25;
+SELBYA
+! DEFSYM FLAG 0,0
+! SYMBOL FLAG .5 .5 20 1,1 -
+BOX 0,0 2,1
+! DEFSYM GATE 0,0
+! SYMBOL GATE 1 1 0 2,1 -
+! SYMBOL GATE 1 1.5 15 6,2 -
+== symcol
+COLOR 31
+PATH 0,0 0,3 2,2.5 0,2;
+COLOR 4
+CIRR .25 .5,.25;
+SELBYA
+! DEFSYM FLAG 0,0
+COLOR 2
+! SYMBOL FLAG 1 1 0 3,2 -
+COLOR 5
+! SYMBOL FLAG 1 1 0 6,3 -
+== symexpl
+PATH 0,0 0,3 2,2.5 0,2;
+CIRR .25 .5,.25;
+SELBYA
+! DEFSYM FLAG 0,0
+! SYMBOL FLAG 1.5 .5 30 3,2 -
+SELBYA
+EXPLODE
+== symhatch
+! FSTYLEDLG
+@ w:.3 "in:Properties for Fill Style:150,18" w:.3 "in:Properties for Fill Style:329,50" w:.5 k:Home k:shift+End "t:Slope" k:Return w:.4 "in:Properties for Fill Style:47,134" w:.2 "in:Properties for Fill Style:233,162" w:.2 "in:Properties for Fill Style:170,177" w:.2 "set:Properties for Fill Style:178,188:30" "set:Properties for Fill Style:178,213:0.5" "set:Properties for Fill Style:178,239:0.1" "set:Properties for Fill Style:178,265:0.2" "in:Properties for Fill Style:100,134" w:.2 "set:Properties for Fill Style:178,188:0" "set:Properties for Fill Style:178,213:0" "set:Properties for Fill Style:178,239:0" "set:Properties for Fill Style:178,265:0" "in:Properties for Fill Style:154,134" w:.2 "set:Properties for Fill Style:178,188:0" "set:Properties for Fill Style:178,213:0" "set:Properties for Fill Style:178,239:0" "set:Properties for Fill Style:178,265:0" "in:Properties for Fill Style:205,134" w:.2 "set:Properties for Fill Style:178,188:0" "set:Properties for Fill Style:178,213:0" "set:Properties for Fill Style:178,239:0" "set:Properties for Fill Style:178,265:0" "in:Properties for Fill Style:47,134" z:460x390+395+230:f2 "in:Properties for Fill Style:320,345" w:.4
+FSTYLE Slope
+POLY 0,0 2,0 1.5,1.5;
+FSTYLE Hollow
+TSPECH .2
+TEXTM Tag
+.1,1.6
+LWIDTH .1
+LINE 2.2,0 2.2,1.5;
+LWIDTH 0
+SELBYA
+! DEFSYM PLATE 0,0
+SELBYD
+! SYMBOL PLATE 1 1 0 .5,.5 -
+! SYMBOL PLATE 2 2 0 3,.5 -
+! SYMBOL PLATE 1 0-1 0 .5,5.5 -
+! SYMBOL PLATE 1.5 .75 40 6,4.5 -
+== dimp
+LINE 1,2 7,3;
+! DIMP 1,2 7,3 *3.5,4 -
+== partins
+LINE 1,1 1,4;
+! PARTM C:/FCWORK/DIMP.FCW .5 30 4,2 -
+== attsym
+PATH 0,0 0,1 2,1 2,0 0,0;
+! ATTRIBM SIZE Which~size? M6 .2,.4
+SELBYA
+! DEFSYM TAGBOX 0,0
+SELBYD
+! SYMBOL TAGBOX 1 1 0 3,2
+@ "set:Attribute Reference:200,106:M12" "in:Attribute Reference:214,177" w:.4 k:Return w:.3
+== text
+TEXTM Abc
+2,3
+== textang
+TSPECH .4
+TSPECA 30
+TEXTM Slanted up
+2,3
+== textstr
+TSPECH .4
+TSPECT 1.75
+TEXTM Wide word
+2,3
+== textstyle
+TSPECH .4
+TSPECS 16
+TEXTM Bold
+2,5
+TSPECS 64
+TEXTM Under
+2,4
+TSPECS 128
+TEXTM Struck
+2,3
+TSPECS 1
+TEXTM Down
+7,5
+== textjust
+TSPECH .3
+POINT 5,1 5,2 5,3 5,4;
+TSPECJ 0
+TEXTM Low left
+5,1
+TSPECJ 4
+TEXTM Middle
+5,2
+TSPECJ 8
+TEXTM Top right
+5,3
+TSPECJ 18
+TEXTM Above
+5,4
+== textfont
+TSPECH .4
+TSPECF Courier New
+TEXTM Other font
+2,3
+== textlines
+TSPECH .4
+! TEXT
+@ "in:Enter Text:366,28" w:.3 "in:Enter Text:100,60" "t:First line" k:Return "t:The second" k:Return t:Third "in:Enter Text:403,59" w:.4
+! 2,4
+== textlinesa
+TSPECH .3
+TSPECA 25
+TSPECJ 5
+! TEXT
+@ "in:Enter Text:366,28" w:.3 "in:Enter Text:100,60" "t:First line" k:Return "t:The second" k:Return t:Third "in:Enter Text:403,59" w:.4
+! 4,3
+== dimh
+LINE 1,2 7,3;
+! DIMH 1,2 7,3 *4,5 -
+== dimv
+LINE 1,2 7,3;
+! DIMV 1,2 7,3 *8,2.5 -
+== dima
+LINE 1,1 7,1;
+LINE 1,1 6,5;
+! DIMA 1,1 4,1 *3,2 6,5 -
+== dimr
+CIRR 1.5 4,3;
+! DIMR 5.06066,4.06066 7,5 -
+== dimd
+CIRR 1.5 4,3;
+! DIMD 5.06066,4.06066 7,5 -
+== dimo
+BOX 1,1.25 6.5,4
+! DIMO 1,1.25 *8,1.25 6.5,4 6.5,3 -
+== dimb
+LINE 1,1 8,1;
+! DIMB 1,1 4,1 *2,3 6,1 8,1 -
+== dimset
+FROM DIMP
+SELBYD
+! EDIT *6,4.4255
+@ "set:Dimension Styles:317,186:about~" "set:Dimension Styles:317,215:~off" "set:Dimension Styles:335,160:1" "set:Dimension Styles:317,133:.35" "in:Dimension Styles:224,239" "in:Dimension Styles:21,236" "set:Dimension Styles:135,258:.2" "set:Dimension Styles:135,284:.1" "in:Dimension Styles:337,363"
+== dimfix
+FROM DIMP
+SELBYD
+! EDIT *6,4.4255
+@ "set:Dimension Styles:330,274:12.5" "in:Dimension Styles:337,363"
+== dimfixstr
+FROM DIMFIX
+SELBYA
+! STRETCH 6.9,2.5 8,3.5 7,3 8,5
+SELBYD
+== dimscale
+FROM DIMP
+SELBYA
+! SCALE 1.2 1,2
+SELBYD
+== arrows
+! LINEA 1,1 4,2 -
+! PATHA 1,3 3,4 6,3.5 -
+! LINEDA 5,1 8,2 -
+== back
+FSTYLE Solid
+COLOR 2
+BOX 1,1 5,4
+COLOR 4
+BOX 3,2 7,5
+SELBYE
+! BACK *6,2 -
+SELBYD
+== action
+LINE 1,1 1,1.5;
+! ACTION
+@ t:ZEXT; k:Return w:.5
+! 2,2 5,4
+== note
+LINE 1,1 5,2;
+! NOTES
+@ "in:Select Note:309,110" w:.6 "t:Bolts" k:Return w:.6 "in:Edit Text:366,28" w:.3 "in:Edit Text:100,60" "t:Four M6 bolts" k:Return "t:and washers" "in:Edit Text:403,59" w:.4 "in:Select Note:309,21" w:.3
+== viewset2
+LINE 1,1 3,3;
+! VSET
+@ "in:Drawing View Sets:213,75" w:.5 k:Home k:shift+End "t:Whole sheet" k:Return w:.4 "in:Drawing View Sets:213,23" w:.4
+ZWIN 0,0 4,3
+! VSET
+@ "in:Drawing View Sets:213,75" w:.5 k:Home k:shift+End "t:Close up" k:Return w:.4 "in:Drawing View Sets:213,23" w:.4
+== viewname
+LINE 1,1 5,2;
+! SVNAME *3,2.7
+@ "set:Enter View Name:100,20:Left part" "in:Enter View Name:124,53"
+== line3
+! LINE3 1,1,0 4,2,3 5,5,1 -
+== path3
+! PATH3 1,1,0 4,2,3 5,5,1 7,2,2 -
+== poly3
+! POLY3 1,1,0 4,2,3 5,5,1 7,2,2 -
+== unitmm
+UNITM .0393701
+LINE 1,1 5,2;
+== farmm
+UNITM .0393701
+LINE 412345.67,98765.4 412385.67,98790.9;
+CIRR 7.3 412365,98780;
+ZEXT
+== far
+LINE 123456.78,1000000.1 123460.78,1000003.35;
+POINT 123458.25,1000001.5;
+== attrib
+LINE 1,1 1,3 3,3;
+! ATTRIBM SIZE Which~size? M6 1.2,1.4
+== all
+! LSTYLEDLG
+@ "in:Select Line Style:222,77" w:.5 "in:Edit line style:200,14" k:Home k:shift+End "t:Long short" "in:Edit line style:107,97" k:Home k:shift+End t:.6 "in:Edit line style:249,160" w:.2 "in:Edit line style:107,97" k:Home k:shift+End t:.1 "in:Edit line style:249,191" w:.2 "in:Edit line style:107,97" k:Home k:shift+End t:.2 "in:Edit line style:249,191" w:.2 "in:Edit line style:107,97" k:Home k:shift+End t:.1 "in:Edit line style:249,191" w:.2 "in:Edit line style:138,260" k:Home k:shift+End t:1.5
+@ w:.3 z:340x380+480+300:ls1
+@ "in:Edit line style:249,324" w:.4 z:340x380+480+300:ls2 "in:Select Line Style:222,24" w:.4
+! FSTYLEDLG
+@ w:.3 "in:Properties for Fill Style:150,18" w:.3 "in:Properties for Fill Style:329,50" w:.5 k:Home k:shift+End "t:Slope two" k:Return w:.4 "in:Properties for Fill Style:47,134" w:.2 "in:Properties for Fill Style:233,162" w:.2 "in:Properties for Fill Style:170,177" w:.2 "set:Properties for Fill Style:178,188:30" "set:Properties for Fill Style:178,213:0.5" "set:Properties for Fill Style:178,239:0.1" "set:Properties for Fill Style:178,265:0.2" "in:Properties for Fill Style:100,134" w:.2 "in:Properties for Fill Style:233,162" w:.2 "in:Properties for Fill Style:170,177" w:.2 "set:Properties for Fill Style:178,188:100" "set:Properties for Fill Style:178,213:1" "set:Properties for Fill Style:178,239:0" "set:Properties for Fill Style:178,265:0" "in:Properties for Fill Style:154,134" w:.2 "set:Properties for Fill Style:178,188:0" "set:Properties for Fill Style:178,213:0" "set:Properties for Fill Style:178,239:0" "set:Properties for Fill Style:178,265:0" "in:Properties for Fill Style:205,134" w:.2 "set:Properties for Fill Style:178,188:0" "set:Properties for Fill Style:178,213:0" "set:Properties for Fill Style:178,239:0" "set:Properties for Fill Style:178,265:0" "in:Properties for Fill Style:47,134" z:460x390+395+230:f3 "in:Properties for Fill Style:320,345" w:.4
+LSTYLE Long short
+LINE .5,.4 4,.4;
+LSTYLE Solid
+PATH 1,3 2,4 3,3.2;
+SPLINE 4,3 5,5 6,3 7,4.5;
+PSPOLY 4.5,1 5,2.3 6,1.3 6,.7;
+CIRR .5 8.2,5;
+ARCS 8.2,2.3 9.2,2.3 100
+ELIPP 2,6 3.2,6.3 1.8,6.5
+FSTYLE Slope two
+COLOR 2
+BOX 6.5,.3 9,1.6
+FSTYLE Solid
+COLOR 4
+POLY .5,1 2,1 1.2,2.5;
+FSTYLE Hollow
+COLOR 3
+LWIDTH .1
+LINE 4.5,6 6.5,6.6;
+LWIDTH 0
+COLOR 5
+TSPECH .3
+TSPECA 20
+TEXTM Slanted
+.5,4.6
+TSPECA 0
+COLOR 6
+SELBYD
+! DIMH 7,6 9,6 *8,6.8 -
+COLOR 1
+LINE 2.6,1 2.6,2;
+POINT 3,2.5;
+! LINEA 3,1.5 4,2.2 -
+== all2
+FROM ALL
+! PARTM C:/FCWORK/SYMNEST.FCW .25 0 7.2,3.1 -
+! PARTM C:/FCWORK/FHOLE.FCW .15 15 .2,1.9 -
+== gasket
+CIRR 1.6 4.5,3.7;
+CIRR .6 2,3.7;
+CIRR .6 7,3.7;
+! TANGENT *4,5.22 *1.8,4.265
+! TANGENT *5,5.22 *7.2,4.265
+! TANGENT *4,2.18 *1.8,3.135
+! TANGENT *5,2.18 *7.2,3.135
+! BREAK *1.4,3.7 EPT *2.3,2.914 EPT *2.3,4.486
+! BREAK *7.6,3.7 EPT *6.7,4.486 EPT *6.7,2.914
+! BREAK *4.5,5.3 EPT *3.3,4.922 EPT *3.3,2.478
+! BREAK *4.5,5.3 EPT *5.7,2.478 EPT *5.7,4.922
+CIRR 1.05 4.5,3.7;
+CIRR .25 2,3.7;
+CIRR .25 7,3.7;
+== gasket2
+FROM GASKET
+FSTYLE Solid
+COLOR 4
+SELBYA
+! MPOLY2
+SELBYD
+FSTYLE Hollow
+COLOR 3
+! DIMH 2,3.7 7,3.7 *4,1.5
+== group2
+LINE 1,2 7,3;
+CIRR 1 3,4;
+SELBYA
+GROUP
+LINE 5,5 8,6;
+SELBYA
+GROUP
+SELBYD
+BOX 1,1 2,1.5
+== group
+LINE 1,2 7,3;
+CIRR 1 3,4;
+SELBYA
+GROUP
+SELBYD
+== ungroup
+FROM GROUP
+SELBYA
+UNGROUP
+SELBYD
+== orchard
+CIRR .4 0,0;
+CIRR .06 0,0;
+! ATTRIBM KIND Which~apple? none -.35,-.7
+SELBYA
+! DEFSYM TREE 0,0
+! ERASE
+SELBYD
+BOX .5,.6 9.3,6.4
+! SYMBOL TREE 1 1 0
+! 1.6,4.9
+@ "set:Attribute Reference:200,106:Bramley" "in:Attribute Reference:214,177" w:.4
+! 3.9,4.9
+@ "set:Attribute Reference:200,106:Cox" "in:Attribute Reference:214,177" w:.4
+! 6.2,4.9
+@ "set:Attribute Reference:200,106:Russet" "in:Attribute Reference:214,177" w:.4
+! 8.2,4.9
+@ "set:Attribute Reference:200,106:Bramley" "in:Attribute Reference:214,177" w:.4 k:Return w:.3
+! SYMBOL TREE 1.4 1.4 0
+! 2.7,2.4
+@ "set:Attribute Reference:200,106:Cox" "in:Attribute Reference:214,177" w:.4
+! 5.6,2.4
+@ "set:Attribute Reference:200,106:Bramley" "in:Attribute Reference:214,177" w:.4 k:Return w:.3
+== edim
+FROM ALL2
+NOSAVE
+! ACADOPT
+@ "in:DWG/DXF Conversion Options:20,104" w:.3 z:300x260+510+320:opt1 "in:DWG/DXF Conversion Options:115,208" w:.3
+SAVEASM C:\FCWORK\E_DIM2.DXF
+! REDRAW
+! ACADOPT
+@ "in:DWG/DXF Conversion Options:20,104" w:.3 z:300x260+510+320:opt "in:DWG/DXF Conversion Options:115,208" w:.3
+== dimstretch
+FROM DIMP
+SELBYA
+! STRETCH 6.9,2.5 8,3.5 7,3 8,5
+SELBYD
+== coords
+LINE 1,1 @3,.5 <90,2 ;
+! LINE 5,1 @2,1 -
+! LINE 5,3 <30,2 -
+! LINE MID *5.3,1.15 8,5 -

@@ -1,0 +1,14 @@
+#!/bin/bash
+# scr FILE.SCR [WAITFILE] - run a script (in w/) by typing SCRIPTM at the command line; waits (at most 25 s) until w/WAITFILE is there, stops at a warning box
+cd $HOME/tmp/fastcad-32-learn; export DISPLAY=:501
+[ "$(mine)" ] || { echo "the program is not running" >&2; exit 1; }
+pr() { import -window root -crop 64x14+30+886 +repage gray:- | md5sum | cut -c1-8; }
+warn() { xwininfo -root -tree | grep '("fcw32.exe"' | grep -E '"(Warning|Error|FastCAD|Verifying|Note)' ; }
+clear_() { local i l; for i in 1 2 3 4 5 6; do l=$(warn | head -1); [ "$l" ] || return 0; read w h x y <<<"$(sed -E 's/.* ([0-9]+)x([0-9]+)[+-].*  [+](-?[0-9]+)[+](-?[0-9]+)$/\1 \2 \3 \4/' <<<"$l")"; xdotool mousemove $((x+w/2)) $((y+h-20)) click 1; sleep .5; xdotool mousemove 640 940; done; }
+clear_; warn && { echo "a box is open" >&2; exit 1; }
+[ "$2" ] && [ -f "w/$2" ] && mv "w/$2" "old/$(date +%s)-$2"
+ok=; for t in 1 2 3; do xdotool mousemove 640 940; xdotool key Escape; sleep .2; xdotool key Escape; sleep .2; xdotool type --delay 25 SCRIPTM; xdotool key Return; sleep .35; p=$(pr)
+ [ -f prompt.md5 ] || { echo $p > prompt.md5; import -window root -crop 640x20+30+884 +repage PNG8:shots/prompt.png; }; [ "$p" = "$(cat prompt.md5)" ] && { ok=1; break; }; warn && xdotool key Return; sleep .3; done
+[ $ok ] || { echo "no script prompt" >&2; exit 1; }
+xdotool type --delay 15 "C:\\FCWORK\\$1"; xdotool key Return
+for i in $(seq 100); do sleep .25; xwininfo -root -tree | grep '"FastCAD"' | grep -qE ' [0-9]+x82[+]' && { xdotool key n; sleep .3; }; warn && { import -window root PNG8:shots/warn.png; echo "stopped by a box: $1" >&2; clear_; exit 1; }; [ "$2" ] || { [ $i -gt 6 ] && exit 0; continue; }; [ -s "w/$2" ] && { sleep .3; exit 0; }; [ "$(mine)" ] || { echo "it ended" >&2; exit 1; }; done; echo "no $2 after 25 s" >&2; import -window root PNG8:shots/warn.png; exit 1

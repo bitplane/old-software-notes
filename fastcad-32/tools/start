@@ -1,0 +1,5 @@
+#!/bin/bash
+# start EXE [ARGS] - start a program on the hidden display, without Wine's virtual desktop, only once at a time
+cd $HOME/tmp/fastcad-32-learn; export PATH=$HOME/tmp/fastcad-32-learn/tools:$PATH; up
+setsid sand /opt/wine-stable/bin/wine "$@" </dev/null >wine.log 2>&1 &
+sleep ${BOOT:-8}

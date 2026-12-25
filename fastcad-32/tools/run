@@ -1,0 +1,5 @@
+#!/bin/bash
+# run PLANS NAME... - draw plans on the emulator machine, fetch the files and one sheet of pictures (shots/s.png), list the objects unless Q is set
+cd ~/tmp/fastcad-32-learn; pl=$1; shift; n="$*"; [ "$n" ] || n=$(grep -E '^== ' $pl | awk '{print $2}'); scp -q $pl tools/draw.py EMU_HOST:tmp/fastcad-32-learn/ 2>/dev/null
+echo "mv -f draw.py tools/; python3 -I tools/draw.py $pl $(echo $n)" | T=${T:-580} ./b
+for x in $n; do scp -q "EMU_HOST:tmp/fastcad-32-learn/w/${x^^}.FCW" w/ 2>/dev/null; done; ./f s; [ "$Q" ] || ./dump $n

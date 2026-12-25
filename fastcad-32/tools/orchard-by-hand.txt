@@ -1,0 +1,64 @@
+// one tree: two circles and a blank for its kind
+t CIRR
+t .4
+t 0,0
+k Return
+t CIRR
+t .06
+t 0,0
+k Return
+t ATTRIBM
+t KIND
+t Which apple?
+t none
+t -.35,-.7
+// make it a symbol
+t SELBYA
+t DEFSYM
+t TREE
+t 0,0
+t SELBYD
+t ERASE
+w .3
+p 710,518
+w .4
+k Return
+// the plot: 9 by 5.5
+t BOX
+c .5,.6
+c 9.3,6.4
+// first row
+t SYMBOL
+t TREE
+t 1
+t 1
+t 0
+t 1.6,4.9
+w .4
+t Bramley
+t 3.9,4.9
+w .4
+t Cox
+t 6.2,4.9
+w .4
+t Russet
+t 8.2,4.9
+w .4
+t Bramley
+k Return
+// second row, wider trees
+t SYMBOL
+t TREE
+t 1.4
+t 1.4
+t 0
+t 2.7,2.4
+w .4
+t Cox
+t 5.6,2.4
+w .4
+t Bramley
+k Return
+// the list of what to order
+t EXTRACT
+w 1

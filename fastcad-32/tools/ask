@@ -1,0 +1,8 @@
+#!/bin/bash
+# ask NAME TOKENS... - type each token and Return, and stack a picture of the command line before every one (shots/ask-NAME.png); a token of - is only Return, ESC is Escape, SHOT a picture of the window
+cd $HOME/tmp/fastcad-32-learn; export DISPLAY=:501; n=$1; shift; l=(); i=0
+grab() { import -window root -crop 800x18+24+884 +repage PNG8:shots/_$i.png; l+=(shots/_$i.png); }
+xdotool mousemove 640 940
+for t in "$@"; do i=$((i+1)); case $t in -) xdotool key Return;; ESC) xdotool key Escape;; SHOT) import -window root -crop 800x600+250+150 +repage PNG8:shots/_$i.png; l+=(shots/_$i.png); continue;; *) xdotool type --delay 15 -- "$t"; sleep .1; grab; i=$((i+1)); xdotool key Return;; esac; sleep .4; grab; done
+xwininfo -root -tree | grep '("fcw32.exe"' | grep -v -E '\.F(CW|CT|SC)"|Default IME|1x1|has no name' 
+convert "${l[@]}" -append PNG8:shots/ask-$n.png

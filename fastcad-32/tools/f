@@ -1,0 +1,3 @@
+#!/bin/bash
+# f NAME... - fetch pictures from the emulator machine
+for n in "$@"; do scp -q EMU_HOST:tmp/fastcad-32-learn/shots/$n.png ~/tmp/fastcad-32-learn/shots/ 2>/dev/null; done

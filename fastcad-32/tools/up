@@ -1,0 +1,6 @@
+#!/bin/bash
+# up - start the hidden display and a small window manager
+cd $HOME/tmp/fastcad-32-learn; export PATH=$HOME/tmp/fastcad-32-learn/tools:$PATH; . tools/hidden-display.sh
+[ -S /tmp/.X11-unix/X501 ] || { nice setsid Xvfb :501 -screen 0 ${GEO:-1280x960}x24 -nolisten tcp </dev/null >xvfb.log 2>&1 & echo $! > xvfb.pid; }
+hidden_ready 501 || exit 1
+[ -f wm.pid ] && kill -0 $(cat wm.pid) 2>/dev/null || { DISPLAY=:501 nice setsid openbox --sm-disable </dev/null >wm.log 2>&1 & echo $! > wm.pid; }

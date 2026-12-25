@@ -1,0 +1,70 @@
+// the body: a circle of 1.6
+t CIRR
+t 1.6
+c 4.5,3.7
+k Return
+// two ears of 0.6 on the same line
+t CIRR
+t .6
+t 2,3.7
+t 7,3.7
+k Return
+// four tangents
+t TANGENT
+c 4,5.22
+c 1.8,4.265
+k Return
+c 5,5.22
+c 7.2,4.265
+k Return
+c 4,2.18
+c 1.8,3.135
+k Return
+c 5,2.18
+c 7.2,3.135
+k Escape
+// break the ears
+t BREAK
+c 1.4,3.7
+e 2.3,2.914
+e 2.3,4.486
+k Return
+c 7.6,3.7
+e 6.7,4.486
+e 6.7,2.914
+// break the body
+k Return
+c 4.5,5.3
+e 3.3,4.922
+e 3.3,2.478
+k Return
+c 4.5,5.3
+e 5.7,2.478
+e 5.7,4.922
+// the bore and the bolt holes
+t CIRR
+t 1.05
+t 4.5,3.7
+k Return
+t CIRR
+t .25
+t 2,3.7
+t 7,3.7
+k Return
+// solid, yellow, one shape
+p 35,567
+t FSTYLE Solid
+t MPOLY2
+w .5
+p 710,518
+w .5
+k Return
+w .8
+// size of the bolt spacing
+t FSTYLE Hollow
+p 35,639
+t DIMH
+t 2,3.7
+t 7,3.7
+c 4.4,1.2
+k Return

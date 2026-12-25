@@ -1,0 +1,3 @@
+#!/bin/bash
+# dump NAME... - objects of w/NAME.FCW, without the tables
+cd ~/tmp/fastcad-32-learn; for f in "$@"; do f=${f^^}; echo "== $f"; [ -f w/$f.FCW ] && python3 -I tools/fcw.py w/$f.FCW | sed -n '/table 17/,$p' | tail -n +2 | cut -c1-${C:-600}; done

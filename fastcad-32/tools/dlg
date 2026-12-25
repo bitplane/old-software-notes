@@ -1,0 +1,6 @@
+#!/bin/bash
+# dlg NAME - picture of the open dialog only (shots/NAME.png), with its place and size
+cd $HOME/tmp/fastcad-32-learn; export DISPLAY=:501
+l=$(xwininfo -root -tree | grep '("fcw32.exe"' | grep -v -E '\.F(CW|CT|SC)"|Default IME|1x1|has no name' | head -1); g=$(sed -E 's/.* ([0-9]+x[0-9]+)[+-].*  [+](-?[0-9]+)[+](-?[0-9]+)$/\1+\2+\3/' <<<"$l")
+[ "$l" ] || { echo "no dialog"; import -window root -crop 800x18+24+884 +repage PNG8:shots/$1.png; exit; }
+echo "$l"; import -window root ${g:+-crop $g +repage} +dither -colors 128 PNG8:shots/$1.png
