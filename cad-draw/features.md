@@ -7,7 +7,7 @@
 | Feature | Menu | Seconds | Film | Works | Remark |
 |---|---|---|---|---|---|
 | Triangle, quadrangle, rectangle, parallelogram | Draw | 4 | 3 | yes | filled at once |
-| Trapezium | Draw | 5 | 2 | yes | it moved our fourth corner to make two sides parallel |
+| Trapezium | Draw | 5 | 2 | yes | four points. We only gave it corners that fit |
 | Regular polygon | Draw > Polyeder | ~6 | 3 | yes | asks for the number of corners first. By its side: untried |
 | Circle, 8 kinds | Draw > Circle | 3 to 8 | 4 | yes | rings and parts of rings too |
 | Ellipse, 7 kinds | Draw > Ellipse | 4 to 9 | 4 | yes | turned, slanted, rings |
