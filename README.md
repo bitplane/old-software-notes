@@ -53,7 +53,7 @@ Each program that `oldcad` supports gets all five:
 | [CAD/DRAW 1.11a](cad-draw/) | no, layout known | yes | yes | dripping faucet, cut open | made, not uploaded |
 | [FastCAD 32 demo (1998)](fastcad-32/) | no, layout known | yes | yes | orchard for a school | made, not uploaded |
 | [TurboCAD 4 trial (1997)](turbocad-4/) | no, layout mostly known | yes | yes | bench around an old tree | made, not uploaded |
-| [CAD-3D 1.0 (Atari ST)](cad-3d/) | no, layout known | yes | yes | knob for a pan lid | being recorded |
+| [CAD-3D 1.0 (Atari ST)](cad-3d/) | no, layout known | yes | yes | knob for a pan lid | made, not uploaded |
 | [MaxonCAD 2.5 demo (Amiga)](maxoncad/) | no, layout known | can't save | yes | adapter ring for a motor | being recorded |
 | [Varkon 1.15 (Linux, 1997)](varkon/) | no, layout known | yes | yes | pantry shelves | made, not uploaded |
 | [CYCAS 2.08 (Linux, 2000)](cycas/) | no, layout known | yes | yes | small roof over a side door | made, not uploaded |
@@ -67,9 +67,10 @@ Each program that `oldcad` supports gets all five:
 | SuperCAD (Atari ST, 1989) | no, layout not known yet | being learned | | | |
 | Isoptikon 2.0 (Windows, 1999) | no, layout not known yet | being learned | | | |
 | bCAD 1.00 (DOS, 1993) | no, layout not known yet | being learned | | | |
+| ST CAD 1.2 (Atari ST, not the DOS one) | no, layout not known yet | being learned | | | |
 | [DANCAD3D 2.5G](dancad3d/) | no, layout known | yes | yes | gate on a slope | made, not uploaded |
 
-Next in line, all able to save: Cascade DRAW, PD CADD and ST CAD 1.2. The demos of EasyCAD and Generic CADD 6 can't save, so they'd give a guide and a film, but no test data. The shared drawing model has to be reviewed before more readers are written, and `oldcad` stays private until there is something to show.
+Next in line, all able to save: Cascade DRAW and PD CADD. The demos of EasyCAD and Generic CADD 6 can't save, so they'd give a guide and a film, but no test data. The shared drawing model has to be reviewed before more readers are written, and `oldcad` stays private until there is something to show.
 
 ## Drawing programs
 
