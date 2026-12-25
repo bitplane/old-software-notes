@@ -74,4 +74,4 @@ The frame is exactly 24 by 16 feet in the file. The beam, the posts and the step
 
 ## 8. Not tried
 
-Real printing (the CGA picture appeared, but nothing goes to the printer without GRAPHICS), the registered version, erasing across an object, objects in inches, drawings bigger than about 200 items.
+Real printing (the CGA picture appeared, but nothing goes to the printer without GRAPHICS), the registered version, erasing across an object, objects in inches.

@@ -4,7 +4,7 @@
 
 ## Counts
 
-22 commands in one list. Four of them open menus with 25 choices: 4 for the disk, 9 for objects, 5 for settings, 4 widths and single lines for walls. Circles have 3 choices, printing 3. The freeware refuses 3 of all these. 15 colours, solid or dotted. 41 ready-made objects. No layers, dimensions, hatching, typed sizes or export.
+22 commands in one list. Four of them open menus with 23 choices: 4 for the disk, 9 for objects, 5 for settings, 5 for walls and boards. Circles have 3 choices, printing 3. The freeware refuses 3 of all these. 15 colours, solid or dotted. 41 ready-made objects. No layers, dimensions, hatching, typed sizes or export.
 
 | Must show | Worth showing |
 |---|---|
