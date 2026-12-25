@@ -1,0 +1,34 @@
+# chapter|id|line|extra seconds
+The drip|a1|This faucet drips. The washer in it is worn so far down that there's nothing left to measure. So the size of the new one has to come from the brass around it.|0
+The drip|a2|I'll draw it as if it had been sawed down the middle. The program is CAD Draw, for Windows three point one. It came out in nineteen ninety-three.|0
+The sheet|b1|As it comes, every line shows up as thin as a hair, whatever width you give it. Go to Display modes, and set the line width to Original.|0
+The sheet|b2|Take a wide sheet, and a scale of two to one. You go on working in real millimeters, and it draws them double.|0
+The sheet|b3|The new scale upsets the grid, so it asks about that. Press Edit, and make it half a millimeter. Then every corner I need is on the grid, and a click is good enough.|0
+The washer|c1|The washer goes in first. Fifteen across is only a guess, for now. Outline, Polyline, and click the corners. A right click and New contour gives it a hole, for the screw.|0
+The washer|c2|A solid shape takes the background color, not the foreground. And colors are in percent. Near black for rubber, yellow for brass.|0
+The washer|c3|The cup is brass, and it holds the washer. I put a copy of each one off to the side. I'll want them for the sizes.|0
+The washer|c4|Slanted lines mean metal that's been cut through. Hatch objects, Union. Do these one at a time. Hatch two together, and their lines stay together, too.|0
+What moves|d1|The spindle isn't cut, so it gets no lines. For the thread, draw one line across, and copy it upward every two millimeters.|0
+What moves|d2|The handle is all Bezier curves. Each piece takes three clicks. The first two pull on it, and the third is where it ends.|0
+What moves|d3|All of this goes up and down together. Select it with two corners, and build a group.|0
+The body|e1|The body is one outline, corners and curves mixed. The right click changes from one to the other.|0
+The body|e2|The inside is one more contour. Up the pipe, around the seat, and out the spout. When you accept it, all of that is open.|1
+The body|e3|The body gets its lines, and they stay out of the hole. Then the spindle goes to the foreground, so nothing crosses it.|0
+The top|f1|The bonnet screws into the body, and the spindle turns in it. The packing nut goes over the bonnet. Draw half of each.|0
+The top|f2|F seven makes commands work on a copy, until you press it again. Reflect, Line, two points up the middle, and there's the other half.|0
+The top|f3|Where two pieces touch, their lines should lean different ways. So the bonnet gets a hundred and thirty-five degrees.|0
+The top|f4|A click goes by the box around a shape, and here the boxes overlap. If you get the wrong piece, click where it's by itself.|0
+The top|f5|The red is packing. The nut squeezes it against the spindle, so water can't come up past the handle.|0
+Shut|g1|Water comes up the pipe. Draw it a little too wide, and send it to the background. The brass covers what's extra.|0
+Shut|g2|The washer sits on the rim, and the water stops there.|0.5
+The size|h1|Off to the side are the cup, the washer, and a piece of the seat. A dimension takes two points, a place for the line, and a place for the number.|0
+The size|h2|The hole in the seat is ten millimeters. With the rim around it, that's thirteen. The washer has to reach past that all around, or it won't close if it sits a little off.|0
+The size|h3|The cup is sixteen inside, and the washer has to drop in. Sixteen would jam.|0
+The size|h4|Fifteen does both. It goes a millimeter past the rim, all the way around, and it has half a millimeter to spare in the cup.|1
+The size|h5|It's four thick. That's enough to stand out below the cup, so the rubber gets to the rim before any brass does.|0
+Saving|i1|When you save it, tick the little box marked M P I. That puts the scale and the sheet in a second file.|0
+Saving|i2|Here's what happens if you forget the box. I've started the program over, and opened the drawing without it. Now the washer says thirty.|1
+Saving|i3|Open it again with the box ticked, and it's fifteen.|0
+Open|j1|Now see if it works. Click the handle, choose Move, and raise it six millimeters. The whole group comes along. At two millimeters to a turn, that's three times around.|0
+Open|j2|The water gets under the washer, and out the spout. That's drawn the same way, too wide, and then sent to the back.|1
+Open|j3|Put this on the list for the hardware store. One rubber washer, fifteen millimeters across and four thick, with a four-millimeter hole.|2

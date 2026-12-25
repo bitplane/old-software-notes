@@ -1,6 +1,6 @@
 # mpg.py - reads a CAD/DRAW 1 drawing (.MPG) as far as our own drawings explain it; our own code, for checking the format notes
 import struct
-KIND={1:'line',2:'zigzag',4:'polyline',5:'triangle',6:'quadrangle',7:'polygon',0xa:'circle',0xb:'circle3',0xc:'arc',0xd:'arc3',0xe:'sector',0xf:'ring',0x10:'ringsector',0x14:'ellipse',0x15:'ellarc',0x16:'ellsector',0x17:'ellring',0x18:'ellringsector',0x19:'parabola',0x1a:'parabola3',0x1e:'bezier',0x1f:'spline',0x20:'outline',3:'hatch',0x28:'mark',0x32:'dimline',0x33:'dimarcline',0x34:'dimension',0x35:'dimangle',0x36:'dimarclen'}
+KIND={1:'line',2:'zigzag',4:'polyline',5:'triangle',6:'quadrangle',7:'polygon',8:'polygon3',0xa:'circle',0xb:'circle3',0xc:'arc',0xd:'arc3',0xe:'sector',0xf:'ring',0x10:'ringsector',0x14:'ellipse',0x15:'ellarc',0x16:'ellsector',0x17:'ellring',0x18:'ellringsector',0x19:'parabola',0x1a:'parabola3',0x1e:'bezier',0x1f:'spline',0x20:'outline',3:'hatch',0x28:'mark',0x32:'dimline',0x33:'dimarcline',0x34:'dimension',0x35:'dimangle',0x36:'dimarclen'}
 class Obj: pass
 def points(b):
     p=0; out=[]

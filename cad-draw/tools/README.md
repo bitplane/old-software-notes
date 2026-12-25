@@ -15,3 +15,5 @@ Scripts that ran CAD/DRAW 1.11a in Wine on a hidden display, and read its files.
 | `hand.sh`, `kite.sh`, `valve.sh` | the practice pieces, by mouse at the speed of a hand, with a clock |
 | `mpg.py` | reads and lists a drawing. Run it with `python3 -I` |
 | `scan.py`, `fit.py` | look for stray text in our files, and compare curves with the screen |
+
+`film/` has what made the film: `geo.py` has the shapes as numbers, `check.py` and `verify.py` check them before and after, `fl.sh` draws it all, `runit` and `peek` start it and look at it. `alts.py` and `pick.py` make the voice, `timeline.py` and `cut.py` the film, and the rest are checks.

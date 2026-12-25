@@ -1,0 +1,3 @@
+#!/bin/bash
+# peek SECS NAME... - wait at most SECS for the steps, show the log and the named pictures
+cd ~/tmp/cad-draw-film; n=$1; shift; ssh EMU_HOST "cd ~/tmp/cad-draw-learn; for i in \$(seq $n); do kill -0 \$(cat fl.pid) 2>/dev/null || break; sleep 1; done; kill -0 \$(cat fl.pid) 2>/dev/null && echo still running; cat fl.log; l=(); for f in $*; do [ -f shots/\$f.png ] && l+=(-label \$f shots/\$f.png); done; [ \${#l[@]} -gt 0 ] && montage \"\${l[@]}\" ${CROP:+-crop $CROP +repage} -tile ${TI:-3x} -geometry ${G:-640x}+3+3 PNG8:shots/s.png" 2>/dev/null; scp -q EMU_HOST:tmp/cad-draw-learn/shots/s.png work/ 2>/dev/null

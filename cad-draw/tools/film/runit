@@ -1,0 +1,4 @@
+#!/bin/bash
+# runit STEP... - runs steps of fl.sh detached on EMU_HOST, log in fl.log; look with: peek SECS NAME...
+cd ~/tmp/cad-draw-film; scp -q fl.sh EMU_HOST:tmp/cad-draw-learn/tools/ 2>/dev/null
+ssh EMU_HOST "cd ~/tmp/cad-draw-learn; [ -f fl.pid ] && kill -0 \$(cat fl.pid) 2>/dev/null && { echo busy; exit 1; }; export PATH=\$PWD/tools:\$PATH DISPLAY=:491; setsid timeout ${LIM:-900} bash -c 'export WDIR=wf TAKE=$TAKE MARKS=marks-${TAKE:-x}.txt FAST=$FAST WINEDEBUG=$WD; . tools/fl.sh; for s in $*; do echo \"-- \$s\"; s_\$s; done; echo done' </dev/null >fl.log 2>&1 & echo \$! > fl.pid" 2>/dev/null
