@@ -64,7 +64,7 @@ Each program that `oldcad` supports gets all five:
 | Sheet Lightning 3.60 (DOS) | no, layout not known yet | being learned | | | |
 | [freeCAD 1](freecad-1/) (Windows, 2000, not today's FreeCAD) | no, layout known | yes | yes | | being planned |
 | MINOS 2.2 (Windows, 1998) | no, layout not known yet | being learned | | | |
-| SuperCAD (Atari ST, 1989) | no, layout not known yet | being learned | | | |
+| [SuperCAD (Atari ST, 1989)](supercad/) | no, layout known | yes | yes | | being planned |
 | Isoptikon 2.0 (Windows, 1999) | no, layout not known yet | being learned | | | |
 | bCAD 1.00 (DOS, 1993) | no, layout not known yet | being learned | | | |
 | ST CAD 1.2 (Atari ST, not the DOS one) | no, layout not known yet | being learned | | | |
