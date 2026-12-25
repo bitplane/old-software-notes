@@ -12,6 +12,10 @@ Scripts that ran Varkon 1.15B on a hidden display. `EMU_HOST` stands for the mac
 | `keep` | take a picture of the running job, save it and copy its files |
 | `again` | open saved jobs in a fresh start, take pictures, leave without saving |
 | `g`, `l`, `pic`, `ssh.sh` | mouse and keys as short words, the same from the other machine, a small picture |
+| `variant` | changes one parameter of a saved job in the program and saves it under another name |
+| `checkpantry.py` | works out the lines and faces of the film's drawings and compares them with the files |
+| `ed`, `fresh` | type an edit into the program's editor, start an empty job |
+| `film/` | the film: `take.py` does and records it, `speak.py` and `hear.py` are for the voice, `scenes.txt`, `plan.py`, `stills.py` and `cut.py` put it together, `check.py` and `flash.py` check it, `sums.py` has the sums |
 | `vi-tray`, `tray.txt` | the practice tray |
 | `varkon.py` | **the reader.** Reads `.RES`, `.RIT`, `.MBO` and `.JOB` to the last byte, complains with `!!` about anything unknown, prints the program again with `--full`, and draws with `--svg OUT --view 1,1,1`. Needs only Python. Run it with `python3 -I` |
 | `compare.py` | lays the reader's drawing over the program's screen and counts what agrees |

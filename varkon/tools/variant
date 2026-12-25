@@ -1,0 +1,7 @@
+#!/bin/bash
+# variant JOB PARAM VALUE AS - opens save/JOB's files, changes one parameter, runs, fits, keeps as save/AS (AS = the same job, saved by the program)
+cd ~/tmp/varkon-learn; export DISPLAY=:561 D=.4; J=work/app/test/job; S=$1; B=${S%%-*}
+for x in JOB MBO RES; do cp save/$S/$S.$x $J/$B.$x; done
+tools/run $B; W=1; [ $B = unit ] && W=2
+tools/g "k:Tab n:4 n:2 n:1 n:2 w:.3 i:$2 w:.4 i:$3 w:.6 c:316,231 w:$W c:316,55 w:$W k:Tab w:.3"
+tools/keep $B $4

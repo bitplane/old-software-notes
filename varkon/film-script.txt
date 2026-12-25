@@ -1,0 +1,34 @@
+# chapter|id|line|extra seconds
+The job|a1|There's a beam across my pantry, seventy-five inches off the floor. I want shelves under it for forty half-gallon jars of dry beans, and ninety half-pints of jam.|0
+The job|a2|The bean jars are tall. Every shelf I give to beans takes height away from the jam. So how many should each of them get?|0
+The job|a3|This is Varkon, nineteen ninety-seven. While you draw, it writes a list of what you did, and you can add to that list. If you've never written a program, this is a good place to start.|0
+Three lines|b1|First, three lines from the menu. Create, line, two positions. Absolute means I type in where it goes. This one's the beam, seventy-five up.|0
+Three lines|b2|A board is two lines. The bottom one is on the floor, and it's twenty-eight inches long. The top one is three quarters of an inch higher.|0
+The list|c1|Now the button marked M B S. That opens the list, and there are three lines in it, one for each line I drew.|0
+The list|c2|Take the last one. From zero across and three quarters up, to twenty-eight across and three quarters up. I didn't write that. The program did, while I was at the menu.|0
+Over and over|d1|I could draw the other boards the same way. Or I can write the board once, and have it done over and over.|0
+Over and over|d2|The editor is v i. A small o gives you a new line to type on, Escape ends it, and d d takes a line out.|0
+Over and over|d3|For i, one to fourteen. Everything from there to end for gets done fourteen times. That's more boards than I'll ever need.|0
+Over and over|d4|And y is how high the board is. It starts at zero, and after every board it goes up eleven and a half inches. That's three quarters for the board, nine and a half for a jar of beans, and an inch and a quarter to get the jar out.|0
+Over and over|d5|Colon, w, q, and it draws all of them. Fourteen boards, and half of them are above the beam. It did what I wrote, and I never wrote anything about a beam.|0
+Stop at the beam|e1|So I put in a condition. If the top of the board is no higher than seventy-five, draw it. If it's higher, leave it out.|0
+Stop at the beam|e2|Now it stops where it should. Seven boards make six shelves, and the last board is the top. But they're all for beans.|0
+A number that asks|f1|Next, I need a number that I can change. Variation, active module, parameters, create. It's called rows, it asks for shelves of beans, and it starts at three.|0
+A number that asks|f2|Back in the list, that number decides how far to go up. For the first rows, eleven and a half. After that it's only six, because a jam jar is just four inches tall.|0
+A number that asks|f3|Three shelves for beans, and six for jam.|0
+A number that asks|f4|The sides go in after the boards. They start at the floor, and stop at the last board, wherever that is.|0
+The sizes|g1|Before you put any sizes on, set the decimals to two. It starts out with none, and then seventy-one and a quarter says seventy-one.|0
+The sizes|g2|For a size, choose end, and click near the end of a line. Then the size belongs to that line, and goes where it goes.|0
+The sizes|g3|Seventy-one and a quarter high, with three and three quarters left under the beam. There's room for a word up there, too.|0
+Three, five, four|h1|Twelve jars of beans fit on a shelf, six across and two deep. Three shelves hold thirty-six. I've got forty.|0
+Three, five, four|h2|Then I'll try five. Parameters, edit, rows, five. Nothing happens until you press Run.|0
+Three, five, four|h3|The boards moved, and the sizes went with them. That's sixty jars of beans. But there are only two shelves left for jam. At twenty-four to a shelf, that's forty-eight, and I need ninety.|0
+Three, five, four|h4|So, four. And Run.|1
+Three, five, four|h5|Four shelves hold forty-eight jars of beans, and the four above them hold ninety-six of jam. That's enough of both.|0
+With the jars in|i1|This is a second drawing, and I wrote it ahead of time. It's the same shelves, in three dimensions. A board is a part with a length, a thickness and a depth. A jar is a part with a height and a width.|0
+With the jars in|i2|Shade colors it in. I gave every part a color first, because if you don't, it all comes out black. Only the front row of jars is in there.|0
+With the jars in|i3|The height of a jam jar is a number here, too. Suppose I bought taller ones, five and a half inches and not four.|0
+With the jars in|i4|The jars grew, and a whole shelf is gone. Three shelves hold seventy-two, and that's not enough. So I'll stay with the small ones.|0
+What to cut|j1|That makes nine boards, twenty-eight inches long, and two sides of seventy and three quarters. All of it comes out of three one-by-twelves, twelve feet long.|0
+What to cut|j2|Glue and screws go through the sides into every board. It's less than seventy-two inches from corner to corner, so I can put it together on the floor and still stand it up. Then it gets screwed to the wall.|0
+What to cut|j3|And if the jars ever change, I'll change a number.|1.5

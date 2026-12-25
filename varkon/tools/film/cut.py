@@ -1,0 +1,56 @@
+"""cut.py [--from S --to S] OUT.mp4 - puts the film together: recordings, pictures and voice, by plan.py's timeline"""
+import sys,os,subprocess,wave,array,bisect,argparse
+sys.path[:0]=[os.path.expanduser('~/tmp/varkon-film/film')]; import plan,stills
+from PIL import Image
+R=plan.R; W,H=1920,1080; FPS=30; BACK=stills.BACK
+ap=argparse.ArgumentParser(); ap.add_argument('out'); ap.add_argument('--from',dest='a',type=float,default=0); ap.add_argument('--to',dest='b',type=float,default=1e9); ap.add_argument('--crf',default='15'); ap.add_argument('--audio',action='store_true'); A=ap.parse_args()
+SHOT={}
+tl,voice,T=stills.whole_film()       # tl: (kind, from, to, starts, ends)
+N=round(T*FPS); print('length %d:%04.1f'%divmod(T,60)); assert T<480
+def audio(f):
+    r=22050; o=array.array('f',bytes(4*int((T+.1)*r)))
+    for l,a,b,t in voice:
+        with wave.open(f'{R}takes/{plan.TAKE[l]}.wav') as w: assert w.getframerate()==r; d=array.array('h',w.readframes(w.getnframes()))
+        i,j=int(a*r),min(len(d),int(b*r)); k0=int(t*r); fade=int(.006*r)
+        for k in range(i,j): g=min(1,(k-i)/fade,(j-k)/fade); o[k0+k-i]+=d[k]*g
+    with wave.open(f,'w') as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(r); w.writeframes(array.array('h',(max(-32767,min(32767,int(v))) for v in o)).tobytes())
+os.makedirs(R+'film/out',exist_ok=True); audio(R+'film/out/voice.wav')
+if A.audio: sys.exit()
+n0,n1=round(A.a*FPS),min(N,round(A.b*FPS)); starts=[p[3] for p in tl]
+enc=subprocess.Popen(['ffmpeg','-y','-loglevel','error','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-ss',str(n0/FPS),'-i',R+'film/out/voice.wav','-map','0:v','-map','1:a','-vf','scale=out_color_matrix=bt709:out_range=tv','-c:v','libx264','-preset','medium','-threads','12','-crf',A.crf,'-pix_fmt','yuv420p','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-g','60','-bsf:v','filter_units=remove_types=6','-c:a','aac','-b:a','192k','-ar','48000','-ac','2','-af','loudnorm=I=-16:TP=-1.5:LRA=11','-shortest','-movflags','+faststart','-map_metadata','-1','-fflags','+bitexact','-flags:v','+bitexact','-flags:a','+bitexact',A.out],stdin=subprocess.PIPE)
+import numpy as np, collections
+def grid(im):       # how light each of 64x36 places is
+    x=np.asarray(im.resize((64,36),Image.BOX)).astype(np.float32)/255; return np.where(x<=.04045,x/12.92,((x+.055)/1.055)**2.4)@np.array([.2126,.7152,.0722],np.float32)
+def frames():
+    last=None; g=None; made=None; key0=None
+    for n in range(n0,n1):
+        t=n/FPS; i=max(0,bisect.bisect_right(starts,t+1e-6)-1); k,a,b,s,e=tl[i]; u=a+(b-a)*(min(1,(t-s)/(e-s)) if e>s else 1)
+        if k.startswith('*'): im=stills.frame(k,u)
+        else:
+            sc=stills.scene(k); S=SHOT.setdefault(k,stills.Shot(sc)); lay='text' if sc.editor(u) else 'menu'; v=stills.view(t) if lay=='menu' else None; base=S.base(sc.index(u),lay,v,stills.light(t) if lay=='text' else ())
+            q=sc.pointer(u); q=q and stills.spot(q,lay,v); c=[u-x for x in sc.clk if 0<=u-x<.28]; press=min(c) if c else 9; key=(id(base),q,round(press,2))
+            if key!=key0 or made is None: made=stills.point(base,q,press) if q else base; key0=key
+            im=made
+        if im is not last: g=grid(im); last=im
+        yield im,g
+# No flicker: when much of the screen (5 places or more) turns lighter or darker at once, that is shown only if it stays for STAY frames; what comes and goes quicker is left out, for MOST frames at the longest
+STAY,MOST=10,15; src=frames(); ahead=collections.deque(); shown=None; sg=None; raw=None; held=0; skipped=0; n=n0
+while True:
+    while len(ahead)<STAY+1:
+        f=next(src,None)
+        if f is None: break
+        ahead.append(f)
+    if not ahead: break
+    im,g=ahead.popleft(); new=True
+    if shown is not None and im is not shown:
+        c=abs(g-sg)>=.09
+        if c.sum()>=5 and held<MOST: new=all((abs(q[1]-g)[c]<.06).mean()>=.75 for q in ahead)
+    if new:
+        if im is not shown: raw=im.tobytes(); shown=im; sg=g
+        held=0
+    else: held+=1; skipped+=1
+    enc.stdin.write(raw)
+    if n%1800==0: print('at %.0f s'%(n/FPS),flush=True)
+    n+=1
+print('frames held to stop flicker',skipped,'of',n-n0)
+enc.stdin.close(); print('encoder',enc.wait()); print('finished')

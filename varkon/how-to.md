@@ -86,7 +86,7 @@ A shape that others use can't be deleted: "Entity is referenced ! Blank instead 
 
 ## DXF and plots
 
-- 2D export: create, part, dxf, export. Lines, circles and arcs stay. The rest is strokes.
+- 2D export: create, part, dxf, export. Lines, circles, arcs and text stay. Dimensions and hatches become strokes. Answer n to the question about the corner and type 0.0 and 0.0, and the drawing keeps its own zero.
 - 3D export: only `b_plane`. It wrote 6 faces of `block` and dropped its tube and its line without a word.
 - Import asks for name, position, size and rotation, and shows a log. The program then has `part(#1,dxf_2D("dims",vec(0,0),1,0));` and needs the file on each run.
 - A plot file is a GKS metafile, with an area, a position and a name. It can come back as a part too. Its year is 19126.

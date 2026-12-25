@@ -75,3 +75,5 @@ Only here, and not in the test data:
 | `rack` | a shelf unit from 8 copies of the part `board`, all placed by one of their own parameters: 1200 high, 620 wide, 250 deep, boards of 18. The number of shelves is worked out from the room a jar needs, 210, which gives 5 openings |
 | `racktall` | the same with 300 for a jar. 3 openings |
 | `twowin` | `block` with a coordinate system called END, a circle of radius 10 drawn in it, and a second window. That one was in perspective, which wasn't saved |
+| `pantry3`, `pantry4`, `pantry5` | the flat drawing of the film with 3, 4 and 5 shelves of beans |
+| `pantryjars`, `pantrytall` | the shelves in space with jam jars of 4 and of 5.5 inches. They call the parts `lib_pantry_board`, `lib_pantry_jar` and `lib_pantry_drum`, which were named `board`, `jar` and `drum` in Varkon. The first isn't the `board` that `rack` calls |

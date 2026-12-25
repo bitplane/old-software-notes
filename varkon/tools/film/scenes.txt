@@ -1,0 +1,50 @@
+# line: [(moment in the recording, seconds into the line when it's said), ...]
+FASTEST=2.8
+for _f in ('t0','t1'):
+    for _n,_a in json.load(open(f'{R}rec/{_f}.json'))['marks']:
+        if _n.endswith(('.cut','.end','.start')): FAST[_n]=0       # work that's left out
+FAST['e2.quit']=FAST['f3.quit']=FAST['g3.word']=FAST['g2.end']=0
+TRUE={'d5.go','e2.go','f3.go','f4.go','h2.run','h4.run','i2.shade','i4.run','i4.run2'}
+MARKS={'t1':[('i4.seen',19.851+3.6,1),('i4.seen2',37.206+3.6,1)]}
+FAST['i4.seen']=FAST['i4.seen2']=0
+EXTRA={'c1':.2,'d4':1.1,'e1':1.1,'f2':1.2,'h2':.9,'h4':.6,'f3':.6,'g3':.5,'i4':.4}
+MAXF={'b2':3.0,'g1':3.0,'g2':3.0,'g3':3.2,'h3':3.0,'i4':2.6}
+SLACK={'b1':1.,'b2':2.,'d5':1.6,'e2':1.6,'g3':1.8,'f4':1.6}
+PLAN=[('t0',{
+ 'a3':[('a3.look',.1)],
+ 'b1':[('b1.create',2.6),('b1.abs',4.6),('b1.first',5.3),('b1.done',8.6)],
+ 'b2':[('b2.low',1.2),('b2.long',3.6),('b2.high',5.1)],
+ 'c1':[('c1.button',0),('c1.open',2.2)],
+ 'c2':[('c2.still',0)],
+ 'd1':[('d1.still',0)],
+ 'd2':[('d2.type',1.8),('d2.out',5.4)],
+ 'd3':[('d2.for',.1),('d3.still',2.95)],
+ 'd4':[('d4.still',0)],
+ 'd5':[('d5.quit',0),('d5.go',.75),('d5.auto',2.4),('d5.all',4.2)],
+ 'e1':[('e1.on1',0),('e1.type',1.6),('e1.endif',5.4),('e1.still',6.6)],
+ 'e2':[('e2.go',0),('e2.auto',1.65),('e2.still',3.4)],
+ 'f1':[('f1.need',.3),('f1.var',3.1),('f1.act',4.0),('f1.par',5.0),('f1.new',6.0),('f1.name',6.8),('f1.ask',8.1),('f1.int',9.6),('f1.three',10.2)],
+ 'f2':[('f2.on2',0),('f2.type',3.5),('f2.else',6.1),('f2.still',9.6)],
+ 'f3':[('f3.go',-1.0)],
+ 'f4':[('f4.on3',0),('f4.type',.1),('f4.two',1.9),('f4.on4',3.3)],
+ 'g1':[('g1.attr',.4),('g1.dec',2.3),('g1.set',4.9)],
+ 'g2':[('g2.size',0),('g2.choose',.8),('g2.click',1.9),('g2.end2',3.0),('g2.put',4.4),('g2.done',6.9)],
+ 'g3':[('g3.gap',-1.2),('g3.fit',1.9),('g3.gapdone',2.4),('g3.typing',4.9),('g3.there',6.1)],
+ 'h1':[('h1.still',0)],
+ 'h2':[('h2.par',.7),('h2.rows',2.4),('h2.five',3.15),('h2.wait',4.1),('h2.run',5.2)],
+ 'h3':[('h3.still',0),('h4.par',7.9)],
+ 'h4':[('h4.four',.2),('h4.run',1.2)],
+ 'h5':[('h5.still',0)],
+}),('t1',{
+ 'i1':[('i1.still',0)],
+ 'i2':[('i2.shade',0),('i2.front',2.5)],
+ 'i3':[('i3.par',.1),('i3.typed',6.4)],
+ 'i4':[('i4.run',-3.0),('i4.grew',1.4),('i4.back',2.7),('i4.run2',5.6),('i4.small',8.3)],
+})]
+# closer looks: from (line, second), to (line, second), which part of the screen (left, top, width)
+CLOSE=[]
+# the lines of the text that he's talking about, counted from the top of the editor
+def _r(l,a,b,p,q): return ((l,a),(l,b),(p,q))
+LIGHT=[_r('c1',3.4,50,5,7),_r('c2',.1,50,7,7),
+ _r('d3',2.95,50,9,13),_r('d4',.1,3.6,8,8),_r('d4',3.7,50,12,12),
+ _r('e1',4.9,50,11,14),_r('f2',4.6,6.0,18,18),_r('f2',7.4,50,18,18)]

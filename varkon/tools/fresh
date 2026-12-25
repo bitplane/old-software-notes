@@ -1,0 +1,3 @@
+#!/bin/bash
+# fresh TAG - puts the pantry files of the last run away in old-jobs/TAG and starts an empty flat job
+cd ~/tmp/varkon-learn; mkdir -p "old-jobs/$1"; for x in JOB MBO RES LOG; do [ -e work/app/test/job/pantry.$x ] && mv work/app/test/job/pantry.$x "old-jobs/$1/"; done; ls work/app/test/job | grep pantry; tools/run pantry -DRAWING -LOCAL; true
