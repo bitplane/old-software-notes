@@ -103,6 +103,10 @@ First set the thickness, base, height and material in the box behind `?` on the 
 
 Set base, height, stop and sign in the box behind `?`. The width is on the list itself. Then: click the wall, give the starting point, click to say in which direction it goes, click the outer side. A door asks once more, for the corner of the hinge.
 
+- The base counts from the foot of the wall that it's in, and not from the ground.
+- One wall won't take an opening above another, not even if they only half overlap. The second one is left out without a word. Draw a second wall on top of the first, and put it in there.
+- Where walls lie over each other, a click gets the one that was drawn first. Make one of them longer at an end, and click there.
+
 What happens to them:
 
 | The wall is | Doors and windows |
@@ -123,7 +127,7 @@ An opening can be moved along the wall with Edit, Move and the choice *Opening*.
 
 **Pattern.** The same two ways. Types: one set of lines, two sets, points, and colour. *Add* always makes a hole. *Dissolve* turns it into lines.
 
-**Dimension.** Points first, a Return, then the place of the line. The chain can go flat, upright, or at any angle. *Auto* takes every corner that a line crosses. `+ Point` and `- Point` change a chain later. *Value* puts another figure in, and marks it with a star. *Original* takes it out again. *Radius* and *Diameter* want a click on a circle. *Heights* writes `+ 2.50` with a small triangle, from a zero point.
+**Dimension.** *-0 degree* and *-90 degrees* ask for the place of the line first, and then for the points. Escape ends the chain. Choosing one of them in a side view goes back to the plan, so sizes can't be drawn in a side view. The chain can go flat, upright, or at any angle. *Auto* takes every corner that a line crosses. `+ Point` and `- Point` change a chain later. *Value* puts another figure in, and marks it with a star. *Original* takes it out again. *Radius* and *Diameter* want a click on a circle. *Heights* writes `+ 2.50` with a small triangle, from a zero point.
 
 **Do dimensions follow?** Yes, if "Link to elements" is on in the settings and the measured points move together with a corner. The link is only that both are in the same place. If the whole wall is moved, the dimension stays.
 
@@ -134,7 +138,9 @@ An opening can be moved along the wall with Edit, Move and the choice *Opening*.
 The nine small arrows are the plan, four sides and four corners. In a side view everything can still be drawn and changed, so a roof is made there: draw a flat prism in the plan, then go to the side and lift the points of the ridge.
 
 - **Camera** wants the eye and the target, each with a height, and the angle in degrees. `-A` chooses which of several is used. *Perspective* shows what it sees.
-- **Hidden** takes away hidden lines, in the view or in the perspective. It then asks whether to store the result. That puts plain lines into the plan, round the origin.
+- **Hidden** takes away hidden lines, in the view or in the perspective. It then asks whether to store the result. That puts plain lines into the plan, round the origin. They're one group. *Last* takes only one of them, so choose them with *Group*.
+- In a side view, *Hidden* goes wrong for a solid with a corner at 0,0 of that view. Lines are missing and walls can be seen through. Draw the house a little away from 0. 3D lines that lie in a face don't show either.
+- *Series* and the letters `r` and `l` go by the view. In a view from the side, right is a step in y. The number for *Series* counts the first one too.
 - **Light** is a lamp or a spotlight. A spotlight wants a target too.
 - **Render** needs POV-Ray, which wasn't there. We only tried the settings. Export writes the file for it.
 - **Polygon, Prism, Cuboid, Tube** ask for a height or a thickness. They always lie flat, at the height of the first point.
