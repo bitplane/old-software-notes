@@ -1,0 +1,6 @@
+#!/bin/bash
+# reall - open every one of our files again after a restart
+cd ~/tmp/supercad-learn
+for n in LEER LINIEN FORMEN MUSTER TEXT EBENEN EBENENV BIDTEST SYMBOLE FUELL FUELLAUF PLINIE PFEIN PFEINER KASTEN; do tools/re || exit 1; timeout 120 python3 tools/reo.py $n.ZNG; done
+tools/re; timeout 120 python3 tools/reo.py EBENE2.BID; tools/re; timeout 120 python3 tools/reo.py SYMBOLE.BID WINKEL.SMD; tools/re; timeout 120 python3 tools/reo.py ZWEIDAT.BID WINKEL.SMD RING.SMD
+for n in WINKEL RING; do tools/re; timeout 120 python3 tools/reo.py $n.SMD; done; echo all

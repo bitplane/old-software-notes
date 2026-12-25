@@ -1,0 +1,8 @@
+#!/bin/bash
+# up - hidden display :581 with a small window manager
+cd ~/tmp/supercad-learn; . tools/hidden-display.sh
+if ! xdpyinfo -display :581 >/dev/null 2>&1; then
+ nice setsid Xvfb :581 -screen 0 1400x1000x24 -nolisten tcp </dev/null >xvfb.log 2>&1 & echo $! > xvfb.pid
+ hidden_ready 581 || exit 1
+[ -n "$WM" ] && { DISPLAY=:581 nice setsid openbox --sm-disable </dev/null >wm.log 2>&1 & echo $! > wm.pid; sleep 1; }; true
+fi

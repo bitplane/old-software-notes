@@ -1,0 +1,3 @@
+#!/bin/bash
+# r CMD... - run h.py commands on the emulator machine and fetch the screen at the end as shots/a.png
+ssh -o ClearAllForwardings=yes $EMU "cd ~/tmp/supercad-learn && python3 tools/h.py $(printf '%q ' "$@") s:a,0,0,640,400" && scp -o ClearAllForwardings=yes -q $EMU:tmp/supercad-learn/shots/a.png ~/tmp/supercad-learn/shots/a.png

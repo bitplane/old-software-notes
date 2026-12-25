@@ -1,0 +1,4 @@
+#!/bin/bash
+# stop - end the boxed emulator by its pid (and only that); "stop all" also ends the display
+cd ~/tmp/supercad-learn; p=$(cat emu.pid 2>/dev/null); if [ -n "$p" ] && tr '\0' ' ' < /proc/$p/cmdline 2>/dev/null | grep -q supercad-learn; then kill -- -$p 2>/dev/null || kill $p; sleep 2; kill -0 $p 2>/dev/null && kill -9 -- -$p; fi; : > emu.pid
+[ "$1" = all ] && for f in wm.pid xvfb.pid; do q=$(cat $f); [ -n "$q" ] && kill -0 $q 2>/dev/null && kill $q; : > $f; done; true

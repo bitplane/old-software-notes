@@ -1,0 +1,17 @@
+from cad import *
+# practice piece at hand speed: a nesting box, front and side, scale 1:4 (one screen dot is 1.27 mm of the real thing)
+T=[time.time()]
+def lap(n): print('%-28s %5.1f s'%(n,time.time()-T[0]),flush=True); T[0]=time.time()
+new(); bar('hollow'); rect(120,120,238,310); circ(179,170,13); lap('front: box and hole')
+bar('filled'); pattern(3,2); rect(110,108,248,120); lap('roof from the front')
+bar('line'); at((360,310),(360,120),(480,90),(480,310),(360,310)); end(360,310); at((368,302),(368,126),(472,100),(472,302),(368,302)); end(368,302)
+at((348,123),(488,88),(488,80),(348,115),(348,123)); end(348,123); lap('side: walls and roof')
+pattern(2,7); bar('kidney',1); do('k:Return','w:.8'); at((364,200)); settle(1); lap('wood filled from a point')
+bar('hollow'); circ(560,60,4); bar('line'); at((556,60),(564,60)); end(564,60); off(); box(548,48,572,72); symbol('SCHRAUBE',90,80); lap('screw made a symbol')
+bar('e8',1); settle(); shot('ka0'); unmark()
+for x,y in ((130,135),(228,135),(130,295),(228,295)): place(90,80,x,y); unmark()
+lap('four screws placed'); shot('ka1')
+edit('B2'); line(0,1,1,0); lok(); seg(120,330,238,330); seg(90,120,90,310); seg(360,330,480,330); seg(510,90,510,310); line(0,0,0,0); lok(); lap('layer 2: lengths')
+write('150',166,347); write('152',408,347); text((),0,1); tok(); write('240',84,226); write('280',528,212); text((),0,3); tok(); lap('numbers')
+edit('B3'); text((0,),2,0); tok(); write('NEST BOX 1:4',240,50); text((0,),4,0); tok(); lap('layer 3: title')
+save('KASTEN.ZNG'); lap('save'); shot('ka2')

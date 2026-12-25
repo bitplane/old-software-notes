@@ -1,0 +1,3 @@
+#!/bin/bash
+# re - stop the emulator and start the program again
+cd ~/tmp/supercad-learn; tools/stop; EXTRA="--printer /w/print.txt" tools/st c 'C:\SUPERCAD.PRG' || exit 1; python3 tools/h.py home

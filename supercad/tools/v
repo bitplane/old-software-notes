@@ -1,0 +1,5 @@
+#!/bin/bash
+# v CMD... - h.py commands on the emulator machine, then the picture(s): the last screen, or shots named with s:NAME, put together; at twice the size if Z=2
+O="-o ClearAllForwardings=yes"; n=(); for a in "$@"; do case $a in s:*) q=${a#s:}; n+=("${q%%,*}.png");; esac; done
+[ ${#n[@]} = 0 ] && { set -- "$@" s:a; n=(a.png); }
+ssh $O $EMU "cd ~/tmp/supercad-learn && python3 tools/h.py $(printf '%q ' "$@") && cd shots && montage ${n[*]} -tile ${TILE:-2}x -filter point -resize ${Z:-1}00% -geometry +4+4 b.png" && scp $O -q $EMU:tmp/supercad-learn/shots/b.png ~/tmp/supercad-learn/shots/

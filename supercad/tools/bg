@@ -1,0 +1,6 @@
+#!/bin/bash
+# bg NAME... - run drawing scripts on the emulator machine (use with run_in_background), then fetch drawings and pictures
+cd ~/tmp/supercad-learn; O="-o ClearAllForwardings=yes"; scp $O -q tools/*.py tools/run1 $EMU:tmp/supercad-learn/tools/
+ssh $O $EMU "~/tmp/supercad-learn/tools/run1 $*"
+rsync -q -e "ssh $O" -r --include='*.ZNG' --include='*.BID' --include='*.SMD' --include='*/' --exclude='*' $EMU:tmp/supercad-learn/work/st/c/ c/; rsync -q -e "ssh $O" -r $EMU:tmp/supercad-learn/shots/ shots/
+for n in "$@"; do echo "== $n"; python3 -I tools/dump.py c/ZEICHN./${n^^}.ZNG | tail -n +5 | cut -c1-150; done

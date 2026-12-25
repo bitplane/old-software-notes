@@ -1,0 +1,4 @@
+#!/bin/bash
+# run1 NAME... - on the emulator machine: restart the program, run d_NAME.py for each name; an older drawing of that name goes to OLD
+cd ~/tmp/supercad-learn; mkdir -p work/OLD
+for n in "$@"; do f=work/st/c/ZEICHN./${n^^}.ZNG; [ -f "$f" ] && mv "$f" "work/OLD/${n^^}.$(date +%s).ZNG"; tools/re || exit 1; timeout 600 python3 tools/d_$n.py; done
