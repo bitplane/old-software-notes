@@ -1,0 +1,7 @@
+s.key('Escape'); s.still(); print(top())
+if 'La=' not in top(): s.key('Return'); s.still(); print(top()); s.key('Escape'); s.still(); print(top())
+for k,P in (('e',[(2,-8,0),(6,-8,0)]),('l',[(-10,2,0)]),('r',[(10,2,0)]),('c',[(0,2,1)])):
+    s.out(); s.cad('s','s'); s.still(); s.list_to('BRACKET.SRF'); s.key('Return'); s.still(); s.key(k); s.wait('X scale'); s.still()
+    s.key('x'); s.wait('factor'); s.still(); s.type('3'); time.sleep(.5); s.key('Return'); s.still(); print(top()); s.wait('X scale ~'); s.key('y'); s.wait('factor'); s.still(); s.type('2'); time.sleep(.5); s.key('Return'); s.still(); s.wait('X scale ~'); s.key('c'); s.still(); print(k,top())
+    s.at(*P); s.still()
+s.out(); s.look('all'); s.done()

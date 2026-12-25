@@ -1,0 +1,5 @@
+t0=time.time()
+def tick(n): print(f'{time.time()-t0:6.1f}s',n)
+s.pen('f','i'); s.line((0,0,0),(6,0,0),(6,0,2),(4,0,3),(3.5,0,14),(5,0,15),(5,0,17),(0,0,18.5)); s.last('o',(2,0,5)); tick('outline')
+s.cad('s','r'); s.still(); s.key('s'); s.still(); s.type('16'); s.key('Return'); s.still(); print(top()); s.key('c'); s.still(); s.snap((3.75,0,8.5)); s.at((0,0,0),(0,0,1)); s.still(20,.5); s.out(); tick('revolved'); s.look('wire')
+s.hide('q','t'); tick('quick'); s.look('quick'); s.hide('h','t'); tick('hidden'); s.look('hidden')

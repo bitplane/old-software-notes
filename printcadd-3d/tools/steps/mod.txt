@@ -1,0 +1,6 @@
+s.key('Escape'); s.still(); s.out()
+def pickat(P): s.step(*P); s.key("Return"); s.still()
+s.cad('m','m'); s.still(); shot('a'); pickat((-9,-6)); print(top()); shot('b'); s.key('s'); s.still(); print(top()); s.at((-8,-5,2)); s.still(); print(top()); s.key('r'); s.still(); print(top()); s.out()
+s.cad('m','c'); s.still(); print(top()); pickat((-4,-8)); print(top()); shot('c'); s.key('s'); s.still(); print(top()); s.at((-3.5,-7,0)); s.still(); print(top()); s.key('Return'); s.still(); print(top())
+s.cad('m','s'); s.still(); print(top()); s.box((2,-9),(4,-5)); s.still(); print(top()); s.at((0,0,0),(5,1,0)); s.still(); print(top()); s.key('r'); s.still(); s.out(); shot('d')
+s.shape('t',(5,2,0),(8,2,0),(5,5,0)); s.cad('m','d'); s.key('l'); s.still(); print(top()); shot('e'); s.key('Escape'); s.still(); s.out(); s.done()

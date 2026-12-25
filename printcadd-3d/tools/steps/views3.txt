@@ -1,0 +1,5 @@
+s.window2((320,16),(632,240)); s.still(20,.4); print(top()); shot('B')
+s.view('f'); print(top())
+s.cad('w','c'); s.window2((320,248),(632,464)); s.still(20,.4); s.view('i'); shot('C')
+s.cad('w','c'); s.window2((0,248),(312,464)); s.still(20,.4); s.rotate(*iso()); s.cad('w','p'); s.key('p'); s.still(20,.4); print(top()); shot('D')
+s.cad('w','s'); s.key('a'); s.still(20,.4); s.cad('w','r'); s.window2((0,16),(312,240)); s.still(20,.4); print(top()); shot('A')

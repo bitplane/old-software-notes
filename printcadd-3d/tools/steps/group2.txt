@@ -1,0 +1,5 @@
+s.key("Escape"); s.still(); print(top()); s.key("Escape"); s.still(); s.out()
+s.group('p',box=[((-13,-9),(4,-4))]); print('copy',top()); s.at((0,0,0),(0,4,0)); s.still(); print(top()); shot('copy')
+s.group('m',add=[(-12,-4,0)]); print('move',top()); s.at((0,0,0),(1,1,2)); s.still(); print(top())
+s.group('r',add=[(-6,-4,0)]); print('rot',top()); shot('rot'); s.key('r'); s.still(); print(top()); s.type('90'); time.sleep(.4); s.key('Return'); s.still(); print(top()); s.key('c'); s.still(); print(top()); s.at((-6,-4,0),(-6,-4,1)); s.still(); print(top())
+s.group('s',add=[(0,-4,0)]); print('scale',top()); s.type('2'); time.sleep(.4); s.key('Return'); s.still(); print(top()); s.at((0,-4,0)); s.still(); print(top()); shot('s')

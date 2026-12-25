@@ -1,0 +1,5 @@
+s.begin('TEXT'); 
+s.cad('t','l'); print(top()); s.still(); shot('0'); s.key('Escape'); s.still()
+s.cad('t','f'); s.still(); show(None,0,14); shot('a'); s.list_to('STANDARD.FNT'); s.key('Return'); s.still(); print(top())
+s.cad('t','t'); print(top()); s.key('x'); s.still(); print(top()); s.type('1.5\n'); s.still(); s.key('y'); s.still(); s.type('2\n'); s.still(); print(top()); s.key('Escape'); s.still()
+s.cad('t','l'); print(top()); s.type('Door 7\n'); s.still(); print(top()); s.at((-12,6,0)); s.still(); print(top()); shot('b')

@@ -1,0 +1,4 @@
+print(top()); s.out(); s.line((2,-5,0),(6,-5,0),(6,-3,0),(2,-3,0),(2,-5,0)); s.last('c',(1,-4,0)); s.redraw(); s.look('plan')
+s.thick((4,-6,0),2); print(top())
+s.rotate(*iso()); s.look('wire'); s.hide('q','c'); s.look('quick')
+s.hide('h','t'); s.look('hidden'); s.view('t'); s.done()

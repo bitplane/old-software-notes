@@ -1,0 +1,4 @@
+#!/bin/bash
+# peek - looks at the hidden screen while another run goes on: work/peek.png
+S="ssh -o ClearAllForwardings=yes"; $S EMU_HOST 'cd ~/tmp/printcadd-3d-learn; python3 -c "
+from pc3lib import *; grab().save(D+\"/shots/peek.png\"); print(top())"; ls -la c/W; cat pids; uptime'; scp -q -o ClearAllForwardings=yes EMU_HOST:tmp/printcadd-3d-learn/shots/peek.png $HOME/tmp/printcadd-3d-learn/work/

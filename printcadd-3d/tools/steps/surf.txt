@@ -1,0 +1,8 @@
+s.begin('DUAL'); s.shape('r',(-10,-2,0),(-5,2,0)); s.cad('d','d'); s.key('d'); s.still(); s.pick('cm .1'); s.wait('La=')
+s.cad('d','a'); s.at((-10,2,0)); s.wait('econd','ast','ext','oint'); print(top()); s.at((-5,2,0)); s.wait('Place'); s.at((-5,5,0)); s.still(); print(top()); s.out(); s.cad('d','d'); s.key('s'); s.still(); s.look('dual'); s.done()
+s.begin('SURF')
+s.shape('r',(-13,-9,0),(-11,-7,0)); s.cad('s','e'); s.snap((-12,-9,0)); print(top()); s.at((0,0,0),(2,1,3)); s.still(); s.out()
+s.shape('r',(-6,-9,0),(-4,-8,0)); s.cad('s','c'); s.snap((-5,-9,0)); print(top()); s.type('9\n'); s.still(); print(top()); s.at((-6,-9,2)); print(top()); s.at((-4,-9,4)); print(top()); s.at((-6,-8,2)); s.still(); print(top()); s.out(); shot('a')
+s.curve('r',(1,-7,0),(3,-7,0),s=8,t=0,e=360); s.curve('r',(1,-7,3),(2,-7,3),s=8); s.cad('s','j'); s.snap((3,-7,0)); print(top()); s.snap((2,-7,3)); s.still(); print(top()); s.out()
+s.line((6,-5,0),(8,-5,0),(7,-3,0),(6,-3,0)); s.last('o',(7,-4,0)); s.cad('s','r'); print(top()); s.key('s'); s.still(); s.type('12\n'); s.still(); print(top()); s.key('c'); s.still(); print(top()); s.snap((7,-5,0)); print(top()); s.at((6,-6,0)); print(top()); s.at((6,-2,0)); s.still(); print(top()); s.out(); shot('b')
+s.shape('t',(-8,3,0),(-6,3,0),(-6,4,1)); s.cad('s','a'); print(top()); s.key('s'); s.still(); s.type('6\n'); s.still(); s.key('c'); s.still(); s.snap((-7,3,0)); print(top()); s.at((-10,3,0)); print(top()); s.at((-10,3,1)); s.still(); print(top()); s.out(); shot('c')

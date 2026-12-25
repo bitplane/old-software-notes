@@ -1,0 +1,7 @@
+s.pens()
+s.cad('a','h'); s.still(); show(None,0,20); shot('a'); s.key('Return'); s.still(); print(top()); s.type('Base\n'); s.still(); print(top())
+s.shape('r',(-10,-6,0),(-4,-2,0))
+s.cad('a','c'); print(top()); s.type('Second layer\n'); s.still(); print(top()); s.shape('r',(-8,-4,2),(2,1,2))
+s.cad('a','c'); s.type('Hidden\n'); s.still(); print(top()); s.shape('t',(4,4,0),(9,4,0),(4,8,3))
+s.cad('a','s'); s.still(); show(None,0,20); shot('b'); s.key('Return'); s.still(); print(top()); 
+s.cad('a','l'); s.still(); show(None,0,20); shot('c')

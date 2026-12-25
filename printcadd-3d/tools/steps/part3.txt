@@ -1,0 +1,9 @@
+s.key('y'); time.sleep(1.5); s.begin('PARTS')
+s.cad('s','s'); s.still(); show(None,0,16); s.list_to('BRACKET.SRF'); s.key('Return'); s.still(); print(top()); shot('d')
+s.key('b'); s.still(); print(top()); s.at((-12,-8,0)); print(top()); s.at((-8,-8,0)); print(top()); s.at((-8,-5,2)); s.still(); print(top()); shot('e')
+for k,P in (('s',[(-5,-8,0),(-1,-8,0),(-1,-5,0)]),('e',[(2,-8,0),(6,-8,0)]),('l',[(-10,2,0)]),('r',[(10,2,0)])):
+    try:
+        s.out(); s.cad('s','s'); s.still(); s.list_to('BRACKET.SRF'); s.key('Return'); s.still(); s.key(k); s.still(); print(k,top())
+        if 'X scale' in top(): s.key('x'); s.still(); s.type('3\n'); s.still(); s.key('y'); s.still(); s.type('2\n'); s.still(); s.key('Return'); s.still(); print(top())
+        s.at(*P); s.still(); print(top()); shot(k)
+    except Exception as e: print('ERR',k,e); shot(k)

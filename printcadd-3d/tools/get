@@ -1,0 +1,3 @@
+#!/bin/bash
+# get NAME.. - copies drawings (and their layers) from the PC, and lists them
+cd $HOME/tmp/printcadd-3d-learn; mkdir -p got; for n in "$@"; do scp -q -o ClearAllForwardings=yes "EMU_HOST:tmp/printcadd-3d-learn/c/W/$n.*" got/; python3 gvf.py $H got/$n.GVF; done

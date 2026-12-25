@@ -1,0 +1,13 @@
+s.begin('DIMS'); s.font('STANDARD'); s.scale('t','t',.6,.6); s.scale('d','s',.6,.6); print(top())
+for k in 'touecrd':
+    s.cad('d',k); print(k,top()); 
+    if k=='t': shot('t')
+    s.key('Escape'); s.still()
+s.wait('La=')
+s.shape('r',(-10,-6,0),(-5,-2,0))
+s.cad('d','a'); print(top()); s.at((-10,-6,0),(-5,-6,0)); print(top()); s.at((-5,-8,0)); s.still(); s.out(); shot('a')
+s.cad('d','v'); print(top()); s.at((-3,-4,0),(-5,-6,0),(-5,-2,0)); s.still(); s.out()
+s.line((2,-6,0),(8,-3,0)); s.last('o',(5,-4,0))
+s.cad('d','h'); print(top()); s.at((5,-1,0),(2,-6,0),(8,-3,0)); s.still(); s.out(); 
+s.cad('d','a'); s.at((2,-6,0),(8,-3,0),(9,-5,0)); s.still(); s.out(); shot('b')
+s.cad('d','p'); print(top()); s.at((-6,1,0)); print(top()); s.at((-8,4,0),(-10,4,0)); s.still(); s.key('Escape'); s.still(); s.key('e'); s.still(); print(top()); shot('c')
