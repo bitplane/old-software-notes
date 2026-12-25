@@ -46,7 +46,7 @@ Each program that `oldcad` supports gets all five:
 | [PV Elite demo](pv-elite/) | no, layout known | yes | yes | column of a still | made, not uploaded |
 | [PrintCADD 3-D 1.09](printcadd-3d/) | no, layout known | yes | yes | brick bread oven | being recorded |
 | [Jw_cad 2.22B for DOS](jw-cad/) | no, layout known | yes | yes | shadow on a vegetable bed | made, not uploaded |
-| [FloorPlan 3D 7 trial](floorplan-3d/) | no, layout mostly known | yes, without the maker's shapes | yes | bathroom for a wheelchair | being recorded |
+| [FloorPlan 3D 7 trial](floorplan-3d/) | no, layout mostly known | yes, without the maker's shapes | yes | bathroom for a wheelchair | made, not uploaded |
 | [MegaCAD Lt 1.5 (Polish)](megacad/) | no, layout known | yes | yes | bush for a worn gate hinge | made, not uploaded |
 | [Easy Draft 2.6](easy-draft/) | no, layout known | yes | yes | small stage in frames | made, not uploaded |
 | [MTcad 2.22 (Japanese)](mtcad/) | no, layout known | yes | yes | | none planned, Jw_cad's covers it |
