@@ -31,14 +31,18 @@ A shareware 3D drawing program for MS-DOS, July 1992. We used it unchanged, from
 
 ## 4. Saving, tested
 
-| Drawing and Optimise folder | Answer | What happened |
+As it comes, `Optimise` is off. The program writes every line straight into the drawing, `Quit` asks nothing about saving, and the drawing is there afterwards. `System`, `Directry`, `Optimise` turns it on, also with just Return on the folder it suggests, which is the program's own. Then `Quit` asks "Save Current Edits?".
+
+| Drawing and Optimise folder, with Optimise on | Answer | What happened |
 |---|---|---|
 | different | Yes | saved |
 | different | No | the old file is as before |
 | the same | No | a new drawing is gone, and one that had been saved before is gone too |
 | the same | Yes | gone |
 
-We tried the last one twice, the second time with a fresh copy of the program that had never been set up. The `.GVF` is there, complete, while the question is on the screen, and is gone after the answer. The `.LYR` stays. We think that it copies the file onto itself and then deletes the working copy. This was in the emulator's own DOS. A real DOS wasn't tried.
+We tried the last one three times, twice of them with a fresh copy of the program. **An earlier version of these notes said that the program comes like this. That was our mistake:** we had pressed Return on every line of `Directry` in the fresh copy, and that turned `Optimise` on. `PRCAD.DEF` says `On` or `Off` near its end. The `.GVF` is there, complete, while the question is on the screen, and is gone after the answer. The `.LYR` stays. We think that it copies the file onto itself and then deletes the working copy. This was in the emulator's own DOS. A real DOS wasn't tried.
+
+The `.LYR` is written beside the drawing. `Load` looks for it in the program's own folder, not in the `Optimise` folder: with `Optimise` in a third folder it was found in the program's, and with the drawing in a third folder it wasn't found.
 
 ## 5. Keys and menus
 

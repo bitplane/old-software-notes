@@ -73,7 +73,7 @@ General settings:
 ## Layers
 
 - `.lyr`: as on the page. `-` is a layer that isn't drawn (checked).
-- 1.09 writes it beside the drawing when the drawing is made, but looks for it in the working folder when the drawing is loaded. So a drawing can come with a `.lyr` that says "No name" while its own is somewhere else, and surfaces can have layer numbers that the `.lyr` doesn't. That may be what happened to the sample with a missing layer 2. That's a guess.
+- 1.09 writes it beside the drawing when the drawing is made, but looks for it in the program's own folder when the drawing is loaded. So a drawing can come with a `.lyr` that says "No name" while its own is somewhere else, and surfaces can have layer numbers that the `.lyr` doesn't. That may be what happened to the sample with a missing layer 2. That's a guess.
 
 ## Fonts and parts
 

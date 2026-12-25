@@ -8,7 +8,7 @@ About 160 commands, without the values that they ask for.
 
 | Menu | Commands | Must show | Worth showing |
 |---|---|---|---|
-| File, Edit, Output, System, Help | 21, and 6 under Print | Create, Quit with Save | the drawing folder |
+| File, Edit, Output, System, Help | 21, and 6 under Print | Create, Quit with Save | the Optimise folder |
 | Line, Curv | 11 | Line, Rectangle | circle |
 | Mdfy, Grup | 14 | surf Last | Copy |
 | Surf | 7 | Thickness, Revolve | radArray |
@@ -60,7 +60,7 @@ The steps are measured. The film lengths are my judgement.
 
 ## Traps while filming
 
-1. Set the drawing folder before the take, or the drawing is deleted at the end.
+1. If `Optimise` is on, give it a folder of its own before the take, or the drawing is deleted at the end.
 2. Turn Blips off.
 3. Work in a turned view, and pick edges that stand alone. Check with Next.
 4. Choose Truesort. Centresort is first in the menu.
