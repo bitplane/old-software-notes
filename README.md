@@ -55,15 +55,16 @@ Each program that `oldcad` supports gets all five:
 | [TurboCAD 4 trial (1997)](turbocad-4/) | no, layout mostly known | yes | yes | bench around an old tree | being recorded |
 | [CAD-3D 1.0 (Atari ST)](cad-3d/) | no, layout known | yes | yes | | being planned |
 | [MaxonCAD 2.5 demo (Amiga)](maxoncad/) | no, layout known | can't save | yes | | being planned |
-| [Varkon 1.15 (Linux, 1997)](varkon/) | no, layout known | yes | yes | pantry shelves | being recorded |
+| [Varkon 1.15 (Linux, 1997)](varkon/) | no, layout known | yes | yes | pantry shelves | made, not uploaded |
 | [CYCAS 2.08 (Linux, 2000)](cycas/) | no, layout known | yes | yes | small roof over a side door | being recorded |
 | [STudent-CAD2 3.5d (Atari ST)](student-cad2/) | no, layout known | yes | yes | supper in a hall | being recorded |
 | [3D Editor 2.16 (Acorn)](3d-editor/) | no, layout known | yes | yes | | being planned |
 | KOMPAS-3D LT V8 (Russian) | no, layout partly known | being learned | | | |
 | PC-DOGS 3.1B (DOS, 1988) | no, layout not known yet | being learned | | | |
+| Sheet Lightning 3.60 (DOS) | no, layout not known yet | being learned | | | |
 | [DANCAD3D 2.5G](dancad3d/) | no, layout known | yes | yes | gate on a slope | made, not uploaded |
 
-Next in line, all able to save: Sheet Lightning, freeCAD 1 of 2000 (not today's FreeCAD), MINOS, Isoptikon, Cascade DRAW, PD CADD, bCAD, SuperCAD and ST CAD 1.2. The demos of EasyCAD and Generic CADD 6 can't save, so they'd give a guide and a film, but no test data. The shared drawing model has to be reviewed before more readers are written, and `oldcad` stays private until there is something to show.
+Next in line, all able to save: freeCAD 1 of 2000 (not today's FreeCAD), MINOS, Isoptikon, Cascade DRAW, PD CADD, bCAD, SuperCAD and ST CAD 1.2. The demos of EasyCAD and Generic CADD 6 can't save, so they'd give a guide and a film, but no test data. The shared drawing model has to be reviewed before more readers are written, and `oldcad` stays private until there is something to show.
 
 ## Drawing programs
 
