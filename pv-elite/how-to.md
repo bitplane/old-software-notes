@@ -86,7 +86,7 @@ The picture is to scale and always fits the window. Its ruler is in feet, or in 
 | Elliptical head | head factor. 2 is the usual one |
 | Torispherical head | crown and knuckle radius. It fills in the diameter, and 6 % of it |
 | Half sphere | nothing |
-| Cone | diameter at the far end. It fills in one that widens at 30 degrees, so nearly always change it |
+| Cone | diameter at the far end. It fills in one that widens at 30 degrees, so nearly always change it. Fill in the cone length too, in inches, even though the length in feet is already above. The picture doesn't need it, but Analyze does |
 | Flat head | attachment factor |
 | Flange | outside diameter, thickness, hubs |
 | Skirt | diameter at the foot, base ring. `Y` at the top ring opens a form for that and the gussets |
@@ -132,6 +132,8 @@ Utility, Set Unit, then the folder `system`, then `mm.fil`, `si.fil` or `english
 
 Analyze, Analyze. The screen turns to text, and shows a page of results for each of about 17 steps. `C` or Return goes on, `N` runs through without stopping, `Q` stops. A lying vessel on saddles gets a step of its own, "Horizontal Vessel Analysis". Running through took about half a minute.
 
+If the list has only "Vessel Element Error Checking" in it, nothing was calculated. That report says why, such as "Cone Length and Cone Angle are both 0.0".
+
 `Error Check Only` looks for missing or odd values.
 
 The list of reports comes next:
@@ -143,7 +145,7 @@ The list of reports comes next:
 | F1 | makes them |
 | F5, F6, F7, F8, F10 | print width, printer, page numbers, page layout, first page |
 | F2 | throws reports away **[read only]** |
-| F4 | back to the drawing |
+| F4 | "Exit to OS": ends the program and leaves you at DOS. After F1 has put a report on the screen, F4 goes back to the drawing instead |
 
 `Reveiw` in the Output menu opens the same list later.
 
