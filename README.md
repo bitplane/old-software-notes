@@ -38,15 +38,15 @@ Each program that `oldcad` supports gets all five:
 | [T-Square 2.3 SS](t-square/) | no, layout known | yes | yes | belt drive for a saw | [YouTube](https://youtu.be/bOV2iTuy2Nc) |
 | [OCAD 6](ocad/) | no, layout known | yes | yes | water pipes on a farm | [YouTube](https://youtu.be/tWQOlhhyFpw) |
 | [SURFCAM 6.1 demo](surfcam/) | no, layout known | yes, by its converter; the demo's own files are scrambled | yes | ventilator cowl | [YouTube](https://youtu.be/w8w-7WdeeVw) |
-| [IntroCAD 2.0](introcad/) | no, layout known | yes | yes | plan of a bedroom | made, not uploaded |
-| [VariCAD 9 trial](varicad/) | no, layout known | yes, but they stay private | yes | hand crank of a winch | made, not uploaded |
+| [IntroCAD 2.0](introcad/) | no, layout known | yes | yes | plan of a bedroom | [YouTube](https://youtu.be/hyQY8JpF2dQ) |
+| [VariCAD 9 trial](varicad/) | no, layout known | yes, but they stay private | yes | hand crank of a winch | [YouTube](https://youtu.be/cB6jvU0GwMw) |
 | [CC-SURVeyor 4](cc-surveyor/) | no, layout known | yes | yes | field divided by a fence | made, not uploaded |
-| [Rad CAD 1.01](rad-cad/) | no, layout known | yes | yes | hand pump that moves | made, not uploaded |
+| [Rad CAD 1.01](rad-cad/) | no, layout known | yes | yes | hand pump that moves | [YouTube](https://youtu.be/9otGx4am9uo) |
 | [Cascade DRAW, 1990](cascade-draw/) | no, layout known | yes | yes | not yet | not yet |
 | [PD CADD 2.1A demo](pd-cadd/) | no, layout known | yes | yes | not yet | not yet |
 | [PC-CAD 3.31, PC-98](pc-cad/) | no, layout known | yes | yes | not yet | not yet |
 | [CADRE 1.02](cadre/) | no, layout known | yes | yes | shaking fan arm | made, not uploaded |
-| [PV Elite demo](pv-elite/) | no, layout known | yes | yes | column of a still | made, not uploaded |
+| [PV Elite demo](pv-elite/) | no, layout known | yes | yes | column of a still | [YouTube](https://youtu.be/j4o9n_kHKkg) |
 | [PrintCADD 3-D 1.09](printcadd-3d/) | no, layout known | yes | yes | brick bread oven | made, not uploaded |
 | [Jw_cad 2.22B for DOS](jw-cad/) | no, layout known | yes | yes | shadow on a vegetable bed | made, not uploaded |
 | [FloorPlan 3D 7 trial](floorplan-3d/) | no, layout mostly known | yes, without the maker's shapes | yes | bathroom for a wheelchair | made, not uploaded |
@@ -71,7 +71,7 @@ Each program that `oldcad` supports gets all five:
 | [Isoptikon 2.0 (Windows, 1999)](isoptikon/) | no, layout known | yes | yes | | not started, idea: slot in the guard of a treadle machine |
 | [bCAD 1.00 (DOS, 1993)](bcad/) | no, layout known | yes | yes | ladder bracket | made, not uploaded |
 | [ST CAD 1.2 by Yaron Kidron](st-cad-kidron/) (Atari ST, not ST-CAD) | no, layout known | yes | yes | | none planned, too small |
-| [DANCAD3D 2.5G](dancad3d/) | no, layout known | yes | yes | gate on a slope | made, not uploaded |
+| [DANCAD3D 2.5G](dancad3d/) | no, layout known | yes | yes | gate on a slope | [YouTube](https://youtu.be/C0xJafnhpQM) |
 
 Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitchen cabinets) is prepared but not started, as its 30-day trial begins at the first start. The demos of EasyCAD and Generic CADD 6 can't save, so they'd give a guide and a film, but no test data. The shared drawing model has to be reviewed before more readers are written, and `oldcad` stays private until there is something to show.
 
