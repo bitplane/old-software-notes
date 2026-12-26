@@ -79,7 +79,8 @@ def reopen(lab, display, drawing, ordinal, edition):
             show_cell = drawing.stem != "ZERO" and (edition == "cad" or drawing.stem != "BLANK")
             if show_cell:
                 first, second = ("-4 -4", "60 53") if drawing.stem == "LAYERS" else ("-7 -8", "49 32")
-                commands(lab, "OCELL", "TOP", "GOFF", "SETWINDOW", first, second)
+                cell = "ENTITIES" if drawing.stem == "R12" else "TOP"
+                commands(lab, "OCELL", cell, "GOFF", "SETWINDOW", first, second)
             else:
                 commands(lab, "GOFF", "REDISPLAY")
             picture = screen(lab, output)
@@ -111,7 +112,8 @@ def main():
     os.environ["PC_CAD_FIXTURE_CLOCK"] = "1"
     os.environ["PC_CAD_LINE_DELAY"] = "0.28"
     originals = sorted((lab / "guest").glob("*.CAD"))
-    originals = [path for path in originals if not re.fullmatch(r"[A-Z][0-9]{2}", path.stem)]
+    originals = [path for path in originals if not re.fullmatch(r"[WXYZQR][0-9]{2}", path.stem)
+                 or path.stem == "R12"]
     for index, native in enumerate(originals):
         if args.names and native.stem not in args.names:
             continue

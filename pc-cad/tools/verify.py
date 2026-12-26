@@ -13,7 +13,13 @@ spec.loader.exec_module(reader)
 NAMES = set("""
 ARC ARRAY BENT BLANK ELLIPSE HATCHES LAYERS LNBASE LNEXT LNLAYER LNWIDE LNX LNY NAMED
 NEST PANEL POLY RECT REF STYLE TEXT TXTANG TXTSTR ZERO
+ARRFLAT EDIT GLYPHS JAND JBASE JCUT JPNTXT JUNION JXOR PATHAREA PATHTEST R12 TESTINS TOCOPY VARY
 """.split())
+
+EDIT_HISTORY = {
+    "EDIT": "path", "PATHTEST": "path", "TESTINS": "path",
+    "JAND": "area", "JCUT": "area", "JUNION": "area", "JXOR": "area",
+}
 
 def require(condition, message):
     if not condition:
@@ -87,6 +93,8 @@ def check_element(drawing_element, stream_element, label):
         ]), f"{label}: array pitch mismatch")
 
 def verify(directory):
+    require({path.stem for path in directory.glob("*.DXF")} == {"R12"},
+            "expected the original R12 DXF import input")
     for suffix in ("CAD", "STR"):
         names = {path.stem for path in directory.glob("*." + suffix)}
         require(names == NAMES, f"unexpected {suffix} set: {sorted(names ^ NAMES)}")
@@ -102,6 +110,10 @@ def verify(directory):
             require(len(output[cell]) == len(elements), f"{stem}/{cell}: object count differs")
             for index, (entity, record) in enumerate(zip(elements, output[cell]), 1):
                 check_element(entity, record, f"{stem}/{cell}/{index}")
+            history = description.get("deleted_entities", [])
+            expected_history = [EDIT_HISTORY[stem]] if cell == "TOP" and stem in EDIT_HISTORY else []
+            require([record["kind"] for record in history] == expected_history,
+                    f"{stem}/{cell}: unexpected deleted records")
         if stem == "LAYERS":
             lines = native["cells"]["TOP"]["entities"]
             require(len(lines) == 64, "LAYERS: expected one line on each of 64 layers")
@@ -115,6 +127,15 @@ def verify(directory):
         if stem == "HATCHES":
             require([native["layers"][index]["fill_flags"] for index in (11, 12, 13)] == [3, 1, 0],
                     "HATCHES: expected left, right and off")
+        if stem == "R12":
+            imported = native["cells"]["ENTITIES"]["entities"]
+            require([item["kind"] for item in imported] == ["path", "area", "path", "text"]
+                    and len(imported[1]["points"]) == 33 and len(imported[2]["points"]) == 9
+                    and imported[3]["text"] == "DXF",
+                    "R12: unexpected DXF conversion result")
+        if stem == "TOCOPY":
+            require(native["cells"]["TOP"]["entities"] == native["cells"]["SIDE"]["entities"],
+                    "TOCOPY: cells should contain identical copies")
         for layer in native["layers"]:
             expected = "MASK_MASK_MASK_MASK_" if stem == "NAMED" and layer["id"] == 2 else ""
             require(layer.get("name", "") == expected, f"{stem}: unexpected layer name")

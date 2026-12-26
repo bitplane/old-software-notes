@@ -31,14 +31,14 @@ With the 49 literal bytes prepended, `ZERO` and `BLANK` expand to 32,512 bytes. 
 | `0145` | 1 | `ff` when the layer-name table exists. Otherwise zero. Checked with `STYLE` and `NAMED`. |
 | `0146` | 4 | Offset of that table or zero. The table has 64 consecutive 20-byte fields indexed by layer. It follows the cell blocks. Short names can be followed by unrelated bytes after their NUL. The final `NAMED` uses exactly 20 characters and its other names are all zero. |
 | `014a` | 54 | Zero padding in our files. |
-| `0180` | 32,000 | Cell directory. The span to the data area is 400 slots of 80 bytes. Used slots are contiguous at the front of this corpus and unused slots are all zero. |
-| `7e80` | variable | Blocks of 2,004 bytes for the nonempty cells of these files. The cell records fill the start of each block in order. The remainder is zero. Multi-block cells, deletion, and any block linking are untested. |
+| `0180` | 32,000 | Cell directory. The span to the data area is 400 slots of 80 bytes. Used slots are contiguous at the front of this corpus and unused slots are all zero. Empty slots can occur between populated cells in this directory, represented by a named entry with no data block. |
+| `7e80` | variable | Blocks of 2,004 bytes for the nonempty cells of these files. The cell records fill the start of each block in order. The remainder is zero. Replaced area and path records can remain here. Multi-block cells, whole-cell deletion, and any block linking are untested. |
 
 An 80-byte cell entry has this layout. `ZERO` has no live cell, `BLANK` has an empty `TOP`, and `PANEL` has five objects in `TOP`. `NEST` has three populated entries and correctly resolves its targets by name.
 
 | Relative offset | Type | Meaning |
 | --- | --- | --- |
-| `00` | 32 bytes | Name, NUL padded in these files. English names checked. CP932 for non-ASCII names is inferred from the program's text files. |
+| `00` | 32 bytes | Name, NUL padded in these files. ASCII and CP932 names checked with the original cell 文字 in `JPNTXT`. |
 | `20` | 4 × i32 | Bounds in min X, min Y, max X, max Y order. Checked on lines, rectangles and reference transforms. Empty-cell bounds can describe the working view. Font bounds are calculated by the program. |
 | `30` | u32 | Bytes used in the cell's records. Zero for an empty cell. |
 | `34` | u32 | Absolute expanded offset of records. Zero for an empty cell. |
@@ -62,16 +62,20 @@ The first word at offset 0 is the type. Record boundaries come from the type and
 
 A point is two i32 fields. Closed geometry keeps the closing vertex. Layer colours, styles and hatch display are shared settings. Text is a string with a placement and scale plus a program font for display. The actual font geometry is absent from the text record.
 
+**Checked inactive records.** In `EDIT`, `PATHTEST` and `TESTINS`, the replaced path survives at the beginning of the cell with type 105 instead of 5. The same structure holds the original vertices and parameters. In `JAND`, `JCUT`, `JUNION` and `JXOR`, the replaced area has type 104 instead of 4. Later records have the usual type codes and match the reopened display and GDSII output. The reader reports the inactive records under `deleted_entities` and excludes them from live geometry. The test corpus establishes this only for types 4 and 5.
+
+`GLYPHS` demonstrates a second way of representing lettering. PC-CAD turns each positive or negative `MOJI` glyph into two ordinary type-4 areas for the supplied letters. `PATHAREA` contains a type-4 outline produced by converting a path. `ARRFLAT` contains six references after the editor expanded a temporary array. None of these transformations needs an additional on-disk entity kind.
+
 ## GDSII stream written by PC-CAD
 
 **Checked.** The `.STR` files have standard big-endian GDSII records headed by a two-byte length (including the four-byte header), one record code and one data type. The initial record is `00 06 00 02 00 03`. The file ends with `ENDLIB` followed by exactly 2,048 zeros, even when the file contains no cells. The library name is the output basename with `.DB`. The units decode to 0.001 user units per database unit and 1 nanometre per database unit. The physical unit is an export convention. It does not establish the native drawing's intended unit.
 
 Native area and rectangle both become BOUNDARY with DATATYPE 0. Thin and thick lines, arcs and ellipses become PATH, with WIDTH and PATHTYPE copied as numeric values. Native text remains TEXT. Named targets and placement flags become SREF or AREF. In `ARRAY` the AREF coordinate pairs are (1,2), (28,2) and (1,24), in user units. The two remote points are the base plus count × pitch, one pitch beyond the last origin. PC-CAD keeps the same entity order and coordinates in the checked files. The stream loses the native rectangle distinction, layer names, layer line display and native hatch display. See [verify.py](tools/verify.py) for the compared quantities.
 
-An early export could write only the library header or omit `TOP` while reporting success. The final exports were checked against every native cell and object. The exporter creates a report separately from the stream. That report contains software credit text and is left in the private working directory.
+An early export could write only the library header or omit a cell while reporting success. `GLYPHS` required exporting after reopening the library with no current cell. `TOCOPY` retained both populated cells on export after adding an empty trailing cell and reopening `TOP`. The final exports were checked against every named native cell and live object. The exporter creates a separate report, retained in the private working directory.
 
 ## Reader scope and survey points
 
 [pc-cad.py](tools/pc-cad.py) unpacks the complete file, preserves the expanded header as hex, checks directory and padding, decodes all six native types, and checks the stream until its last zero byte. It reports unknown entity or stream record types. Its SVG preview uses an approximate font, palette, hatch spacing and thick-path joins. Comparison with the editor stills confirmed orientation, paths, text anchors and the rotated/reflected cell layout. Shape colour can depend on the editor's layer setup. Empty, named, transformed and nested cases are included.
 
-The fixtures support survey points 2 and 3 (two-dimensional coordinates and unit convention), 5 and 16 (palette numbers and layer attributes), 7 (stored text), 9 (hierarchical cells), 18 (wide paths and endpoint handling), 29 (integer steps), 30 (bytes with uncertain meaning and export omissions), and 74 (array rule). Polygonal curves are an example of already flattened geometry for point 1. Font choice, screen hatch and dash spacing, palette customisation, arbitrary rotations of array pitches, cyclic cells, deleted slots, geometry larger than one block, Japanese names, and other program versions remain unverified.
+The fixtures support survey points 2 and 3 (two-dimensional coordinates and unit convention), 5 and 16 (palette numbers and layer attributes), 7 (stored text), 9 (hierarchical cells), 18 (wide paths and endpoint handling), 29 (integer steps), 30 (bytes with uncertain meaning and export omissions), and 74 (array rule). Polygonal curves are an example of already flattened geometry for point 1. Font choice, screen hatch and dash spacing, palette customisation, arbitrary rotations of array pitches, cyclic cells, deleted cell slots, geometry larger than one block, and other program versions remain unverified.

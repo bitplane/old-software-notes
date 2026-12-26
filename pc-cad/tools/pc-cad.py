@@ -94,6 +94,9 @@ def entity_records(data):
             return raw
 
         kind, field = struct.unpack("<2H", take(4))
+        deleted = kind in (104, 105)
+        if deleted:
+            kind -= 100
         if kind in (0, 1):
             scale, angle = struct.unpack("<2i", take(8))
             element = {"kind": ("array", "reference")[kind], "reflection": bool(field),
@@ -126,6 +129,8 @@ def entity_records(data):
                 element["points"] = points
             else:
                 raise ValueError(f"unknown native entity type {kind} at 0x{start:x}")
+        if deleted:
+            element["deleted"] = True
         yield element
 
 
@@ -171,11 +176,15 @@ def read_cad(raw):
             blocks.append(offset)
         else:
             require(offset == 0, f"unexpected pointer on empty cell {name!r}")
+        records = list(entity_records(data[offset:offset + size]))
         cells[name] = {
             "bounds": [x0 / 1000, y0 / 1000, x1 / 1000, y1 / 1000],
             "dates": dates(entry[56:]), "offset": offset, "size": size,
-            "entities": list(entity_records(data[offset:offset + size])),
+            "entities": [record for record in records if not record.get("deleted")],
         }
+        deleted = [record for record in records if record.get("deleted")]
+        if deleted:
+            cells[name]["deleted_entities"] = deleted
     require(sorted(blocks) == list(range(DATA_START, cell_data_end, BLOCK_SIZE))
             and cell_data_end - DATA_START == len(blocks) * BLOCK_SIZE,
             "unclaimed or overlapping cell data")

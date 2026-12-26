@@ -1,0 +1,50 @@
+# ID | framing | action batch | action delay (seconds) | hold after speech/action | narration
+01a|title|-|0|1.0|I want five exposures on one strip of photographic paper. So I'm drawing a mask for the darkroom.
+01b|row|intro-pass|3.0|1.2|I'll lay it over the strip, with all five windows open. Every two seconds I'll slide a card a little farther across and cover one more window.
+01c|row|-|0|1.0|That gives me two seconds at this end, and ten at the other. Then I can develop the strip and pick the patch I like.
+01d|wide|-|0|0.8|This is P C CAD three point three one, for the Japanese P C ninety-eight. Most of the work here is done at that green question mark.
+02a|wide|library|0.9|1.0|I type New File and press Enter. At File Name I'll give the library a short name.
+02b|wide|modes|0.1|0.6|I'll work in millimeters. I turn the grid and fill off, and use absolute coordinates.
+02c|wide|mask|0.7|1.0|New Cell gives me a place inside the library for the mask.
+02d|wide|view|0.45|1.0|Set Window takes two opposite corners. I'll leave a little room around the blank. The first number goes across, and the second goes up.
+03a|wide|outline-mode|0.2|0.55|Layer one is white. Element four makes a closed area.
+03b|wide|outline-corners|0.9|1.0|Start at the lower left and go around the blank. It's a hundred and ten wide, and forty-eight high. I'll clip the upper left so I can tell which way it's turned by feel.
+03c|wide|outline-close|0.55|1.2|Repeat the first point to close it, then give the empty prompt an Enter. The outline is red while it's temporary.
+03d|wide|commit|0.45|0.9|Put keeps it in the cell. Now it shows up white.
+04a|wide|new-window|1.0|0.8|The opening gets a cell of its own, called Window. I'll set a closer view while I work on it.
+04b|wide|window-mode|0.45|0.65|This time I use layer two, in yellow. Element three is a rectangle.
+04c|wide|window-corners|0.45|1.0|It only needs two corners. Start at zero, zero. I'll try sixteen across and twenty-four high, on the same line.
+04d|wide|commit|0.1|0.8|Put that one away too.
+05a|wide|mask-wide|0.65|0.6|Open the Mask cell again and give it the same view we had before.
+05b|wide|reference|0.5|1.0|Element zero makes an array. Base Name tells it to use the Window cell. I'll leave the copies square and full size.
+05c|wide|count-pitch|0.55|1.0|A Param takes the number across, the number up, and then the two spacings. I want five across and one up, with nineteen millimeters between left edges.
+05d|wide|place-array|0.6|0.75|Ten across and twelve up sets the first corner. Put stores the array. A Mold two shows all five members.
+06a|wide|gap-before|0.95|0.95|The same prompt will do the subtraction. Nineteen minus sixteen leaves three.
+06b|gap3|-|0|1.0|Three millimeters is a narrow place to stop the edge of my card. I'll give myself five.
+07a|wide|edit-window|0.75|0.75|I'll open Window again, bring back its close view, and limit the pick to layer two.
+07b|wide|get-edge|0.75|0.85|Get picks up the rectangle when I give it a point on the bottom edge. Now it's red again.
+07c|wide|stretch|0.75|1.0|Stretch takes a point on the edge, then a new position. On the right edge I'll change sixteen to fourteen and leave the height alone.
+07d|wide|vertices|0.7|1.0|Mark C prints the corners. Both points on the right are at fourteen now. The top's still at twenty-four.
+07e|wide|commit|0.1|0.8|Put stores the change.
+08a|wide|mask-updated|0.35|0.65|Back in Mask, all five windows have narrowed. Their left edges are still nineteen apart.
+08b|wide|gap-after|0.65|0.8|Nineteen minus fourteen leaves five millimeters.
+08c|gap5|-|0|1.15|There it is. I changed one rectangle and got four wider gaps.
+09a|wide|notes-layer|0.9|0.55|The exposure times go on a third layer, in blue-green. Element two is text.
+09b|wide|label-2|0.6|0.6|Text String takes the number. Temporary takes the point where the lettering starts. Put keeps the label.
+10a|wide|label-4|0.4|0.65|The next window gets four.
+10b|wide|label-6|0.15|0.6|Then six.
+10c|wide|label-8|0.15|0.6|Then eight.
+10d|wide|label-10|0.15|0.85|And ten. I'll start this one a little farther left to make room for two digits.
+11a|wide|pitch-marks|0.55|0.85|I'll mark the pitch above the first pair with two short lines. Each one lines up with a left edge.
+11b|wide|pitch-cross|0.45|0.6|A line across ties them together.
+11c|pitch|pitch-text|0.6|0.85|The number nineteen tells me how far over to lay out the next cut.
+12a|wide|footer|0.45|0.6|I'll put the finished opening size and a note about the exposure times down below.
+12b|wide|heading|0.55|0.8|A heading will tell me what I drew when I open it again.
+12c|row|hide-ink|0.65|0.85|Hide layer three and there's the outline and all five cutting edges.
+12d|row|show-ink|0.3|0.9|Bring it back and I've got the sizes and times again.
+13a|wide|save|0.6|1.0|Close File writes the library to disk.
+13b|wide|reopen|0.5|0.85|Open File gets it back. Then open Mask and bring back the view.
+13c|wide|clean|0.6|0.8|There's the clipped corner, all five openings, and the notes where I left them.
+14a|wide|export|0.75|1.05|Stream Out makes a G D S two file. That carries both cells and the array to another program that can read it.
+14b|wide|-|0|0.8|The C A D file is the one I'd open here to change the mask.
+15|row|clean|0.2|2.4|I'll keep track of that clipped end when the strip goes in the tray. Once it's developed, I can match the patch I want to its time.

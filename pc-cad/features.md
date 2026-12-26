@@ -1,5 +1,7 @@
 # PC-CAD 3.31 features
 
+The original screening results follow. The expanded [guide](../guide.md) covers the later probes, and the [fixture index](../testdata/README.md#editing-and-dxf-import) records the resulting edits, polygon lettering, CP932 text and R12 DXF conversion.
+
 ## Used in the editor
 
 - File and cell creation, close-and-save, close without changes, reopening, stream export and stream import.

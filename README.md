@@ -44,7 +44,7 @@ Each program that `oldcad` supports gets all five:
 | [Rad CAD 1.01](rad-cad/) | no, layout known | yes | yes | hand pump that moves | [YouTube](https://youtu.be/9otGx4am9uo) |
 | [Cascade DRAW, 1990](cascade-draw/) | no, layout known | yes | yes | sliding shutter for a cellar vent | made, not uploaded |
 | [PD CADD 2.1A demo](pd-cadd/) | no, layout known | yes | yes | not yet | not yet |
-| [PC-CAD 3.31, PC-98](pc-cad/) | no, layout known | yes | yes | not yet | not yet |
+| [PC-CAD 3.31, PC-98](pc-cad/) | no, layout known | yes | yes | mask for darkroom test strips | made, not uploaded |
 | [CADRE 1.02](cadre/) | no, layout known | yes | yes | shaking fan arm | [YouTube](https://youtu.be/3XvsEhCByls) |
 | [PV Elite demo](pv-elite/) | no, layout known | yes | yes | column of a still | [YouTube](https://youtu.be/j4o9n_kHKkg) |
 | [PrintCADD 3-D 1.09](printcadd-3d/) | no, layout known | yes | yes | brick bread oven | [YouTube](https://youtu.be/0ivcfxF6r3s) |
