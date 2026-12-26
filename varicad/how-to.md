@@ -10,7 +10,7 @@ VariCAD is a program for machine parts, from the Czech Republic, for Windows and
 
 - The title says VariCAD Trial 9.0-2.3. The installer is from 2004. It's on DiscMaster, item 23325, on a disc of the Romanian magazine Chip of July 2004. 10,476,246 bytes, SHA-256 begins `863a6d2d86f1`.
 - It runs 15 days with all its functions. The notice at the start says how many are left. We installed it on 24 December 2026.
-- The notice says it's for evaluation only, not for commercial use, and that data made with it aren't to be given to others. VariCAD is still sold as far as we know. So our repos get no files and no plots from it. Whether a film may show it is for a person to decide.
+- The notice says it's for evaluation only, not for commercial use, and that data made with it aren't to be given to others. VariCAD is still sold as far as we know. Our drawings are in oldcad's test data all the same, by the decision of the project's owner.
 - The date of the first start is kept on the disk. **Don't install it again, don't copy an older box back, don't change the date, and start it with the same working folder as before.** The settings are in a folder `cfg` below the working folder, so a new working folder could start a new count.
 - The help menu has entries to extend the trial, to buy and to enter a licence. We left them alone.
 

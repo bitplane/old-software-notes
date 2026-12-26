@@ -1,6 +1,6 @@
-# VariCAD test parts (list only)
+# VariCAD test drawings
 
-All made by us in the trial of VariCAD 9.0-2.3 on 24 December 2026. The trial's terms say that data made with it mustn't be passed on, so these files stay private. This is only the list. The files are not in this repo.
+We drew all of these for this purpose, in the trial of VariCAD 9.0-2.3 for Windows, on 24 December 2026. The STEP and IGES files give "Trial" as the author, or nobody. The files are in `tests/data/varicad` in oldcad.
 
 Every part has a `.dwb`. Solids have `.stp` (STEP) and `.igs` (IGES 3D). Flat ones have `.dxf`, `.dwg` and `NAME-2d.igs`. Sizes are millimetres, except in `inch-block`.
 

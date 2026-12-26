@@ -39,7 +39,7 @@ Each program that `oldcad` supports gets all five:
 | [OCAD 6](ocad/) | no, layout known | yes | yes | water pipes on a farm | [YouTube](https://youtu.be/tWQOlhhyFpw) |
 | [SURFCAM 6.1 demo](surfcam/) | no, layout known | yes, by its converter; the demo's own files are scrambled | yes | ventilator cowl | [YouTube](https://youtu.be/w8w-7WdeeVw) |
 | [IntroCAD 2.0](introcad/) | no, layout known | yes | yes | plan of a bedroom | [YouTube](https://youtu.be/hyQY8JpF2dQ) |
-| [VariCAD 9 trial](varicad/) | no, layout known | yes, but they stay private | yes | hand crank of a winch | [YouTube](https://youtu.be/cB6jvU0GwMw) |
+| [VariCAD 9 trial](varicad/) | no, layout known | yes | yes | hand crank of a winch | [YouTube](https://youtu.be/cB6jvU0GwMw) |
 | [CC-SURVeyor 4](cc-surveyor/) | no, layout known | yes | yes | field divided by a fence | made, not uploaded |
 | [Rad CAD 1.01](rad-cad/) | no, layout known | yes | yes | hand pump that moves | [YouTube](https://youtu.be/9otGx4am9uo) |
 | [Cascade DRAW, 1990](cascade-draw/) | no, layout known | yes | yes | not yet | not yet |
