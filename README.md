@@ -22,7 +22,7 @@ Each program that `oldcad` supports gets all five:
 | [X-CAD 2000](x-cad-2000/) | 2D yes, 3D no | yes, 3D model not read yet | yes | wind pump | [YouTube](https://youtu.be/cnmJWEe4sgk) |
 | [DraftChoice 2.15](draftchoice/) | no, layout known | yes | yes | covered wagon | [YouTube](https://youtu.be/uxTnX42DiwM) |
 | [ProtoCAD 3D 2.0](protocad-3d/) | no, layout known | yes | yes | chess pieces | [YouTube](https://youtu.be/i8P2f0zrrNc) |
-| [DESI-III 6.03](desi-iii/) | no, layout known | yes | yes | stained glass window | made, not uploaded |
+| [DESI-III 6.03](desi-iii/) | no, layout known | yes | yes | stained glass window | [YouTube](https://youtu.be/Qlv81hBB9Co) |
 | [NorthCAD-3D](northcad-3d/) | no, layout known | yes | yes | sailing boat | [YouTube](https://youtu.be/gBHtIS_sZrs) |
 | [PC-Draft-CAD 3](pc-draft-cad/) | no, layout known | yes | yes | blacksmith's workshop | [YouTube](https://youtu.be/_kP7sEDUva4) |
 | [ST-CAD 1.63](st-cad/) | no, layout known | yes | yes | oil lantern | [YouTube](https://youtu.be/vNAE1plgyaU) |
@@ -34,10 +34,10 @@ Each program that `oldcad` supports gets all five:
 | [ArCon+ 5.04](arcon/) | no, layout mostly known | yes | yes | bakery with a flat above | [YouTube](https://youtu.be/wrbU9-x54cY) |
 | [DesignWorkshop Lite 1.8](designworkshop/) | no, layout known | yes | yes | bird-watching hide on stilts | [YouTube](https://youtu.be/V8dBmPLzXt4) |
 | [CADKEY Light 7](cadkey-light/) | no, layout known | yes | yes | bearing stand | [YouTube](https://youtu.be/Iavknt5-ZH4) |
-| [Hullform 3.28A](hullform/) | no, layout known | yes | yes | rowing boat | made, not uploaded |
-| [T-Square 2.3 SS](t-square/) | no, layout known | yes | yes | belt drive for a saw | made, not uploaded |
-| [OCAD 6](ocad/) | no, layout known | yes | yes | water pipes on a farm | made, not uploaded |
-| [SURFCAM 6.1 demo](surfcam/) | no, layout known | yes, by its converter; the demo's own files are scrambled | yes | ventilator cowl | made, not uploaded |
+| [Hullform 3.28A](hullform/) | no, layout known | yes | yes | rowing boat | [YouTube](https://youtu.be/FqC-2bWrkq8) |
+| [T-Square 2.3 SS](t-square/) | no, layout known | yes | yes | belt drive for a saw | [YouTube](https://youtu.be/bOV2iTuy2Nc) |
+| [OCAD 6](ocad/) | no, layout known | yes | yes | water pipes on a farm | [YouTube](https://youtu.be/tWQOlhhyFpw) |
+| [SURFCAM 6.1 demo](surfcam/) | no, layout known | yes, by its converter; the demo's own files are scrambled | yes | ventilator cowl | [YouTube](https://youtu.be/w8w-7WdeeVw) |
 | [IntroCAD 2.0](introcad/) | no, layout known | yes | yes | plan of a bedroom | made, not uploaded |
 | [VariCAD 9 trial](varicad/) | no, layout known | yes, but they stay private | yes | hand crank of a winch | made, not uploaded |
 | [CC-SURVeyor 4](cc-surveyor/) | no, layout known | yes | yes | field divided by a fence | made, not uploaded |
