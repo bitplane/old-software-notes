@@ -1,0 +1,3 @@
+#!/bin/bash
+# rr [VAR=VALUE...] - on the laptop: sends the scripts and restarts the emulator with re.sh
+rsync -q --exclude __pycache__ -r -e "ssh -o ClearAllForwardings=yes" ~/tmp/st-cad-kidron-learn/tools/ EMU_HOST:tmp/st-cad-kidron-learn/tools/; ssh -o ClearAllForwardings=yes EMU_HOST "env $* bash ~/tmp/st-cad-kidron-learn/tools/re.sh"

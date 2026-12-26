@@ -1,0 +1,3 @@
+#!/bin/bash
+# fresh [VAR=VALUE...] - restarts the emulator and goes to an empty drawing
+~/tmp/st-cad-kidron-learn/tools/rr WAIT=13 "$@" && echo 'start()' | ~/tmp/st-cad-kidron-learn/tools/do

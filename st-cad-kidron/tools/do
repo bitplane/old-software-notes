@@ -1,0 +1,4 @@
+#!/bin/bash
+# do PICTURE... < script - on the laptop: sends the tools, runs the script (python, after "from cad import *") where the emulator is and fetches the named pictures
+O="-o ClearAllForwardings=yes"; cd ~/tmp/st-cad-kidron-learn; scp -q $O tools/*.py EMU_HOST:tmp/st-cad-kidron-learn/tools/; ssh $O EMU_HOST 'cd ~/tmp/st-cad-kidron-learn/tools; (echo "import st; globals().update(vars(st))"; cat) > ../go.py; PYTHONPATH=. timeout 500 python3 ../go.py' || { echo 'the script stopped'; exit 1; }
+for i in "$@"; do scp -q $O EMU_HOST:tmp/st-cad-kidron-learn/shots/$i.png shots/; done
