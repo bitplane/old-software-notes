@@ -1,0 +1,40 @@
+# Film seconds | Cue | Narration
+00.60 | 01a | The front board on this nest box has split. The box behind it is sound. I'll make a new front, and put the holes back over the ones in the old box.
+11.20 | 01b | I've got the old board here to measure from. I'll put the sizes on the sheet so I can take it to the bench.
+19.30 | 02a | This is G F A Draft Plus on the Atari S T. I start with a blank drawing in millimeters.
+26.10 | 02b | The first number goes across. The second goes up. See the forty and the twenty-two there? That's where I'll start, a little in from the edge so there's room for the measurements.
+37.60 | 02c | See the first number change as I move across? This line is level.
+43.00 | 03a | This little button marked Com gives me the command line. M A moves the pen to a point. D A draws to the next one.
+51.20 | 03b | I saved a few of those commands in a file. Control L reads it. I pick the one for the blank.
+58.60 | 03c | There's the bottom and the right side. All those points are measured from the drawing's zero.
+65.00 | 04a | That's a hundred and fifteen millimeters across, and a hundred and ten up to the shoulder. The next file starts right where I stopped.
+76.20 | 04b | It goes to the peak, back down to the other shoulder, and straight down to the foot. Both sides of the roof have the same slope.
+85.60 | 04c | The outline comes back to the first point.
+89.90 | 05a | Now for the entrance. I move the pen to ninety-seven and a half across the drawing and a hundred and eleven up.
+98.70 | 05b | That's halfway across the board and eighty-nine up from its bottom. The board starts at forty and twenty-two, so I add those on.
+107.50 | 05c | I put a semicolon there. That lets me give it the circle command on the same line.
+115.00 | 06a | C I takes the radius. Sixteen gives a hole thirty-two across.
+121.55 | 06b | I press Return and it draws the circle where I put the pen. There's a little mark in the middle. That's where I'd put the point of the bit.
+130.10 | 06c | I'll leave that center mark where I can see it.
+134.70 | 07a | The old screws sit ten millimeters in from each side. The bottom pair is ten up from the foot, and the top pair is ninety-nine up.
+146.30 | 07b | I put the four centers in one file. Each move is followed by a circle with a radius of two. Control L puts the whole pattern down.
+157.85 | 07c | There's the top pair, clear of the roof slopes.
+161.65 | 08a | I want the size of the board where I can see it with a ruler in my hand. I'll read in the lines and arrows for two measurements.
+170.50 | 08b | The fine line below gives the width. The one down the side reaches right up to the peak. I'll letter the two sizes by hand in the drawing.
+182.55 | 09a | Preset, Character Set. I use seven millimeters for the heading. Then I choose the first A B C button and go back to Edit.
+192.00 | 09b | I put the crosshair where the letters should begin and type.
+198.20 | 09c | Five millimeters for the rest. Move the crosshair and start the next line.
+205.75 | 10a | A hundred and fifteen across. 
+210.00 | 10b | A hundred and forty-five up to the peak.
+214.15 | 10c | These are millimeters. Fifty-seven and a half across and eighty-nine up find the entrance.
+223.10 | 10d | The two screw marks across and the two up give me all four places to drill. Those sizes all start at the lower left corner.
+235.00 | 11a | I'll save the image as Front. It makes a drawing file and a settings file. I keep those together.
+246.00 | 11b | Now I read Front back in and make sure the size notes and all four small holes are there.
+252.40 | 11c | The sheet has come back with the heading and the measurements.
+257.00 | 12a | If I want to send it to a plotter, File has Plotter Output. I already saved the drawing.
+264.00 | 12b | I choose Disc and Start, and it writes a plot file. At one to one, a millimeter here is a millimeter on the print.
+274.10 | 12c | I'll keep the original drawing here in case I need it again.
+279.35 | 13a | That's enough to lay out the new board. I'll mark the holes from the bottom left.
+285.05 | 13d | A ruler and a square will put those centers where they belong.
+289.10 | 13b | I'll bore the entrance while the board is still square, and cut the two slopes up to the peak.
+295.70 | 13c | The four screws can go back in the holes they came out of.
