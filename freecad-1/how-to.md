@@ -64,6 +64,20 @@ Turns typed as x, y, z are done in that order, each about the axes as already tu
 
 Terminate gives the program back, but we always started it again after that.
 
+## Learned while filming
+
+- **A new size for a finished solid can't be typed.** Its menu only has the position. Markers can still be moved, so an arm gets shorter by moving its hole.
+- **Gravity pulls down everything that hangs on nothing**, in half a second by 1.2 m. Set it to 0 when a motor does all the lifting. The door took the same path.
+- **A part without weight stops the run** if it's loose: "zero masses", "infinite accelerations". Give every part a density.
+- **After moving a marker, start from "initial assembled state".** From "current state", with the door open, it was put together upside down, and the run broke off with a "singular matrix".
+- The direction of a hinge decides which way a motor turns. Drag from the arm to the wall, and plus 30 opens the door outwards. The other way it needs a minus *(not tried)*.
+- End the drag of a joint on the red line of a marker, not in its corner. Then it can't catch a neighbour.
+- In the Animation window, a number typed at Current and Return go to that picture. Close the window before the next simulation, or the menus don't answer as expected.
+- Play keeps the time and skips pictures: a round of 6 seconds took 5.97 s, with about 25 of 30 pictures a second.
+- In the plot's list a click picks one curve, and Ctrl with a click adds another. Plot > Export then writes both.
+- Opening a second file keeps the zoom of the first one.
+- Clicking the lower part of the door hit the world's axis and gave a System Error.
+
 ## The help
 
 Explain has eight tutorials that build the samples step by step, and each menu has an Explain. They're good, and enough to learn it all. We don't copy them.

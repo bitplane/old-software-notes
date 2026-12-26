@@ -1,5 +1,7 @@
 # Our drawings for freeCAD 1
 
+The garage door of the film isn't here, only in oldcad's test data: `GARAGE0`, `GARAGE1` and `GARAGE2`.
+
 The same files as in oldcad's `tests/data/freecad-1`, where `screen/` has a picture of each.
 We made all of these for this purpose, in freeCAD 1 of September 2000, for Windows. It isn't today's FreeCAD. They have only the names that the program proposes, such as `Assembly1Part1`, and no paths, dates or names of people or computers.
 

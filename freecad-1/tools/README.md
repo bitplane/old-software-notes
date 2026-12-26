@@ -12,3 +12,18 @@
 | `treadle.py`, `playback.py` | the practice piece, and how evenly it plays |
 | `draw/` | the test drawings, group by group, and opening them all again |
 | `up`, `sand`, `start`, `fresh`, `mine`, `nap`, `wake`, `stop`, `shot`, `hidden-display.sh`, `passwd` | the hidden display and the box around Wine |
+
+## The film
+
+These are in `film/`. `VOICE.onnx` and `VOICELIB` stand for the voice and its Python packages, which aren't here.
+
+| Script | What it does |
+|---|---|
+| `take.sh`, `film.py`, `win.py` | records the display while the whole job is done, and writes down when each step began and ended |
+| `near.py`, `flip.py`, `num.py` | three short pieces that were filmed on their own |
+| `rounds.py` | collects every picture of a round from several rounds, so that the door moves evenly |
+| `voice.sh`, `takes.py`, `pick.py`, `choose.py`, `settakes.py` | say each line several times and pick the one that a speech recogniser understood |
+| `cues.py`, `plan.py`, `cut.py`, `film.sh` | which piece of the recording goes with which words, and putting it together |
+| `flash.py`, `stills.py`, `hearfilm.py` | check the finished film for flashes, pictures and words |
+| `door.py`, `compare.py`, `pins.py` | the door's path worked out with circles, compared with what the program saved, and how near the arms come to the bolts |
+| `data1.py`, `data2.py` | the reference pictures and the exported curves of the test data |

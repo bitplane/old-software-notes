@@ -2,7 +2,7 @@
 # fm WORDS... - on the emulator machine: work freeCAD 1 by names on the hidden display :631.
 #  Menu/Item[/Item]   press, slide and let go, as the program's menus want it (a number stands for the n-th item from 0, for lists that grow)
 #  x,y click  d:x,y double  r:x,y right  drag:x,y:x,y[:x,y..]  dn: up: mv:  t:text  k:key  w:secs  v:text (replace a field: ctrl+a does not work there, so End, shift+Home)  shot:NAME
-import os,sys,subprocess,time
+import os,sys,subprocess,time,json
 os.environ["DISPLAY"]=":631"
 H=os.path.expanduser("~/tmp/freecad-1-learn/")
 T={"Explain":(133,["Introduction","Tutorials","About"]),"File":(174,["Explain","New","Open","Save As","Exit"]),"Edit":(207,["Explain","Undo","Cut"]),
@@ -60,7 +60,12 @@ def menu_(w,hold=False):
 W={("Dynamic","Force"):62,("Dynamic","Torque"):62,("Dynamic","Mass"):62,("Dynamic","Explain"):62,("Simulation","Plot"):72,("Kinematic","Position/Direction"):92,("Kinematic","Position/Angle"):92,("Kinematic","Velocity"):92,("Kinematic","InitialCondition"):92,("Kinematic","Joint"):92,("Kinematic","Motion"):92,("Kinematic","KinematicIJ"):92,("Kinematic","Explain"):92,("Explain","Tutorials"):72,("Select","Part"):62,("Select","Plane"):62,("Select","Assembly"):62,("Select","Sketch"):62,("Select","Marker"):62}
 P=lambda s: tuple(float(v) for v in s.split(","))
 if __name__=="__main__":
-  for w in sys.argv[1:]:
+  LOG=os.environ.get("EVLOG"); last=None   # EVLOG=FILE: write down when each word began and ended, for the cutting
+  def log(w0):
+    if LOG and w0: print(json.dumps([round(w0[0],3),round(time.time(),3),os.environ.get("STEP",""),w0[1]]),file=open(LOG,"a"))
+  for w in sys.argv[1:]+[None]:
+    log(last); last=(time.time(),w)
+    if w is None: break
     c,_,v=w.partition(":")
     if w.startswith("hold="): menu(w[5:],True)
     elif "|" in w or w.split("/")[0] in T: menu(w)

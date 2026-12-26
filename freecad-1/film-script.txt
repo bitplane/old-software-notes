@@ -1,0 +1,37 @@
+# chapter|id|line|extra seconds
+The job|a1|The car stands four foot three from the garage. A door in one piece is going in, the kind that swings out at the bottom before it goes up. Will it hit the car?|0
+The job|a2|This is freeCAD, for Windows, from two thousand. It isn't today's FreeCAD. That's another program, by other people.|0
+The job|a3|It draws boxes and cylinders, joins them with hinges, and works out how they move.|0
+The door|b1|A part begins as a sketch. Drag out a rectangle, any size. Press the middle button on it, and type where it goes and how big it is.|0
+The door|b2|It's all in meters, with a D after each number. The door is two point one three high. That's seven feet.|0
+The door|b3|Extrusion gives it depth. Two point four four is eight feet, and minus goes away from you. Seven by eight is a common size for one car.|0
+The arms|c1|A hinge goes between two markers, one on each part. Click the door, insert a marker, and type its place. The first one stays in the bottom corner, for measuring later. The other two are for hinges.|0
+The arms|c2|The door hangs on two arms at each side. I'm only drawing this side, because the other one moves the same way.|0
+The arms|c3|From hole to hole, the lower arm is four foot one, and the upper one three foot eight.|0
+The arms|c4|I put them off to the side for now. Where two markers sit on top of each other, it's easy to grab the wrong one.|0
+The arms|c5|The last two markers don't belong to any part, so they stay put. That's where the arms are bolted to the wall.|0
+The arms|d1|Revolute means a hinge. Press on one marker, drag to the other, and let go. Do that four times.|0
+The arms|d2|One hinge gets a motion. It turns the lower arm thirty degrees a second, and that opens the door.|0
+The garage|e1|Then come the things it could bump into. A side wall, a board over the door, and the ground.|0
+The garage|e2|The car is two boxes and two wheels. How it's parked, and where the arms go, are this garage's own sizes.|0
+The garage|e3|A loose part with no weight stops the whole run, so every part gets one. Here they're all the same.|0
+The garage|e4|Simulation, Dynamic, for half a second. It pulls the arms in and hangs the door. But the garage drops, and the car with it, because nothing's holding them up.|0
+The garage|e5|So gravity goes to zero. The motion does the lifting, so the door takes the same path either way.|0
+The first try|f1|Run it again, from the state where it's all put together. Three and a half seconds, with thirty pictures in each.|0
+The first try|f2|Open Animation, and press Play.|6
+The first try|f3|It goes right through the car. Parts can't feel each other in here. Nothing stops, and nothing warns you, so you have to look.|0
+The first try|f4|Stop it, and type a picture number. At fifty-four, the lower edge is in the front of the car, a good two feet off the ground.|0
+The first try|f5|And it goes more than a foot farther than that.|0
+Moving a hinge|g1|The lower arm carries the door around in a circle, and that circle's too big. So the arm has to be shorter, and its bolt has to come down.|0
+Moving a hinge|g2|Once a box is solid, I can't type a new length for it. But I can move the marker, eighteen inches along. That's a new hole, and you'd saw off the rest.|0
+Moving a hinge|g3|The bolt in the wall comes down just as far, so the door still shuts flush.|0
+Moving a hinge|g4|This time the arm turns farther, so give it six seconds. Start with the door shut, not from where it is now. I tried that, and it hung the door upside down.|0
+The second try|h1|Now watch the lower edge.|7
+The second try|h2|It ends up level, with six and a half feet of room under it. The lower arm stands straight up, out of the way.|0
+The second try|i1|It looked clear, but I want a number. Plot draws a curve for the marker in the corner. This is how far out it is, second by second. It's farthest a little after three.|0
+The second try|i2|That's picture ninety-nine. Press the middle button on the door, and ask for its position. Minus one point one five eight.|0
+The second try|i3|So the door comes out three foot nine and a half, and the car is at four foot three. That leaves five and a half inches.|0
+From an angle|j1|View, Tilt Rotate World gives you two black squares. The left one tips the drawing, and you can do that while the door's moving.|7
+From an angle|j2|As the door starts to tip, its top passes about an inch and a half from the board, but it clears it.|0
+From an angle|j3|What the door weighs, and the springs to lift it, still have to be worked out. That's for somebody who does it for a living.|0
+From an angle|j4|But I know where the holes go. The lower arm gets bolted four foot one up the wall, with two foot seven and a half between its holes. And nobody has to back the car up first.|4

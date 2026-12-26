@@ -64,7 +64,7 @@ The practice treadle took 6 minutes from the empty window to seeing it run, with
 
 ## Ideas for subjects
 
-Only the first was drawn. In each the movement answers the question.
+The first was drawn while learning, the third became the film. In each the movement answers the question.
 
 1. **A treadle for a grindstone.** Someone is building the frame, and has to know how high the hinge goes, so that the foot board doesn't hit the floor. Wheel, rod and board, four hinges, one motor. It worked at the first try, and the answer is one number.
 2. **A sifter for garden soil, shaken by a crank.** How long do the rails have to be, so that the tray never runs off the end? Crank, rod, tray on a slide.
@@ -72,7 +72,7 @@ Only the first was drawn. In each the movement answers the question.
 4. **A porch glider on hanging arms.** How far from the wall must its frame stand? No motor: it starts pulled back, and gravity does the rest. The front and back arms differ, so the seat tips.
 5. **A heavy cellar hatch with a spring.** Which spring holds it open and lets it down gently? Two tries with two springs, side by side. There are no contacts, so the hatch must not be shown closing onto its frame.
 
-I'd take the treadle, or the garage door, which more people will know. Rad CAD's film has a hand pump that rocks between two positions. This one goes round.
+The garage door was filmed, with two plain arms and a hinge on the wall for each (`film-picture.md`). Rad CAD's film has a hand pump that rocks between two positions. This one goes round.
 
 ## How it differs from our others with motion or loads
 
