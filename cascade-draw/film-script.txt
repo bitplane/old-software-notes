@@ -1,0 +1,82 @@
+[01 Cold open]
+The root cellar needs air while the weather holds. Come a freeze, I want to shut it off from outside.
+[02 Cold open detail]
+A sheet of tin slides an inch and a quarter. I want to see if that'll cover all five holes.
+[03 Logon]
+This is Cascade Draw for DOS, from nineteen ninety. Leave the logon blank and press Enter.
+[04 Create]
+Eleven makes a drawing. I'll call this one Vent. Enter, then Control J, finishes the name.
+[05 Sheet setup]
+Seventeen by eleven inches, one to one. Forty-two takes those settings. Zero is in the middle of the sheet.
+[06 Rectangle command]
+Escape flips between the command list and the sheet. On either screen, twenty-eight starts a rectangle.
+[07 Draw the face]
+In parentheses, minus eight, minus three point three. Across from it, eight, three point three.
+[08 Guides]
+Twenty-seven draws a line. Run one along the top for a guide and another along the bottom. Start twenty-seven again to lift the pencil.
+[09 Screw holes]
+Four little circles mark the screw holes. Thirty, then fifteen. Give each circle a center and a point twelve hundredths of an inch out.
+[10 Slot sides]
+I want five openings, all alike. Slash L two puts them on level two. Draw two straight sides an inch apart.
+[11 Arc command]
+Twenty-nine is Arc. Sixteen asks for three points. That's one end, a point halfway around, and the other end.
+[12 Slot caps]
+There's the top. Do the same at the bottom. That makes a round-ended opening, one inch wide.
+[13 Group command]
+Forty-one makes a group. Choose Rectangle, number twelve. Give it a box big enough to take in all four strokes.
+[14 Confirm group]
+There's the prompt. Forty-two confirms the group. After that, picking one side will pick the whole slot.
+[15 Move the origin]
+Forty-three changes the group's origin without moving the slot. Pick the left side, then put the origin right in the middle.
+[16 Copy command]
+Thirty-five is Copy. Eleven copies by origin. Turn off Drag with sixteen so I can type where each copy goes.
+[17 First copy]
+Pick the left side of the first slot. Its center is at minus five. The next center goes at minus two and a half.
+[18 Finish the fixed row]
+Then zero, two and a half, and five. Two and a half inches from one center to the next.
+[19 Hide the slots]
+Slash L two minus hides the slots. Ninety-nine redraws the sheet. The face and the guides stay where they were.
+[20 Draw the slider]
+Level three, in aqua. Draw the sliding sheet with twenty-eight, and a little rectangle for the handle.
+[21 Matching slot]
+The shutter needs the very same slot. Two sides, then two round ends. Start it right where the first white slot was.
+[22 Matching row]
+Group the four pieces, set their origin in the middle, and copy the slot to the other four centers.
+[23 Group the slider]
+Now group the sliding sheet, the handle, and all five aqua slots with individual picks. I need the lot to move together.
+[24 See it open]
+Slash L two plus brings the white openings back. Every hole in the shutter lines up with one in the fixed face. That's open.
+[25 Move command]
+Thirty-four moves the group. Eleven uses its origin, and sixteen turns off Drag. This time the whole group is going somewhere.
+[26 Throw the shutter]
+Pick the shutter's left edge. Its origin was at minus seven. Put it at minus five and three quarters, at the same height.
+[27 See it closed]
+That's an inch and a quarter to the right. Each aqua opening now sits over solid metal. The white openings have metal across them too.
+[28 Zoom in]
+Eighty-eight is Zoom. Give it two corners around the middle of the pattern and look where one slot ends and the next begins.
+[29 Check both laps]
+Follow the straight white edges. The aqua edge is a quarter inch away on the right. The same quarter inch is there on the left.
+[30 Check the ends]
+At full window, the sliding sheet still covers the first opening at the left. The handle and the end of the sheet fit inside the rim on the right.
+[31 Mark the travel]
+Put the marks on level four, in yellow. Two short upright marks, then a line between them. That's the distance between stops.
+[32 Arrowheads]
+Thirty-two is Arrows. Sixteen gives it both arrowheads. Set the arrow size, then pick the travel line.
+[33 Mark the overlap]
+Put two little witness marks at the middle slot and run a leader up. That shows where I measured the quarter inch.
+[34 Text settings]
+Fifty-one is Text. Eleven sets letter width, twelve sets height, and thirteen sets the step from one letter to the next.
+[35 Place the labels]
+Put the quarter-inch label at the end of the leader. Make the letters a little bigger for the sizes below the vent.
+[36 Sizes and title]
+Mark the travel, the width of one slot, and the pitch from center to center. Mark it Closed so the next fellow knows what he's looking at.
+[37 Title]
+Put the name across the top. I'll zoom back in once more so we can read the little size in the middle.
+[38 Read the overlap]
+There it is. A quarter inch of metal past the edge of the opening. The marks reach from the white edge to the aqua edge.
+[39 Save]
+Ninety brings back the whole sheet. Escape goes to the menu. Ninety-four opens Save and Exit. Fifteen writes the drawing to disk.
+[40 Reopen]
+Back at the opening menu, there's Vent in the list. I'll open it again to make sure I saved the shutter closed.
+[41 Finished sheet]
+Five openings, all covered, with a quarter inch to spare at each edge. That's the fit I needed to check.

@@ -11,7 +11,7 @@ There is no text magic at byte zero. A candidate has 512-byte blocks, a plausibl
 | File offset | Observation |
 | --- | --- |
 | 001C | Unsigned 16-bit used length, measured from 1000. In EMPTY it is 0058. In LINE it is 0092. |
-| 0020 | Sheet unit code. 1 for inches and 5 for millimetres in LINE and METRIC. Other values were not checked. |
+| 0020 | Sheet unit code. 1 for inches (LINE), 5 for millimetres (METRIC) and 6 for centimetres (CUSTOM). |
 | 004E | binary32 drawing scale. 1.0 in LINE and 0.5 in SCALE. |
 | 006A, 006E | binary32 paper X and Y of the most recent typed pick. LINE and LINEX differ here in X. SCALE stores 4.0 and 2.5 after the typed point (8,5). |
 | 0076 | binary32 sheet width. Standard sheet is 17 × 11 inches. |
@@ -26,9 +26,9 @@ There is no text magic at byte zero. A candidate has 512-byte blocks, a plausibl
 | 1000 | 88-byte prefix before the first object. Includes its own sheet extents and drawing defaults. Exact roles of the other prefix fields are open. |
 | 1058 | First object, if any. There are no objects if 001C equals 0058. |
 
-Record order is creation order in the tested multi-object drawings. Stop at `0x1000 + read_u16(0x001c)`. The remaining allocation is padding for the clean files. The complete files seen are 6144, 8192 or 10240 bytes, with the physical end at the next multiple of 2048 bytes at or after the logical end. THREE crosses that boundary with a used length of 080E and a file length of 8192. The seven supplied samples stayed private.
+Record order is creation order in the tested multi-object drawings. Editing can add replacement records and retain deleted ones. Stop at `0x1000 + read_u16(0x001c)`. The remaining allocation is padding and can contain old drawing bytes after Pack. The complete files seen are 6144, 8192 or 10240 bytes, with the physical end at the next multiple of 2048 bytes at or after the logical end. THREE crosses that boundary with a used length of 080E and a file length of 8192. The seven supplied samples stayed private.
 
-The paper tick factor also fits METRIC. The metric sheet is 42 × 29.7 in the header's paper units, and its typed 8 mm endpoint is 0.8 paper units. SCALE halves the geometry's tick values at the same sheet size. To recover typed distances, divide the tick distance by about 381,300.4 and then by drawing scale. Multiply by 10 for the metric fixture. These are the only two unit codes checked. Coordinate rounding is about one tick per conversion.
+The paper tick factor also fits METRIC. The metric sheet is 42 × 29.7 in the header's paper units, and its typed 8 mm endpoint is 0.8 cm on the paper. SCALE halves the geometry's tick values at the same sheet size. To recover typed distances, divide the tick distance by about 381,300.4 and then by drawing scale. Multiply by 10 for unit code 5. CUSTOM uses centimetres at half scale on an 18 × 12 cm sheet, with a typed 3 cm endpoint represented by 1.5 cm of paper distance. Coordinate rounding is about one tick per conversion.
 
 The ordinary program saved uninitialized RAMBUFF bytes after the logical end. Some sequences in that space exactly matched the resident driver's executable. Blank logon and a fresh process alone did not fix it. The fixture launcher clears RAMBUFF before CASSTART runs and gives the guest a fixed date. Each fixture starts from a cold emulator and unmodified hardware configuration. The saved file is copied as-is from the floppy.
 
@@ -39,12 +39,13 @@ Offsets here are relative to the start of each record. The common part is 44 byt
 | Offset | Field |
 | --- | --- |
 | 00 | Unsigned 16-bit kind. |
+| 02 | Status bits. `0x08` marks membership in a group; `0x80` marks a deleted record. |
 | 04 | Level number, checked with LINE and LEVEL. |
 | 05 | Pen number, checked with LINE and PEN. |
 | 06 | Colour index. PALETTE gives 0 white, 1 aqua, 2 magenta, 3 blue, 4 yellow, 5 green and 6 red. |
 | 12, 16 | Signed 32-bit origin X and Y. For a line it is the first point, for a circle the centre and for an arc the start. |
 | 1A–29 | Four signed 32-bit bounding values relative to the origin, in order minimum X, minimum Y, maximum X, maximum Y. The circle fixture has a symmetric box. |
-| 2A | Depends on type. An unfilled rectangle has 0 and its filled pair has 83. Ellipse polylines have 78. |
+| 2A | Depends on type. An unfilled rectangle has 0 and its filled pair has 83. Unfilled ellipses have 78 (solid) or 79 (dashed). The filled ellipse has 83. |
 | 2B | Intensity. Default 3. INTENS stores 2. |
 
 ### 1. Point
@@ -55,7 +56,7 @@ Offsets here are relative to the start of each record. The common part is 44 byt
 
 At 2C is a 16-bit count of following vertex entries. At 2E is the 16-bit line style. The entries start at 30. Each is a 16-bit mode followed by a relative signed 32-bit point. Mode 0 draws a segment and mode 1 moves the current point. The first current point is the record origin. LINE, LINEX and POLY have one, one and three entries. The style is 11 for solid, 12 for dash, 13 for centre and 14 for phantom. Checked with the four line pairs.
 
-RECT uses this kind with four segments and closes by repeating the start. FILLRECT changes the byte at 2A to 83. ELLIP and HALF contain 61 and 31 entries, starting with a move. DRAW saves their line approximation. In GAPS the middle entry has mode 1, and the next segment starts at that hidden vertex. ARROW stores two independent filled three-segment polygons.
+RECT uses this kind with four segments and closes by repeating the start. FILLRECT changes the byte at 2A to 83. ELLIP and HALF contain 61 and 31 entries, starting with a move. DRAW saves their line approximation. ELLDASH still has style word 11, with dash gaps encoded as vertex moves and flag 79. In GAPS the middle entry has mode 1, and the next segment starts at that hidden vertex. UNERASE restores that span to mode 0. LINEEDIT retains the original line as deleted and adds a new polyline with move and draw spans in the gapped area. Its Trim/Extend and Move Vertex examples change the vertices in place. Erase Segment sets mode 1 in place. ARROW stores two independent filled three-segment polygons. ARWENDS and ARWSTYLE show further shapes made with the same polyline record, including floating stroke and filled forms.
 
 ### 3. Circular arc
 
@@ -63,20 +64,28 @@ RECT uses this kind with four segments and closes by repeating the start. FILLRE
 
 ### 4. Text
 
-The byte at 3E counts the text bytes beginning at 3F. LABEL and LABELROT both contain the literal three-byte string `Jig`. The vectors at 2C and 30 are the signed 32-bit X and Y displacement between successive characters. The word at 34 was zero with font 0. Four signed 16-bit values at 36, 38, 3A and 3C are the X component of the glyph's right vector, the Y component of its up vector, and the other two components respectively. Multiply by 256 to get paper ticks. At 30 degrees, LABELROT gives right (774,447) and up (-447,774) before that multiplication. The anchor is at the common origin. Font and slant choices beyond this pair were not checked.
+The byte at 3E counts the text bytes beginning at 3F. LABEL and LABELROT both contain the literal three-byte string `Jig`. The vectors at 2C and 30 are the signed 32-bit X and Y displacement between successive characters. The word at 34 is 0 in LABEL and 2 in FONT2, which displays the same VGA pixels in this test. Four signed 16-bit values at 36, 38, 3A and 3C are the X component of the glyph's right vector, the Y component of its up vector, and the other two components respectively. Multiply by 256 to get paper ticks. At 30 degrees, LABELROT gives right (774,447) and up (-447,774) before that multiplication. The anchor is at the common origin. TEXTSTEP shows nonzero signed Y displacements of +114,390 and −114,390 ticks. Both glyph-up vectors have a positive X displacement after the attempted change of slant from +25 to −25 degrees.
 
 ### 5. Group
 
-In GROUP a line and a circle appear before their group. Word 02 of each member is 8 and word 0A points to the group's relative record offset. Their origins are relative to the group origin. The group has word 02 equal to zero. At 2E and 32 are binary32 values of 1.0, consistent with X and Y scale. At 36 is a zero binary32 value, with role unconfirmed. At 3A is the 16-bit member count. At 3C each of those members has a four-byte link with a zero word then a 16-bit offset measured from 1000. The meanings of nonzero first words, group turns and nested links were not tested.
+In GROUP a line and a circle appear before their group. Word 02 of each member is 8 and word 0A points to the group's relative record offset. Their origins are relative to the group origin. A top-level live group has word 02 equal to zero. At 2E and 32 are binary32 values of 1.0, consistent with X and Y scale. At 36 is a zero binary32 value, with role unconfirmed. At 3A is the 16-bit member count. At 3C each of those members has a four-byte link with a zero word then a 16-bit offset measured from 1000. NESTED uses the same member link and relative origin scheme when one group contains another. NEWORIG adjusts the stored origins of the group and the members while the rendered geometry stays fixed. Group transforms and nonzero link banks remain unverified.
 
 ### 7. Circle
 
 50 bytes. Signed 32-bit radius at 2C and 16-bit line style at 30. The CIRC fixture gives a radius of about 762,601 steps for two inches.
 
+## Deletion, packing and backup
+
+DELETED retains a circle with status `0x80` and a valid record length. DELGROUP marks only the group record as deleted. Its members keep their status `0x08` and parent pointers, so suppress anything reached through that group. UNNEST detaches the live members from their former parents and marks the now-obsolete group records as deleted. The outgoing links of a deleted group are historical and can point to objects that have since changed parents or become independent. Traverse active groups for rendering.
+
+PACKED has logical length `0x92` with only the line. DELETED has logical length `0xc4` and retains the deleted circle. Both are 6144 bytes on disk. PACKED retains nonzero bytes in the allocation beyond its logical end, which the reader reports under `--strict`.
+
+BACKUP.BDG has the same binary drawing layout as the DWG. It was the first version of BACKUP.DWG before adding a circle. It reopened in DRAW under a fresh `.DWG` name. The backup is stored unchanged in the fixtures.
+
 ## Checks and open fields
 
 [cascade_draw.py](tools/cascade_draw.py) decodes the fixture records, checks their lengths, follows the tested group links and reports unknown object kinds, modes and unexpected bytes after the drawing. `--json` exposes the stored positions and `--png DIR` gives rough previews with Pillow. The settings table and several common record fields remain opaque. The preview uses its own plain text and line rendering. The screenshots in [testdata](../testdata/README.md) show the native appearance.
 
-All 30 files passed the fixture reader's strict check. For LINE, POLY, ARC, ARCCW, CIRC, ELLIP, HALF, GROUP, RECT, FILLRECT, GAPS, THREE and JIG, comparison at 640 × 480 found each drawing pixel within two pixels of a preview pixel after masking the sheet edge and cursor.
+The original 30 files passed the fixture reader's strict check. For LINE, POLY, ARC, ARCCW, CIRC, ELLIP, HALF, GROUP, RECT, FILLRECT, GAPS, THREE and JIG, comparison at 640 × 480 found each drawing pixel within two pixels of a preview pixel after masking the sheet edge and cursor. The expanded set of 55 DWGs and one BDG decodes. PACKED alone triggers the trailing-byte warning. Reopened screenshots accompany every fixture.
 
-The shared drawing model's survey points 1, 3, 4, 5, 7, 9, 16, 29, 30 and 32 have examples here. The files show an original circular curve, a paper scale and unit, indexed colour, font and text, group links, visibility, integer steps and hidden polyline moves. The duplicate work area and its leaked memory are storage details covered by the survey's guidance on unknown bytes and stale data. Other hardware tables, pen appearance, additional unit codes, erased objects, nested groups and the exact meaning of the opaque header words were outside these file checks.
+The shared drawing model's survey points 1, 3, 4, 5, 7, 9, 16, 29, 30 and 32 have examples here. The files show an original circular curve, a paper scale and unit, indexed colour, font and text, group links, visibility, integer steps and hidden polyline moves. The duplicate work area and its leaked memory are storage details covered by the survey's guidance on unknown bytes and stale data. Other hardware tables, pen appearance, unit codes beyond inches, millimetres and centimetres, and the exact meaning of the opaque header words remain open.

@@ -12,6 +12,8 @@ import sys
 GEOMETRY = 0x1000
 FIRST_OBJECT = 0x58
 PAPER_TICKS = 381_300.4
+GROUP_MEMBER = 0x08
+DELETED = 0x80
 STYLES = {11: "solid", 12: "dash", 13: "centre", 14: "phantom"}
 COLOURS = {
     0: (255, 255, 255), 1: (0, 255, 255), 2: (255, 0, 255),
@@ -51,7 +53,7 @@ def style(data, offset):
 def read_object(data, offset):
     checked_size(data, 44)
     kind, status = struct.unpack_from("<2H", data)
-    if status not in (0, 8):
+    if status & ~(GROUP_MEMBER | DELETED):
         raise ValueError(f"unknown object status {status:#x}")
     item = {
         "offset": offset,
@@ -60,7 +62,7 @@ def read_object(data, offset):
         "level": data[4],
         "pen": data[5],
         "colour": data[6],
-        "group": u16(data, 0x0A) if status == 8 else None,
+        "group": u16(data, 0x0A) if status & GROUP_MEMBER else None,
         "origin": point(data, 0x12),
         "bounds": struct.unpack_from("<4i", data, 0x1A),
         "flag": data[0x2A],
@@ -81,7 +83,7 @@ def read_object(data, offset):
         ]
         if any(code not in (0, 1) for code, _, _ in item["vertices"]):
             raise ValueError("unknown polyline vertex mode")
-        if item["flag"] not in (0, 0x78, 0x83):
+        if item["flag"] not in (0, 0x78, 0x79, 0x83):
             raise ValueError(f"unknown polyline flag {item['flag']:#x}")
     elif kind == 3:
         end = checked_size(data, 64)
@@ -157,9 +159,12 @@ def read_drawing(data):
         offset += record["length"]
     by_offset = {record["offset"]: record for record in records}
     for record in records:
+        if record["status"] & DELETED:
+            continue
         for child in record.get("children", []):
             member = by_offset.get(child)
-            if member is None or member["group"] != record["offset"]:
+            if (member is None or member["status"] & DELETED
+                    or member["group"] != record["offset"]):
                 raise ValueError(f"bad group member link {child:#x}")
         if record["group"] is not None:
             parent = by_offset.get(record["group"])
@@ -203,7 +208,7 @@ def draw_preview(drawing, target):
         offset = item["offset"]
         if offset in active:
             raise ValueError("circular group reference")
-        if not drawing.sheet["levels"][item["level"]]:
+        if item["status"] & DELETED or not drawing.sheet["levels"][item["level"]]:
             return
         origin = add(item["origin"], base)
         x, y = xy(origin)
@@ -230,7 +235,9 @@ def draw_preview(drawing, target):
                     canvas.line([current, endpoint], fill=fill)
                 current = endpoint
                 polygon.append(current)
-            if item["flag"] == 0x83 and len(polygon) >= 4:
+            if item["vertices"] and item["vertices"][0][0] == 1:
+                polygon.pop(0)
+            if item["flag"] == 0x83 and len(polygon) >= 4 and polygon[0] == polygon[-1]:
                 canvas.polygon(polygon, fill=fill)
         elif kind == 3:
             centre = add(item["centre"], base)

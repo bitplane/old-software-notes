@@ -42,7 +42,7 @@ Each program that `oldcad` supports gets all five:
 | [VariCAD 9 trial](varicad/) | no, layout known | yes | yes | hand crank of a winch | [YouTube](https://youtu.be/cB6jvU0GwMw) |
 | [CC-SURVeyor 4](cc-surveyor/) | no, layout known | yes | yes | field divided by a fence | [YouTube](https://youtu.be/FXMhRgqF9Wo) |
 | [Rad CAD 1.01](rad-cad/) | no, layout known | yes | yes | hand pump that moves | [YouTube](https://youtu.be/9otGx4am9uo) |
-| [Cascade DRAW, 1990](cascade-draw/) | no, layout known | yes | yes | not yet | not yet |
+| [Cascade DRAW, 1990](cascade-draw/) | no, layout known | yes | yes | sliding shutter for a cellar vent | made, not uploaded |
 | [PD CADD 2.1A demo](pd-cadd/) | no, layout known | yes | yes | not yet | not yet |
 | [PC-CAD 3.31, PC-98](pc-cad/) | no, layout known | yes | yes | not yet | not yet |
 | [CADRE 1.02](cadre/) | no, layout known | yes | yes | shaking fan arm | [YouTube](https://youtu.be/3XvsEhCByls) |
