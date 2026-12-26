@@ -66,7 +66,7 @@ Each program that `oldcad` supports gets all five:
 | [MINOS 2.2 (Windows, 1998)](minos/) | no, layout known | yes | yes | | not started, idea: new foot for a rotten post |
 | [SuperCAD (Atari ST, 1987)](supercad/) | no, layout known | yes | yes | beehive box with the right gaps | made, not uploaded |
 | [Isoptikon 2.0 (Windows, 1999)](isoptikon/) | no, layout known | yes | yes | | not started, idea: slot in the guard of a treadle machine |
-| bCAD 1.00 (DOS, 1993) | no, layout not known yet | being learned | | | |
+| [bCAD 1.00 (DOS, 1993)](bcad/) | no, layout known | yes | yes | | not started, idea: wall bracket for a ladder |
 | [ST CAD 1.2 by Yaron Kidron](st-cad-kidron/) (Atari ST, not ST-CAD) | no, layout known | yes | yes | | none planned, too small |
 | [DANCAD3D 2.5G](dancad3d/) | no, layout known | yes | yes | gate on a slope | made, not uploaded |
 
