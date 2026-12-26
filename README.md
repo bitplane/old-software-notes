@@ -43,7 +43,7 @@ Each program that `oldcad` supports gets all five:
 | [CC-SURVeyor 4](cc-surveyor/) | no, layout known | yes | yes | field divided by a fence | [YouTube](https://youtu.be/FXMhRgqF9Wo) |
 | [Rad CAD 1.01](rad-cad/) | no, layout known | yes | yes | hand pump that moves | [YouTube](https://youtu.be/9otGx4am9uo) |
 | [Cascade DRAW, 1990](cascade-draw/) | no, layout known | yes | yes | sliding shutter for a cellar vent | [YouTube](https://youtu.be/qA-jIjPx1nI) |
-| [PD CADD 2.1A demo](pd-cadd/) | no, layout known | yes | yes | not yet | not yet |
+| [PD CADD 2.1A demo](pd-cadd/) | no, layout known | yes | yes | carrier for nursery pots | made, not uploaded |
 | [PC-CAD 3.31, PC-98](pc-cad/) | no, layout known | yes | yes | mask for darkroom test strips | [YouTube](https://youtu.be/aUi49-Jnvls) |
 | [CADRE 1.02](cadre/) | no, layout known | yes | yes | shaking fan arm | [YouTube](https://youtu.be/3XvsEhCByls) |
 | [PV Elite demo](pv-elite/) | no, layout known | yes | yes | column of a still | [YouTube](https://youtu.be/j4o9n_kHKkg) |

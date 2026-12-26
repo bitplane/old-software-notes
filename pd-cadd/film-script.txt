@@ -1,0 +1,26 @@
+id	chapter	narration
+01a	The board	I've got four pots to carry from the bench. I'll cut one board that takes the lot, with a place for my hand in the middle.
+01b	The board	The pots taper. The bottom measures seventy-four across, and the lip measures a hundred. A hole seventy-six wide lets the bottom through and catches the pot below its lip.
+02a	The blank	This is P D CADD, on DOS. Under File, there's Data In. It reads a list of drawing commands. I've put the corners of the board in a file, in millimeters.
+02b	The blank	There's the blank. Two hundred and sixty square. I took eight millimeters off each end of the corners so there wouldn't be a point sticking out.
+03a	The holes	The next file puts the first hole sixty-eight from the left edge and sixty-two up from the bottom. The circle command takes a radius. Thirty-eight gives me seventy-six across.
+04a	The holes	In the Window menu, choose Copy. For a circle the window has to take in the center. Part of the circle can stick out. For a line, both ends would have to be inside.
+04b	The holes	Pick a point to copy from. At the destination prompt I'll type a hundred and twenty-four, comma zero. That's a hundred and twenty-four across and nothing up.
+04c	The holes	It asks how many copies. One puts a matching hole on the right. The two are level because I entered zero for the rise.
+05a	The holes	Now window both circles for the second row. Pick a place to copy from again. This time the move is zero across and a hundred and thirty-six up.
+05b	The holes	One copy gives me the other row. There's all four, and every hole came from the same circle.
+06a	The grip	The rectangle in the middle is the handhold. It's ninety-six long and twenty-eight wide. I'll round its corners so I can start those cuts with a drill.
+06b	The grip	In Draw, set the fillet radius to eight. Then take Fillet from the Snaps menu. Pick one side and then the other, a little way in from the corner.
+06c	The grip	Do the same at the other three corners. There's a short flat at each end, with an eight millimeter radius where it meets the long side.
+06d	The grip	I'll keep the handhold as a block. Window the whole thing and snap to a point to set it down by. I'll use the left end of the lower straight edge.
+06e	The grip	Name it HANDHOLD. Block Save writes it out under that name. Now I can put the same grip in another drawing.
+07a	Room for the rims	Put the pot rims on layer three. The blue dashed outlines show how far the pots stick out when they sit down in the holes. Each rim is a hundred across.
+08a	Room for the rims	I'll get in close between the bottom pair. Zoom Window takes two corners, just like the copy window. I set the lettering to five millimeters so the number will fit between the rims.
+08b	Room for the rims	In the Dimension menu, X-direct measures across. Right-click to snap to the facing edge of this rim, then the other one. Left-click to place the dimension.
+08c	Room for the rims	The centers are a hundred and twenty-four apart. Take off a hundred for the two half-rims. That leaves twenty-four millimeters of daylight.
+08d	Room for the rims	Back at the wide view, the rows are a hundred and thirty-six apart. There's thirty-six between the rims that way, with the twenty-eight wide grip down the middle.
+09a	The cutting view	The cross marks show where to start the hole saw. Those and the sizes go on layer two. There's the size of the board, the holes, their spacing, and the handhold.
+09b	The cutting view	Hide layer three and the blue rims and their dimension go away together. Now I can see the center marks and the edges I'll cut.
+10a	Keep the drawing	Save the drawing as POTBOARD. Then load that file again. The marks and sizes come back with it, just as I left them.
+10b	Keep the drawing	I can still show the rim layer if I need to check another set of pots. I'll put it away again and leave the cutting view up.
+10c	Keep the drawing	Four pots can go in from the top. My hand goes between the rows. Now I can lay out the board.
