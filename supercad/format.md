@@ -132,7 +132,7 @@ Zoomed in once, `strich` stopped the program for good at the fill in the outline
 
 **[checked, `symbole`]** To draw it: take the symbol's points, **mirror first, then turn**, then multiply by the scale, then add x and y. Checked by turning first and mirroring afterwards in the program: it writes a turn of 900 with the *other* mirror bit. Seen scales are 5 to 14. Words keep their size. Their starting point is turned, mirrored and scaled like any other, the letters are turned but never mirrored. Mirrored left to right, the word stood 2 dots further left than that; we don't know why.
 
-So a placed symbol is a **link**. When we deleted the symbol in the program, all its copies vanished at the next redraw. **[checked]**
+So a placed symbol is a **link**. When we deleted the symbol in the program, all its copies vanished at the next redraw. **Their records stay in the file, though**, and the layer still counts them. So a reader has to expect links to symbols that don't exist, and draw nothing there. **[checked]**
 
 ## The symbol file, `.SMD`
 
@@ -141,7 +141,7 @@ So a placed symbol is a **link**. When we deleted the symbol in the program, all
 | 0 | length in words. In a `.ZNG` it can be 0, like that of a layer |
 | 4 to 11 | 0 **[seen]** |
 | 12 | how many symbols **[checked against the samples]** |
-| 14 | the highest number given out **[seen: the same as the highest number in the file]** |
+| 14 | the highest number given out so far. It stays when that symbol is deleted **[checked with a drawing whose second symbol was deleted]** |
 | 16 to 39 | 0 **[seen]** |
 | 40 | the symbols, one after another |
 

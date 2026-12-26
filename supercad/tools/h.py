@@ -52,7 +52,8 @@ def home():
     time.sleep(.1); put(-OX,-OY); time.sleep(.1)
     save(0,0); 
 def btn(b,on): T.XTestFakeButtonEvent(d,b,on,0); X.XFlush(d)
-def press(b=1,t=.08): btn(b,1); time.sleep(t); btn(b,0); time.sleep(.08)
+HOLD=float(os.environ.get('HOLD','.08'))   # how long a click lasts. Short ones get lost now and then
+def press(b=1,t=None): time.sleep(HOLD-.08); btn(b,1); time.sleep(t or HOLD); btn(b,0); time.sleep(HOLD)
 def shot(a):
     n,*r=a.split(','); c=['import','-display',DISP,'-window','root']
     r=r or ['0','0','640','400']; c+=['-crop',f'{r[2]}x{r[3]}+{r[0]}+{r[1]}','+repage']

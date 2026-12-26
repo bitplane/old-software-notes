@@ -20,15 +20,47 @@ def lit(n):
     r=subprocess.run(['import','-display',h.DISP,'-window','root','-crop','2x14+%d+383'%(BAR[n]-11),'-colorspace','gray','-format','%[fx:mean]','info:'],capture_output=True,text=True).stdout
     return float(r or 1)<.3
 TOOLS='line rect circle ellipse kidney text filled hollow'.split()
+def grab(): return subprocess.run(['import','-display',h.DISP,'-window','root','-crop','640x400+0+0','+repage','-depth','8','gray:-'],capture_output=True).stdout
 def bar(n,w=.6):
     'a tool that is on already is left alone, because a click would turn it off'
     if n in TOOLS and lit(n): return
-    settle(.2); do('c:%d,389'%BAR[n],'w:%g'%min(w,.3)); settle()
+    settle(.2); do('m:%d,389'%BAR[n]); settle(.25); p=grab()
+    for i in (0,1,2):
+        do('c:%d,389'%BAR[n],'w:%g'%min(w,.3)); settle()
+        if grab()!=p: return
+        print('button again',n,flush=True)
+    shot('h_failed'); sys.exit('button %s does nothing'%n)
 def off():
     for n in TOOLS[:6]:
         if lit(n): do('c:%d,389'%BAR[n],'w:.6')
-def menu(m,r,w=.8): settle(.2); off(); do('i:%s,%d'%(m,r),'w:%g'%w)
-def edit(n): menu('A',8); do('k:Return','w:.5') if HELP else None; bar(n,1)
+def black(m):
+    'is this menu title black? It stays so while the command has a box open'
+    r=subprocess.run(['import','-display',h.DISP,'-window','root','-crop','40x14+%d+3'%({'F':92,'A':168,'E':262,'B':368}[m]-20),'-colorspace','gray','-format','%[fx:mean]','info:'],capture_output=True,text=True).stdout
+    return float(r or 1)<.5
+def menu(m,r,w=.8):
+    'picks a command. Where a box has to open, it looks whether one did, and picks once more if not'
+    settle(.2); off()
+    for i in (0,1,2):
+        for k in (0,1,2):          # the menu has to drop down first
+            do('m:%d,9'%({'F':92,'A':168,'E':262,'B':368}[m]),'w:.35')
+            if black(m): break
+            print('menu did not drop',m,r,flush=True); do('m:320,200','w:.4')
+        do('i:%s,%d'%(m,r),'w:%g'%w)
+        if not (m=='E' or (m,r) in (('F',2),('A',12))): return
+        settle()
+        if black(m): return
+        print('menu again',m,r,flush=True)
+    shot('h_failed'); sys.exit('menu %s %d does not open'%(m,r))
+def on(n):
+    'is this layer button black? Three columns at its left edge, which are gray on the others'
+    r=subprocess.run(['import','-display',h.DISP,'-window','root','-crop','3x14+%d+383'%(BAR[n]-9),'-colorspace','gray','-format','%[fx:mean]','info:'],capture_output=True,text=True).stdout
+    return float(r or 1)<.2
+def edit(n):
+    for i in (0,1,2):
+        menu('A',8); bar(n,1)
+        if on(n): return
+        print('layer again',n,flush=True)
+    shot('h_failed'); sys.exit('no layer '+n)
 HELP=False
 def at(*p):
     for x,y in p: do('c:%g,%g'%(x,y),'w:.15'); settle(.2)
@@ -47,7 +79,7 @@ def pick(x,y): do('c:%d,%d'%(x,y),'w:.7')
 def drag(x1,y1,x2,y2): do('g:%d,%d,%d,%d'%(x1,y1,x2,y2),'w:.8')
 def symbol(name,px,py,s='S1',grow=0):
     'what is marked becomes a symbol, put on the symbol page with its middle at px,py'
-    menu('A',12,1); do('t:'+name,'k:Return','w:1')
+    menu('A',12,1); shot('h_name'); do('t:'+name,'k:Return','w:1')
     for i in range(grow): bar('e6',.3)
     bar(s,1); bar(s,1.5) if FIRST.pop(s,0) else None
     do('m:%d,%d'%(px,py),'w:.3','c:%d,%d'%(px,py),'w:1','c:560,360,3','w:1')
@@ -80,7 +112,7 @@ def arc(tool,cx,cy,rx,ry,a,s):
 def full(tool,cx,cy,rx,ry): bar(tool,.4); at((cx,cy),(cx+rx,cy+ry)); end(cx+rx,cy+ry)
 def symbol(name,px,py,s='S1',grow=0,shots=None):
     'what is marked becomes a symbol, put on the symbol page with its middle at px,py; it stays marked in the drawing'
-    menu('A',12,1); do('t:'+name,'k:Return','w:1.5')
+    menu('A',12,1); shot('h_name'); do('t:'+name,'k:Return','w:1.5')
     for i in range(abs(grow)): bar('e6' if grow>0 else 'e7',.4)
     if shots: shot(shots+'1')
     bar(s,2); do('m:%d,%d'%(px,py),'w:.5','c:%d,%d'%(px,py),'w:1.5')

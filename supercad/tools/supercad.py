@@ -48,7 +48,7 @@ def symbols(b,bad):
         if h[0] in s: bad.append('symbol number %d twice'%h[0])
         s[h[0]]=o; i+=n
     if len(s)!=count: bad.append('%d symbols counted, %d found'%(count,len(s)))
-    if s and max(s)!=high: bad.append('highest number %d, header %d'%(max(s),high))
+    if s and max(s)>high: bad.append('highest number %d, header %d'%(max(s),high))
     return s
 def read(d,name,bad):
     out=dict(layers={},files={}); e=name.upper()[-3:]
