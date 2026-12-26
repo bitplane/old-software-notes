@@ -1,0 +1,19 @@
+# Chapter|Cue|Spoken line|Extra hold in seconds
+The old vane|01a|The windmill's tail vane got bent. I'll cut a new one out of sheet metal. The old straps will do again if I get the holes where they belong. Here's the pattern. The narrow end goes under the straps. These two pairs of holes are all that holds it. The broad end catches the wind and keeps the wheel facing into it.|1.2
+The old vane|01b|I'll draw it in m CAD one point two point five, on the Amiga. I can lay out the cut with one line and make all four holes from one circle.|0.7
+Cut the outline|02|Hold the right mouse button to get the menus. Under Options I turn on Grid Snap. I'll reckon each square as half an inch. The finished vane is fifteen inches long, so that's thirty spaces end to end. The grid stays visible while I count them.|0.5
+Cut the outline|03a|Draw, then Line. Start at the upper corner of the narrow end. The neck runs straight for seven inches. From there the edge slopes out to the broad end. I need eight inches across that end.|0.4
+Cut the outline|03b|Come down the end and work back along the other side. Leave three inches across the neck. I click the first corner to close the outline. One more click in the same place tells it I'm through.|0.7
+Make one hole|04|The work from here is down at the narrow end. Under Options, pick Zoom. Give it the corners of a box around the neck. Now there's room to see a drill hole.|0.6
+Make one hole|05|The first strap is an inch and a half in from the narrow end. Come in three spaces from the left and one space down from the top. Draw, Circle. The first click sets the center. Half a space out gives a quarter inch of radius. Click again to keep it. I set the circle by eye on this grid. The written size tells me what drill to use.|0.6
+Make a pair|06a|I'll copy this hole down to make the other one on the strap. Pick Clone and click inside the hole. The outline lit up first. A right click goes on to the hole. When the circle is pink, use the left button to take it.|0.4
+Make a pair|06b|The white copy follows the pointer. Move it down four spaces and keep it in the same column. That's two inches between centers. Set it down with a left click.|0.6
+Move both holes|07|The two holes can travel together now. Choose Group under Part. Put a box all the way around both circles. Keep that box inside the neck. It only needs to catch the two holes.|0.5
+Move both holes|08a|Pick Clone again and point at the center of the top hole. Cycle past the outline. Both holes go pink this time. One left click picks up the whole pair.|0.4
+Move both holes|08b|The other strap is three inches farther along. Move six spaces to the right and stay on the same row. Set the pair down. All four holes match the first circle.|0.9
+Mark the pattern|09|Full Plot shows the whole vane again. Then use Zoom and click twice in the same place. That backs us out one step and makes room for the notes.|0.5
+Mark the pattern|10|I'll give the middle a blue dashed line from end to end. Each row of centers is one space in from its edge. The two rows straddle the line.|0.6
+Mark the pattern|11a|Put the pen back on a solid line. Text Size takes two corners to set the size of a letter. Then Cursor puts the start of the words where I click. I'll give the pattern a name up top.|0.5
+Mark the pattern|11b|Make the letters smaller underneath. Put down the size of the vane and the neck first. Then the drill size, half an inch. The last two lines tell me where the first pair goes and how to space the rest.|0.5
+Keep the pattern|12|Take the grid out and choose Replot. Under Project, Save As puts the drawing on disk. I call it Vane. Open it again and the program fits the whole sheet, words and all.|0.6
+Keep the pattern|13|I'll mark the first pair from the narrow end, then measure three inches along for the second. Before I drill, I'll lay the old straps on the marks and check that all four holes agree.|2.0
