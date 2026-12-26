@@ -1,0 +1,28 @@
+# chapter|id|line|extra seconds
+The question|a1|The boards for a beehive box are already cut, so the width is settled. Two hundred and thirty-four millimeters inside. How many frames should hang in it?|0
+The question|a2|It depends on the gaps. A university's beekeeping page says bees leave a gap alone when it's six to nine millimeters. A narrower one gets glued shut, and a wider one gets filled with comb.|0
+The question|a3|The program is SuperCAD. It ran on the Atari S T around nineteen eighty-seven, and it's in German. It has no grid, and no place to type a measurement, so I'll need some other way to get a gap right.|0
+The box|b1|The command always comes first, and then a button at the bottom. Bildebene bearbeiten, that's edit a layer. Then B one. The box goes on this layer.|0
+The box|b2|Under Füllmuster there's hatching. That's how you show wood that's been sawed through. Two corners make a wall.|0
+The box|b3|The corner of the screen shows where the pointer is on the paper. One dot is about a third of a millimeter there, and I'm letting it stand for a whole one in the box.|0
+The box|b4|Then the lid and the floor. The bees' door is in the front, and that's cut away here.|0
+The frame|c1|The frames go on layer two. This one's a common size, twenty-seven wide and two hundred and thirty-two high. A thick bar on top, a thin one below, and a dashed line for the sheet of wax.|0
+The frame|c2|Drag across the whole thing to mark it, and pick Symbol speichern. It wants a name, and a place on the page for symbols. From here on it's one piece.|0
+The frame|c3|The second symbol is a black block, eight wide. That's my ruler. If it just fits in a gap, the gap's right.|0
+Six frames|d1|Zoom in, and the pointer moves in half steps. The block goes against the wall, and the first frame goes against the block.|0
+Six frames|d2|Zoom out, and mark the two together. They stay marked when you zoom in again. This button makes a copy, and it goes up against the first frame.|0
+Six frames|d3|Mark both pairs, and do the same twice more. That's six frames.|0
+Six frames|d4|Now look at the right wall. There's twenty-four left. That's much too wide for the bees, and another frame won't go in.|1
+The sum|e1|What if they stood closer? Seven frames take up a hundred and eighty-nine. That leaves forty-five for eight gaps, and that's under six each. They'd all get glued.|0
+The sum|e2|Or six, spread out evenly. That leaves seventy-two for seven gaps, and that's over ten each. They'd all get filled with comb.|0
+The sum|e3|So no number of frames fits this box by itself. But six of them, with seven gaps of eight, take up two hundred and eighteen. That leaves sixteen over, and sixteen is a board.|0
+The board|f1|One more block, and then the board, back on the first layer. It touches the block, and it touches the wall.|0
+The board|f2|The same rule goes for the top and the bottom. This button turns a block on its side. It fits over a frame, and it fits under one.|0
+The board|f3|The numbers for the box go on layer three, with the sums. The lines have an arrow at each end, and the text can stand on its side.|0
+The board|f4|It gets a name, and the rule for the gaps.|0
+The board|f5|And a bee, so anybody can see what the box is for.|0
+The blocks|g1|The blocks have done their job. Every copy hangs on the one on the symbol page. So take that one out, with Symbole löschen.|0
+The blocks|g2|Hide the frames, and show them again. All nine blocks are gone.|0
+The blocks|g3|Hide layer three, and the numbers are gone too. That leaves just the wood and the gaps.|0
+The blocks|h1|Save it. There's no printing in this program. The makers were going to sell that separately.|0
+The blocks|h2|So hang six frames, and nail a sixteen millimeter board inside the right wall. Then there's no gap in this box that the bees would close.|1

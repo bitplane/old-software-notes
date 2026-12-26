@@ -29,6 +29,8 @@ A tool that's on blocks the menus. Click it again to put it away. The program it
 | Bildebene laden: all buttons grey | all six layers are used |
 | Symbols missing | their symbol file isn't loaded |
 | A symbol isn't where we want it | it lands with its middle where we clicked on its page. Move it from there |
+| A menu choice or a button does nothing | the program misses one now and then. Look whether it took before the next click, or the clicks after it move things |
+| A scrap of the file box stays on the drawing | hide a layer and show it again |
 | A copy is half a dot off | the copy button moves it by 30 units, 7.5 dots. Copy and move it zoomed in. Marks stay when you zoom |
 | The program hangs when zooming in | a fill inside a dashed outline, type 5, under EmuTOS |
 | File not saved | "Eine Datei mit diesem Namen ist schon vorhanden" waits for an answer |

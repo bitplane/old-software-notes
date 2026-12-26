@@ -1,0 +1,33 @@
+# the cues of every line; read by plan2.py. S(...) is a still
+def S(ph,t,v,least=.1): return (ph,t,t,v,least)
+ME=lambda s,w,n=0: A(s,w,n,True,-.83)                       # just before the click, with the command still black
+MN,MT,NM,PT=V(4,100,0),V(4,150,0),V(5,130,90),V(4,110,55)  # the menus at the left and in the middle, the name box, the hatches
+SUM,BTN,GAP_,WALL,BOX=V(4,160,60),V(5,256,184),V(6,160,60),V(8,110,80),V(7,20,50)
+C=dict(
+a1=[('The boards','*',0,F,0),('How many','*',0,BOX,0)],
+a2=[('It depends','*',0,BOX,0),('A narrower','*',0,V(10,30,50),0)],
+a3=[S('The program',.2,F),S('It ran',.2,V(4,0,0)),S('It has',.2,F)],
+b1=[S('The command',.2,F),('Bildebene',A('layer one','m:'),ME('layer one','i:A'),MN,1.5),('Then B',ME('layer one','i:A'),E('layer one')-.05,V(5,0,184),2),S('The box',E('layer one')-.05,F)],
+b2=[('Under',B('walls'),ME('walls','i:E'),MT,1.5),(None,ME('walls','i:E'),A('walls','c:364')-.02,PT,1.5),S("That's how",A('walls','c:364')-.02,PT),('Two corners',A('walls','c:364'),E('walls'),F,3)],
+b3=[('The corner',B('pointer'),E('pointer'),V(4,160,0),1.5),S('One dot',E('pointer'),V(8,400,0)),S("and I'm",E('pointer'),F)],
+b4=[('Then the lid',B('lid and floor'),E('lid and floor'),F,4.2),S('The bees',E('lid and floor'),F)],
+c1=[('The frames',B('one frame'),A('one frame','c:430,67'),F,5),("This one's",A('one frame','c:430,67'),A('one frame','m:345'),F,2),('A thick',A('one frame','m:345'),E('one frame'),F,5)],
+c2=[('Drag',B('frame symbol'),ME('frame symbol','i:A'),MN,1.5),('It wants',ME('frame symbol','i:A'),A('frame symbol','k:Return')-.05,NM,1.5),('and a place',A('frame symbol','k:Return'),A('frame symbol','c:560')-.1,F,2),('From here',A('frame symbol','c:560')-.1,E('frame symbol'),F,2)],
+c3=[('The second',B('block symbol'),A('block symbol','g:'),F,5),("That's my",A('block symbol','g:'),A('block symbol','c:560,360')-.1,F,5),S('If it',A('block symbol','c:560,360')-.1,V(4,160,0)),(None,A('block symbol','c:560,360')-.1,E('block symbol'),F,3)],
+d1=[('Zoom in',B('first pair'),A('first pair','m:144'),F,2),('The block',A('first pair','m:144'),A('first pair','m:144',1),F,2),('and the first',A('first pair','m:144',1),E('first pair'),F,1)],
+d2=[('Zoom out',B('second pair'),A('second pair','m:368',1),F,2.5),('They stay',A('second pair','m:368',1),A('second pair','m:393'),F,2),('This button',A('second pair','m:393'),A('second pair','m:137'),BTN,1.5),('and it goes',A('second pair','m:137'),E('second pair'),F,1.5)],
+d3=[('Mark both',B('six frames'),E('six frames'),F,3.5),S("That's six",E('six frames'),F)],
+d4=[S('Now look',E('look'),F),S("There's twenty",E('look'),GAP_)],
+e1=[('What if',B('seven frames'),A('seven frames','c:360,150'),F,3),('Seven frames',A('seven frames','c:360,150'),A('seven frames','c:360,168'),F,2),('That leaves',A('seven frames','c:360,168'),E('seven frames'),F,2),S("They'd all",E('seven frames'),SUM,1.8)],
+e2=[('Or six',B('spread out'),A('spread out','c:360,222'),F,2),('That leaves',A('spread out','c:360,222'),E('spread out'),F,2),S("They'd all",E('spread out'),SUM,1.8)],
+e3=[S('So no',E('spread out'),F),('But six',B('with a board'),A('with a board','c:360,276'),F,2),('That leaves',A('with a board','c:360,276'),E('with a board'),F,2)],
+f1=[('One more',B('last block'),E('last block'),F,4),('It touches',B('board'),E('board'),F,5),S('and it touches',E('board'),WALL)],
+f2=[('The same',B('top and bottom'),A('top and bottom','m:414'),F,4),('This button',A('top and bottom','m:414'),A('top and bottom','c:20'),F,1.5),('It fits over',A('top and bottom','c:20'),A('top and bottom','c:156,303'),F,5),('and it fits',A('top and bottom','c:156,303'),E('top and bottom'),F,3)],
+f3=[('The numbers',B('sizes'),A('sizes','c:39,350'),F,5),('The lines',A('sizes','c:39,350'),A('sizes','c:213',1),F,3),('and the text',A('sizes','c:213',1),E('sizes'),F,5)],
+f4=[('It gets',B('title'),E('title'),F,5)],
+f5=[('And a bee',B('bee'),E('bee'),F,5)],
+g1=[S('The blocks',B('take the block out')+.1,F),S('Every',B('take the block out')+.1,BOX),('So take',B('take the block out')+.1,ME('take the block out','i:A'),MN,1.5),(None,ME('take the block out','i:A'),E('take the block out'),F,2)],
+g2=[('Hide',B('hide the frames'),E('show the frames'),F,3),S('All nine',E('show the frames'),BOX)],
+g3=[('Hide',B('only wood and gaps'),E('only wood and gaps'),F,3),S('That leaves',E('only wood and gaps'),V(4,0,40)),(None,B('numbers back'),E('numbers back'),F,4)],
+h1=[('Save',B('save'),A('save','i:F',0,True,-.9),V(4,0,0),1.5),("There's no",'*',0,F,0)],
+h2=[('So hang','*',0,BOX,0),('Then there',"*",0,F,2.5)])
