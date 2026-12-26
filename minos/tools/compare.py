@@ -71,15 +71,19 @@ def main(drawing, other):
         theirs = close(q for l in lines for q in l)
         print('%s: %s; %d different corners, %d outlines' % (other, ', '.join('%d x %d' % (n, k) for k, n in sorted(kinds.items())),
                                                               len(theirs), len(polys)))
-    good = False
+    good, every = False, set()
     for c in minos.File(drawing).cells:
         for el in c.tops():
             f = minos.faces(el)
             ours = close(q for rings in f for r in rings for q in r)
+            every |= ours
             if f and same(ours, theirs):
                 good = True
                 print('   the same corners as: %s; %d faces, %d outlines, volume %.3f' % (
                     minos.say(el), len(f), sum(map(len, f)), minos.measure(el)[0]))
+    if not good and same(every, theirs):
+        good = True
+        print('   the same corners as all solids, shapes and patches together')
     if not good:
         print('   NO OBJECT HAS THE SAME CORNERS')
     return not good

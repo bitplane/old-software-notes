@@ -1,0 +1,5 @@
+#!/bin/bash
+# make NAME WORDS... - restart the program, run the words, take a picture and save everything as NAME.ids
+cd ~/tmp/minos-learn; export BOX=free PATH=$HOME/tmp/minos-learn/tools:$PATH; n=$1; shift
+f=boxes/free/pfx/drive_c/work/$n.ids; [ -e $f ] && mv $f keep/old/$n.ids.$(date +%s)
+fresh || exit 1; m "$@" || exit 1; shot $n; m saveall:$n; shot $n-after; nap; ls -l $f

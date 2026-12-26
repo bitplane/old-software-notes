@@ -126,7 +126,7 @@ class File:
 
     def element(self, entry, depth, step=False):
         at, look, n, kind, cls, flags = struct.unpack_from('<2H4B', entry, 12)
-        if step and flags & 16:                       # in the steps of a solid the place of the look is out of date
+        if step and flags & 16:                       # what a solid was made from: the place of the look is out of date
             look, flags = 0, flags & ~16
         key = (at, n, kind, cls, flags, look, entry[:12] if flags & 8 else b'')
         if key in self.made:
@@ -150,7 +150,8 @@ class File:
             el.data = list(struct.iter_unpack('<3d', self.take(at, n * 24)))
         elif form == 1:                                                             # more elements
             raw = self.take(at, n * 20)
-            el.parts = [self.element(raw[20 * i:20 * i + 20], depth + 1, step or kind in SOLIDS) for i in range(n)]
+            el.parts = [self.element(raw[20 * i:20 * i + 20], depth + 1, kind in SOLIDS and i < n - 1 or step and kind == 0x21)
+                        for i in range(n)]
         elif form == 2:                                                             # bytes; class 24 is 8-byte numbers
             raw = self.take(at, n)
             el.data = struct.unpack('<%dd' % (n // 8), raw) if cls == 0x24 and n % 8 == 0 else raw
@@ -290,9 +291,10 @@ def faces(el, out=None):
         faces(el.finished, out)
     elif el.kind in (0x0a, 0x0e):
         for q in patches(el):
-            g = [[bezier([bezier(r, i / 8) for r in q.rows], j / 8) for i in range(9)] for j in range(9)]
-            out += [[[g[j][i], g[j][i + 1], g[j + 1][i + 1]]] for j in range(8) for i in range(8)]
-            out += [[[g[j][i], g[j + 1][i + 1], g[j + 1][i]]] for j in range(8) for i in range(8)]
+            a, b = 8 if len(q.rows[0]) > 2 else 1, 8 if len(q.rows) > 2 else 1        # as the program does for VRML
+            g = [[bezier([bezier(r, i / a) for r in q.rows], j / b) for i in range(a + 1)] for j in range(b + 1)]
+            out += [[[g[j][i], g[j][i + 1], g[j + 1][i + 1]]] for j in range(b) for i in range(a)]
+            out += [[[g[j][i], g[j + 1][i + 1], g[j + 1][i]]] for j in range(b) for i in range(a)]
     return out
 
 
@@ -343,7 +345,7 @@ def tops(f, cell, seen=()):
 
 # ---- picture ----------------------------------------------------------------------------------------------------
 
-CREASE = math.cos(0.4538)       # edges flatter than 26 degrees are left out, as the program does
+CREASE = math.cos(math.radians(28))     # flatter edges are left out: 26.5 degrees isn't shown on the screen, 30 is
 
 
 def edges(el, m):
@@ -367,7 +369,7 @@ def picture(f, cell, path):
     shown = [e for e in cell.tops() if e.kind in (0x11, 0x12)]
     views = shown[-1].parts if shown and shown[-1].kind == 0x12 else shown[-1:]
     four = len(views) == 4
-    W, H = 1035, 804                                                                # the drawing area of our screen
+    W, H = 1037, 791                                                                # the drawing area of our screen
     img = Image.new('RGB', (W, H), 'white')
     if not views:
         iso = [(-.7071, .7071, 0), (-.4082, -.4082, .8165), (.5774, .5774, .5774), (0, 0, 0)]
@@ -387,7 +389,7 @@ def picture(f, cell, path):
 
 
 def one(things, rows, w, h, Image, ImageDraw):
-    sx, sy = 7.55 * w / 1035, 7.9 * h / 804                                         # as measured on the screen
+    sx, sy = 7.55 * w / 1037, 7.9 * h / 791                                         # as measured on the screen
     img = Image.new('RGB', (w, h), 'white')
     g = ImageDraw.Draw(img)
     deep = {}
@@ -440,22 +442,20 @@ def one(things, rows, w, h, Image, ImageDraw):
                 else:
                     img.putpixel((x, y), colour)
 
-    solids = [(e, m) for e, m in things if e.kind in (0x14,) + SOLIDS or e.kind == 0x0c]
-    flatten = []
-    for e, m in solids:
-        flatten += [(x, m, e) for x in e.parts] if e.kind == 0x0c else [(e, m, e)]
-    for e, m, _ in flatten:
-        if not patches(e):
+    for top, m in things:                                                           # each object hides only its own lines
+        if top.kind not in (0x14, 0x0c) + SOLIDS:
+            continue
+        parts = [x for x in (top.parts if top.kind == 0x0c else [top]) if not patches(x)]
+        deep.clear()
+        for e in parts:
             for f in faces(e):
                 paint([[flat(p, m) for p in ring] for ring in f])
-    for e, m, _ in flatten:
-        if patches(e):
-            continue
-        for (a, b), ns in edges(e, m).items():
-            turn = [dot(rows[2], n if m is None else [dot(m[i], n) for i in range(3)]) for n in ns]
-            sharp = len(ns) != 2 or dot(ns[0], ns[1]) < CREASE
-            if sharp or turn[0] * turn[1] < -1e-9:
-                stroke([flat(a, m), flat(b, m)], COLOURS.get(e.colour, BLACK), True)
+        for e in parts:
+            for (a, b), ns in edges(e, m).items():
+                turn = [dot(rows[2], n if m is None else [dot(m[i], n) for i in range(3)]) for n in ns]
+                sharp = len(ns) != 2 or dot(ns[0], ns[1]) < CREASE
+                if sharp or turn[0] * turn[1] < -1e-9:
+                    stroke([flat(a, m), flat(b, m)], COLOURS.get(e.colour, BLACK), True)
     for e, m in things:
         c = COLOURS.get(e.colour, OWN.get(e.kind, BLACK)) if e.colour is not None else OWN.get(e.kind, BLACK)
         for q in patches(e):
@@ -584,7 +584,7 @@ def main(args):
         print('%s: %s, %d cell%s%s' % (path, 'library' if f.library else 'drawing', len(f.cells),
                                        's' * (len(f.cells) != 1), ', locked' if f.locked else ''))
         for c in f.cells:
-            print(' %s %s' % (c.name or '-', c.date))
+            print(' %s %s, %s' % (c.name or '-', c.date, {1: 'mm', 10: 'cm', 1000: 'm', 25.4: 'inches'}.get(c.unit, '%g mm' % c.unit)))
             for el in c.tops():
                 print('   ' + say(el))
                 if solid and (el.kind == 0x14 or el.kind in SOLIDS):

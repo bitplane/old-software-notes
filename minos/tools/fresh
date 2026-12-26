@@ -1,0 +1,5 @@
+#!/bin/bash
+# fresh - end the program and start it again, empty
+cd ~/tmp/minos-learn; export BOX=free PATH=$HOME/tmp/minos-learn/tools:$PATH
+wake; stop; echo $(( $(date +%s) - $(date -u -d "1999-06-01 09:00" +%s) )) > shift; BOOT=1 timeout 60 startd "C:\Program Files\Minos" mfw.exe
+for i in $(seq 60); do DISPLAY=:641 xdotool search --onlyvisible --name "^MINOS" >/dev/null 2>&1 && break; sleep .5; done; sleep 2; DISPLAY=:641 xdotool search --onlyvisible --name "^MINOS" >/dev/null || { echo "did not start" >&2; exit 1; }
