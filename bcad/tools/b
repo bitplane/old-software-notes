@@ -1,0 +1,5 @@
+#!/bin/bash
+# b SHOTS WORDS... - on the laptop: wakes the PC, does the words, freezes it, fetches the pictures (comma list) as one sheet now.png
+S=$1; shift; Q=""; for a in "$@"; do Q="$Q $(printf %q "$a")"; done
+rsync -q -e "ssh -q" ~/tmp/bcad-learn/bc.py EMU_HOST:tmp/bcad-learn/tools/bc.py
+ssh -q EMU_HOST "cd ~/tmp/bcad-learn; exec 8>busy.lock; flock -n 8 || { echo BUSY >&2; exit 1; }; tools/pc wake; python3 tools/bc.py $Q; tools/pc nap; cd shots; montage $(for n in ${S//,/ }; do echo -n "$n.png "; done) -tile ${COL:-2}x -geometry ${G:-960x720}+4+4 -filter point png:- " > ~/tmp/bcad-learn/now.png

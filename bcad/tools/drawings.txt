@@ -1,0 +1,82 @@
+# name | words for bc.py. run.sh empties the drawing before, and saves it as BDF, DXF and PCX after.
+# Not made this way: PLATE (practice.txt), MACROIN, HOOK, HOOK2, DXFIN1 to 6 and TWICE. See how-to.md.
+empty | 
+line | T:p,1 P:4,1,1 "l:100 100" "l:250 160"
+linerev | T:p,1 P:4,1,1 "l:250 160" "l:100 100"
+linered | T:p,1 P:4,1,1 C:1 "l:100 100" "l:250 160"
+linedash | T:p,1 P:4,1,1 Y:2 "l:100 100" "l:250 160"
+linewall | T:v,6 k:End k:Return w:.4 l:walls w:.4 k:Down k:Return w:.4 100,143 w:.4 100,162 w:.5 E E T:p,1 P:4,1,1 "l:100 100" "l:250 160"
+frac | T:p,1 P:4,1,1 "l:0.123456 -7.5" "l:345.678 300.015625"
+colors | T:p,1 P:4,1,1 C:1 "l:50 60" "l:170 70" C:2 "l:50 80" "l:180 90" C:3 "l:50 100" "l:190 110" C:4 "l:50 120" "l:200 130" C:5 "l:50 140" "l:210 150" C:6 "l:50 160" "l:220 170" C:7 "l:50 180" "l:230 190" C:8 "l:50 200" "l:240 210" C:9 "l:50 220" "l:250 230" C:10 "l:50 240" "l:260 250" C:11 "l:50 260" "l:270 270" C:12 "l:50 280" "l:280 290" C:13 "l:50 300" "l:290 310" C:14 "l:50 320" "l:300 330"
+ltypes | T:p,1 P:4,1,1 Y:1 "l:50 60" "l:350 70" Y:2 "l:50 80" "l:360 90" Y:3 "l:50 100" "l:370 110" Y:4 "l:50 120" "l:380 130" Y:5 "l:50 140" "l:390 150" E E T:p,2 P:5,1,1 Y:3 "l:150 280" "l:60"
+layers | T:p,1 P:4,1,1 "l:100 100" "l:250 160" E E T:v,6 k:End k:Return w:.4 l:walls w:.4 k:Down k:Return w:.4 100,143 w:.4 100,162 w:.5 E E T:p,2 P:5,1,1 "l:300 200" "l:40" E E T:v,6 k:End k:Return w:.4 "l:roof and gutter" w:.4 k:Down k:Down k:Return w:.4 100,143 w:.4 100,162 w:.5 E E T:p,5 "l:400 100" "l:460 180"
+circle1 | T:p,2 P:5,1,1 "l:200 150" "l:50"
+circle2 | T:p,2 P:5,1,2 "l:200 150" "l:230 190"
+circle3 | T:p,2 P:5,1,3 "l:230 190" "l:200 150"
+circle4 | T:p,2 P:5,1,4 "l:150 150" "l:250 150"
+circle5 | T:p,2 P:5,1,5 "l:250 150" "l:200 200" "l:150 150"
+arc1 | T:p,3 P:3,1,1 "l:250 150" "l:150 150" "l:200 200"
+arc2 | T:p,3 P:3,1,2 "l:250 150" "l:200 200" "l:150 150"
+arc3 | T:p,3 P:3,1,3 "l:200 150" "l:250 150" "l:75"
+poly | T:p,4 "l:100 100" "l:150 160" "l:220 120" "l:300 200" "l:380 90"
+polyshut | T:p,4 "l:100 100" "l:150 160" "l:220 120" "l:100 100"
+spline | T:p,4 "l:100 100" "l:150 160" "l:220 120" "l:300 200" "l:380 90" E E T:h,10 "l:125 130" w:.5 p:5,1,4 w:.6 k:Escape
+unspline | T:p,4 "l:100 100" "l:150 160" "l:220 120" "l:300 200" "l:380 90" E E T:h,10 "l:125 130" w:.5 p:5,1,4 w:.6 p:5,1,5 w:.6 k:Escape
+box | T:p,5 "l:100 100" "l:190 160"
+boxrev | T:p,5 "l:190 160" "l:100 100"
+hex | T:p,8 "l:250 200" "l:80"
+crossmid | T:p,2 P:5,1,1 C:3 "l:200 150" "l:50" E E T:p,1 P:4,1,4 w:.3 "l:250 150" w:.4 "l:60" w:.4
+parallel | T:p,1 P:4,1,1 "l:100 100" "l:250 160" w:.3 P:4,1,2 "l:175 130" w:.4 "l:175 200" w:.4 "l:300 250" w:.4
+perp | T:p,1 P:4,1,1 "l:100 100" "l:250 160" w:.3 P:4,1,3 "l:175 130" w:.4 "l:120 220" w:.4 "l:300 250" w:.4
+text | T:p,6 P:4,1,1 w:.3 "l:10 10" w:.3 P:4,1,3 w:.3 "l:0" w:.3 P:4,1,4 w:.3 "l:0" w:.3 c:120,130 w:.2 "l:Gate 12" w:.4 E E
+textbig | T:p,6 P:4,1,1 w:.3 "l:16 24" w:.3 P:4,1,3 w:.3 "l:0" w:.3 P:4,1,4 w:.3 "l:0" w:.3 c:120,130 w:.2 "l:Gate 12" w:.4 E E
+textang | T:p,6 P:4,1,1 w:.3 "l:10 10" w:.3 P:4,1,3 w:.3 "l:30" w:.3 P:4,1,4 w:.3 "l:0" w:.3 c:120,130 w:.2 "l:Gate 12" w:.4 E E
+textslan | T:p,6 P:4,1,1 w:.3 "l:10 10" w:.3 P:4,1,3 w:.3 "l:0" w:.3 P:4,1,4 w:.3 "l:15" w:.3 c:120,130 w:.2 "l:Gate 12" w:.4 E E
+textred | T:p,6 P:4,1,1 w:.3 "l:10 10" w:.3 P:4,1,3 w:.3 "l:0" w:.3 P:4,1,4 w:.3 "l:0" w:.3 C:1 c:120,130 w:.2 "l:Gate 12" w:.4 E E
+textline | T:p,6 P:4,1,1 w:.3 "l:10 10" w:.3 P:4,1,3 w:.3 "l:0" w:.3 P:4,1,4 w:.3 "l:0" w:.3 c:120,130 w:.2 "l:Gate 12" w:.4 "l:shut at 7 pm" w:.4 E E
+hatch | T:p,7 P:6,2,1 w:.4 k:BackSpace k:BackSpace k:BackSpace k:BackSpace "l:45" w:.3 P:6,2,2 w:.4 k:BackSpace k:BackSpace k:BackSpace k:BackSpace "l:4" w:.3 P:6,2,3 w:.3 "l:100 100" "l:200 110" "l:210 160" "l:110 170" k:Escape w:.6 k:y w:.8 E E
+hatchang | T:p,7 P:6,2,1 w:.4 k:BackSpace k:BackSpace k:BackSpace k:BackSpace "l:60" w:.3 P:6,2,2 w:.4 k:BackSpace k:BackSpace k:BackSpace k:BackSpace "l:4" w:.3 P:6,2,3 w:.3 "l:100 100" "l:200 110" "l:210 160" "l:110 170" k:Escape w:.6 k:y w:.8 E E
+hatchstp | T:p,7 P:6,2,1 w:.4 k:BackSpace k:BackSpace k:BackSpace k:BackSpace "l:45" w:.3 P:6,2,2 w:.4 k:BackSpace k:BackSpace k:BackSpace k:BackSpace "l:9" w:.3 P:6,2,3 w:.3 "l:100 100" "l:200 110" "l:210 160" "l:110 170" k:Escape w:.6 k:y w:.8 E E
+hatches1 | T:p,7 P:6,2,1 w:.4 k:BackSpace k:BackSpace k:BackSpace k:BackSpace "l:45" w:.3 P:6,2,2 w:.4 k:BackSpace k:BackSpace k:BackSpace k:BackSpace "l:4" w:.3 P:6,2,3 w:.3 "l:60 60" "l:160 70" "l:170 120" "l:70 130" k:Escape w:.6 k:y w:.8 E E T:p,7  P:6,2,4 w:.3 "l:230 60" "l:330 70" "l:340 120" "l:240 130" k:Escape w:.6 k:y w:.8 E E T:p,7  P:6,2,5 w:.3 "l:400 60" "l:500 70" "l:510 120" "l:410 130" k:Escape w:.6 k:y w:.8 E E T:p,7  P:6,2,6 w:.3 "l:60 170" "l:160 180" "l:170 230" "l:70 240" k:Escape w:.6 k:y w:.8 E E T:p,7  P:6,2,7 w:.3 "l:230 170" "l:330 180" "l:340 230" "l:240 240" k:Escape w:.6 k:y w:.8 E E
+hatches2 | T:p,7 P:6,2,1 w:.4 k:BackSpace k:BackSpace k:BackSpace k:BackSpace "l:45" w:.3 P:6,2,2 w:.4 k:BackSpace k:BackSpace k:BackSpace k:BackSpace "l:4" w:.3 P:6,2,8 w:.3 "l:60 60" "l:160 70" "l:170 120" "l:70 130" k:Escape w:.6 k:y w:.8 E E T:p,7  P:6,2,9 w:.3 "l:230 60" "l:330 70" "l:340 120" "l:240 130" k:Escape w:.6 k:y w:.8 E E T:p,7  P:6,2,10 w:.3 "l:400 60" "l:500 70" "l:510 120" "l:410 130" k:Escape w:.6 k:y w:.8 E E T:p,7  P:6,2,11 w:.3 "l:60 170" "l:160 180" "l:170 230" "l:70 240" k:Escape w:.6 k:y w:.8 E E T:p,7  P:6,2,12 w:.3 "l:230 170" "l:330 180" "l:340 230" "l:240 240" k:Escape w:.6 k:y w:.8 E E
+dimhor | T:m,1 "l:100 150" "l:220 180" k:Return w:.3 k:Return w:.3 k:Return w:.3 "l:150 110"
+dimtol | T:m,1 "l:100 150" "l:220 180" k:Return w:.3 "l:+0.3" "l:-0.1" "l:150 110"
+dimedit | T:m,1 "l:100 150" "l:220 180" k:BackSpace k:BackSpace k:BackSpace "l:about 12" w:.3 k:Return w:.3 k:Return w:.3 "l:150 110"
+dimver | T:m,2 "l:100 150" "l:220 180" k:Return w:.3 k:Return w:.3 k:Return w:.3 "l:260 165"
+dimslope | T:m,3 "l:100 150" "l:220 180" k:Return w:.3 k:Return w:.3 k:Return w:.3 "l:150 200"
+dimdia | T:p,2 P:5,1,1 "l:200 200" "l:50" E E T:m,7 "l:250 200" k:Return w:.3 k:Return w:.3 k:Return w:.3 "l:330 270"
+dimrad | T:p,2 P:5,1,1 "l:200 200" "l:50" E E T:m,8 "l:250 200" k:Return w:.3 k:Return w:.3 k:Return w:.3 "l:330 270"
+dimrad9 | T:p,2 P:5,1,1 "l:200 200" "l:50" E E T:m,9 "l:250 200" k:Return w:.3 k:Return w:.3 k:Return w:.3 "l:330 270"
+dimang | T:p,1 P:4,1,1 "l:100 100" "l:250 120" "l:100 100" "l:200 220" E E T:m,10 "l:100 100" "l:250 120" "l:200 220" w:.4 k:Return w:.4 k:Return w:.3 k:Return w:.3 "l:210 170"
+dimangl | T:p,1 P:4,1,1 "l:100 100" "l:250 120" "l:130 150" "l:200 220" E E T:m,11 "l:100 100" "l:250 120" "l:130 150" "l:200 220" w:.4 k:Return w:.4 k:Return w:.3 k:Return w:.3 "l:240 180"
+arrows | T:m,4 "l:100 100" "l:200 120" E E T:m,5 "l:100 150" "l:200 170" E E T:m,6 "l:100 200" "l:200 220"
+part | T:p,4 "l:100 100" "l:100 180" "l:130 180" "l:130 120" "l:170 110" "l:100 100" E E T:p,2 P:5,1,1 "l:150 150" "l:15" E E
+moved | T:p,4 "l:100 100" "l:100 180" "l:130 180" "l:130 120" "l:170 110" "l:100 100" E E T:p,2 P:5,1,1 "l:150 150" "l:15" E E T:h,1 "l:100 140" "l:165 150" w:.3 E E T:h,4 "l:100 100" "l:250 130" w:.4 k:y w:.4
+copied | T:p,4 "l:100 100" "l:100 180" "l:130 180" "l:130 120" "l:170 110" "l:100 100" E E T:p,2 P:5,1,1 "l:150 150" "l:15" E E T:h,1 "l:100 140" "l:165 150" w:.3 E E T:h,5 "l:100 100" "l:250 130" w:.4 k:y w:.4
+mirror | T:p,4 "l:100 100" "l:100 180" "l:130 180" "l:130 120" "l:170 110" "l:100 100" E E T:p,2 P:5,1,1 "l:150 150" "l:15" E E T:h,1 "l:100 140" "l:165 150" w:.3 E E T:h,7 "l:200 90" "l:210 200" w:.4 k:n w:.4
+mirrdel | T:p,4 "l:100 100" "l:100 180" "l:130 180" "l:130 120" "l:170 110" "l:100 100" E E T:p,2 P:5,1,1 "l:150 150" "l:15" E E T:h,1 "l:100 140" "l:165 150" w:.3 E E T:h,7 "l:200 90" "l:210 200" w:.4 k:y w:.4
+turned | T:p,4 "l:100 100" "l:100 180" "l:130 180" "l:130 120" "l:170 110" "l:100 100" E E T:p,2 P:5,1,1 "l:150 150" "l:15" E E T:h,1 "l:100 140" "l:165 150" w:.3 E E T:h,8 "l:100 100" "l:200 100" w:.4 "l:30" w:.4 k:y w:.4
+larger | T:p,4 "l:100 100" "l:100 180" "l:130 180" "l:130 120" "l:170 110" "l:100 100" E E T:p,2 P:5,1,1 "l:150 150" "l:15" E E T:h,1 "l:100 140" "l:165 150" w:.3 E E T:h,9 "l:100 100" "l:200 200" "l:1.5 1.5" w:.5 k:y w:.4
+wider | T:p,4 "l:100 100" "l:100 180" "l:130 180" "l:130 120" "l:170 110" "l:100 100" E E T:p,2 P:5,1,1 "l:150 150" "l:15" E E T:h,1 "l:100 140" "l:165 150" w:.3 E E T:h,9 "l:100 100" "l:200 200" "l:1.5 0.75" w:.5 k:y w:.4
+erased | T:p,4 "l:100 100" "l:100 180" "l:130 180" "l:130 120" "l:170 110" "l:100 100" E E T:p,2 P:5,1,1 "l:150 150" "l:15" E E T:h,1 "l:165 150" w:.3 E E T:h,3 w:.4 k:y w:.4
+recolor | T:p,4 "l:100 100" "l:100 180" "l:130 180" "l:130 120" "l:170 110" "l:100 100" E E T:p,2 P:5,1,1 "l:150 150" "l:15" E E T:h,1 "l:100 140" "l:165 150" w:.3 E E T:h,13 w:.5 105,220 w:.5 k:y w:.4
+reline | T:p,4 "l:100 100" "l:100 180" "l:130 180" "l:130 120" "l:170 110" "l:100 100" E E T:p,2 P:5,1,1 "l:150 150" "l:15" E E T:h,1 "l:100 140" "l:165 150" w:.3 E E T:h,14 w:.5 48,235 w:.5 k:y w:.4
+relayer | T:p,4 "l:100 100" "l:100 180" "l:130 180" "l:130 120" "l:170 110" "l:100 100" E E T:p,2 P:5,1,1 "l:150 150" "l:15" E E T:h,1 "l:100 140" "l:165 150" w:.3 E E T:h,15 w:.5 k:End k:Return w:.4 "l:walls" w:.4 k:Down k:Return w:.4 k:y w:.4
+ptmove | T:p,4 "l:100 100" "l:100 180" "l:130 180" "l:130 120" "l:170 110" "l:100 100" E E T:p,2 P:5,1,1 "l:150 150" "l:15" E E T:h,10 "l:100 140" w:.5 p:5,1,1 w:.3 "l:170 110" w:.3 "l:200 90" w:.4 k:Escape
+ptadd | T:p,4 "l:100 100" "l:100 180" "l:130 180" "l:130 120" "l:170 110" "l:100 100" E E T:p,2 P:5,1,1 "l:150 150" "l:15" E E T:h,10 "l:100 140" w:.5 p:5,1,2 w:.3 g:100,140 w:.3 R w:.3 "l:80 140" w:.4 k:Escape
+ptgone | T:p,4 "l:100 100" "l:100 180" "l:130 180" "l:130 120" "l:170 110" "l:100 100" E E T:p,2 P:5,1,1 "l:150 150" "l:15" E E T:h,10 "l:100 140" w:.5 p:5,1,3 w:.3 g:130,120 w:.3 L w:.4 k:y w:.4 k:Escape
+cut | T:p,1 P:4,1,1 "l:100 100" "l:300 180" E E T:p,9 "l:150 120" w:.3 "l:200 140" w:.4
+group | T:p,4 "l:100 100" "l:100 180" "l:130 180" "l:130 120" "l:170 110" "l:100 100" E E T:p,2 P:5,1,1 "l:150 150" "l:15" E E T:h,1 "l:100 140" "l:165 150" w:.3 E E T:h,11 w:.4 k:y w:.4
+grpred | T:p,4 "l:100 100" "l:100 180" "l:130 180" "l:130 120" "l:170 110" "l:100 100" E E T:p,2 P:5,1,1 "l:150 150" "l:15" E E T:h,1 "l:100 140" "l:165 150" w:.3 E E T:h,11 w:.4 k:y w:.4 E E T:h,1 "l:100 140" w:.3 E E T:h,13 w:.5 15,220 w:.5 k:y w:.4
+ungroup | T:p,4 "l:100 100" "l:100 180" "l:130 180" "l:130 120" "l:170 110" "l:100 100" E E T:p,2 P:5,1,1 "l:150 150" "l:15" E E T:h,1 "l:100 140" "l:165 150" w:.3 E E T:h,11 w:.4 k:y w:.4 E E T:h,1 "l:100 140" w:.3 E E T:h,12 w:.4 k:y w:.4
+grpgrp | T:p,4 "l:100 100" "l:100 180" "l:130 180" "l:130 120" "l:170 110" "l:100 100" E E T:p,2 P:5,1,1 "l:150 150" "l:15" E E T:h,1 "l:100 140" "l:165 150" w:.3 E E T:h,11 w:.4 k:y w:.4 E E T:p,1 P:4,1,1 "l:200 100" "l:260 130" E E T:h,1 "l:100 140" "l:230 115" w:.3 E E T:h,11 w:.4 k:y w:.4
+textturn | T:p,6 P:4,1,1 w:.3 "l:10 10" w:.3 P:4,1,3 w:.3 "l:0" w:.3 P:4,1,4 w:.3 "l:0" w:.3 c:120,130 w:.2 "l:Gate 12" w:.4 E E T:h,1 "l:120 130" w:.3 E E T:h,8 "l:120 130" "l:200 130" "l:30" w:.4 k:y w:.4
+textmirr | T:p,6 P:4,1,1 w:.3 "l:10 10" w:.3 P:4,1,3 w:.3 "l:0" w:.3 P:4,1,4 w:.3 "l:0" w:.3 c:120,130 w:.2 "l:Gate 12" w:.4 E E T:h,1 "l:120 130" w:.3 E E T:h,7 "l:200 90" "l:210 200" w:.4 k:y w:.4
+textwide | T:p,6 P:4,1,1 w:.3 "l:10 10" w:.3 P:4,1,3 w:.3 "l:0" w:.3 P:4,1,4 w:.3 "l:0" w:.3 c:120,130 w:.2 "l:Gate 12" w:.4 E E T:h,1 "l:120 130" w:.3 E E T:h,9 "l:120 130" "l:200 200" "l:2 0.5" w:.4 k:y w:.4
+arcwide | T:p,3 P:3,1,1 "l:250 150" "l:150 150" "l:200 200" E E T:h,1 "l:200 200" w:.3 E E T:h,9 "l:200 150" "l:300 250" "l:2 0.5" w:.4 k:y w:.4
+hatchmov | T:p,7 P:6,2,1 w:.4 k:BackSpace k:BackSpace k:BackSpace k:BackSpace "l:45" w:.3 P:6,2,2 w:.4 k:BackSpace k:BackSpace k:BackSpace k:BackSpace "l:9" w:.3 P:6,2,3 w:.3 "l:100 100" "l:200 110" "l:210 160" "l:110 170" k:Escape w:.6 k:y w:.8 E E T:h,1 "l:105 135" w:.4 E E T:h,4 "l:100 100" "l:250 130" w:.4 k:y w:.4
+layoff | T:p,1 P:4,1,1 "l:100 100" "l:250 160" E E T:v,6 k:End k:Return w:.4 l:walls w:.4 k:Down k:Return w:.4 100,143 w:.4 100,162 w:.5 E E T:p,2 P:5,1,1 "l:300 200" "l:40" E E T:v,6 k:Return w:.4 100,143 w:.4 100,162 w:.5 E E T:v,6 k:Down k:Return w:.4 100,143 w:.4 100,123 w:.5 E E
+inches | T:v,11 w:.5 196,205 w:.5 62,283 w:.4 E E T:p,1 P:4,1,1 "l:4 4" "l:10 6.5" w:.3 E E T:v,11 w:.5 196,205 w:.5 62,283 w:.4 E E
+dash12 | T:v,12 w:.5 196,185 w:.4 l:12 w:.4 196,264 w:.4 l:2 w:.4 63,302 w:.4 E E T:p,1 P:4,1,1 Y:2 "l:100 100" "l:250 160" E E T:v,12 w:.5 196,185 w:.4 l:5 w:.4 196,264 w:.4 l:3 w:.4 63,302 w:.4 E E
+dimansi | T:m,12 w:.5 206,190 w:.4 l:3 w:.4 206,229 w:.4 l:5 w:.4 206,268 w:.4 l:4.5 w:.4 206,307 w:.4 116,292 w:.4 206,346 w:.4 296,331 w:.4 206,385 w:.4 65,424 w:.4 E E T:m,1 "l:100 150" "l:220 180" k:Return w:.3 k:Return w:.3 k:Return w:.3 "l:150 110" E E T:m,2 "l:100 150" "l:220 180" k:Return w:.3 k:Return w:.3 k:Return w:.3 "l:260 165" E E T:m,3 "l:100 150" "l:220 180" k:Return w:.3 k:Return w:.3 k:Return w:.3 "l:150 200" E E T:m,12 w:.5 206,190 w:.4 l:3 w:.4 206,229 w:.4 l:5 w:.4 206,268 w:.4 l:4.5 w:.4 206,307 w:.4 116,292 w:.4 206,346 w:.4 296,331 w:.4 206,385 w:.4 65,424 w:.4 E E
+dimbig | T:m,12 w:.5 206,190 w:.4 l:6 w:.4 206,229 w:.4 l:9 w:.4 206,268 w:.4 l:8 w:.4 206,307 w:.4 176,292 w:.4 206,346 w:.4 146,331 w:.4 65,424 w:.4 E E T:m,1 "l:100 150" "l:220 180" k:Return w:.3 k:Return w:.3 k:Return w:.3 "l:150 110" E E T:m,12 w:.5 206,190 w:.4 l:3 w:.4 206,229 w:.4 l:5 w:.4 206,268 w:.4 l:4.5 w:.4 206,307 w:.4 116,292 w:.4 206,346 w:.4 296,331 w:.4 65,424 w:.4 E E

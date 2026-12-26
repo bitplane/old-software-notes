@@ -1,0 +1,20 @@
+#!/bin/bash
+# pc - on the machine with the emulator: one DOS PC on the hidden display :611, C: = ~/tmp/bcad-learn/c. Nothing else is mounted.
+#   pc start [MINUTES] "cmd;cmd"   pc stop   pc nap   pc wake   pc shot NAME [WxH+X+Y]   pc state
+W=$HOME/tmp/bcad-learn; cd $W; export DISPLAY=:611
+alive(){ p=$(cat dos.pid 2>/dev/null); [ "$p" ] && grep -q dosbox /proc/$p/comm 2>/dev/null; }
+case $1 in
+start) . tools/hidden-display.sh; export DISPLAY=:611
+  alive && { echo "already running"; exit 1; }
+  if ! xdpyinfo -display :611 >/dev/null 2>&1; then nice setsid Xvfb :611 -screen 0 1440x960x24 </dev/null >xvfb.log 2>&1 & echo $! > x.pid; fi
+  hidden_ready 611 || exit 1
+  M=${2:-60}; A=(); IFS=";" read -ra C <<< "$3"; for c in "${C[@]}"; do A+=(-c "$c"); done
+  nice setsid dosbox-x -conf $W/tools/dc.conf -set "sdl usescancodes=true" -set "sdl autolock=true" -set "sdl mouse_emulation=locked" -set "cpu cycles=fixed ${CYCLES:-25000}" -c "mount c $W/c" -c "c:" "${A[@]}" </dev/null >dosbox.log 2>&1 & echo $! > dos.pid
+  p=$(cat dos.pid); ( setsid bash -c "for i in \$(seq $M); do sleep 60; kill -0 $p 2>/dev/null || exit; done; kill -CONT $p; kill $p; sleep 2; kill -9 $p" </dev/null >/dev/null 2>&1 & )
+  sleep 6; w=$(xdotool search --onlyvisible --name "DOS|dosbox" | tail -1); [ "$w" ] && { xdotool windowmove $w 0 0; xdotool windowfocus $w; }; alive && echo running;;
+stop) alive && { kill -CONT $p; kill $p; sleep 1; kill -9 $p 2>/dev/null; }; : > dos.pid; x=$(cat x.pid 2>/dev/null); [ "$x" ] && grep -q Xvfb /proc/$x/comm 2>/dev/null && kill $x; : > x.pid;;
+nap) alive && kill -STOP $p;;
+wake) alive && kill -CONT $p;;
+shot) import -window root ${3:+-crop $3 +repage} shots/$2.png;;
+state) alive && ps -o pid,stat,pcpu,etime,args -p $p || echo "not running";;
+esac
