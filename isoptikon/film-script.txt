@@ -1,0 +1,27 @@
+# chapter|id|line|extra seconds
+Plate|a01|The end of a treadle rod has to swing through a flat guard. I'm laying out the hole for its pin. How wide does the slot need to be?|0
+Plate|a02|This is Isoptikon, version two, from nineteen ninety-nine. I start in Drawing Sheet and set the room I need for the layout.|0
+Plate|a03|The sheet has an origin and axes. I'm using one drawing unit for every ten millimeters of this plate. The pointer's place is down in the right corner.|0
+Plate|a04|Under Parallelograms there's an upright rectangle. Drag from one corner to the other. This plate is a hundred thirty millimeters wide by ninety high.|0
+Plate|a05|Each corner gets a mounting hole six millimeters across. With the circle tool, start at the center and drag out three millimeters.|0
+Plate|a06|The centers are ten millimeters in from both edges. I can set a different line width for the work that's going to stay on the plate.|0
+Sweep|b01|The rod swings about this pivot behind the plate. Its end pin is fifty millimeters from that pivot, whichever way the rod points.|0
+Sweep|b02|Here's the rod at its low stop. The pin is forty millimeters to the right of the pivot, and thirty down.|0
+Sweep|b03|Then the rod comes level. At that point the pin gets as far to the right as it can go, the full fifty.|0
+Sweep|b04|At the upper stop it's forty over again, and thirty up. These thin lines are three positions of the same rod.|0
+Sweep|b05|I'll draw the end pin at each of those positions. It's eight millimeters across. The small circles show how much room it takes at those three places.|0
+Sweep|b06|Now go to Drawing, Circles, and down to the circle through three points. The three centers tell it where the circle has to run.|0
+Sweep|b07|Drag from the lower center to the middle one. Start a fresh drag nearby and let go at the upper center. The whole circle comes up.|0
+Sweep|b08|Double-click the circle with the arrow. The radius is the line called segment zero. It reads five units, or fifty millimeters. Its center falls on the pivot we drew.|0
+Sweep|b09|I'll take out the full circle and keep just the part from stop to stop. For an arc, set the center and where it starts, then drag to where it ends.|0
+Slot|c01|That arc is the path of the pin's center. The cut has to reach four millimeters to either side for the pin, and one more for room.|0
+Slot|c02|So the inside edge goes on a radius of forty-five millimeters. I use the same pivot and stop directions. Only the reach of the arc changes.|0
+Slot|c03|The other edge goes fifty-five out. Run it between those same two directions, so both edges end at the same place along the swing.|0
+Slot|c04|For the top end use Arc one-eighty. Drag between the two edges. That gives a half circle with a five millimeter radius around the pin.|0
+Slot|c05|Drag across the bottom in the other direction, so the round goes out past the stop. The two caps close the slot.|0
+Slot|c06|I'll take away the middle pin circle. That gives me a clear place to mark the width across the slot, where the rod is level.|0
+Answer|d01|Here's the width line, straight across the slot where the rod is level. It reaches from the inside edge to the outside edge.|0
+Answer|d02|I mark both ends with short strokes, then drag a text box out to the right. I use a larger type size, so the whole number is easy to read.|0
+Answer|d03|Ten millimeters across. With the eight millimeter pin, that leaves one millimeter on each side. I put the part name over by the pivot.|0
+Answer|d04|Here's the whole plate, with its four mounting holes. The thin lines locate the pivot and the two stops that the slot was laid out from.|0
+Answer|d05|Save it as Treadle Guard. The drawing now gives the two curves to cut, the rounded ends, and the width to check between them.|0
