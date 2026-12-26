@@ -1,0 +1,34 @@
+# chapter|id|line|extra seconds
+The job|a1|I need two hooks to hang a ladder flat along a wall. If I set the rail too close, there won't be room for my hand behind it.|0.6
+The job|a2|I'll draw one hook from the side, then lay out the face of its mounting plate. This is b CAD one point oh oh, for DOS, from nineteen ninety-three.|0.5
+The sheet|b1|Click New and place the window anywhere there's room. The square button in the top right opens it all the way. Now there's room for both views.|0.8
+The sheet|b2|The monitor has the view tools. The magnifier takes two corners. I'll type those in millimeters, with the horizontal number first and a space before the height.|0.6
+Wall and hook|c1|The pencil is for drawing. Pick Box and give it two opposite corners. The first box is the wall. Its right edge is where I'll measure from.|0.5
+Wall and hook|c2|Set a second box against that edge. This one goes from forty-five to fifty-five. It's the plate that will be fastened to the wall, and it takes ten millimeters out of the gap.|0.5
+Wall and hook|c3|The arm takes a polyline. It keeps drawing from the last point. Start at the underside, go out to the end, and come up to make the lip.|0.4
+Wall and hook|c31|If I forget what a tool is asking for, F one opens its help. Escape closes the help, and the tool is still ready for the next point.|0.5
+Wall and hook|c4|Come back along the ledge that carries the ladder. I'll put a short step in it, so when the ladder is seated the rail can't slide back toward the wall.|0.5
+Wall and hook|c41|Across the step, down, and back to the plate. Type the first corner again to close the shape, then press Escape. The rail can still come out from above.|0.6
+Wall and hook|c5|The rail sits on the ledge. Give it a box of its own. While Box is active, F two brings up the colors. I'll pick cyan for the rail.|0.5
+Wall and hook|c6|The left face of the rail goes at a hundred and fifteen. I can lower the rail past the lip, then reach behind it to lift it back out.|0.6
+Hatching|d1|The side view is a cut through the hook and the wall. Open Hatching under the pencil and press F ten. There are several patterns and a place to set the spacing.|0.5
+Hatching|d2|I'll use slanted lines and set the spacing to six millimeters. Pick a point on the closed wall outline, press Escape, and answer Yes to fill it.|0.6
+Hatching|d3|The same pattern at four millimeters goes in the steel. A single pick takes the plate outline. Escape ends the selection so it can fill.|0.5
+Hatching|d4|Do the arm separately, with the same setting. The strokes stop at the lip and around the stop. I'll leave the ladder rail clear so its edges stay easy to pick out.|0.6
+The plate face|e1|The right-hand view is the plate seen square on. I use the same top and bottom levels as the side view. This is where the bolt holes go.|0.5
+The plate face|e2|Pick Circle and press F ten. The first choice takes the center and radius. The lower hole has a radius of five, which gives a ten millimeter hole.|0.5
+The plate face|e3|To copy that hole, use the hammer. Mark the circle by a point on its rim. It turns gray, and the mark stays after you leave the tool.|0.5
+The plate face|e4|Choose Copy. Give the center of the marked hole as the first point, then give the center of the upper hole. That moves the copy eighty-eight millimeters straight up.|0.6
+The plate face|e5|Clear the marks with the second hammer button. Open the Line tool again. F three brings up the line types, and the third choice is a center line.|0.5
+The plate face|e51|Run one center line through both holes and add the two short crosses through their centers. Then set the line type back to continuous for the next solid edge.|0.5
+Clearance|f1|The caliper opens the dimension tools. Pick the horizontal one. The wall face is at forty-five and the near side of the rail is at a hundred and fifteen.|0.5
+Clearance|f2|It offers seventy. Return accepts the number, and two more Returns leave the tolerances empty. Give it a point above the drawing to place the dimension.|0.5
+Clearance|f3|Measure again from the front of the plate. That leaves sixty millimeters at the tight spot. I've allowed fifty-five for the hand, so there's five millimeters left.|0.7
+Clearance|f4|The bottom dimension goes from the wall face to the far edge of the lip. It shows how much space the whole hook takes up in front of the wall.|0.5
+Clearance|f5|The upright dimension gives the pitch between the bolt holes. It takes two points like the horizontal one, only now I'll put the arrows out to the right.|0.6
+Clearance|f51|For the hole itself, choose Diameter and pick the rim. Move the callout above the plate. One callout will do for the two matching holes.|0.5
+Clearance|f6|Put the width below the plate, and the height on its left. Those dimensions give you the size of the blank before you drill it.|0.5
+Clearance|f7|The short labels go in with the Text tool. Set the letter size first, then click where the words go. I'll label the two views and the rail.|0.5
+Keeping the drawing|g1|I'll frame both views with that same two-corner magnifier. Leave a little space beyond the dimensions, so you can read the arrows clear of the window edge.|0.6
+Keeping the drawing|g2|The disk menu saves the drawing. Go down to the empty line in the name list and enter Bracket. The name on the window now ends in B D F.|0.6
+Keeping the drawing|g3|The wall setback is seventy, but sixty is what a hand gets beside the plate. That's the size I wanted to settle before making the hooks.|1.0
