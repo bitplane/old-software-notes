@@ -89,6 +89,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [CYCAS 1.78 (Amiga)](cycas-amiga/) | no, layout known | yes | yes | not yet | not yet |
 | [Home Builders CAD 2.0 (Amiga, 1990)](home-builders-cad/) | no, layout known | yes | yes | not yet | not yet |
 | [GFA-DRAFT plus 3.13 (Atari ST, 1988)](gfa-draft/) | no, layout known | yes | yes | not yet | not yet |
+| [XTrkCad 1.1.2 (Windows 3.1, 1997)](xtrkcad/) | no, layout known | yes | yes | not yet | not yet |
 
 ## What is in a folder
 
