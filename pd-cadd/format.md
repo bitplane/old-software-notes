@@ -61,7 +61,11 @@ An empty drawing and a circle-only drawing both produced error 83 at Save. After
 
 The successful `STOP.BLK` is a 89-byte ASCII file with CRLF endings. One decimal line count is followed by two text rows per segment. The first row has the line mark. The second has four space-separated coordinates in X1, Y1, X2, Y2 order. Leading or trailing spaces are present. There is no footer, layer column or embedded name in this example. The geometry is local to the picked reference point. In `STOP` the rectilinear local bounds are X 0 to 18, stored Y -11 to 0, despite the rectangle having a nonzero origin in `PREBLOCK`. `PLACED` contains the resolved rotation and position as lines.
 
-The block reloaded after a restart from the program's default `BLK` subdirectory. The drawing was shown with the rectangle placed. Circle-only block save produced a separate unusable result, and the four-line block gives no evidence of a way to store circles as native block records. Other block versions and dash marks in block libraries remain untested.
+The block reloaded after a restart from the program's default `BLK` subdirectory. The drawing was shown with the rectangle placed. Circle-only block save produced a separate unusable result, and the four-line block gives no evidence of a way to store circles as native block records. `DASHPART.BLK` adds a confirmed ASCII dash line mark of `10.204` and loaded as dashed after restart. The two BLK fixtures use the same layout.
+
+## Data Out coordinate list
+
+`DO` writes `SCRIPT\basename.DO` in the private installation. `OFFSETS.DO` is an original 32-byte example with DOS CRLF line endings. Its `OR 25 /-25` header reports the selected origin using internal Y down. The next two rows `40  0` and `50  11` are the relative offsets to points (65, 25) and (75, 36), with Y up. The space padding and the slash in the header are present in the original program output. The example was read back as text in the program's DOS shell. It contains points without line connectivity. The DWG/BLK reader handles the geometry files.
 
 ## Checks and remaining questions
 

@@ -1,5 +1,7 @@
 # Commands and limits
 
+This is the inventory from the initial fixture run. See the [expanded guide](../guide.md) and [guide verification](guide-verification.md) for the subsequent checks.
+
 Commands in the last column were offered by the interface or listed in the installed menu definitions. They were not tested unless the middle column says otherwise.
 
 | Menu | Used | Other listed commands |

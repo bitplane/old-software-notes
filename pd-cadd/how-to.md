@@ -1,5 +1,7 @@
 # PD CADD workshop notes
 
+These notes record the initial fixture run. The [expanded guide](../guide.md) and [guide verification](guide-verification.md) document the later command tests.
+
 ## Start and input
 
 Use the private setup instructions. Start with the mouse inside the drawing area. The screen shows the command and its prompts at the lower left. The middle status box shows line type, layer, double-line spacing, text usage, current drawing name and other settings. At the top, moving to a menu highlights it. A click opens its list.
@@ -21,8 +23,8 @@ In a separate practice pass, `RE` added an 18 by 11 rectangle with a clicked fir
 - `DL` opens a filename list. A typed basename and Enter load the drawing. `DS` saves a basename and appends `.DWG`. Use up to eight simple DOS characters.
 - A first empty save displayed error 83. A zero-length entry appeared while the program showed the error. After exit it held a 64-byte header with zero lines and no tail tables.
 - Plot (`PL`), DXF Out (`DF`), Read DXF (`RX`) and Save TXT (`ST`) said “Removed for demo”. The earlier screening listed DXF commands on the menu. This run checked the commands themselves.
-- `LP` opened a list for PLT input. Importing plot geometry stayed untested.
-- `DO` accepted an output name, left white bars in the view and failed to produce a file after right-clicking points and leaving the command. Treat coordinate export as unverified.
+- In this run `LP` opened the file list. In the guide run it imported the original HP-GL outline in [the fixture index](../testdata/README.md#guide-exercises).
+- In this run `DO` left white bars in the view and no file appeared in the drawing directory. The guide run located the coordinate output in `SCRIPT` and read it back in the DOS shell.
 - A window containing only a circle was unsafe to export as a block. The program wrote a large file with an apparent capacity count, existing line records and long runs of zero records. The four-line block saved and loaded normally.
 
 The successful fresh block test used the file under `C:\PDC\BLK`. Block Save had put it in `C:\PDC`. For the test the saved file was copied into the `BLK` subdirectory before starting DOSBox-X. `BL STOP`, `BP STOP`, a placement click and Escape placed the block. The program's fresh placement angle was zero.
