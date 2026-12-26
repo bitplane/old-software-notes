@@ -1,0 +1,40 @@
+# Cue | framing | extra hold in seconds | narration
+opening|plan|1.0|I've got a creamery to serve and a shelf six feet long. The milk cars stand on the straight track by the dock. With just that one track, the cars would be between the engine and the way home.
+premise|plan|1.0|The upper track gives the engine a way around. It can pull clear of the switch at one end, come back through the bypass, and pick up the cars from the other end.
+version|editor|0.8|I'll lay that out from a blank sheet in X Track Cad, version one point one point two.
+setup|options|0.6|Under Options, open Setup. The drawing room is eight feet by four. Leave the scale at N and give the plan a title.
+setup-title|setup|0.8|The bench itself will be six feet long and fourteen inches deep. I'll mark that out later.
+grid|setup|0.4|In Grid, set both large spacings to twelve inches.
+snap|setup|0.9|Divide by twelve across and twenty-four up. That gives me whole inches along the bench and half inches across the tracks. Enable both directions. I can leave Show clear and still snap to the grid.
+library-menu|file|0.5|Under File, open Parameter Files. That is where the catalog shapes for the switches come from.
+library|library|0.9|Browse for the Peco code fifty-five library. I want the medium left and the medium right. Clear Show File Names to see the name of the catalog in the list.
+straight-menu|tools|0.5|Straight is under Tools. It takes a drag from one end of the track to the other.
+west-lead|westarea|0.6|I'll lay the left approach first, fourteen inches long, on the line twenty-two inches up from the bottom of the sheet.
+east-lead|plan|0.8|The right approach is the same length on the same line. The big gap is where the engine has to get past the cars.
+west-picker|picker|0.8|Open Turnout and pick the medium left. The solid square in the little picture marks the single end of the switch.
+west-switch|westpick|0.8|Bring that end to the inside end of the left approach. Slide across the rail until the two exits point into the gap and the branch bends up. Enter keeps it.
+east-picker|eastpick|0.9|At the right approach I use the medium right. Move the picker aside if it covers the end of the track.
+east-switch|eastpick|0.8|Turn this one back toward the middle. The branch should bend up on the sheet, just like the first one. Check the preview, then press Enter.
+join-menu|tools|0.4|Take Join from Tools. Pick the straight exit of each switch, down on the main line.
+main|plan|0.7|One click on the left, one on the right. There's the track where the milk cars will stand.
+bypass|middle|0.8|For the upper road, draw a short piece of straight flex track an inch and a half above the main line. Leave both ends loose for the curves.
+west-join|westdetail|0.4|In Join, pick the upper exit on the left switch. Press on the left half of the upper straight and slide a little toward its middle.
+west-preview|weststatus|1.0|Watch the curve come up to meet it. When the radius shows down at the bottom, let go.
+east-join|eastdetail|0.7|Do the same from the right switch into the right half of the straight. The program trims the straight and fits the second curve.
+joined|plan|0.7|Now there's a road round the standing cars, with an approach to pull onto at either end.
+curve|weststatus|0.8|Describe is active again. Click the new left curve. Down at the bottom, its radius is just under fifty-two model inches.
+lead|leadstatus|0.8|Click the left approach. That straight measures fourteen inches. A five-inch engine has room to pull past the points here.
+connected|plan|0.9|In Select, double-click a lead. The red goes through both switches and all the way around. That tells me the track is connected. Press Escape to clear it.
+layer|toolbar|0.6|I'll put the bench and building on layer two. Choose it from the box beside the numbered layer buttons.
+draw|palette|0.7|In Draw, choose Box and a steel blue line. That color will tell the woodwork and walls from the rails.
+bench|plan|0.7|Drag across the two corners of the bench, six feet along and fourteen inches front to back.
+building|middle|0.6|Then draw a smaller box for the creamery, just below the track where the milk cars will stop.
+dock|middle|0.7|Change Box to Lines. Three strokes bring the loading dock out from the wall toward the track. I'd check that gap with the actual cars before fixing down the platform.
+font|font|0.6|A few words will make this easier to read later. Under Options, set the font. I'll use Arial at eighty points on this plan so the words can be read in the wide view.
+first-label|label|0.9|Take Text, click below the dock, and type Creamery. Pick Medium down at the bottom. Click back on the text and press Enter.
+labels|plan|0.8|The bypass and the two leads get the same size lettering. The bench size goes in the lower corner. Then I use Large for the heading, so I can tell what sheet I have open.
+save-menu|file|0.7|Save the layout from the File menu. I'll open that saved drawing back up to see what I've got.
+right-move|plan|0.6|Here's how I'd work it. Leave the milk cars by the dock and pull the engine clear onto the right approach.
+reverse|plan|0.7|Back through the upper road and out onto the left approach. Get the engine all the way past that switch before changing direction.
+couple|plan|0.8|Then bring it forward on the straight track and couple to the other end of the cars.
+end|plan|2.8|Both approaches are on the bench and there's a way around the milk cars. Now I know where the switches have to go before I start laying rail.
