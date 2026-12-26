@@ -62,7 +62,7 @@ Each program that `oldcad` supports gets all five:
 | [KOMPAS-3D LT V8](kompas/) (Russian) | no, layout partly known | yes | yes | corner shoe for a greenhouse | made, not uploaded |
 | [PC-DOGS 3.1B (DOS, 1988)](pc-dogs/) | no, layout known | yes | yes | gear for a laundry mangle | made, not uploaded |
 | [Sheet Lightning 3.60 (DOS)](sheet-lightning/) | no, layout known | yes | yes | | not started, idea: watering can to cut out of paper |
-| [freeCAD 1](freecad-1/) (Windows, 2000, not today's FreeCAD) | no, layout known | yes | yes | | being planned |
+| [freeCAD 1](freecad-1/) (Windows, 2000, not today's FreeCAD) | no, layout known | yes | yes | garage door that must clear a car | being recorded |
 | [MINOS 2.2 (Windows, 1998)](minos/) | no, layout known | yes | yes | | not started, idea: new foot for a rotten post |
 | [SuperCAD (Atari ST, 1989)](supercad/) | no, layout known | yes | yes | | being planned |
 | [Isoptikon 2.0 (Windows, 1999)](isoptikon/) | no, layout known | yes | yes | | not started, idea: slot in the guard of a treadle machine |
