@@ -1,0 +1,35 @@
+# Shot	Beat	Hold after voice (seconds)	Narration
+01	wear	0.75	The marks wore off this old grain mill. When I open it up for cracked grain, I have to grind a little and feel it to find my way back to meal.
+01	face	2.5	I'll make a new dial plate. The two screws have to fit the old housing. The marks will give me a setting I can find again.
+02	editor	0.6	This is Corel Visual CADD, two point oh four. The status line at the bottom tells me what the drawing tool wants next.
+02	units	1.1	In Numeric Settings, I set both the entry and the dimension units to millimeters. I want the dimensions to show whole millimeters on this job.
+02	origin	0.9	The numbers go across first, then up. Zero, zero is the middle of the shaft. I'll keep it in view while I lay out the plate.
+03	circle	0.5	Under Draw, Circle, use Two Point. The first point is the center. I'll enter zero, zero.
+03	rim	1.5	The second point is sixty millimeters to the right. That puts the edge sixty from the center and makes the plate a hundred and twenty across.
+03	shaft	1.8	Use Two Point again from the same center. This time go twelve out. That leaves a twenty-four millimeter hole for the shaft.
+04	left	0.8	The screw on the left is thirty-eight millimeters from the shaft, on the same level. I enter minus thirty-eight, zero for its center.
+04	right	1.4	Each hole is five across. The rim point is two and a half past the center. The one on the right starts at positive thirty-eight, zero.
+04	symmetry	1.7	The two centers are on a straight line through the shaft. These four white circles are the edges to cut.
+05	yellow	0.7	I'll put the setting marks on the next layer, in yellow. The circle edges have a layer of their own.
+05	seed	2	Start with one single line on the right. It goes from forty-six to fifty-four on the same level as the shaft. That leaves six millimeters between the end of the mark and the edge.
+06	pick	0.7	Pick just that yellow line. The selection count down below says one. Under Modify, Copy, there's Radial Copy.
+06	fields	1.2	I want eight more marks over half a turn. Set Number of Copies to eight, and Span Angle to a hundred and eighty degrees.
+06	copy	2	Give it zero, zero again, the same center as the shaft hole. Watch the upper half of the plate fill out.
+07	spacing	2.3	There are nine marks now, counting the one I started with. They point back to the same center, and each space between them is twenty-two and a half degrees.
+07	setting	1.3	Once I find a grind I like, I can count the marks over from Fine and write down where I stopped.
+08	text	0.7	In Text Settings, set the lettering to center on the point I give it. That makes the top word easy to line up with the shaft.
+08	grind	1.1	Text Line takes that point first. I'll put Grind at zero, twenty-nine. Enter takes the line. Enter again on the empty line finishes the word.
+08	fine	0.65	Fine goes just inside the left-hand marks, clear of the screw hole.
+08	coarse	2.2	Coarse goes on the right. That leaves the marks and the three openings clear.
+09	dimlayer	0.65	The shop needs the hole spacing. I'll put the dimensions on a third layer, in cyan. I set the lettering and arrows small enough to fit this plate.
+09	centers	1.1	Use Linear Dimension. Center Snap finds the middle of the left hole when I pick its edge. Do the same on the right.
+09	gap	2.1	I'll place the dimension below the shaft, where there's room to read it. Seventy-six millimeters, measured from screw center to screw center.
+10	bore	1.5	Diameter gives me twenty-four for the shaft hole. I'll put the callout below and to the right, clear of the screw spacing.
+10	typical	1.6	The screw hole reads five. I'll add Typical in the preview and place that label to the left. Both small holes take the same drill.
+11	extents	0.8	For the outside size, Quadrant Snap picks the far left and the far right of the same circle. That puts the arrows at its full width.
+11	width	2	I'll set the dimension down below the plate. A hundred and twenty across, right where I started.
+12	names	0.8	I'll call the layers Cut, Marks, and Dimensions. Make Cut current so I can switch off the dimension layer.
+12	hide	2.4	Pick Dimensions and turn its light off. There's the face as it'll look on the mill. The two screw holes sit on the same level as the shaft.
+12	restore	1.5	Turn the light back on and the shop has its sizes again. The marks and the cut edges are still right where I put them.
+13	save	1.2	Save the drawing, close it, and open the same file again. Everything the shop needs belongs in this copy.
+13	close	4	The white circles fit what's there. The yellow marks give me a place to come back to. That'll save a little grain next time.
