@@ -53,13 +53,13 @@ Each program that `oldcad` supports gets all five:
 | [MegaCAD Lt 1.5 (Polish)](megacad/) | no, layout known | yes | yes | bush for a worn gate hinge | [YouTube](https://youtu.be/GKwH8qj5-yE) |
 | [Easy Draft 2.6](easy-draft/) | no, layout known | yes | yes | small stage in frames | [YouTube](https://youtu.be/wxTufrDfVWg) |
 | [MTcad 2.22 (Japanese)](mtcad/) | no, layout known | yes | yes | | none planned, Jw_cad's covers it |
-| [CAD/DRAW 1.11a](cad-draw/) | no, layout known | yes | yes | dripping faucet, cut open | made, not uploaded |
-| [FastCAD 32 demo (1998)](fastcad-32/) | no, layout known | yes | yes | orchard for a school | made, not uploaded |
-| [TurboCAD 4 trial (1997)](turbocad-4/) | no, layout mostly known | yes | yes | bench around an old tree | made, not uploaded |
+| [CAD/DRAW 1.11a](cad-draw/) | no, layout known | yes | yes | dripping faucet, cut open | [YouTube](https://youtu.be/NH4j5HUI-KE) |
+| [FastCAD 32 demo (1998)](fastcad-32/) | no, layout known | yes | yes | orchard for a school | [YouTube](https://youtu.be/7Ca58qGflzM) |
+| [TurboCAD 4 trial (1997)](turbocad-4/) | no, layout mostly known | yes | yes | bench around an old tree | [YouTube](https://youtu.be/PW2ZtOWNpQA) |
 | [CAD-3D 1.0 (Atari ST)](cad-3d/) | no, layout known | yes | yes | knob for a pan lid | made, not uploaded |
 | [MaxonCAD 2.5 demo (Amiga)](maxoncad/) | no, layout known | can't save | yes | adapter ring for a motor | made, not uploaded |
-| [Varkon 1.15 (Linux, 1997)](varkon/) | no, layout known | yes | yes | pantry shelves | made, not uploaded |
-| [CYCAS 2.08 (Linux, 2000)](cycas/) | no, layout known | yes | yes | small roof over a side door | made, not uploaded |
+| [Varkon 1.15 (Linux, 1997)](varkon/) | no, layout known | yes | yes | pantry shelves | [YouTube](https://youtu.be/lFJQtL3tFXE) |
+| [CYCAS 2.08 (Linux, 2000)](cycas/) | no, layout known | yes | yes | small roof over a side door | [YouTube](https://youtu.be/iB2jnxDNlAU) |
 | [STudent-CAD2 3.5d (Atari ST)](student-cad2/) | no, layout known | yes | yes | supper in a hall | made, not uploaded |
 | [3D Editor 2.16 (Acorn)](3d-editor/) | no, layout known | yes | yes | lampshade over a kitchen table | made, not uploaded |
 | [KOMPAS-3D LT V8](kompas/) (Russian) | no, layout partly known | yes | yes | corner shoe for a greenhouse | made, not uploaded |
