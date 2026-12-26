@@ -56,20 +56,20 @@ Each program that `oldcad` supports gets all five:
 | [CAD/DRAW 1.11a](cad-draw/) | no, layout known | yes | yes | dripping faucet, cut open | [YouTube](https://youtu.be/NH4j5HUI-KE) |
 | [FastCAD 32 demo (1998)](fastcad-32/) | no, layout known | yes | yes | orchard for a school | [YouTube](https://youtu.be/7Ca58qGflzM) |
 | [TurboCAD 4 trial (1997)](turbocad-4/) | no, layout mostly known | yes | yes | bench around an old tree | [YouTube](https://youtu.be/PW2ZtOWNpQA) |
-| [CAD-3D 1.0 (Atari ST)](cad-3d/) | no, layout known | yes | yes | knob for a pan lid | made, not uploaded |
-| [MaxonCAD 2.5 demo (Amiga)](maxoncad/) | no, layout known | can't save | yes | adapter ring for a motor | made, not uploaded |
+| [CAD-3D 1.0 (Atari ST)](cad-3d/) | no, layout known | yes | yes | knob for a pan lid | [YouTube](https://youtu.be/bAkKkO0KwIE) |
+| [MaxonCAD 2.5 demo (Amiga)](maxoncad/) | no, layout known | can't save | yes | adapter ring for a motor | [YouTube](https://youtu.be/L9OHVemWsTE) |
 | [Varkon 1.15 (Linux, 1997)](varkon/) | no, layout known | yes | yes | pantry shelves | [YouTube](https://youtu.be/lFJQtL3tFXE) |
 | [CYCAS 2.08 (Linux, 2000)](cycas/) | no, layout known | yes | yes | small roof over a side door | [YouTube](https://youtu.be/iB2jnxDNlAU) |
-| [STudent-CAD2 3.5d (Atari ST)](student-cad2/) | no, layout known | yes | yes | supper in a hall | made, not uploaded |
-| [3D Editor 2.16 (Acorn)](3d-editor/) | no, layout known | yes | yes | lampshade over a kitchen table | made, not uploaded |
-| [KOMPAS-3D LT V8](kompas/) (Russian) | no, layout partly known | yes | yes | corner shoe for a greenhouse | made, not uploaded |
-| [PC-DOGS 3.1B (DOS, 1988)](pc-dogs/) | no, layout known | yes | yes | gear for a laundry mangle | made, not uploaded |
+| [STudent-CAD2 3.5d (Atari ST)](student-cad2/) | no, layout known | yes | yes | supper in a hall | [YouTube](https://youtu.be/EX0D-yDQAxI) |
+| [3D Editor 2.16 (Acorn)](3d-editor/) | no, layout known | yes | yes | lampshade over a kitchen table | [YouTube](https://youtu.be/KJ1dDoxlnv4) |
+| [KOMPAS-3D LT V8](kompas/) (Russian) | no, layout partly known | yes | yes | corner shoe for a greenhouse | [YouTube](https://youtu.be/jeNwwgVHx1M) |
+| [PC-DOGS 3.1B (DOS, 1988)](pc-dogs/) | no, layout known | yes | yes | gear for a laundry mangle | [YouTube](https://youtu.be/3DVWZUerIjM) |
 | [Sheet Lightning 3.60 (DOS)](sheet-lightning/) | no, layout known | yes | yes | | not started, idea: watering can to cut out of paper |
-| [freeCAD 1](freecad-1/) (Windows, 2000, not today's FreeCAD) | no, layout known | yes | yes | garage door that must clear a car | made, not uploaded |
+| [freeCAD 1](freecad-1/) (Windows, 2000, not today's FreeCAD) | no, layout known | yes | yes | garage door that must clear a car | [YouTube](https://youtu.be/O8s4tiRQOk0) |
 | [MINOS 2.2 (Windows, 1998)](minos/) | no, layout known | yes | yes | | not started, idea: new foot for a rotten post |
-| [SuperCAD (Atari ST, 1987)](supercad/) | no, layout known | yes | yes | beehive box with the right gaps | made, not uploaded |
-| [Isoptikon 2.0 (Windows, 1999)](isoptikon/) | no, layout known | yes | yes | slot in the guard of a treadle machine | made, not uploaded |
-| [bCAD 1.00 (DOS, 1993)](bcad/) | no, layout known | yes | yes | ladder bracket | made, not uploaded |
+| [SuperCAD (Atari ST, 1987)](supercad/) | no, layout known | yes | yes | beehive box with the right gaps | [YouTube](https://youtu.be/oC_jc2DpIug) |
+| [Isoptikon 2.0 (Windows, 1999)](isoptikon/) | no, layout known | yes | yes | slot in the guard of a treadle machine | [YouTube](https://youtu.be/KuJp9fuO8kI) |
+| [bCAD 1.00 (DOS, 1993)](bcad/) | no, layout known | yes | yes | ladder bracket | [YouTube](https://youtu.be/jcC37YW7pcA) |
 | [ST CAD 1.2 by Yaron Kidron](st-cad-kidron/) (Atari ST, not ST-CAD) | no, layout known | yes | yes | | none planned, too small |
 | [DANCAD3D 2.5G](dancad3d/) | no, layout known | yes | yes | gate on a slope | [YouTube](https://youtu.be/C0xJafnhpQM) |
 
