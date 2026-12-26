@@ -1,0 +1,25 @@
+# Start at the blank Logon prompt on an empty work floppy.
+:keys Return
+:new JIG
+27
+(-6,-3)
+[11,0]
+(5,1)
+(2,3)
+(-6,3)
+19
+30
+15
+(-4,-1)
+<.65,0>
+15
+(2,-1)
+<.5,0>
+15
+(-1,1.5)
+<.4,0>
+51
+Jig~
+(-5,2)
+27^
+:save

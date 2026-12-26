@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+set -euo pipefail
+export DISPLAY=:${PC_CAD_DISPLAY:-662}
+window=$(timeout 2s xdotool search --onlyvisible --name '^PC98' | tail -1)
+test -n "$window"
+timeout 2s xdotool windowfocus "$window"
+for line in "$@"; do
+    case $line in
+        @*) timeout 3s xdotool key --clearmodifiers "${line#@}" ;;
+        *) timeout 10s xdotool type --clearmodifiers --delay "${PC_CAD_KEY_DELAY:-16}" -- "$line"
+           timeout 2s xdotool key Return ;;
+    esac
+    sleep "${PC_CAD_LINE_DELAY:-0.2}"
+done

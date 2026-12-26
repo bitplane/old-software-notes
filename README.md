@@ -42,6 +42,9 @@ Each program that `oldcad` supports gets all five:
 | [VariCAD 9 trial](varicad/) | no, layout known | yes, but they stay private | yes | hand crank of a winch | made, not uploaded |
 | [CC-SURVeyor 4](cc-surveyor/) | no, layout known | yes | yes | field divided by a fence | made, not uploaded |
 | [Rad CAD 1.01](rad-cad/) | no, layout known | yes | yes | hand pump that moves | made, not uploaded |
+| [Cascade DRAW, 1990](cascade-draw/) | no, layout known | yes | yes | not yet | not yet |
+| [PD CADD 2.1A demo](pd-cadd/) | no, layout known | yes | yes | not yet | not yet |
+| [PC-CAD 3.31, PC-98](pc-cad/) | no, layout known | yes | yes | not yet | not yet |
 | [CADRE 1.02](cadre/) | no, layout known | yes | yes | shaking fan arm | made, not uploaded |
 | [PV Elite demo](pv-elite/) | no, layout known | yes | yes | column of a still | made, not uploaded |
 | [PrintCADD 3-D 1.09](printcadd-3d/) | no, layout known | yes | yes | brick bread oven | made, not uploaded |

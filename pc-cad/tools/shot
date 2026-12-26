@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+set -euo pipefail
+export DISPLAY=:${PC_CAD_DISPLAY:-662}
+window=$(timeout 2s xdotool search --onlyvisible --name '^PC98' | tail -1)
+test -n "$window"
+timeout 5s import -window "$window" "$@"
