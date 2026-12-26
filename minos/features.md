@@ -27,7 +27,9 @@
 | Loose faces into a solid | failed | C | takes one face for each click. We didn't get a solid |
 | Move, turn, mirror, scale, several copies | yes | A | |
 | Copies as a set | yes | C | |
-| Four views and one large view | yes | A | hidden lines go away by themselves |
+| Four views and one large view | yes | A | hidden lines of each object go away by themselves |
+| Zoom and turn with the keys | yes | A | at once, with the mouse in the view |
+| Units | yes | C | six, set for the next start |
 | Perspective | yes | A | |
 | Volume | yes | A | answer in the corner. Good for "how much do I need?" |
 | Area, centre of gravity | failed | C | "Branch not found" |

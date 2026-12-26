@@ -450,12 +450,15 @@ def one(things, rows, w, h, Image, ImageDraw):
         for e in parts:
             for f in faces(e):
                 paint([[flat(p, m) for p in ring] for ring in f])
+        joined = {}                                                                 # loose faces in a set count as neighbours
         for e in parts:
-            for (a, b), ns in edges(e, m).items():
-                turn = [dot(rows[2], n if m is None else [dot(m[i], n) for i in range(3)]) for n in ns]
-                sharp = len(ns) != 2 or dot(ns[0], ns[1]) < CREASE
-                if sharp or turn[0] * turn[1] < -1e-9:
-                    stroke([flat(a, m), flat(b, m)], COLOURS.get(e.colour, BLACK), True)
+            for ab, ns in edges(e, m).items():
+                joined.setdefault(ab, (e, []))[1].extend(ns)
+        for (a, b), (e, ns) in joined.items():
+            turn = [dot(rows[2], n if m is None else [dot(m[i], n) for i in range(3)]) for n in ns]
+            sharp = len(ns) != 2 or dot(ns[0], ns[1]) < CREASE
+            if sharp or turn[0] * turn[1] < -1e-9:
+                stroke([flat(a, m), flat(b, m)], COLOURS.get(e.colour, BLACK), True)
     for e, m in things:
         c = COLOURS.get(e.colour, OWN.get(e.kind, BLACK)) if e.colour is not None else OWN.get(e.kind, BLACK)
         for q in patches(e):
@@ -472,7 +475,7 @@ def one(things, rows, w, h, Image, ImageDraw):
                 stroke([flat(p, m) for p in line(x)], c, False)
         elif e.kind == 0x87:
             stroke([flat(add(e.data[0], e.data[1], s), m) for s in (-300, 300)], c, False)
-        elif e.kind == 0x01:
+        elif e.kind == 0x01 and len(e.data) == 1:                                   # the four rows of a matrix aren't shown
             x, y, _ = flat(e.data[0], m)
             g.rectangle([x - 1, y - 1, x + 1, y + 1], fill=c)
         elif e.kind == 0x06:
@@ -493,7 +496,7 @@ def one(things, rows, w, h, Image, ImageDraw):
         elif e.kind == 0x10:
             for x in e.parts[1:]:
                 for l in x.parts or [x]:
-                    stroke([(w / 2 + sx * p[0], h / 2 - sy * p[1], 0) for p in l.data], BLACK, False)
+                    stroke([flat((p[0], p[1], 0), m) for p in l.data], BLACK, False)
     return img
 
 

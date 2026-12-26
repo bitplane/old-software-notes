@@ -14,6 +14,7 @@ By Régis Le Boité, 1989 to 1998, 32-bit Windows, in English or French. A solid
 
 - Start it in its own folder, or it doesn't find its menus.
 - It has no menu bar. The icons on the left are the menu, and the logo at 75,28 goes back to the main one.
+- It comes with an installer, which works in Wine.
 - No Wine desktop, just a plain window manager. Make the window as large as it goes, so that the bar at the bottom shows.
 - It writes the date of saving into each file. `clock.c` sets the clock back to 1 June 1999.
 - Settings are in the registry under `Software\Minos`: language, tolerance 0.001, unit 1.0, folders, list of libraries, 32 pieces to a circle.
@@ -94,3 +95,7 @@ The corners in IGES and VRML are the same as in the `.IDS` file, to the last dig
 IGES in: lines, shapes, circles, arcs and curves come back as they were. A solid comes back as a set of loose faces.
 
 VRML 2.0: one `IndexedFaceSet` for each object, grey, all triangles. A patch gets 8 x 8 squares, cut in two.
+
+## Pictures
+
+In `pictures/`: the four views of the start with a cut solid, the settings, the tree of steps, and both practice pieces as lines and shaded.
