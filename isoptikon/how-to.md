@@ -101,6 +101,7 @@ It's a crank of length 1 at -4, 0, a rod of 4, and a rocker of 3 that hangs at 2
 
 - Drawing > Restricted pict: drag a frame. It becomes a picture of that part, BMP or EMF, lying on top. Drag it away.
 - Export Picture saves the selected one, only in its own kind. A BMP picture can't be saved as EMF: nothing happens, without a message.
+- An exported EMF has the whole drawing in it, not only the part in the frame.
 - Import picture takes BMP and EMF *(EMF not tried)*. It lands with its corner at 0, 0.
 
 ## Not tried

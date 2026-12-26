@@ -4,7 +4,7 @@ The same files as in oldcad's `tests/data/isoptikon`, where `screen/` has a pict
 
 We made all of these for this purpose, in Isoptikon 2.0 of August 1999, for Windows. **The `.iso` files are drawings, not CD images.** They have no paths, dates or names of people or computers in them.
 
-`.iso` is the program's own format. `.emf` has the same drawing exported as a picture, by way of a frame from -7.2, 5.6 to 7.4, -5.9. `PIECE.bmp` and `PIECE.emf` are smaller frames.
+`.iso` is the program's own format. `.emf` has the same drawing exported as a picture, by way of a frame from -7.2, 5.6 to 7.4, -5.9 (in `SHEET`, the same part of the screen). What lies outside the frame is still in it, only hidden. `PIECE.bmp` and `PIECE.emf` are smaller frames.
 
 After the title in an `.emf` there are a few characters of the program's leftover memory, such as `hell\printto`. They mean nothing.
 

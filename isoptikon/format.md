@@ -201,6 +201,8 @@ Both are stretched to the box. **Checked** (PICTURES, IMPORTED).
 
 Plain EMF, 96 dots an inch. The description is "Isoptikon EMF 1.2.3", and after it stand a few characters of leftover memory. In ours that was `hell\printto` and ` document?`, words of the program itself. The same is in a picture inside an `.iso`. Look there before you pass a file on.
 
+**The frame doesn't cut anything off.** The EMF has every shape of the sheet, also those outside the frame, which a viewer only hides. WHEEL has its circles whole and in dots of the sheet. All 14 of ours are complete, record by record. Their size in millimetres comes out about 1% off, as the program and the screen don't agree on dots per millimetre.
+
 ## Not worked out
 
 - The six zeros and the final -1 of the cubics, and the first two numbers of the conic.
