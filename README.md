@@ -85,6 +85,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [Aegis DRAW Plus 2.01 (Amiga)](aegis-draw-plus/) | no, layout known | yes | yes | wall rack for garden rakes | made, not uploaded |
 | [Generic CADD 6.0 (DOS, 1992)](generic-cadd/) | no, layout known | yes | yes | not yet | not yet |
 | [mCAD 1.2.5 (Amiga, 1987)](mcad-amiga/) | no, layout known | yes | yes | tail vane for a windmill | made, not uploaded |
+| [ATcad Max 3.35 (Amiga)](atcad-max/) | no, layout known | yes | yes | not yet | not yet |
 
 ## What is in a folder
 
