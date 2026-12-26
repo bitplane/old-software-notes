@@ -40,18 +40,18 @@ Each program that `oldcad` supports gets all five:
 | [SURFCAM 6.1 demo](surfcam/) | no, layout known | yes, by its converter; the demo's own files are scrambled | yes | ventilator cowl | [YouTube](https://youtu.be/w8w-7WdeeVw) |
 | [IntroCAD 2.0](introcad/) | no, layout known | yes | yes | plan of a bedroom | [YouTube](https://youtu.be/hyQY8JpF2dQ) |
 | [VariCAD 9 trial](varicad/) | no, layout known | yes | yes | hand crank of a winch | [YouTube](https://youtu.be/cB6jvU0GwMw) |
-| [CC-SURVeyor 4](cc-surveyor/) | no, layout known | yes | yes | field divided by a fence | made, not uploaded |
+| [CC-SURVeyor 4](cc-surveyor/) | no, layout known | yes | yes | field divided by a fence | [YouTube](https://youtu.be/FXMhRgqF9Wo) |
 | [Rad CAD 1.01](rad-cad/) | no, layout known | yes | yes | hand pump that moves | [YouTube](https://youtu.be/9otGx4am9uo) |
 | [Cascade DRAW, 1990](cascade-draw/) | no, layout known | yes | yes | not yet | not yet |
 | [PD CADD 2.1A demo](pd-cadd/) | no, layout known | yes | yes | not yet | not yet |
 | [PC-CAD 3.31, PC-98](pc-cad/) | no, layout known | yes | yes | not yet | not yet |
-| [CADRE 1.02](cadre/) | no, layout known | yes | yes | shaking fan arm | made, not uploaded |
+| [CADRE 1.02](cadre/) | no, layout known | yes | yes | shaking fan arm | [YouTube](https://youtu.be/3XvsEhCByls) |
 | [PV Elite demo](pv-elite/) | no, layout known | yes | yes | column of a still | [YouTube](https://youtu.be/j4o9n_kHKkg) |
-| [PrintCADD 3-D 1.09](printcadd-3d/) | no, layout known | yes | yes | brick bread oven | made, not uploaded |
-| [Jw_cad 2.22B for DOS](jw-cad/) | no, layout known | yes | yes | shadow on a vegetable bed | made, not uploaded |
-| [FloorPlan 3D 7 trial](floorplan-3d/) | no, layout mostly known | yes, without the maker's shapes | yes | bathroom for a wheelchair | made, not uploaded |
-| [MegaCAD Lt 1.5 (Polish)](megacad/) | no, layout known | yes | yes | bush for a worn gate hinge | made, not uploaded |
-| [Easy Draft 2.6](easy-draft/) | no, layout known | yes | yes | small stage in frames | made, not uploaded |
+| [PrintCADD 3-D 1.09](printcadd-3d/) | no, layout known | yes | yes | brick bread oven | [YouTube](https://youtu.be/0ivcfxF6r3s) |
+| [Jw_cad 2.22B for DOS](jw-cad/) | no, layout known | yes | yes | shadow on a vegetable bed | [YouTube](https://youtu.be/3sOZvQ0YaUk) |
+| [FloorPlan 3D 7 trial](floorplan-3d/) | no, layout mostly known | yes, without the maker's shapes | yes | bathroom for a wheelchair | [YouTube](https://youtu.be/aNSv1XYG7Ik) |
+| [MegaCAD Lt 1.5 (Polish)](megacad/) | no, layout known | yes | yes | bush for a worn gate hinge | [YouTube](https://youtu.be/GKwH8qj5-yE) |
+| [Easy Draft 2.6](easy-draft/) | no, layout known | yes | yes | small stage in frames | [YouTube](https://youtu.be/wxTufrDfVWg) |
 | [MTcad 2.22 (Japanese)](mtcad/) | no, layout known | yes | yes | | none planned, Jw_cad's covers it |
 | [CAD/DRAW 1.11a](cad-draw/) | no, layout known | yes | yes | dripping faucet, cut open | made, not uploaded |
 | [FastCAD 32 demo (1998)](fastcad-32/) | no, layout known | yes | yes | orchard for a school | made, not uploaded |
