@@ -42,9 +42,9 @@ Each program that `oldcad` supports gets all five:
 | [VariCAD 9 trial](varicad/) | no, layout known | yes | yes | hand crank of a winch | [YouTube](https://youtu.be/cB6jvU0GwMw) |
 | [CC-SURVeyor 4](cc-surveyor/) | no, layout known | yes | yes | field divided by a fence | [YouTube](https://youtu.be/FXMhRgqF9Wo) |
 | [Rad CAD 1.01](rad-cad/) | no, layout known | yes | yes | hand pump that moves | [YouTube](https://youtu.be/9otGx4am9uo) |
-| [Cascade DRAW, 1990](cascade-draw/) | no, layout known | yes | yes | sliding shutter for a cellar vent | made, not uploaded |
+| [Cascade DRAW, 1990](cascade-draw/) | no, layout known | yes | yes | sliding shutter for a cellar vent | [YouTube](https://youtu.be/qA-jIjPx1nI) |
 | [PD CADD 2.1A demo](pd-cadd/) | no, layout known | yes | yes | not yet | not yet |
-| [PC-CAD 3.31, PC-98](pc-cad/) | no, layout known | yes | yes | mask for darkroom test strips | made, not uploaded |
+| [PC-CAD 3.31, PC-98](pc-cad/) | no, layout known | yes | yes | mask for darkroom test strips | [YouTube](https://youtu.be/aUi49-Jnvls) |
 | [CADRE 1.02](cadre/) | no, layout known | yes | yes | shaking fan arm | [YouTube](https://youtu.be/3XvsEhCByls) |
 | [PV Elite demo](pv-elite/) | no, layout known | yes | yes | column of a still | [YouTube](https://youtu.be/j4o9n_kHKkg) |
 | [PrintCADD 3-D 1.09](printcadd-3d/) | no, layout known | yes | yes | brick bread oven | [YouTube](https://youtu.be/0ivcfxF6r3s) |
@@ -66,7 +66,7 @@ Each program that `oldcad` supports gets all five:
 | [PC-DOGS 3.1B (DOS, 1988)](pc-dogs/) | no, layout known | yes | yes | gear for a laundry mangle | [YouTube](https://youtu.be/3DVWZUerIjM) |
 | [Sheet Lightning 3.60 (DOS)](sheet-lightning/) | no, layout known | yes | yes | | not started, idea: watering can to cut out of paper |
 | [freeCAD 1](freecad-1/) (Windows, 2000, not today's FreeCAD) | no, layout known | yes | yes | garage door that must clear a car | [YouTube](https://youtu.be/O8s4tiRQOk0) |
-| [MINOS 2.2 (Windows, 1998)](minos/) | no, layout known | yes | yes | bolted splice for a shed post | made, not uploaded |
+| [MINOS 2.2 (Windows, 1998)](minos/) | no, layout known | yes | yes | bolted splice for a shed post | [YouTube](https://youtu.be/abU8v3Xx9Hc) |
 | [SuperCAD (Atari ST, 1987)](supercad/) | no, layout known | yes | yes | beehive box with the right gaps | [YouTube](https://youtu.be/oC_jc2DpIug) |
 | [Isoptikon 2.0 (Windows, 1999)](isoptikon/) | no, layout known | yes | yes | slot in the guard of a treadle machine | [YouTube](https://youtu.be/KuJp9fuO8kI) |
 | [bCAD 1.00 (DOS, 1993)](bcad/) | no, layout known | yes | yes | ladder bracket | [YouTube](https://youtu.be/jcC37YW7pcA) |
@@ -82,9 +82,9 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [Professional Draw 3](professional-draw/) | short, in `pillow-prodraw` | [YouTube](https://youtu.be/uVoIl3bo5z4) |
 | [DrawStudio Lite 2.0](drawstudio/) | in `pillow-drawstudio` | [YouTube](https://youtu.be/i_8etHcvJrQ) |
 | [Imagemaster R/t 1.60](imagemaster/) | in `pillow-imagemaster` | [YouTube](https://youtu.be/RNxZatjfOiI) |
-| [Aegis DRAW Plus 2.01 (Amiga)](aegis-draw-plus/) | no, layout known | yes | yes | wall rack for garden rakes | made, not uploaded |
+| [Aegis DRAW Plus 2.01 (Amiga)](aegis-draw-plus/) | no, layout known | yes | yes | wall rack for garden rakes | [YouTube](https://youtu.be/BjrE7y0JXPg) |
 | [Generic CADD 6.0 (DOS, 1992)](generic-cadd/) | no, layout known | yes | yes | not yet | not yet |
-| [mCAD 1.2.5 (Amiga, 1987)](mcad-amiga/) | no, layout known | yes | yes | tail vane for a windmill | made, not uploaded |
+| [mCAD 1.2.5 (Amiga, 1987)](mcad-amiga/) | no, layout known | yes | yes | tail vane for a windmill | [YouTube](https://youtu.be/1WO-fRiTEkY) |
 | [ATcad Max 3.35 (Amiga)](atcad-max/) | no, layout known | yes | yes | not yet | not yet |
 | [CYCAS 1.78 (Amiga)](cycas-amiga/) | no, layout known | yes | yes | not yet | not yet |
 | [Home Builders CAD 2.0 (Amiga, 1990)](home-builders-cad/) | no, layout known | yes | yes | not yet | not yet |
