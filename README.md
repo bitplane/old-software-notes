@@ -87,6 +87,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [mCAD 1.2.5 (Amiga, 1987)](mcad-amiga/) | no, layout known | yes | yes | tail vane for a windmill | made, not uploaded |
 | [ATcad Max 3.35 (Amiga)](atcad-max/) | no, layout known | yes | yes | not yet | not yet |
 | [CYCAS 1.78 (Amiga)](cycas-amiga/) | no, layout known | yes | yes | not yet | not yet |
+| [Home Builders CAD 2.0 (Amiga, 1990)](home-builders-cad/) | no, layout known | yes | yes | not yet | not yet |
 
 ## What is in a folder
 

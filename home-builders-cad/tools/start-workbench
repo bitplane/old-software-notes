@@ -1,0 +1,101 @@
+#!/usr/bin/env bash
+# Make a local Workbench copy and start CAD on a private Xvfb display.
+set -euo pipefail
+if [[ $# != 2 || ! $2 =~ ^[1-9][0-9]{2,4}$ ]]; then
+    echo "Usage: $0 WORK_DIRECTORY DISPLAY_NUMBER" >&2
+    exit 2
+fi
+repo=$(cd -- "$(dirname -- "$0")/../../../.." && pwd -P)
+mkdir -p -- "$1"
+work=$(cd -- "$1" && pwd -P)
+display_number=$2
+amiga="$repo/shared/amiga"
+
+if [[ ! -d "$work/system" ]]; then
+    mkdir "$work/system"
+    for item in C Classes Devs Fonts L Libs Locale Prefs Rexxc System Tools Utilities; do
+        cp -a -- "$amiga/emu-master/lite/$item" "$work/system/"
+    done
+    mkdir -- "$work/system/S" "$work/system/HBC"
+    copies=("$repo/programs/home-builders-cad/original/x/"*-files)
+    cp -a -- "${copies[0]}/." "$work/system/HBC/"
+    cat > "$work/system/S/Startup-Sequence" <<'AMIGA'
+C:SetPatch QUIET
+FailAt 21
+C:MakeDir RAM:T RAM:Clipboards RAM:ENV RAM:ENV/Sys
+C:Copy >NIL: ENVARC: RAM:ENV ALL NOREQ
+C:Assign ENV: RAM:ENV
+C:Assign T: RAM:T
+C:Assign CLIPS: RAM:Clipboards
+C:Assign REXX: S:
+C:Assign PRINTERS: DEVS:Printers
+C:Assign KEYMAPS: DEVS:Keymaps
+C:Assign LOCALE: SYS:Locale
+C:Assign CadEaseLib: SYS:HBC
+C:IPrefs
+C:ConClip
+Path RAM: C: SYS:Utilities SYS:Rexxc SYS:System S: SYS:Prefs
+SYS:System/RexxMast >NIL:
+C:LoadWB
+CD SYS:HBC
+Run >NIL: HomeBuilders_2.0
+EndCLI >NIL:
+AMIGA
+fi
+
+mkdir -p -- "$work/projects" "$work/host/config" "$work/host/cache" "$work/host/data"
+source "$repo/shared/tools/hidden-display.sh"
+export DISPLAY=":$display_number"
+export XDG_CONFIG_HOME="$work/host/config" XDG_CACHE_HOME="$work/host/cache"
+export XDG_DATA_HOME="$work/host/data" LIBGL_ALWAYS_SOFTWARE=1 LP_NUM_THREADS=2
+export __EGL_VENDOR_LIBRARY_FILENAMES=/usr/share/glvnd/egl_vendor.d/50_mesa.json
+export GALLIUM_DRIVER=llvmpipe
+unset XDG_RUNTIME_DIR
+ulimit -c 0
+
+# An authenticated X server also keeps this launcher from attaching to an
+# existing session if its requested display number is already in use.
+XAUTHORITY=$(mktemp -- "$work/host/xauth.XXXXXXXX")
+export XAUTHORITY
+xauth -q -f "$XAUTHORITY" add "$DISPLAY" MIT-MAGIC-COOKIE-1 "$(mcookie)"
+Xvfb "$DISPLAY" -screen 0 1280x900x24 -nolisten tcp -auth "$XAUTHORITY" \
+    > "$work/host/xvfb.log" 2>&1 &
+display_pid=$!
+emulator_pid=''
+cleanup() {
+    if [[ -n "$emulator_pid" ]]; then
+        kill "$emulator_pid" 2>/dev/null || true
+    fi
+    kill "$display_pid" 2>/dev/null || true
+}
+trap cleanup EXIT
+trap 'exit 130' INT
+trap 'exit 143' TERM
+hidden_ready "$display_number"
+kill -0 "$display_pid"
+
+cat > "$work/host/hbc.fs-uae" <<CONFIG
+[fs-uae]
+amiga_model = A1200
+kickstart_file = $amiga/KICK31.ROM
+base_dir = $work/host
+hard_drive_0 = $work/system
+hard_drive_0_label = System
+hard_drive_1 = $work/projects
+hard_drive_1_label = Test
+hard_drive_1_priority = -128
+fast_memory = 8192
+window_width = 960
+window_height = 720
+fullscreen = 0
+automatic_input_grab = 0
+mouse_integration = 0
+video_sync = off
+uae_cpu_speed = max
+bsdsocket_library = 0
+CONFIG
+
+"$amiga/root/usr/bin/fs-uae" "$work/host/hbc.fs-uae" > "$work/host/emulator.log" 2>&1 &
+emulator_pid=$!
+printf 'DISPLAY=%s XAUTHORITY=%q\n' "$DISPLAY" "$XAUTHORITY"
+wait "$emulator_pid"
