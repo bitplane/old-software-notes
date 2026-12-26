@@ -85,7 +85,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [Aegis DRAW Plus 2.01 (Amiga)](aegis-draw-plus/) | no, layout known | yes | yes | wall rack for garden rakes | [YouTube](https://youtu.be/BjrE7y0JXPg) |
 | [Generic CADD 6.0 (DOS, 1992)](generic-cadd/) | no, layout known | yes | yes | not yet | not yet |
 | [mCAD 1.2.5 (Amiga, 1987)](mcad-amiga/) | no, layout known | yes | yes | tail vane for a windmill | [YouTube](https://youtu.be/1WO-fRiTEkY) |
-| [ATcad Max 3.35 (Amiga)](atcad-max/) | no, layout known | yes | yes | not yet | not yet |
+| [ATcad Max 3.35 (Amiga)](atcad-max/) | no, layout known | yes | yes | six-spoke wheel for a garden cart | made, not uploaded |
 | [CYCAS 1.78 (Amiga)](cycas-amiga/) | no, layout known | yes | yes | not yet | not yet |
 | [Home Builders CAD 2.0 (Amiga, 1990)](home-builders-cad/) | no, layout known | yes | yes | farm stand | made, not uploaded |
 | [GFA-DRAFT plus 3.13 (Atari ST, 1988)](gfa-draft/) | no, layout known | yes | yes | not yet | not yet |

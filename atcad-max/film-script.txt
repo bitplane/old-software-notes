@@ -1,0 +1,40 @@
+# Cue|Framing|Narration
+old-rim|opening|The old cart wheel is coming apart at the rim. The hub still fits the axle, so I'll take my sizes off the old wheel.
+new-wheel|full|I want a quarter-meter wheel with six spokes. I'll lay it out in A T cad Max, on the Amiga.
+grid|grid|First I'll turn off the grid. I want to type in the points, so the center is in just the same place each time.
+circle-tool|left|I leave the pale layer selected and pick the circle tool. It asks for the center first.
+center|entry|Click the coordinate readout down here. I type two hundred and sixty-five for X, then a hundred and fifty-five for Y.
+outer-rim|full|The outside radius is a hundred and twenty-five millimeters. I can give it a point that far to the right, with the same Y.
+inner-rim|full|Back to the same center. For the inside of the rim I go a hundred and twelve out. There's the band the spokes have to meet.
+hub|full|One more at that center. The old hub measures sixty-six across, so I go thirty-three out.
+bore|full|The axle bore is twenty across. A radius of ten closes out the set. Those four circles all took the same first point.
+edge-tool|left|I'll put the spokes on yellow so they're easy to follow. That's layer eight. Then I pick the line tool.
+edge-one|full|I worked out where each spoke edge meets the hub and the inside of the rim. I'll type in the two ends of the first edge.
+edge-two|full|The second edge runs alongside it. The two are twelve millimeters apart, measured across the spoke.
+seed-close|seed|That's my first spoke. It leans down to the right. I'll use these two lines for each of the other five.
+symbol-tool|left|Up here, the button for cutting a symbol will save those lines as a little drawing of their own.
+symbol-box|full|I give it one corner of a box, then the opposite corner. The box takes in both lines. For the insertion point I use the hub center.
+symbol-file|request|I'll call it spoke. Now I can put the pair back at the hub as often as I need it.
+rotate-tool|full|That saved a copy and left the lines where they were. I'll turn the lines on the screen with the curved arrow on the right.
+rotate-box|full|This time the top left of the box is the pivot. I put that corner at the hub center and the other beyond the spoke.
+rotate-sixty|wheel|Sixty degrees turns it clockwise to six o'clock. Both edges turn together.
+insert|full|Pick Insert Symbol and give it the hub center. Then open spoke. There's the same pair back at its old angle.
+rotate-120|full|The box goes in the same place again. A hundred and twenty degrees this time, measured from where the new pair started.
+rotate-180|full|Put another in and turn it a hundred and eighty. It winds up directly opposite the place we drew it.
+rotate-240|full|Back to the hub for the next one. Two hundred and forty degrees puts this pair at twelve o'clock.
+rotate-300|full|Three hundred for the last turn. The two lines come round to the upper right.
+last-spoke|full|Put the pair in once more and leave it there. The pencil redraws the screen. That's all six around the hub.
+dim-format|center-dialog|I want the diameter easy to read. In the dimension settings I set the height to eight, the width to five, and choose the second arrow type.
+dim-points|full|With the horizontal dimension tool, I give it the left and right of the outside circle. Then I set the line down below.
+dim-close|diameter|Two hundred and fifty millimeters. That's the first size I'll check against the old rim.
+title|full|I'll give the sheet a title. The text tool takes a point first, then the lettering.
+subtitle|full|I put the front-view label in yellow, the same color as the spokes.
+rim-notes|full|Beside the wheel I'll write down both rim sizes. That way I can see right off which one the spoke ends meet.
+hub-notes|full|The hub measures sixty-six and the axle bore twenty. I'll put those together on the sheet.
+spacing|full|Six spokes at sixty degrees. Twelve millimeters wide.
+units|full|All the sizes on this sheet are in millimeters. One note will do for the lot.
+frame|full|Window Zoom lets me frame the wheel and the notes together. I give it the two corners and redraw.
+save|request|Save the drawing as cart wheel. That's the native drawing file, with the view I just set.
+reopen|request|I'll open it again from the first button on the left.
+axle-check|bore|There's the bore inside the hub. Both circles are still on the same center as the rim.
+finished|full|The hub and rim sizes came off the old wheel. Now I've got a layout to work from when I start marking the new rim.
