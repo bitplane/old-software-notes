@@ -64,7 +64,7 @@ Each program that `oldcad` supports gets all five:
 | [Sheet Lightning 3.60 (DOS)](sheet-lightning/) | no, layout known | yes | yes | | not started, idea: watering can to cut out of paper |
 | [freeCAD 1](freecad-1/) (Windows, 2000, not today's FreeCAD) | no, layout known | yes | yes | garage door that must clear a car | made, not uploaded |
 | [MINOS 2.2 (Windows, 1998)](minos/) | no, layout known | yes | yes | | not started, idea: new foot for a rotten post |
-| [SuperCAD (Atari ST, 1987)](supercad/) | no, layout known | yes | yes | beehive box with the right gaps | being recorded |
+| [SuperCAD (Atari ST, 1987)](supercad/) | no, layout known | yes | yes | beehive box with the right gaps | made, not uploaded |
 | [Isoptikon 2.0 (Windows, 1999)](isoptikon/) | no, layout known | yes | yes | | not started, idea: slot in the guard of a treadle machine |
 | bCAD 1.00 (DOS, 1993) | no, layout not known yet | being learned | | | |
 | [ST CAD 1.2 by Yaron Kidron](st-cad-kidron/) (Atari ST, not ST-CAD) | no, layout known | yes | yes | | none planned, too small |
