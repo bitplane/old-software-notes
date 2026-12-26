@@ -1,0 +1,26 @@
+# chapter|id|line|extra seconds
+The old post|a1|The foot of this shed post has gone soft. There's good wood up above it. I'd like to keep that, and put a new foot under it.|0.8
+The old post|a2|The two pieces have to lap far enough for both bolts to go through good wood. I'll draw them here in Minos, a solid modeller for Windows from nineteen ninety-eight.|0.5
+The old post|a3|The post is a hundred millimeters square. We're looking at nine hundred millimeters around the repair. That line is where I found sound wood.|1.0
+The two outlines|b1|Start in Front. In Minos the pictures down the left are the menus. The filled blue outline is Shape. You can also type a dash, S H A P, and Return.|0.8
+The two outlines|b2|Press N for exact points. Give X, Y and Z, then press Return after each one. X stays at zero for this face.|0.5
+The two outlines|b3|Come up the right edge and step in halfway. Run down the middle of the lap, then take the lower shoulder back to the edge.|0.5
+The two outlines|b4|An empty Return ends the list. Another one takes the shape. Minos closes the last side for you.|0.8
+The two outlines|b5|Now the old post. Run the same three edges the other way around. There ought to be one seam between them, with no daylight showing.|0.7
+From lines to timber|c1|These are flat so far. The green icon with the yellow arrow pulls a shape into a solid. Pick the foot on an edge of its own. I give it two points, a hundred apart along X.|0.5
+From lines to timber|c2|Pull the other shape the same distance. Now each is as deep as it is wide. The corner view lets you see the depth.|1.0
+The drill|d1|A drill takes wood away. Here I'll make a round bar for the drill. Its axis goes across Y, halfway through the thickness. Give it a radius of six for a hole twelve across.|0.8
+The drill|d2|The bar sticks out thirty millimeters at both ends. That puts its ends clear of the timber faces. Make another bar eighty millimeters lower.|0.8
+The drill|d3|In the solids menu, choose Cut down at the bottom. Click the foot first. Then click both bars where they stick out. Press Return and the tools take their bite.|0.9
+The drill|d4|It says Result is correct. The bars have gone off the screen, so make the same pair again for the old post. Give them exactly the same ends.|0.6
+The drill|d5|Cut the upper piece the same way. This time, pick it above the lap. Both bores will go through the two pieces when the shoulders are together.|0.8
+Check the lap|e1|Minos keeps the steps. Ask for the tree on the foot and it shows the pulled shape and the two round bars that made the holes. It labels the bars Revo because it turned each one around its axis.|1.0
+Check the lap|e2|In the front view, the centers are eighty millimeters apart. At the middle of the lap, each center is forty millimeters in from the shoulder nearest it.|1.0
+Check the lap|e3|The lower hole is the one to watch. Even its bottom edge is fifty-four millimeters above the line we marked. Both holes are in the sound part of the old wood.|1.2
+Check the lap|e4|Save this fitted view first. In the Save box, switch the line to All, so you get both pieces in the file.|0.7
+Pull it apart|f1|For a look between the timbers, use Move. Pick the old post near its top. Leave Copy off and go two hundred and fifty along Y.|0.7
+Pull it apart|f2|I'll color the foot orange so we can tell which is new.|1.2
+Pull it apart|lamp|Save the spread-out view, too. Then give it a directional lamp. Click that red line with Shade and you can see clear into the holes.|0.7
+Send a copy|vrml|For a copy another program can see, use V R M L. Pick the two finished pieces. One Return closes the list. The next opens the save box.|0.6
+Send a copy|iges|IGES takes another step. P O L D makes flat faces from each cut piece. Pick the two pieces again and export them. The Minos file we saved still has all its steps.|0.7
+Pull it apart|f3|Back to the shaded view. Follow the upper hole straight across to its mate. Do the same for the lower one. There's the foot to make, and there's the sound wood it has to reach.|3.0
