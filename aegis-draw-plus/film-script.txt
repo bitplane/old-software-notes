@@ -1,0 +1,35 @@
+# Take | framing | minimum seconds | narration
+01|wide|11|The rakes lean in the corner and tangle every time I take one out. I'll put three forks on a wall rail, one for each tool.
+02|heads|11|These two heads need four inches between the tips. That's enough room to lift one rake without bringing the other one down.
+03|wide|10|I'm laying this out in Aegis Draw Plus, on the Amiga. I'll pull the bottom corner out first. Hold the right button up top to get the menus.
+04|format|12|Under Options, Format sets the size of the sheet. I'll leave the origin where it is and put in sixty-four wide and thirty-seven high. I'll call the units inches.
+05|wide|6|Now Full Display fits the sheet to the window.
+06|snap|8|Over in Preferences, turn Data Snap off. I don't want an old corner pulling a new point away from the grid.
+07|format|11|Leave Grid Snap on. In Grid Size, put one in each box. Now the mouse will land on whole inches across and up the sheet.
+08|tools|6|Pick Polygon under Tools. I'll draw one fork first.
+09|fork|14|Start at the back left and go down one side. Come up inside the mouth, across, and down the other prong. Double-click the last corner to close the back.
+10|fork|8|There's the two-inch mouth. The handle slips through it. The wider grip is what keeps the tool from falling.
+11|group|9|Under Edit, Group takes everything inside a box. Click one corner outside the fork and double-click the other corner.
+12|group|7|I'll name it Fork and press Return. That keeps the outline in stock as a part. The fork on the sheet is one place where I've used it.
+13|group|9|Open Array under Edit and box the first fork again. This is how I'll fill the other two stations.
+14|format|14|Width is how far each copy moves across. Put in twenty there. Leave height and angle at zero and ask for two copies. The first fork stays put.
+15|wide|6|Click Modify. There they are. Three alike, all from the one outline.
+16|wide|13|The backs of those forks need a rail. I pick Rectangle and give it two opposite corners. From four to sixty across the sheet gives me a fifty-six-inch rail.
+17|setup|12|I'll use the lightest line weight for the spacing marks. Under Font Size, set the letters a little over one inch wide and an inch and six tenths high.
+18|tools|5|Pick Dimension. I'll mark the distance between each pair of centers.
+19|pitch|13|Click above the first center, then above the next one. It reads twenty. Do the same for the next pair. The figures measure the points I gave it.
+20|setup|9|I'll go back to Font Size and make the lettering bigger for the title.
+21|title|9|Then pick Text and type Garden Tool Rack across the top of the sheet.
+22|setup|12|In Preferences, choose layer B zero. The rail and forks stay on A zero. I'll use a blue pen for the rake heads so I can tell them from the wood.
+23|wide|6|Here's where the first rake head will hang. I'll draw one tooth with the Line tool.
+24|setup|11|Box that tooth with Array. Two inches apart, eight more copies, all straight across. The outside teeth now span sixteen inches.
+25|head|11|Give the teeth a bar across the top. Two slanting lines brace it up to the middle. One more line shows where the handle comes in.
+26|wide|10|Now box the whole head and array it twenty inches over. One copy this time. That shows where the neighboring rake will hang.
+27|setup|9|I'll make the lettering smaller for a note under the rake heads.
+28|heads|13|I'll draw a bracket between the outside tooth tips. There's four inches of daylight. That's twenty between the centers, less sixteen for a head.
+29|wide|9|Those heads show the width the tools take up down the wall. I'll put a note beside them. Then back to A zero for the rack. The black rack is a view from the top, and the numbers are in inches.
+30|wide|17|In Layers Shown, take B zero out of the picture. When it redraws, I can see the rack by itself.
+31|wide|17|Put B zero back and there's the room the tools need.
+32|save|14|In Project, Save As, Drawing keeps the sheet and the part in one file. I'll clear the drawer field and call the file Tool Rack.
+33|wide|13|I'll open it again to check it. Pick Drawing under Open, then give it the file name. It takes a moment to paint the sheet.
+34|wide|12|There are the three forks and the room for the rakes. Before I cut, I'll measure the grips on the tools that are going to hang here.
