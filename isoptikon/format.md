@@ -53,7 +53,7 @@ x and y can have different units. A circle is then still stored as a circle, and
 | 4 × f64 | the box around it: left, top, right, bottom. Top is the larger. An arc has the box of its whole circle |
 | 2 | 1 if it was active when saved (**checked**, STYLES and ZBACK). No use to a reader |
 
-The box can be left alone, except for texts and pictures, which have no other place. It isn't always in order: a segment has its own ends' order in it *(seen)*.
+The box can be left alone, except for texts and pictures, which have no other place. It's always in order, also for a segment drawn from right to left or upwards. Two segments of the maker's have a box that's too wide *(seen)*.
 
 ## `CAxes`, the sheet
 
@@ -160,7 +160,7 @@ M1 turns and moves. M2 is either nothing or a mirror, y becoming -y. We worked t
 - Points outside the sheet are left out.
 - The values can differ from the ones in the text. The list counts, the text is what was first typed.
 
-**A graph of version 1** ends after the pieces with one string: the formula, a new line and five numbers. Two of the maker's files have it *(seen)*. The readme says that 2.0 brought a new format for graphs.
+**A graph of version 1** ends after the pieces with one string: the formula, a new line and five numbers. Two of the maker's files have it, with three graphs between them *(seen)*. The readme says that 2.0 brought a new format for graphs.
 
 ## The cubics: `CIsopticOne`, `CIsopticTwo`, `CIsopticConic`, `CIsopticSingular`
 
@@ -179,7 +179,7 @@ With (x, y) = turn · (place - centre), the curve is
 
     (x² + y²)(x - a) + b·x + c·y = 0
 
-**Checked** by fitting it to the stored points of CUBICS and CUBICCONST. The four numbers are the limits of x where the curve turns back, 0 where there are fewer.
+**Checked** by fitting it to the stored points of CUBICS and CUBICCONST. The four numbers are the x where the curve turns back, 0 where there are fewer. **Checked** with the equation: all 64 that aren't 0 fit, in our cubics and the maker's.
 
 The conic is always a hyperbola with square axes: x² - y² = the fifth number. **Checked** with two drawings that aren't in the test data. The first two numbers there aren't understood.
 
@@ -188,7 +188,7 @@ As with curves, the pieces are enough to draw it.
 ## Pictures
 
 - `CMetaObj`: i32 size, then a whole EMF file.
-- `CPict`: i32 size of the head, the head (a `BITMAPINFOHEADER` of 40 bytes and 256 colours), then the picture as in a BMP, bottom line first.
+- `CPict`: i32 size of the head, the head (a `BITMAPINFOHEADER` of 40 bytes and the colours, 4 bytes each: mostly 256, but 20 in PICTURES, IMPORTED and three of the maker's), then the picture as in a BMP, bottom line first.
 
 Both are stretched to the box. **Checked** (PICTURES, IMPORTED).
 
