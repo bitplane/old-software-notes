@@ -1,0 +1,158 @@
+# Narration for Two cabinets under a packing counter
+
+## 0:00 · Opening
+
+The packing room has six feet between the walls. I need a drawer for the labels, a door for spare supplies, and a place to stack the paper sacks.
+
+I'll make two cabinets alike and leave a little room to fit them.
+
+## 0:19 · New
+
+I start a new cabinet from the Files menu.
+
+## 0:26 · Width
+
+EasyCab starts at forty-eight inches wide. Under Parameters, I scroll down to Cabinet Width.
+
+I put thirty-five in the whole-inch box and click Enter.
+
+## 0:41 · Back
+
+I add a cabinet back. I'll keep the rails at the top to carry the counter, so I leave the solid top unchecked.
+
+## 0:52 · Designer
+
+Cabinet Designer shows me the front. Down here are the outside sizes. Thirty-five wide, thirty-five and a quarter high, and twenty-four deep.
+
+## 1:04 · Mullion
+
+I pick the mullion tool, choose one, and click Enter. That puts an upright in the middle.
+
+EasyCab puts a divider behind it, so I have two separate bays.
+
+## 1:16 · Drawer
+
+I'm editing section one on the left. I choose the drawer tool, set the count to one, and enter it.
+
+## 1:28 · Door
+
+Then I do the same with the door tool. That leaves the small drawer at the top, where I can reach it.
+
+## 1:39 · Sack bay
+
+The first button takes me to section two. I leave that right-hand bay open all the way down for the sacks.
+
+## 1:51 · Save cabinet open
+
+I use Save Cabinet As to put this cabinet in the Base library.
+
+## 2:00 · Save cabinet name
+
+I move the box off the front before saving. EasyCab takes a little picture of the cabinet for the wall layout.
+
+## 2:11 · Shell open
+
+The Front and Shell view shows the boards behind the face.
+
+## 2:19 · Divider
+
+Here is that divider. The table gives me twenty-three inches across, thirty and an eighth long, and three-quarter-inch stock.
+
+## 2:32 · All
+
+Back on the main screen, All makes the complete cutting list for one cabinet.
+
+## 2:41 · Sides
+
+Look at Side pieces. Two pieces, twenty-three inches wide by thirty-five and a quarter long, in three-quarter-inch oak plywood.
+
+For the pair of cabinets, I'll need four of those.
+
+## 2:57 · Export open
+
+Under Files, I send the Cutlist Editor to a text file.
+
+## 3:06 · Export name
+
+I name the list Packer and save it in Xport.
+
+## 3:14 · Project
+
+Now I need a project for the recess. In Project Manager, the pencil starts a new project.
+
+## 3:25 · Wall open
+
+I open Wall Designer and choose the Wall tab.
+
+## 3:33 · Wall size
+
+The recess is seventy-two inches wide. I put ninety-six in Height for the wall, and click Enter.
+
+Wall one now shows seventy-two by ninety-six.
+
+## 3:48 · Wall name
+
+On the Name tab I call this wall Packing Recess.
+
+## 3:58 · Lower mode
+
+The cabinets sit on the floor, so I leave Elevations Off checked under Modes.
+
+## 4:07 · Library
+
+From Project Manager I open the cabinet library. Base is where I saved our cabinet.
+
+## 4:20 · Pick
+
+I pick Packer from the list. There's the front again, with the open bay on the right.
+
+## 4:31 · First
+
+I close the preview, the library, and the manager, then click Place.
+
+The first cabinet starts at the left.
+
+## 4:44 · First space
+
+There's thirty-seven inches of floor left.
+
+## 4:50 · Fit prompt
+
+I click Place again. EasyCab offers to stretch this one to fill the space.
+
+I tell it no. I want the second cabinet the same as the first.
+
+## 5:04 · Gap
+
+Now the two cabinets take up seventy inches. See that strip between the second case and the wall?
+
+## 5:14 · Two inches
+
+Lower Wall shows two inches left for fitting the pair.
+
+## 5:22 · Project save
+
+I call the project Packing Counter and save it from Project Manager.
+
+## 5:32 · Project name
+
+The project file goes in Projects. It keeps the wall sizes and the positions of the two cabinets.
+
+## 5:43 · Project open
+
+I open it again to make sure both cabinets are there.
+
+## 5:55 · Project load
+
+In Projects, I open Packing.
+
+## 6:01 · Project list
+
+The project calls up the same cabinet file twice.
+
+## 6:09 · Ending
+
+There are the two drawers within reach, and a full opening beside each door.
+
+The cases and the cutting list are settled. I've still got those two inches to work with when I fit the counter.
+
