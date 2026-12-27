@@ -1,0 +1,35 @@
+# Chapter|Cue|Offset in seconds|Spoken line
+The job|01a|0.5|I want a boot jack by the back step. One foot holds the board down. The other heel goes in the open end, and I can pull my foot out without bending over.
+The job|01b|0.35|I'll lay out the board in IBM CAD three S X, the DOS edition from nineteen ninety-three. The blue title brings up the menus. Draw is at the top.
+The board|02a|0.25|Zoom asks where to center the view, then for a scale. I'll back out far enough to see the whole board while I lay it out.
+The board|02b|0.25|Pick Line. I start at the lower end of the heel seat. The first pair is a position. The next pair is how far to go from there. That short sloping line leads out to the mouth.
+The board|02c|0.25|With an A in front, I can give the next corner by its position again. Down to the bottom edge, along the board, then in toward the narrow end where my other foot goes.
+The board|02d|0.25|Come up across the end and back along the top. The mouth flares the same amount on this side. I'll stop where the rounded part begins.
+The heel seat|03a|0.25|Pick Arcs, then Arc Options down along the bottom. Radius Arc asks for two angles. I want the right half, from minus ninety to ninety.
+The heel seat|03b|0.25|Give it the center, then a point one and an eighth inches to the right. That takes the curve from one sloping edge to the other.
+The riser|04a|0.25|The board needs a block underneath to raise the heel end. Pick Arcs again for a full circle. The outside ring shows the countersink, and the small one shows the hole through the board.
+The riser|04b|0.25|Use the same two radii for the upper screw. The first number in the center stays put. The second goes up two and a half inches.
+The riser|05a|0.15|In Customize, pick Line Type, then Short Dash.
+The riser|05a|6.4|These two lines show where the block goes under the board.
+The riser|05a|12.5|A fresh pick on Line starts the second edge.
+The sizes|06a|0.15|Go to Dimension and make the figures a little bigger.
+The sizes|06a|8.7|Pick Linear, then Horizontal.
+The sizes|06a|12|I wait for a little diamond at the first corner, then another at the far end.
+The sizes|06b|0.2|Put that size below the board. Twelve inches end to end.
+The sizes|06b|4.5|For the mouth, pick Linear again and choose Vertical.
+The sizes|06b|7.75|Take the two tips of the opening and put the size off to the left.
+The sizes|06c|0.25|The board is five inches wide at the square part. Pick the two shoulders where the taper starts, and put that size out to the right.
+The notes|07a|0.2|Set the letter size in Text Menu.
+The notes|07a|8.95|Back in Draw, Text takes a position and then the words. I'll give the drawing a name.
+The notes|07b|0.2|I want the drill note a little smaller, with half an inch from line to line.
+The notes|07b|8.2|The drill note goes beside the rings.
+The notes|07b|10.65|A quarter inch through. Enter starts another line.
+The notes|07b|14.5|Half an inch across the countersink, and two and a half from center to center.
+The notes|07c|0.25|Mark the riser above the dashed lines. Over on the right, I'll put Plan and Inches, so I know what I'm looking at when I come back to it.
+The check|08a|0.25|I'll zoom into the mouth. Three and a half inches at the tips gives me room to start the heel. Farther in, the sides draw together and the round end seats it.
+The check|08b|0.25|Move the view over to the screws. The heads sit down in the board here, clear of the sole. Both screws land between those dashed edges.
+Keeping the drawing|09a|0.25|Back out to the whole board. Under Files, Compress and Save writes the drawing. Type Boot Jack, all one word, dot D W G.
+Keeping the drawing|09b|0.25|Get Drawing pulls it back. Say yes to replacing the working drawing, then give it that same name. There are the cuts, the drill sizes, and the block underneath.
+Keeping the drawing|09c|0.25|From Plot, set the area to Drawing and choose Start Plot.
+Keeping the drawing|09c|6.25|That fits the drawing to the sheet and writes the plotter file.
+Keeping the drawing|09c|10.7|I can keep the drawing for changes and use the plot at the bench.

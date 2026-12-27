@@ -1,0 +1,20 @@
+FAST-MACRO
+Draw
+Box
+" 0.75 0.5 " XY-INPUT
+" 4 2.5 " XY-INPUT
+Arcs
+" 1.375 1.125 " XY-INPUT
+" 0.25 0 " XY-INPUT
+" 3.875 2.375 " XY-INPUT
+" 0.375 0 " XY-INPUT
+Line
+" 2.375 2.875 " XY-INPUT
+" 1.75 0 " XY-INPUT
+Files
+Save_Drawing
+" PLATERAW.DWG " TEXT-INPUT
+SLOW-MACRO
+Plot
+Start_Plot
+End_Macro

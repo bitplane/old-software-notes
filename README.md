@@ -93,6 +93,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [MetalMan 2.0 evaluation (Windows, 1996)](metalman/) | no, layout known | can't save | yes | chute for a seed cleaner | made, not uploaded |
 | [Visual CADD 2.04 (Windows, 1998)](visual-cadd/) | no, layout known | yes | yes | dial plate for a grain mill | made, not uploaded |
 | [EasyCab Pro 5.0 (Windows, 1999)](easycab/) | no, layout known | yes | yes | two cabinets under a packing counter | made, not uploaded |
+| [IBM CAD/3SX 3.0.1 (DOS, 1993)](ibm-cad/) | no, layout known | yes | yes | boot jack | made, not uploaded |
 
 ## What is in a folder
 
