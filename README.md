@@ -52,7 +52,7 @@ Each program that `oldcad` supports gets all five:
 | [FloorPlan 3D 7 trial](floorplan-3d/) | no, layout mostly known | yes, without the maker's shapes | yes | bathroom for a wheelchair | [YouTube](https://youtu.be/aNSv1XYG7Ik) |
 | [MegaCAD Lt 1.5 (Polish)](megacad/) | no, layout known | yes | yes | bush for a worn gate hinge | [YouTube](https://youtu.be/GKwH8qj5-yE) |
 | [Easy Draft 2.6](easy-draft/) | no, layout known | yes | yes | small stage in frames | [YouTube](https://youtu.be/wxTufrDfVWg) |
-| [MTcad 2.22 (Japanese)](mtcad/) | no, layout known | yes | yes | | none planned, Jw_cad's covers it |
+| [MTcad 2.22 (Japanese)](mtcad/) | no, layout known | yes | yes | boot wash for a dairy | made, not uploaded |
 | [CAD/DRAW 1.11a](cad-draw/) | no, layout known | yes | yes | dripping faucet, cut open | [YouTube](https://youtu.be/NH4j5HUI-KE) |
 | [FastCAD 32 demo (1998)](fastcad-32/) | no, layout known | yes | yes | orchard for a school | [YouTube](https://youtu.be/7Ca58qGflzM) |
 | [TurboCAD 4 trial (1997)](turbocad-4/) | no, layout mostly known | yes | yes | bench around an old tree | [YouTube](https://youtu.be/PW2ZtOWNpQA) |

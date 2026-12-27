@@ -1,0 +1,95 @@
+[00:00–00:13 · A dairy boot wash]
+
+I've got a little room to put at the dairy door. There's a trough for washing boots and another door into the washroom. I want to see where that trough can sit before anybody sets it down.
+
+[00:13–00:24 · Units]
+
+This is M. T. cad, version two point twenty-two. The menus are in Japanese. I start in the Other menu and set the drawing to whole millimeters.
+
+[00:24–00:36 · Sheet]
+
+Next I set an A-four sheet, laid sideways, at one to twenty. That's the scale on paper. In the drawing I still type the full size.
+
+[00:36–00:49 · Outside walls]
+
+I pick Double Line from the Line menu. A right click at the first prompt brings up the settings. I want a hundred and fifty millimeters of wall, half on either side of the line I lay down.
+
+[00:49–01:12 · Outside walls]
+
+The asterisk opens a box for an exact point. Here's six hundred across and seven hundred up. I work around the room, one corner at a time. The last point is the one I started at. A right click ends the run.
+
+[01:12–01:22 · Close the first corner]
+
+The two lines at the first corner still need a joint. In the Line menu again, I pick Joint Cleanup. Its options have an L-shaped joint.
+
+[01:22–01:30 · Close the first corner]
+
+I put one point inside the corner and one outside. That brings both sets of ends together.
+
+[01:30–01:39 · Partition]
+
+For the partition I go back to Double Line. This time I turn on joint cleanup right in the wall settings.
+
+[01:39–01:49 · Partition]
+
+I snap the first end to the lower wall. Then I use the square snap on the upper wall. M. T. cad trims the wall faces at both ends.
+
+[01:49–02:02 · Yard door]
+
+The Door tool is under Other, just below the units. For the yard door I want a single leaf, nine hundred wide, with the tool set to cut the wall.
+
+[02:02–02:15 · Yard door]
+
+I give it the middle of the opening. Then I snap to the face the door opens toward, and then the other face. The tool cuts in the jambs and draws the whole swing.
+
+[02:15–02:30 · Washroom door]
+
+I do the same for the inner door, at eight hundred wide. I pick the washroom face first, so the leaf swings into that room. That leaves the little room for boots and the trough.
+
+[02:30–02:46 · Try the trough]
+
+I'll try the trough just inside the entry. Two opposite corners make the outside rectangle. Two more make the rim. I use blue-green so the trough is easy to pick out.
+
+[02:46–02:53 · Door swing]
+
+There's the trouble. The door would strike the trough before it could open all the way.
+
+[02:53–03:03 · Select both outlines]
+
+With Area Move I can take both outlines at once. I set it to take only what's fully inside my selection box.
+
+[03:03–03:18 · Move the trough]
+
+I box in the trough with two points. I give it the lower left corner as a base. Then I move it six hundred and fifty down the wall. Now the door has room to make its whole turn.
+
+[03:18–03:31 · Dimensions]
+
+I'll put the sizes on the plan. From Measure I pick Dimension Line. I use single dimensions, with horizontal numbers and dots at the ends.
+
+[03:31–03:42 · Entry opening]
+
+I give it the two ends of the opening and put the line to the left. Nine hundred at the entry.
+
+[03:42–03:51 · Inner opening]
+
+The door in the partition gets the same treatment. That one's eight hundred between jambs.
+
+[03:51–04:04 · Trough setback]
+
+I measure from the level of the lower jamb to the top edge of the trough. The hundred is the setback along the wall. The swing shows the rest of the clearance.
+
+[04:04–04:14 · Overall width]
+
+One more along the bottom gives the outside width. Four thousand three hundred and fifty.
+
+[04:14–04:55 · Lettering]
+
+I pick Place under Text and set the letter size and the lower-left starting point. I put the title above the walls. It comes into view when I fit the whole drawing at the end. I give the little room a name so the folks looking at the plan know where boots get washed. The washroom gets its name on the far side of the partition. I set the trough lettering in the same blue-green as its rim.
+
+[04:55–05:05 · Save the drawing]
+
+I put the whole plan back on screen and save the drawing with its little preview picture.
+
+[05:05–05:16 · Dairy boot-wash vestibule]
+
+The trough's down clear of the entry, and the inside door opens into the washroom. That's where I'd put it.
