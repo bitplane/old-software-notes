@@ -1,0 +1,11 @@
+#!/bin/bash
+set -eu
+cd "$(dirname "$0")/.."
+display_number=${DRAW_DISPLAY:-670}
+export DISPLAY=:$display_number XAUTHORITY="$PWD/run/Xauthority-$display_number"
+timeout 3 xdpyinfo >/dev/null
+case "$1" in
+  shot) timeout 6 import -window root "shots/$2.png";;
+  input) shift; tools/input.py "$@";;
+  *) timeout 10 xdotool "$@";;
+esac

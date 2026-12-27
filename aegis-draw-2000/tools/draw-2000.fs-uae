@@ -1,0 +1,21 @@
+[fs-uae]
+amiga_model = A500
+chip_memory = 2048
+slow_memory = 512
+floppy_drive_0_write_protected = 1
+floppy_drive_1_write_protected = 1
+floppy_drive_speed = 800
+hard_drive_0_label = Data
+hard_drive_0_priority = -128
+bsdsocket_library = 0
+uae_bsdsocket_emu = false
+window_width = 960
+window_height = 720
+fullscreen = 0
+automatic_input_grab = 0
+mouse_integration = 1
+video_sync = off
+uae_cpu_speed = max
+uae_cpu_cycle_exact = false
+uae_blitter_cycle_exact = false
+uae_cpu_memory_cycle_exact = false

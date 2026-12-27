@@ -1,0 +1,99 @@
+# Narration for A maple sap bucket lid in Aegis DRAW 2000
+
+## The split cover
+
+**0:00** The lid split on the maple sap bucket. I'll cut a fresh one. It's ten inches across.
+
+**0:07** The notch goes on the tree side where the hanger comes through. The two small holes are for a wire handle.
+
+## A blank sheet
+
+**0:14** This is Aegis Draw Two Thousand, version one, on the Amiga. I'll draw the lid flat, then see how much room there is around the old hanger.
+
+## Set out the sheet
+
+**0:23** Hold the right mouse button to bring down the menus. Under Options, choose Format.
+
+**0:30** Nineteen by thirteen and a half gives me room for the lid and a few notes. Each unit is an inch.
+
+**0:37** Under Display, choose Full Display to fit the sheet. Then take out the grid.
+
+**0:44** Under Preferences, turn off Grid Snap and Data Snap. I'll want the pointer free when I place the lettering.
+
+## Cut the round edge
+
+**0:52** Pick a white pen and set the line one step heavier. Under Tools, take Arc.
+
+**1:02** With the pointer over the sheet, press Escape. The strip asks for a center, a radius, and the start and end angles.
+
+**1:11** The center goes at six and a half each way. A five-inch radius gives us ten inches across.
+
+**1:18** These angles start left of the top and go the long way round to the right. Press Return and there's the round edge.
+
+## Cut the notch
+
+**1:26** Now take Polygon. I'll give it four points, starting at the left end of the arc.
+
+**1:34** Come down, go across, and go back up to the other end. Four points make the three sides.
+
+**1:40** Leave the first point off the end of the list. That keeps a line from closing the mouth of the notch.
+
+## Drill for the handle
+
+**1:47** Choose Circle and press Escape again. The left hole goes two inches from the middle. One eighth for the radius makes a quarter-inch drill hole.
+
+**1:59** Make the same hole two inches to the right. Both are on the same line, so the legs of the wire will be four inches apart.
+
+## Check the hanger
+
+**2:07** The cut is on A zero. Under Preferences, choose Layer and put the hanger on B zero. Give it a blue pen and a thin line.
+
+**2:20** Take Rectangle. Give it the lower left corner, then the width and height. The hanger is two and a half inches wide.
+
+**2:30** There's fifteen hundredths of an inch on each side, and half an inch below.
+
+**2:35** I'll put the sizes on C zero. Under Display, choose Layers Shown and take B zero out of the view. The hanger stays in the drawing.
+
+## Mark the sizes
+
+**2:46** Pick a peach pen. In Options, set the Font Size to point two eight wide and point four nine high.
+
+**2:57** With Line, I'll carry the two hole centers down a little. That gives the measurement a clear place to sit.
+
+**3:05** Ninety degrees at the end sends each line straight up.
+
+**3:13** Two shorter lines carry the sides of the notch up above the cut.
+
+**3:19** Use the same X values as the notch sides. Five point one, and seven point nine.
+
+**3:26** Under Tools, take Dimension. Give it the first point, the length, and zero for straight across.
+
+**3:36** There's four inches from the center of one hole to the center of the other.
+
+**3:41** Do the same across the mouth of the notch, using two point eight for the length.
+
+**3:48** There's the two point eight above the cut. The blue hanger we measured was two and a half.
+
+## Write the shop notes
+
+**3:54** The drawing needs a name. Set the letters a little bigger, and choose Text.
+
+**4:05** Click where the first letter goes. Type Sap Bucket Lid and press Return.
+
+**4:11** Smaller letters will do for the shop notes. I'll put a thin rule under the title.
+
+**4:21** The rule starts at twelve, just to the right of the lid. Zero degrees keeps it level.
+
+**4:30** Ten inches for the blank. Two point eight for the notch.
+
+**4:40** Two quarter-inch drill holes. Four inches on center for the handle.
+
+## Save and reopen
+
+**4:49** Under Project, choose Save As, then Drawing. Set the drawer to Data, Drawings. I'll call the file Sap Lid.
+
+**5:03** Now choose Open, then Drawing. I've saved it, so I can let the program close the copy on the screen.
+
+**5:10** Back in the same drawer, open Sap Lid. The cut, the dimensions, and the notes all came back.
+
+**5:19** I'll lay out the two holes from the middle. Before I cut the notch, I'll hold the blank right up to the hanger and see where it lands.
