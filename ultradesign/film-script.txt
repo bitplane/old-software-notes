@@ -1,0 +1,49 @@
+# Time in seconds. C = cold open, T = main take. The fields are tab-separated.
+C	0.45	This hand seeder has one outlet. I need a slide that gives it three openings.
+C	6.35	Pull it one step and the next hole comes under the same outlet.
+C	12.30	That narrow end is the pull tab.
+T	0.40	I'm drawing the plate in UltraDesign, version one, on the Amiga.
+T	6.25	The sheet is set to millimeters. X and Y both snap to one millimeter.
+T	15.00	Watch the coordinates at the top as I move to the first corner.
+T	20.25	Under Draw, take Lines.
+T	24.00	I start at the lower left and run along the bottom of the plate.
+T	29.70	This broad part has to fit its guides.
+T	34.20	At the right shoulder I come up seven millimeters and carry on toward the end.
+T	40.50	That leaves a narrower place for a hand to get hold.
+T	45.00	I cut across both corners with short slants.
+T	52.55	Then back to the other shoulder and up to the top edge.
+T	61.20	Bring that line back to the left and drop down to the starting point.
+T	69.65	A right click ends the chain. There's the closed outline.
+T	77.40	Under Draw, take Ellipse and Circles.
+T	82.20	Start at the center of the first hole.
+T	87.10	Go three millimeters across and three up. With equal radii, the hole is round.
+T	94.45	The green outline is the trial shape. The two radii are up at the top.
+T	100.25	Click the ink and quill to put it on the drawing.
+T	105.20	That's a six millimeter hole.
+T	110.20	The next center is forty millimeters farther along, at the same height.
+T	116.10	I give this one six millimeters each way and render it.
+T	124.95	That's twelve across.
+T	129.55	I move forty farther for the last one.
+T	134.05	Nine each way makes eighteen across.
+T	144.15	The slide moves the same distance from small to middle as it does from middle to large.
+T	155.25	Now take Dimensioning.
+T	159.15	Pick the first two centers, then carry the dimension line above the plate.
+T	168.05	The measure at the top reads forty.
+T	175.70	Click the quill to keep it.
+T	180.20	Do the same from the middle center to the last.
+T	187.25	Leave the second dimension at the same height so both can be read together.
+T	201.65	Under Draw, take Text.
+T	205.50	The button with A B C opens the lettering box.
+T	210.35	I'll put the name above the dimensions.
+T	215.00	Press Return, place it, and render it with the quill.
+T	229.15	Under each hole I put its drill size.
+T	235.35	Six.
+T	245.20	Twelve.
+T	254.30	Eighteen.
+T	257.55	I leave the units under the tab, where there's room for them.
+T	272.40	Read it from left to right. Three drill sizes, two equal steps.
+T	278.00	The pull tab stays in the same piece as the plate.
+T	282.00	In Project, use Save As.
+T	287.00	I give the drawing a name.
+T	299.65	Then I open that saved copy once more.
+T	309.00	The outline, all three holes, and both measures are still there.

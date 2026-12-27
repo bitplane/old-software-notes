@@ -94,6 +94,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [Visual CADD 2.04 (Windows, 1998)](visual-cadd/) | no, layout known | yes | yes | dial plate for a grain mill | made, not uploaded |
 | [EasyCab Pro 5.0 (Windows, 1999)](easycab/) | no, layout known | yes | yes | two cabinets under a packing counter | made, not uploaded |
 | [IBM CAD/3SX 3.0.1 (DOS, 1993)](ibm-cad/) | no, layout known | yes | yes | boot jack | made, not uploaded |
+| [UltraDesign 1.0 (Amiga, 1990)](ultradesign/) | no, layout known | yes | yes | seed metering slide | made, not uploaded |
 
 ## What is in a folder
 
