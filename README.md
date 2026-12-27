@@ -52,7 +52,7 @@ Each program that `oldcad` supports gets all five:
 | [FloorPlan 3D 7 trial](floorplan-3d/) | no, layout mostly known | yes, without the maker's shapes | yes | bathroom for a wheelchair | [YouTube](https://youtu.be/aNSv1XYG7Ik) |
 | [MegaCAD Lt 1.5 (Polish)](megacad/) | no, layout known | yes | yes | bush for a worn gate hinge | [YouTube](https://youtu.be/GKwH8qj5-yE) |
 | [Easy Draft 2.6](easy-draft/) | no, layout known | yes | yes | small stage in frames | [YouTube](https://youtu.be/wxTufrDfVWg) |
-| [MTcad 2.22 (Japanese)](mtcad/) | no, layout known | yes | yes | boot wash for a dairy | made, not uploaded |
+| [MTcad 2.22 (Japanese)](mtcad/) | no, layout known | yes | yes | boot wash for a dairy | [YouTube](https://youtu.be/YbvbGr_k_24) |
 | [CAD/DRAW 1.11a](cad-draw/) | no, layout known | yes | yes | dripping faucet, cut open | [YouTube](https://youtu.be/NH4j5HUI-KE) |
 | [FastCAD 32 demo (1998)](fastcad-32/) | no, layout known | yes | yes | orchard for a school | [YouTube](https://youtu.be/7Ca58qGflzM) |
 | [TurboCAD 4 trial (1997)](turbocad-4/) | no, layout mostly known | yes | yes | bench around an old tree | [YouTube](https://youtu.be/PW2ZtOWNpQA) |
@@ -64,7 +64,7 @@ Each program that `oldcad` supports gets all five:
 | [3D Editor 2.16 (Acorn)](3d-editor/) | no, layout known | yes | yes | lampshade over a kitchen table | [YouTube](https://youtu.be/KJ1dDoxlnv4) |
 | [KOMPAS-3D LT V8](kompas/) (Russian) | no, layout partly known | yes | yes | corner shoe for a greenhouse | [YouTube](https://youtu.be/jeNwwgVHx1M) |
 | [PC-DOGS 3.1B (DOS, 1988)](pc-dogs/) | no, layout known | yes | yes | gear for a laundry mangle | [YouTube](https://youtu.be/3DVWZUerIjM) |
-| [Sheet Lightning 3.60 (DOS)](sheet-lightning/) | no, layout known | yes | yes | watering can for seedlings | made, not uploaded |
+| [Sheet Lightning 3.60 (DOS)](sheet-lightning/) | no, layout known | yes | yes | watering can for seedlings | [YouTube](https://youtu.be/8z6gSWg9zPo) |
 | [freeCAD 1](freecad-1/) (Windows, 2000, not today's FreeCAD) | no, layout known | yes | yes | garage door that must clear a car | [YouTube](https://youtu.be/O8s4tiRQOk0) |
 | [MINOS 2.2 (Windows, 1998)](minos/) | no, layout known | yes | yes | bolted splice for a shed post | [YouTube](https://youtu.be/abU8v3Xx9Hc) |
 | [SuperCAD (Atari ST, 1987)](supercad/) | no, layout known | yes | yes | beehive box with the right gaps | [YouTube](https://youtu.be/oC_jc2DpIug) |
@@ -83,21 +83,21 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [DrawStudio Lite 2.0](drawstudio/) | in `pillow-drawstudio` | [YouTube](https://youtu.be/i_8etHcvJrQ) |
 | [Imagemaster R/t 1.60](imagemaster/) | in `pillow-imagemaster` | [YouTube](https://youtu.be/RNxZatjfOiI) |
 | [Aegis DRAW Plus 2.01 (Amiga)](aegis-draw-plus/) | no, layout known | yes | yes | wall rack for garden rakes | [YouTube](https://youtu.be/BjrE7y0JXPg) |
-| [Generic CADD 6.0 (DOS, 1992)](generic-cadd/) | no, layout known | yes | yes | drill jig for drawer pulls | made, not uploaded |
+| [Generic CADD 6.0 (DOS, 1992)](generic-cadd/) | no, layout known | yes | yes | drill jig for drawer pulls | [YouTube](https://youtu.be/bSNtnimwfZY) |
 | [mCAD 1.2.5 (Amiga, 1987)](mcad-amiga/) | no, layout known | yes | yes | tail vane for a windmill | [YouTube](https://youtu.be/1WO-fRiTEkY) |
 | [ATcad Max 3.35 (Amiga)](atcad-max/) | no, layout known | yes | yes | six-spoke wheel for a garden cart | [YouTube](https://youtu.be/S_Zr5NF5T4s) |
-| [CYCAS 1.78 (Amiga)](cycas-amiga/) | no, layout known | yes | yes | pump shed that a tank has to come out of | made, not uploaded |
+| [CYCAS 1.78 (Amiga)](cycas-amiga/) | no, layout known | yes | yes | pump shed that a tank has to come out of | [YouTube](https://youtu.be/wXCHfSDPdcI) |
 | [Home Builders CAD 2.0 (Amiga, 1990)](home-builders-cad/) | no, layout known | yes | yes | farm stand | [YouTube](https://youtu.be/lsVPZ8eQVL4) |
 | [GFA-DRAFT plus 3.13 (Atari ST, 1988)](gfa-draft/) | no, layout known | yes | yes | new front for a nest box | [YouTube](https://youtu.be/ACHqOUPJWEk) |
 | [XTrkCad 1.1.2 (Windows 3.1, 1997)](xtrkcad/) | no, layout known | yes | yes | runaround track at a creamery | [YouTube](https://youtu.be/H-GPo90IFI8) |
-| [MetalMan 2.0 evaluation (Windows, 1996)](metalman/) | no, layout known | can't save | yes | chute for a seed cleaner | made, not uploaded |
+| [MetalMan 2.0 evaluation (Windows, 1996)](metalman/) | no, layout known | can't save | yes | chute for a seed cleaner | [YouTube](https://youtu.be/S-IOJylAJNo) |
 | [Visual CADD 2.04 (Windows, 1998)](visual-cadd/) | no, layout known | yes | yes | dial plate for a grain mill | [YouTube](https://youtu.be/Nil2WGIDmaE) |
-| [EasyCab Pro 5.0 (Windows, 1999)](easycab/) | no, layout known | yes | yes | two cabinets under a packing counter | made, not uploaded |
-| [IBM CAD/3SX 3.0.1 (DOS, 1993)](ibm-cad/) | no, layout known | yes | yes | boot jack | made, not uploaded |
-| [UltraDesign 1.0 (Amiga, 1990)](ultradesign/) | no, layout known | yes | yes | seed metering slide | made, not uploaded |
-| [Thinking2D 3.0 (Windows, 2000)](thinking2d/) | no, layout known | yes | yes | tin panel for a pie safe | made, not uploaded |
-| [JIL2D 1b (Atari ST, 1988)](jil2d/) | no, layout known | yes | yes | wrench for a feed grinder | made, not uploaded |
-| [Aegis DRAW 2000 1.00 (Amiga, 1988)](aegis-draw-2000/) | no, layout known | yes | yes | lid for a sap bucket | made, not uploaded |
+| [EasyCab Pro 5.0 (Windows, 1999)](easycab/) | no, layout known | yes | yes | two cabinets under a packing counter | [YouTube](https://youtu.be/MC-8ruc8kis) |
+| [IBM CAD/3SX 3.0.1 (DOS, 1993)](ibm-cad/) | no, layout known | yes | yes | boot jack | [YouTube](https://youtu.be/QldLBY7S82o) |
+| [UltraDesign 1.0 (Amiga, 1990)](ultradesign/) | no, layout known | yes | yes | seed metering slide | [YouTube](https://youtu.be/OhGEZmkNFRg) |
+| [Thinking2D 3.0 (Windows, 2000)](thinking2d/) | no, layout known | yes | yes | tin panel for a pie safe | [YouTube](https://youtu.be/pawX_s_XZ5s) |
+| [JIL2D 1b (Atari ST, 1988)](jil2d/) | no, layout known | yes | yes | wrench for a feed grinder | [YouTube](https://youtu.be/hHLaEU78WNg) |
+| [Aegis DRAW 2000 1.00 (Amiga, 1988)](aegis-draw-2000/) | no, layout known | yes | yes | lid for a sap bucket | [YouTube](https://youtu.be/oav3hTVTtYU) |
 | [GFX-CAD 3.2 (Amiga, 1992)](gfx-cad/) | X-CAD's format | no, needs its hardware key | yes | barn door roller guide, planned | needs the key |
 
 ## What is in a folder
