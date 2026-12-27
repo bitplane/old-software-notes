@@ -43,7 +43,7 @@ Each program that `oldcad` supports gets all five:
 | [CC-SURVeyor 4](cc-surveyor/) | no, layout known | yes | yes | field divided by a fence | [YouTube](https://youtu.be/FXMhRgqF9Wo) |
 | [Rad CAD 1.01](rad-cad/) | no, layout known | yes | yes | hand pump that moves | [YouTube](https://youtu.be/9otGx4am9uo) |
 | [Cascade DRAW, 1990](cascade-draw/) | no, layout known | yes | yes | sliding shutter for a cellar vent | [YouTube](https://youtu.be/qA-jIjPx1nI) |
-| [PD CADD 2.1A demo](pd-cadd/) | no, layout known | yes | yes | carrier for nursery pots | made, not uploaded |
+| [PD CADD 2.1A demo](pd-cadd/) | no, layout known | yes | yes | carrier for nursery pots | [YouTube](https://youtu.be/ZA2RA0zuupg) |
 | [PC-CAD 3.31, PC-98](pc-cad/) | no, layout known | yes | yes | mask for darkroom test strips | [YouTube](https://youtu.be/aUi49-Jnvls) |
 | [CADRE 1.02](cadre/) | no, layout known | yes | yes | shaking fan arm | [YouTube](https://youtu.be/3XvsEhCByls) |
 | [PV Elite demo](pv-elite/) | no, layout known | yes | yes | column of a still | [YouTube](https://youtu.be/j4o9n_kHKkg) |
@@ -85,13 +85,13 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [Aegis DRAW Plus 2.01 (Amiga)](aegis-draw-plus/) | no, layout known | yes | yes | wall rack for garden rakes | [YouTube](https://youtu.be/BjrE7y0JXPg) |
 | [Generic CADD 6.0 (DOS, 1992)](generic-cadd/) | no, layout known | yes | yes | drill jig for drawer pulls | made, not uploaded |
 | [mCAD 1.2.5 (Amiga, 1987)](mcad-amiga/) | no, layout known | yes | yes | tail vane for a windmill | [YouTube](https://youtu.be/1WO-fRiTEkY) |
-| [ATcad Max 3.35 (Amiga)](atcad-max/) | no, layout known | yes | yes | six-spoke wheel for a garden cart | made, not uploaded |
+| [ATcad Max 3.35 (Amiga)](atcad-max/) | no, layout known | yes | yes | six-spoke wheel for a garden cart | [YouTube](https://youtu.be/S_Zr5NF5T4s) |
 | [CYCAS 1.78 (Amiga)](cycas-amiga/) | no, layout known | yes | yes | pump shed that a tank has to come out of | made, not uploaded |
-| [Home Builders CAD 2.0 (Amiga, 1990)](home-builders-cad/) | no, layout known | yes | yes | farm stand | made, not uploaded |
-| [GFA-DRAFT plus 3.13 (Atari ST, 1988)](gfa-draft/) | no, layout known | yes | yes | new front for a nest box | made, not uploaded |
-| [XTrkCad 1.1.2 (Windows 3.1, 1997)](xtrkcad/) | no, layout known | yes | yes | runaround track at a creamery | made, not uploaded |
+| [Home Builders CAD 2.0 (Amiga, 1990)](home-builders-cad/) | no, layout known | yes | yes | farm stand | [YouTube](https://youtu.be/lsVPZ8eQVL4) |
+| [GFA-DRAFT plus 3.13 (Atari ST, 1988)](gfa-draft/) | no, layout known | yes | yes | new front for a nest box | [YouTube](https://youtu.be/ACHqOUPJWEk) |
+| [XTrkCad 1.1.2 (Windows 3.1, 1997)](xtrkcad/) | no, layout known | yes | yes | runaround track at a creamery | [YouTube](https://youtu.be/H-GPo90IFI8) |
 | [MetalMan 2.0 evaluation (Windows, 1996)](metalman/) | no, layout known | can't save | yes | chute for a seed cleaner | made, not uploaded |
-| [Visual CADD 2.04 (Windows, 1998)](visual-cadd/) | no, layout known | yes | yes | dial plate for a grain mill | made, not uploaded |
+| [Visual CADD 2.04 (Windows, 1998)](visual-cadd/) | no, layout known | yes | yes | dial plate for a grain mill | [YouTube](https://youtu.be/Nil2WGIDmaE) |
 | [EasyCab Pro 5.0 (Windows, 1999)](easycab/) | no, layout known | yes | yes | two cabinets under a packing counter | made, not uploaded |
 | [IBM CAD/3SX 3.0.1 (DOS, 1993)](ibm-cad/) | no, layout known | yes | yes | boot jack | made, not uploaded |
 | [UltraDesign 1.0 (Amiga, 1990)](ultradesign/) | no, layout known | yes | yes | seed metering slide | made, not uploaded |
