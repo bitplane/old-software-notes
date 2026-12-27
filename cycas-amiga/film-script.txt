@@ -1,0 +1,71 @@
+intro
+That rain tank will have to come out someday. I'll draw the shed in CYCAS and see how much room the tank has at the door. I'd rather find out while the shed's still on paper.
+
+zoom
+There's a lot of empty ground at one to five hundred. I'll step in to one to fifty with the minus button at the bottom. That gives me room to see the corners I'm working on.
+
+wall-preset
+The Wall panel has a question mark for its settings. The wall starts at floor level and stands two and a half metres high. I'll use a black pen.
+
+wall-first
+The Wall button takes opposite corners. I click the first corner and press Return to start the second one right there.
+
+wall-size
+Right arrow, four point eight. Up arrow, point two five. Each distance takes a Return, and one more Return sets the corner. There's the front wall, four metres eighty long and a quarter metre thick.
+
+sides
+The sides start on the back edge of that first wall. The little yellow box means CYCAS has found a corner. I go a quarter metre across and two and a half metres back on each side.
+
+back
+The back wall closes the shed. I'll take its start from the end of the left wall and give it the same two distances as the front.
+
+connect
+You can see the joints where the wall rectangles meet. Down under Connect, All will clean up those joints. That leaves one inside outline and one outside outline.
+
+door-height
+Now for the way out. In the Opening settings I leave the base at zero and the stops at zero. The height is two metres ten. This gives me a plain opening at the floor.
+
+door-width
+The width box is on the panel itself. The little exclamation button lets me use the width I type in. I'll set it at one metre forty, measured clear between the jambs.
+
+door-place
+I pick the front wall, catch the outside corner and measure in a metre seventy. Then I point along the wall to the right and click below it to tell CYCAS which side is outside.
+
+window
+The Window button uses the same order. I'll start four tenths of a metre past the door jamb and leave the standard width. This one's up off the floor. You can see the wall underneath it when we turn the drawing.
+
+tank-center
+The tank is a Tube on the three D panel. I pick blue so I can see it through the other lines. The centre goes seventy centimetres right of the left jamb and a metre forty-five back into the shed.
+
+tank-size
+CYCAS asks for the radius, so I give it sixty centimetres. The base is zero and the height is a metre sixty. Twenty-four sides will do for seeing how it fits.
+
+label
+I'll put the diameter in the plan so there'll be no guessing later. The zero-degree text button lets me put the label straight across the sheet.
+
+route
+Here's a short blue dash line from the front of the tank toward the door. It marks the straight path between the jambs.
+
+dim-settings
+I want the door size to be easy to read. The question mark in the Dim panel lets me set the size of the figures. Four millimetres on the sheet will do.
+
+dim-place
+The horizontal dimension wants the track for the figure first. I'll put it below the wall. Then I catch one jamb and the other. Right mouse button ends the chain.
+
+plan-check
+There's the metre forty at the door. Take away the metre twenty for the tank and there's twenty centimetres to spare. That's ten on each side if I keep the tank centered.
+
+front-view
+The lower middle button on the three D panel gives me the front view. A fits the drawing again. Now the tank is the blue rectangle in the opening.
+
+head-check
+The blue top is half a metre below the head of the opening. When I fit the door, I want the whole metre forty clear with it open. That's the number I'd give whoever puts in the frame.
+
+iso
+The lower right button turns it so I can look down into the shed. Hidden takes out the edges I couldn't see from here. I'll send those lines to layer one.
+
+iso-layer
+Back in plan, I make that layer active by itself. Now the hidden-line view reads like a drawing of the shed, with the window, the doorway and the tank showing where they belong.
+
+save-native
+I'll go back to layer zero and save the drawing. The measured plan and that clean view are both in the same CYCAS file.
