@@ -1,0 +1,23 @@
+[01 The gap]
+The bottom of this barn door wanders when I slide it. This is GFX-CAD 3.2, for the Amiga, from 1992. I want two rollers down at the floor to keep it running straight. I measured the door at the bottom. It’s forty millimeters thick. I’ll lay out the guide from above so I can see what’s left on either side.
+
+[02 Set out the plate]
+I’ll start with an A-four sheet. That puts the numbers in millimeters. GFX-CAD has a button for a rectangle. It asks for two corners, and I can type them down here. There’s the plate. A hundred and twenty-eight along the door, and a hundred and twenty across it.
+
+[03 Place the rollers]
+The rollers I have are thirty-two across. I’ll give the circle tool a radius of sixteen. It’ll take a second center with the same radius. I keep the first number the same so both axles line up. Their centers are seventy-eight millimeters apart.
+
+[04 Mark the holes]
+I’ll put an eight-millimeter axle hole in the middle of each roller. The four little holes out at the corners are for fixing the plate to the floor. They’re nine millimeters across. Now I can see where the drill has to go.
+
+[05 Bring the door through]
+These two lines stand for the faces of the door. I’m putting them on a layer of their own. There’s forty millimeters from one face to the other. That arrow shows which way the door slides. I can turn that layer off to see the plate by itself, then call it back to check the fit.
+
+[06 Read the gap]
+I’ll come in close here. These are the two places where the rollers come nearest to one another. I take the vertical dimension between them. Forty-six millimeters. The door takes forty of that. With it centered, I’ve got three on each side. I’ll check that down at the floor before I drill.
+
+[07 Give the shop its drawing]
+I’ll mark the door width and the length of the plate on the full view. That tells me which number belongs to the door and which belongs to the piece I’m making. A short name at the top will do.
+
+[08 Save and return]
+I’ll save it, close the drawing, and open it again. There it is. The rollers have their holes, the plate has its holes, and I can read the space the door has to pass through.

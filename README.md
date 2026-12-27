@@ -98,6 +98,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [Thinking2D 3.0 (Windows, 2000)](thinking2d/) | no, layout known | yes | yes | tin panel for a pie safe | made, not uploaded |
 | [JIL2D 1b (Atari ST, 1988)](jil2d/) | no, layout known | yes | yes | wrench for a feed grinder | made, not uploaded |
 | [Aegis DRAW 2000 1.00 (Amiga, 1988)](aegis-draw-2000/) | no, layout known | yes | yes | lid for a sap bucket | made, not uploaded |
+| [GFX-CAD 3.2 (Amiga, 1992)](gfx-cad/) | X-CAD's format | no, needs its hardware key | yes | barn door roller guide, planned | needs the key |
 
 ## What is in a folder
 
