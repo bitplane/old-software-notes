@@ -1,0 +1,24 @@
+01	That square plug lets me clean the old feed grinder out. There isn't much room to swing a wrench in there.
+02	I'll draw a flat one with an open mouth, so I can slip it on from the side. The plug measures an inch and a half across its flats.
+03	This is Jil Two Dee on the Atari S T. The little dots are the grid. I'll turn them off so the edges stand out.
+04	Insert opens a command line down at the bottom. I'll set a wide view first, so we can see the full handle as it goes in.
+05	The sizes are in inches. In each pair of numbers, the first goes across and the second goes up. I'll start with the upper nose and come down to the upper jaw.
+06	From there I go straight back, an inch and a half into the mouth. The next three points come down its back and out along the lower jaw.
+07	I drop down around the bottom shoulder. I can give it a sloping edge just by putting the next point where I want the corner.
+08	Then I bring it in to the handle. That long straight run leaves a place for the hand, and the last point clips the lower corner of the tail.
+09	I'll clip the other corner too. The straight part of the handle is an inch wide. I'll follow the upper shoulder back to the nose.
+10	The last point is the one I started at. That closes the outline. The S key ends the line, so the next point can start a hole of its own.
+11	I put the center in the middle of the handle, three quarters of an inch in from the end. The little diamond marks that point.
+12	Two brings up the Geometry pad. I hold the right button and move across to the circle. The hint at the bottom tells me I've got the tool that uses the current point for its center.
+13	Let go and it asks for the diameter. Three eighths is enough to hang it on a nail. I enter that as point three seven five.
+14	The size I care about most is between the two jaws. I'll take a closer look at the mouth.
+15	I put a reference point at each tip. The third point is where I want the dimension to sit, just to their left.
+16	The vertical dimension command takes the difference in height and puts the arrows in. There it is. One point five six. That gives the plug six hundredths to spare.
+17	Back out to the whole wrench. I'll use the nose and the tail for the overall length, and put the dimension underneath, where it won't run through the part.
+18	There's nine inches. For the hole, I'll switch the dimension format to fractions. That's how the drills in the shop are marked.
+19	The rim and the center give it the diameter. My last point puts the leader above the handle.
+20	That little callout says three eighths diameter. The hole is halfway between the two edges of the handle.
+21	On the second System menu there's a View page.|Fit brings the whole sheet back. I can see what I've got before I put it away.
+22	File One has Save All.|I'll call it Wrench. The file selector puts the drawing extension on for me.
+23	Now I'll use Edit on that same menu to open the copy I just saved.|I say yes when it asks to erase the drawing that's on the screen.
+24	I'll give the reopened sheet a bit more room on the left so the first digit shows. The little hole is still clear of both edges, and the mouth is one point five six. That's the number I'll check on the piece before I take it over to the grinder.

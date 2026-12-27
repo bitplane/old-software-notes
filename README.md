@@ -96,6 +96,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [IBM CAD/3SX 3.0.1 (DOS, 1993)](ibm-cad/) | no, layout known | yes | yes | boot jack | made, not uploaded |
 | [UltraDesign 1.0 (Amiga, 1990)](ultradesign/) | no, layout known | yes | yes | seed metering slide | made, not uploaded |
 | [Thinking2D 3.0 (Windows, 2000)](thinking2d/) | no, layout known | yes | yes | tin panel for a pie safe | made, not uploaded |
+| [JIL2D 1b (Atari ST, 1988)](jil2d/) | no, layout known | yes | yes | wrench for a feed grinder | made, not uploaded |
 
 ## What is in a folder
 
