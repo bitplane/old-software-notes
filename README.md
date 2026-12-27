@@ -90,7 +90,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [Home Builders CAD 2.0 (Amiga, 1990)](home-builders-cad/) | no, layout known | yes | yes | farm stand | made, not uploaded |
 | [GFA-DRAFT plus 3.13 (Atari ST, 1988)](gfa-draft/) | no, layout known | yes | yes | new front for a nest box | made, not uploaded |
 | [XTrkCad 1.1.2 (Windows 3.1, 1997)](xtrkcad/) | no, layout known | yes | yes | runaround track at a creamery | made, not uploaded |
-| [MetalMan 2.0 evaluation (Windows, 1996)](metalman/) | no, layout known | can't save | yes | not yet | not yet |
+| [MetalMan 2.0 evaluation (Windows, 1996)](metalman/) | no, layout known | can't save | yes | chute for a seed cleaner | made, not uploaded |
 | [Visual CADD 2.04 (Windows, 1998)](visual-cadd/) | no, layout known | yes | yes | dial plate for a grain mill | made, not uploaded |
 
 ## What is in a folder

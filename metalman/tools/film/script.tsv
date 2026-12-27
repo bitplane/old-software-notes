@@ -1,0 +1,38 @@
+# beat	seconds	framing	spoken line
+A1	7	canvas	The seed comes out of this cleaner faster than I can tend the sack. A little chute will carry it past the bench.
+A2	9	0,108,560,315	Two bolts hold it at the high end. That's where these two holes go.
+A3	7	canvas	The sides keep the seed in. The low end stays open over the sack.
+B1	7	wide	In MetalMan you start with the metal itself. I'll take a sheet.
+B2	9	192,205,640,360	Aluminum, twenty twenty-four T three. Fifty thousandths thick, straight from the stock list.
+B3	9	192,205,640,360	Twelve inches will reach the sack. Eight inches across gives me room to turn up both sides.
+B4	8	wide	There's my blank. I'll use Top under the View menu to work on it laid flat.
+C1	7	wide	I'll punch the mounting holes while the sheet is flat. Pick the punch press, then the round tool.
+C2	8	110,0,640,360	The bolts are a quarter inch, so I'll use the five-sixteenths round punch.
+C3	6	110,0,640,360	The button with two dots makes a pair with one drag.
+C4	6	wide	Start near the left end. The grid helps me find the spot.
+C5	6	status	The bottom right gives me the center. X is one inch. Y is two and a half.
+C6	8	wide	Drag straight across three inches. When I let go, the two blue rings show where the punch hit.
+D1	8	wide	Now for the near side. Under Construct, change the machine to Brake. Pick the first tool, the angle brake.
+D2	8	100,0,640,360	I'll use a sixteenth-inch inside radius and leave the angle at ninety degrees.
+D3	8	wide	One right-click turns the tool along the sheet. Start one inch in from the near edge, just outside the metal.
+D4	8	wide	The brake has to reach clear across. Take it past the other edge before letting go.
+D5	9	wide	Click the tool again to set it down, then switch back to Isometric. There's the first lip.
+E1	9	wide	I'll use Top again. Unfold under Construct lays the whole blank out again, with the first bend still marked.
+E2	8	100,0,640,360	Pick up the angle brake again. Set the same sixteenth-inch radius. The angle is still ninety.
+E3	9	wide	For the far side, start at the right. Three right-clicks point the tool the other way, so it turns up the far edge.
+E4	7	status	The readout gives minus ninety for the tool rotation. The bend line is at Y equals seven.
+E5	8	wide	Drag from right to left this time. Go past the edge again, then let go.
+E6	8	wide	Set the tool down and use Fold. Now both bends are in the sheet.
+E7	5	wide	Choose Right in the View menu to look straight down the chute.
+E8	7	22,130,960,540	Both sides are up, and the mouth is clear.
+F1	9.7	wide	I'll go back to Isometric and turn off the grid and the coordinate frame for a clearer look.
+F2	7	wide	Under Edit, Sequence shows the order in which MetalMan builds the part.
+F3	11	0,31,640,360	The round punch comes first. That one operation made both holes. The two brake passes come after it. I'd do it the same way at the bench.
+G1	8	wide	The Window menu has a Shop Pattern. It lays the metal flat again and marks the tools right on the part.
+G2	10	0,147,704,396	Both holes are marked P one. Both bend lines are B one. Same punch for both holes, same brake for both bends.
+G3	8	0,105,640,360	Up here it says ninety degrees up. The far edge comes up from that line.
+G4	8	wide	The words on the lower line face the other way. That's the brake pass I made in the opposite direction.
+H1	8	wide	Go back to Design before opening QuikSpec, so the report measures the folded part.
+H2	11	0,215,640,360	Under Dimensions of Part, it's still twelve inches long, a shade over six across, and a shade over an inch high.
+H3	7	0,215,640,360	That's what I need to check against the space under the cleaner.
+I1	11	wide-then-canvas	The holes go under the cleaner. The open end goes over the sack. That ought to keep the seed off the floor.
