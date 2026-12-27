@@ -64,7 +64,7 @@ Each program that `oldcad` supports gets all five:
 | [3D Editor 2.16 (Acorn)](3d-editor/) | no, layout known | yes | yes | lampshade over a kitchen table | [YouTube](https://youtu.be/KJ1dDoxlnv4) |
 | [KOMPAS-3D LT V8](kompas/) (Russian) | no, layout partly known | yes | yes | corner shoe for a greenhouse | [YouTube](https://youtu.be/jeNwwgVHx1M) |
 | [PC-DOGS 3.1B (DOS, 1988)](pc-dogs/) | no, layout known | yes | yes | gear for a laundry mangle | [YouTube](https://youtu.be/3DVWZUerIjM) |
-| [Sheet Lightning 3.60 (DOS)](sheet-lightning/) | no, layout known | yes | yes | | not started, idea: watering can to cut out of paper |
+| [Sheet Lightning 3.60 (DOS)](sheet-lightning/) | no, layout known | yes | yes | watering can for seedlings | made, not uploaded |
 | [freeCAD 1](freecad-1/) (Windows, 2000, not today's FreeCAD) | no, layout known | yes | yes | garage door that must clear a car | [YouTube](https://youtu.be/O8s4tiRQOk0) |
 | [MINOS 2.2 (Windows, 1998)](minos/) | no, layout known | yes | yes | bolted splice for a shed post | [YouTube](https://youtu.be/abU8v3Xx9Hc) |
 | [SuperCAD (Atari ST, 1987)](supercad/) | no, layout known | yes | yes | beehive box with the right gaps | [YouTube](https://youtu.be/oC_jc2DpIug) |

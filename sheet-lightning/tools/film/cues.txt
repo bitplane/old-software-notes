@@ -1,0 +1,37 @@
+# Cue | picture | seconds | DOS actions | narration
+open-a | can | 8 | - | I want a little watering can that'll reach in between the seedlings. I'll try it in paper first.
+open-b | side | 9 | - | The low edge of the spout has to clear the rim. If it doesn't, water runs out the spout before the can is full.
+intro | full | 8 | w:1 | This is Sheet Lightning, version three sixty. You draw the pieces in the blue room, and it works out how to cut them from a flat sheet.
+room | dialog | 12 | k:alt+s w:1 k:r w:1 l:220 w:1 l:300 w:1 l:160 w:1 k:Escape k:Escape | In Scene, Room Size, give the room two hundred twenty by three hundred by a hundred sixty. I'll use millimeters. Z goes up.
+orthog | full | 8 | a:75,344 w:.7 a:90,168 w:1 | Next turns the page of tools on the left. I switch on Orthog to keep the body upright.
+diameter | dialog | 11 | k:alt+c w:1 k:g w:.8 k:d w:1.8 l:60 w:1.2 k:Escape k:Escape k:Escape | Under Compute, Grid, Default, I give the first piece a diameter of sixty. That's the width of the can.
+top | dialog | 13 | c:V3D w:.25 k:Home w:.3 k:F5 w:1.5 l:60,60,120 w:1 k:Home | Back at V Three D, I use F five to type a point. Sixty, sixty, a hundred twenty. That's the center of the rim.
+body | dialog | 9 | k:F5 w:1.3 l:100 w:1 L w:.5 s:body | I point down, use F five again, and give the body a length of a hundred. A click sets the lower end.
+match | menus | 10 | k:alt+m w:1 k:o w:2.3 k:Escape k:Escape | The spout wants its own size. I turn Copy Face off under Match. Otherwise the spout gets the diameter of the body.
+branch-size | dialog | 9 | k:alt+c w:.65 k:g w:.5 k:d w:1.1 l:26 w:1 k:Escape k:Escape k:Escape | Back under Compute, Grid, Default, I put in twenty-six for the new diameter.
+slide | full | 11 | c:X c:SLIDE w:1.1 k:Return w:.3 r:100,-20 w:.5 | I switch off X to keep the spout in one vertical plane. Slide starts the new piece on the center line of element one, the body.
+distance | dialog | 8 | k:F5 w:1.5 l:60 w:1 L w:1 | F five takes a distance along the body here. Sixty puts the joint sixty down from the rim.
+angle | full | 13 | c:ORTHOG c:ANGLE w:.75 k:Return w:1 l:60 w:1 | I take Orthog off, then choose Angle and put in sixty degrees from upright. That lets the spout rise as it goes out.
+aim | joint | 8 | r:100,0 w:.8 r:0,-15 w:.75 L w:1 | The mouse chooses which way it leans. I move to the right and a little up, and click when it points out of the can.
+length | dialog | 9 | k:F5 w:1.4 l:90 w:1 L w:1.1 | I'll try ninety for the length. That's measured from the center of the can, so some of it is inside the body.
+no-match | dialog | 7 | w:1.8 k:n w:1.4 s:branch | Match Up Element comes up. I answer no. Later the computer will trim the spout where it runs through the wall.
+section | full | 11 | c:ORTHOG c:SECTION w:1.15 k:Return w:.4 r:100,-20 w:.3 k:F5 w:.8 l:60,138,105 w:.55 L w:.7 | For the mouth I choose Section, then Circ for a round end. I pick the spout near its free end, well clear of the body.
+taper | dialog | 11 | k:F5 w:1 l:0 w:.65 L w:.65 k:F5 w:1 l:14 w:1.9 k:n w:.75 s:short | Zero along from that end puts the new size right at the mouth. I give it fourteen across, and say no to matching again.
+save-short | dialog | 8 | k:Escape k:Escape k:Escape k:alt+f w:.5 k:v w:1 l:SEED90 w:1 | I'll save that first try. File, Save As. Now I can put the two lengths side by side.
+param | full | 12 | k:alt+f w:.55 k:p w:1.35 'k:Down Down Down Down Return' w:1.7 a:178,392 a:47,424 w:1 s:side-short | Transfer Design takes the drawing into the Parametric System. Expand shows the sizes it found. Z Y turns the can to face us in profile.
+short-profile | side | 10 | w:1 | There's the trouble. A ninety millimeter spout rises forty-five. The mouth is at a hundred five, still below the rim at a hundred twenty.
+edit | edit | 14 | a:180,152 w:5 l:136 w:1.2 | The second Length is the spout. A hundred twenty would bring the middle of the mouth even with the rim. The bottom of the opening is six below that, so I'll put in a hundred thirty-six.
+new-profile | side | 10 | a:68,376 w:1 s:side-final | Zoom All brings the new mouth into view. The low edge is at about a hundred twenty-two. That's close, but the whole opening clears the rim.
+transfer | full | 7 | a:382,392 w:1.3 a:228,248 w:1.5 s:long-wire | Transfer takes the longer spout back to the drawing room. There it is, still running through the wall.
+save-long | dialog | 7 | k:Escape k:Escape k:Escape k:alt+f w:.5 k:v w:1 l:SEED136 w:1 | I'll give the longer version its own file. Either drawing can be opened again.
+cut-menu | menus | 8 | k:alt+c w:2.1 k:u w:1.25 | Under Compute, choose Cut Three D Model. I'll cut both pieces together, so I take All.
+cut | joint | 9 | k:Return w:1.8 s:cut-model c:V3D w:.55 k:Escape w:1.3 s:cut-iso | There. The spout stops at the cylinder wall. The program has cut a hole in the body where the two skins meet.
+body-flat | full | 10 | c:FLAT w:1.25 k:Return w:1.8 s:body-flat | Flat shows the pattern and the piece it rolls into. I choose element one, the body.
+body-hole | body-flat | 8 | w:.8 | The rim and base are the long straight edges. That little shape in between is the hole, laid out before we roll the body.
+spout-flat | full | 10 | k:Escape c:FLAT w:.7 'k:Down Return' w:1.7 s:spout-flat | Back out with Escape, use Flat again, and pick element two. That's the tapered spout.
+spout-edge | spout-flat | 8 | w:.8 | The broad, curved end is the one that fits the hole. Those two edges have to meet all the way around.
+output | output | 11 | k:Escape k:alt+u w:1 k:f w:3 k:g w:1.4 l:SEEDF.HGL w:1 | Under Output, Files Output, choose H P G L Pattern. That's the plotter file, with the two parts already laid out.
+page | page | 8 | - | I put the outlines on a page with a hundred millimeter rule. Print at actual size and measure the rule first.
+paper-body | paper-body | 7 | - | Cut the hole while the body is flat. Then roll the body and tape the short edges together.
+paper-spout | paper-spout | 8 | - | Roll up the spout and fit the wide end in the hole. The circle makes a paper bottom.
+end | page | 8 | - | That'll tell me how the pieces go together before I cut any metal. The edges here meet edge to edge. I'd allow extra for the seams on the metal.
