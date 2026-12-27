@@ -1,0 +1,131 @@
+[opening | sheet]
+I've got two sizes of drawer pull to put on a row of drawers. Some take screws three inches apart. Some take four. I'll make one drill jig for both.
+
+[opening | pairs]
+There's a pair of holes for each size. Both are centered on the same mark, so the handles will line up from drawer to drawer.
+
+[opening | notch]
+I'll put a pencil mark at the middle of each drawer. That little vee at the top of the jig goes right on the mark.
+
+[outline-base:1-2]
+This is Generic CADD, running in DOS. Over on the right, I choose Draw, then Line.
+
+[outline-base:3-4]
+I put zero at the lower left. Six inches to the right gives me a straight edge to measure up from. Press Enter after each pair of numbers.
+
+[outline-top]
+I come up the right side and clip the upper corner. Then I carry the top edge toward the middle.
+
+[outline-notch]
+Halfway across, I come down a quarter inch and go back up. There's the notch. Its point is three inches from either end of the blank.
+
+[outline-close]
+I'll clip the other corner to match. Then back down to zero. Escape ends the string of lines.
+
+[holes-first:1-3]
+I'll draw the holes in cyan so they're easy to pick out. Circle Two takes two points, the center and a point on the rim.
+
+[holes-first:4-5]
+The first center is an inch from the left and an inch and an eighth up. For a three-sixteenths drill, I move over by half that diameter to set the rim.
+
+[holes-second]
+The next center is half an inch farther in. Same height and same drill size. That gives me both left-hand holes.
+
+[mirror-select:1-3]
+Back at the Root Menu, I choose Edits and then Mirror Copy. It'll make the right-hand holes from the pair we already have.
+
+[mirror-select:4-7]
+Press W for a window. One corner goes above and to the left of both circles. The other goes below and to the right. Count says two. That's all I want to copy.
+
+[mirror-axis:1-4]
+Enter takes the selection. I give it two points on the mirror line. Both have an X of three. One's on the lower edge and one's at the notch.
+
+[mirror-axis:5-5]
+Now both pairs are centered on the notch. Each right-hand hole is as far from the middle as its mate.
+
+[centerline:1-5]
+I'll name layer one Center and make it current. That gives the centerline a place of its own.
+
+[centerline:6-12]
+I set the line color to green and the line type to three for dashes. Then I draw it from the straight edge to the point of the notch.
+
+[centerline:13-16]
+Back to layer zero and a solid line type. Those settings are for whatever I draw next.
+
+[dim-format]
+I've been entering points in decimals. For the sizes on the sheet I want fractions of an inch. Under number format I choose Linear, then Fractions, to sixteenths.
+
+[dim-style:1-4]
+I'll set the dimension lettering a little taller so I can read it off the sheet.
+
+[dim-style:5-15]
+I leave a small gap at the ends of the witness lines. That's so there's still room to see what they're measuring. Then I set the arrow length.
+
+[dim-layer:1-9]
+The dimensions get layer two. I'll call it Sizes and give those lines a yellow color, so they stand out from the outline.
+
+[dim-layer:10-12]
+Zoom Window gives me a little more room above and below the plate. That's where the measurements will go.
+
+[span-inner:1-4]
+Under Dimensions I choose Horizontal. I'll give it the two inside centers. Both are on the same hole row. The first is an inch and a half over. The second is four and a half.
+
+[span-inner:5-7]
+CADD comes up with three inches. I accept its number with Enter and put that line above the jig.
+
+[span-outer:1-3]
+L X runs another horizontal size. This time I'll give it the outside centers, at one inch and five inches.
+
+[span-outer:4-6]
+Four inches. That one goes below the jig. The witness lines tell me which pair to use at the drill press.
+
+[- | pairs]
+The top pair of witness lines comes in to the two inner holes. The ones from below reach the outer holes.
+
+[blank-width]
+I'll put the six-inch width below both of those. This time the points go on the corners of the blank.
+
+[hole-row:1-3]
+Now I choose Vertical. I measure from the lower left corner up to the first hole's center. That sets the height of the whole row.
+
+[hole-row:4-6]
+One and an eighth. I'll put that size to the left, where it has room.
+
+[blank-height]
+The top edge is two and a quarter inches up from the bottom. I'll put that on the right. It leaves the hole row halfway up the blank.
+
+[lettering-title:1-9]
+I'll name a layer for the lettering and set the title in white. A little more height makes it stand out from the sizes.
+
+[lettering-title:10-14]
+In the Text menu, Line Place wants a point and then the words. I'll put the name up over the jig.
+
+[lettering-note:1-5]
+Down here I'll use smaller cyan lettering for the drill size and the note about the notch.
+
+[lettering-note:6-11]
+All four holes take a three-sixteenths drill. I put that in one line, with a reminder to index at the notch.
+
+[hide-sizes]
+I can hide layer two to see the plate by itself. There's the straight edge, four holes, and the little vee.
+
+[show-sizes]
+Bring layer two back and redraw. Now let's put the whole sheet on disk.
+
+[save:1-2]
+I'll give the drawing a short name. Pull jig, all one word.
+
+[save:3-4]
+Drawing Save takes the name I just gave it. Enter writes the file.
+
+[reopen:1-2]
+I'll clear the drawing out of memory so we can be sure we're looking at the copy on disk.
+
+[reopen:3-6]
+Drawing Load asks for the file. That box shows where it will go. Enter places it at zero.
+
+[reopen:7-11]
+One more Zoom Window brings the whole sheet back into view. The hole pairs and all five sizes are still there.
+
+[- | sheet]
+Line up the notch. Use the inside pair for three inches, or the outside pair for four. One jig will do the row.

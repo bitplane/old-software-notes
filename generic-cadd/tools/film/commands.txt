@@ -1,0 +1,219 @@
+# Values include Enter. Type sends letters without Enter. Menu uses the middle button.
+# Menu numbers and drawing pick coordinates refer to the native 640 × 480 editor.
+# Start with the stock retail menu and Tandem cursor ON.
+
+[prep]
+type fpf
+value C:\CADD6\FNT
+key Escape
+type fpg
+value C:\WORK
+key Escape
+type mo
+type zw
+value -0.7,-0.85
+value 6.7,3.1
+type lc
+value 15
+
+[outline-base]
+menu 39 Draw
+menu 55 Line
+value 0,0
+value 6,0
+
+[outline-top]
+value 6,1.875
+value 5.625,2.25
+value 3.25,2.25
+
+[outline-notch]
+value 3,2
+value 2.75,2.25
+
+[outline-close]
+value 0.375,2.25
+value 0,1.875
+value 0,0
+key Escape
+
+[holes-first]
+type lc
+value 11
+menu 119 Circle 2
+value 1,1.125
+value 1.09375,1.125
+
+[holes-second]
+menu 119 Circle 2
+value 1.5,1.125
+value 1.59375,1.125
+
+[mirror-select]
+menu 343 Root Menu
+menu 103 Edits
+menu 87 Mirror Copy
+type w
+pick 104 206
+pick 180 241
+wait 1.4
+
+[mirror-axis]
+key Return
+value 3,0
+wait 1.2
+value 3,2
+menu 343 Root Menu
+
+[centerline]
+type yn
+value 1
+value CENTER
+type yc
+value 1
+type lc
+value 10
+type lt
+value 3
+type l1
+value 3,0
+value 3,2
+type yc
+value 0
+type lt
+value 0
+
+[dim-format]
+type nf
+type l
+type f
+value 16
+key Return
+
+[dim-style]
+type dt
+type z
+value 0.22
+key Return
+type xs
+type o
+value 0.14
+type a
+value 0.08
+type s
+key Return
+type ar
+type l
+value 0.14
+key Return
+
+[dim-layer]
+type yn
+value 2
+value SIZES
+type ul
+value 2
+type us
+type c
+value 14
+key Return
+type zw
+value -1.28,-1.73
+value 6.98,3.96
+
+[span-inner]
+menu 167 Dimensions
+menu 39 Horizontal
+value 1.5,1.125
+value 4.5,1.125
+wait 2
+key Return
+value 3,2.78
+
+[span-outer]
+type lx
+value 1,1.125
+value 5,1.125
+wait 2
+key Return
+value 3,-0.54
+
+[blank-width]
+type lx
+value 0,0
+value 6,0
+key Return
+value 3,-1.12
+
+[hole-row]
+menu 55 Vertical
+value 0,0
+value 1,1.125
+wait 2
+key Return
+value -0.54,0.6
+
+[blank-height]
+type lx
+value 6,0
+value 5.625,2.25
+key Return
+value 6.53,1.1
+menu 343 Root Menu
+
+[lettering-title]
+type yn
+value 3
+value NOTES
+type yc
+value 3
+type tc
+value 15
+type tz
+value 0.34
+menu 119 Text
+menu 39 Line Place
+value 0,3.43
+value DRAWER PULL DRILL JIG
+key Escape
+
+[lettering-note]
+type tc
+value 11
+type tz
+value 0.18
+menu 39 Line Place
+value 0,-1.5
+value 4 HOLES 3/16 DIA   /   INDEX NOTCH AT CENTER
+key Escape
+type yc
+value 0
+menu 343 Root Menu
+
+[hide-sizes]
+type yh
+value 2
+
+[show-sizes]
+type yd
+value 2
+type rd
+
+[save]
+type dn
+value PULLJIG
+type ds
+key Return
+
+[reopen]
+type dx
+type y
+type dl
+value C:\WORK\PULLJIG.GCD
+wait 0.4
+key Return
+type zw
+value -1.28,-1.73
+value 6.98,3.96
+type rd
+move 521 418
