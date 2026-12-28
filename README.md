@@ -121,6 +121,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [Design 3D 1.0 (Amiga, 1988)](design-3d-infogrames/) | no, layout known | yes | yes | two ramps for a loading bay | made, not uploaded |
 | [Supercharged Easy-Draw 2.26 (Atari ST, 1988)](easy-draw-atari/) | no, layout known | yes | yes | a label for an egg carton | made, not uploaded |
 | [CADintosh 6.1.1 (Classic Mac OS, 2009)](cadintosh-classic/) | no, layout known | yes | yes | a scorekeeper for a horseshoe game | made, not uploaded |
+| [Plans 3D 3.1 Demo (Amiga, 1994)](plans-3d/) | no, layout known | no | yes | a footbridge for a garden | made, not uploaded |
 
 ## What is in a folder
 

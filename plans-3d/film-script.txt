@@ -1,0 +1,57 @@
+[00:00.0–00:24.0] Bridge
+
+00:00.7  The ditch cuts the path in two. I need a footbridge, and both sills have to sit back on dry ground.
+00:08.3  This is Plans three D, version three point one demo, for the Amiga, from nineteen ninety-four.
+00:16.5  I'll lay out the timbers and make a picture to carry to the shop.
+
+[00:24.0–01:44.0] Sills
+
+00:24.7  Start with what sits on the ground. Under three D, Draw, take Block.
+00:31.7  Escape opens the sizes.
+00:35.1  Six inches along the crossing, thirty-two across, and six high.
+00:43.5  Move it two inches in from the side. That's Translate Y.
+00:51.5  Use sets the block in place. F fits it to the window.
+00:58.3  For the other sill, hit Return to type a command. Block three D takes the starting corner, then the three sizes.
+01:07.2  Start it at sixty-six, with the same sizes again.
+01:16.2  The first timber ends at six.
+01:23.0  The next one starts at sixty-six.
+01:28.1  That's sixty inches between the inside faces. The ditch is forty-eight across.
+01:36.0  Center it and there's six inches of dry ground between the ditch and each sill.
+
+[01:44.0–02:33.0] Stringers
+
+01:44.7  From straight above I can't see the height.
+01:49.4  Set View three D backs the view off two hundred twenty inches. Then I turn it fifty-five degrees and tip it sixty-eight from the vertical.
+02:02.0  Now the two sills stand up.
+02:07.0  The long pieces begin six inches up. That puts their bottoms right on the sills.
+02:16.0  Each runs six feet. I put one near each side, to carry the ends of the deck boards.
+02:27.0  You can see the open space beneath them.
+
+[02:33.0–03:33.0] Deck
+
+02:33.8  The tops of the stringers are twelve inches up. That's where the boards start.
+02:41.5  Eight and a half inches along the bridge, three feet across, and two inches thick.
+02:51.8  Move nine inches for each new board. That leaves half an inch for water to get through.
+03:02.5  I leave a quarter inch at the first end. The far end will get the same.
+03:13.2  Across the deck and up off the ground, every board starts at the same place.
+03:27.0  Eight boards to cut.
+
+[03:33.0–04:15.0] Hidden Lines
+
+03:33.7  I can see straight through the planks in this wireframe.
+03:40.2  Under three D, Hide Lines, choose Keep Model.
+03:45.4  Give the Amiga a few seconds.
+03:54.1  There. The edges behind the boards are gone.
+03:59.3  Tab takes me back to the model.
+04:06.8  Tab again, and I've got the flat drawing.
+
+[04:15.0–05:06.0] Paper
+
+04:15.7  I'll put the clean view on paper. Project, Output, PostScript.
+04:23.8  Full fits the drawing on the sheet.
+04:28.0  Set the type to E P S, then click File.
+04:34.5  I'll call it Footbridge and save it to the Drawings disk.
+04:42.0  The demo gives me the paper view. I can make the model over again from those corner sizes.
+04:52.0  Two timbers on the ground, two running across the ditch, and eight boards on top.
+05:01.3  That'll do for the shop.
+

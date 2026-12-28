@@ -1,0 +1,55 @@
+"""Scene lengths and spoken cues, in seconds from the start of each scene."""
+
+SCENES = {
+    "01-bridge": (24, [
+        (0.7, "The ditch cuts the path in two. I need a footbridge, and both sills have to sit back on dry ground."),
+        (8.3, "This is Plans three D, version three point one demo, for the Amiga, from nineteen ninety-four."),
+        (16.5, "I'll lay out the timbers and make a picture to carry to the shop."),
+    ]),
+    "02-sills": (80, [
+        (0.7, "Start with what sits on the ground. Under three D, Draw, take Block."),
+        (7.7, "Escape opens the sizes."),
+        (11.1, "Six inches along the crossing, thirty-two across, and six high."),
+        (19.5, "Move it two inches in from the side. That's Translate Y."),
+        (27.5, "Use sets the block in place. F fits it to the window."),
+        (34.3, "For the other sill, hit Return to type a command. Block three D takes the starting corner, then the three sizes."),
+        (43.2, "Start it at sixty-six, with the same sizes again."),
+        (52.2, "The first timber ends at six."),
+        (59.0, "The next one starts at sixty-six."),
+        (64.1, "That's sixty inches between the inside faces. The ditch is forty-eight across."),
+        (72.0, "Center it and there's six inches of dry ground between the ditch and each sill."),
+    ]),
+    "03-stringers": (49, [
+        (0.7, "From straight above I can't see the height."),
+        (5.4, "Set View three D backs the view off two hundred twenty inches. Then I turn it fifty-five degrees and tip it sixty-eight from the vertical."),
+        (18.0, "Now the two sills stand up."),
+        (23.0, "The long pieces begin six inches up. That puts their bottoms right on the sills."),
+        (32.0, "Each runs six feet. I put one near each side, to carry the ends of the deck boards."),
+        (43.0, "You can see the open space beneath them."),
+    ]),
+    "04-deck": (60, [
+        (0.8, "The tops of the stringers are twelve inches up. That's where the boards start."),
+        (8.5, "Eight and a half inches along the bridge, three feet across, and two inches thick."),
+        (18.8, "Move nine inches for each new board. That leaves half an inch for water to get through."),
+        (29.5, "I leave a quarter inch at the first end. The far end will get the same."),
+        (40.2, "Across the deck and up off the ground, every board starts at the same place."),
+        (54.0, "Eight boards to cut."),
+    ]),
+    "05-hidden-lines": (42, [
+        (0.7, "I can see straight through the planks in this wireframe."),
+        (7.2, "Under three D, Hide Lines, choose Keep Model."),
+        (12.4, "Give the Amiga a few seconds."),
+        (21.1, "There. The edges behind the boards are gone."),
+        (26.3, "Tab takes me back to the model."),
+        (33.8, "Tab again, and I've got the flat drawing."),
+    ]),
+    "06-paper": (51, [
+        (0.7, "I'll put the clean view on paper. Project, Output, PostScript."),
+        (8.8, "Full fits the drawing on the sheet."),
+        (13.0, "Set the type to E P S, then click File."),
+        (19.5, "I'll call it Footbridge and save it to the Drawings disk."),
+        (27.0, "The demo gives me the paper view. I can make the model over again from those corner sizes."),
+        (37.0, "Two timbers on the ground, two running across the ditch, and eight boards on top."),
+        (46.3, "That'll do for the shop."),
+    ]),
+}
