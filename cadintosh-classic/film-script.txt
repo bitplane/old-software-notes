@@ -1,0 +1,47 @@
+[00:00] The horseshoe pit could use a score board. Give each side its own row and a hole at zero, so there's somewhere to start.
+
+[00:12] This is CADintosh six point one point one, for the Macintosh, from two thousand nine. This is the Classic version, running on Mac O S nine.
+
+[00:23] Open Drawing under Options. The drawing itself is already in millimeters. I'll set the dialog fields to millimeters too, so there's no figuring back and forth.
+
+[00:37] Control-click the sheet. Under Special, pick Rounded Rectangle. Start at zero, zero. The far corner is three hundred, ninety. Give it eight millimeters at the corners. That takes the sharp corners off the wood.
+
+[00:55] The Z button fits the drawing in the window. There's room for both tracks and a line of numbers between them.
+
+[01:02] Pick the circle tool. It asks for a center, then a radius. The first center is twenty-four from the end and twenty-five up. Give it a radius of three for a six-millimeter hole.
+
+[01:17] The centers go up by twelve along the board. Thirty-six, forty-eight, sixty, seventy-two. Keep the second number at twenty-five. There's the first run of five.
+
+[01:32] Under Symbol, choose Symbol from Window. At the prompt, type arc. That's how this command picks circles. When the five go red, press Return again to finish the selection.
+
+[01:47] Set the grab point at the center of the first hole. Every time I insert this symbol, that's the hole whose position I'm giving it. I'll call it pitch five.
+
+[01:58] Choose Insert under Symbol and give it the name. Five spaces at twelve apiece come to sixty. So the next run starts at eighty-four. Then one forty-four, then two oh four.
+
+[02:13] Start the upper row at the same four places, with sixty-five for the second number. Now both rows use the same pattern. That's twenty holes to a side.
+
+[02:26] Since we started at zero, we still need twenty and twenty-one. Put those last two in on each side with the circle tool. They take the same radius.
+
+[02:39] The symbol list shows eight copies of our five-hole pattern. The four end holes are drawn on their own.
+
+[02:47] I'll put the numbers midway between the tracks. Set the text height to five and pick the middle catch point. That centers two digits as neatly as one.
+
+[02:59] Choose horizontal text. Give it a position, then the number. Mark zero and every fifth hole. Put twenty-one on the last one. A player can count the few holes between marks.
+
+[03:15] Now give the fellow at the drill press some sizes. I'll use whole millimeters and make the dimension lettering a little bigger. Shift-drag the sheet up to make room below.
+
+[03:26] A horizontal dimension needs two points to measure and a place to put the line. The distance from one end to the other is three hundred.
+
+[03:38] Twenty-four gets him from the end to the first center. Twelve gets him from hole to hole. That's the spacing he'll use all the way across.
+
+[03:51] Hold the dimension button to get the vertical tool. The board is ninety wide. Use the square corners for the measurements, even with the corners rounded off.
+
+[04:03] Come up twenty-five to the first row, then forty to the second. That leaves twenty-five on the far side, same as on the near side.
+
+[04:17] Give the sheet a name up top, in taller lettering. That way the drawing says what it is when it comes off the printer.
+
+[04:26] Put the hole size and the corner radius underneath. All forty-four holes take the same six-millimeter drill. All four corners get an eight-millimeter radius.
+
+[04:37] Save it as a normal CADintosh drawing. That keeps the five-hole symbol in the file if we ever need to lay out another track.
+
+[04:50] Here's the board all together. Start both pegs at zero. When somebody scores, move his peg that many places. The last hole is the one you're after.
