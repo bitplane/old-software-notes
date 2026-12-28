@@ -1,0 +1,18 @@
+01	Opening	The old clay pit has two low places. I want to see how far the water would have to rise before they join. There's a low shoulder of ground between them, right about here.
+02	Introduction	This is Quick Grid five point four, for Windows, from two thousand nine. We'll make that picture from the survey, then draw the water's edge at two heights.
+03	Scatter input	The readings are in a text file. Easting first, then northing, then height. All in feet. Under File, choose Input scattered data points, then Input metric data points. Metric is what this menu calls plain decimal numbers.
+04	First grid	Open pit dot X Y Z. QuikGrid lays a mesh over the survey and estimates a height at each crossing. There are ninety-nine readings, and you can already see the two low places taking shape.
+05	Grid coordinates	Under Edit, choose Grid Line Coordinates. East goes from zero to a hundred and sixty, north from zero to a hundred. Put five feet between lines, both ways.
+06	Grid counts	Click Show number of lines. It gives me thirty-three eastings and twenty-one northings. That includes a line at each end. I'll take that and let it make the grid again.
+07	Survey view	Under View, open Edit all view options. Take the axes and the grid off the picture. Turn on Data points and leave the labeled contours on. I'll make the lettering bigger while I'm here.
+08	Survey marks	Each red cross is a reading from the survey. Each contour runs along ground of the same height, using the heights the program worked out between the readings. The cross I want is halfway between the two hollows.
+09	Saddle reading	Right-click that cross. East eighty. North fifty. The Z reading is a hundred and four feet. That's the low crossing I'd go back out and check.
+10	Surface controls	Let's get a look at the ground from the side. In the same View box, choose three-D Surface and Coloured hidden surface grid. Take off the contours and the survey marks, and leave the color legend checked.
+11	Angle	Under Edit, choose Angle. I'll set forty-eight degrees above the grid and turn it eight degrees around. Zero for perspective keeps the far side from shrinking.
+12	Relief	Vertical Scale Factor changes how tall the ground looks. I'll bring that down to thirty-two. Now you can see into both bowls. The lower ground is blue, and the color legend still reads in feet.
+13	Water contour command	Next I want the view from straight overhead. Under File, pick Process command file. This little file turns the view over and asks for just two contours, at a hundred and three feet and a hundred and five.
+14	Two pools	Follow the blue line around the left hollow. There's another blue loop around the right one. At a hundred and three feet, you'd have two pools with dry ground between them.
+15	One pond	The brown line goes around both hollows. At a hundred and five feet, water would cover the low crossing. Those two outlines put the join somewhere between those levels, near that hundred-and-four-foot reading.
+16	Native save	Under File, choose Save the current grid, then Save the grid in the QuikGrid format. I'll call it pit dot Q G. That keeps the heights the program worked out. I keep the survey file for the original readings.
+17	Fresh load	I closed the program and started it fresh. Under File, choose Input a grid, then Load a QuikGrid grid from file. Here it is again with the ordinary contours.
+18	Restore comparison	The saved grid has the heights. Run the same command file to draw the two water lines again. There they are. Two pools at a hundred and three feet. One pond at a hundred and five.
