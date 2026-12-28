@@ -1,0 +1,39 @@
+# Section | narration | replay actions | close-up after the last action
+Opening|This is Just Cad four point oh, for Windows ninety-five, from two thousand one.|580,467,m
+Opening|A mason's line comes out of the box in a snarl. I'll make a plywood winder with a round bite at each end to hold the line.|~1.4 91,324,m ~2.2 491,324,m
+Opening|That hole is for hanging the empty board on a nail. Let me start with a clean sheet.|290,235,m ~2.2 380,169,m|0,104,626,456
+Stock|First I use Zoom Window to bring a little patch of the sheet up to working size.|334,86 ~0.9 280,300 ~0.55 296,312
+Stock|Under Utilities, I set the numeric display to three places in inches. Ortho is already on, so the lines can go straight across and straight up and down.|123,27 183,117,m ~0.75 259,117,m 274,150 ~1.1 473,87,m
+Stock|I pick L I for Line, set the first corner, point right, and type twelve. The mouse gives it the direction. The number gives it the length.|652,134 ~0.45 114,218 ~0.9 580,218,m =12 ~0.75 !ret
+Stock|Down this end I put an inch and a half, then three inches, then another inch and a half. That middle piece is for the notch.|490,520,m =1.5 !ret ~0.75 485,520,m =3 !ret ~0.80 485,520,m =1.5 !ret
+Stock|Twelve back across the bottom. Then the same pieces up the left end.|35,403,m =12 !ret ~1.0 114,133,m =1.5 !ret ~0.65 114,133,m =3 !ret
+Stock|S P is Snap Point. It closes the last inch and a half right on the first corner.|529,87 ~0.65 114,218
+Stock|For the hanging hole, I start a fresh line. S M snaps to the middle of the top edge.|652,134 ~0.7 611,86 ~0.6 299,218
+Stock|I point down and type one inch. The bottom of that little guide marks the center of the hole.|299,360,m =1 ~0.55 !ret
+Notches|A Two is the two-point arc. I use Snap Middle on the three-inch line at the left. There's the center of the arc.|774,134 ~1.0 611,86 ~0.5 114,311
+Notches|With Snap Point, I take the lower end for the start. Then I snap to the upper end to finish. The arc comes around inside the board.|529,86 114,357 ~1.25 529,86 114,264 ~0.6 244,315,m|71,207,336,200
+Notches|On the right I go the other way round. Middle first, then the upper end for the start.|611,86 485,311 ~1.1 529,86 485,264
+Notches|Snap to the lower end to finish. That brings the second arc inward, just like the first. Both have a radius of an inch and a half.|529,86 485,357 ~0.55 439,309,m|77,193,466,238
+Hole|I choose C Two for Circle. Snap Point puts its center at the bottom of the little guide.|693,134 ~0.45 529,86 299,249 ~0.45
+Hole|I point right and type a quarter inch for the radius. The drill will be twice that, half an inch across.|350,249,m ~0.35 =0.25 ~0.35 !ret ~0.5 362,266,m|199,185,244,138
+Cleanup|The two straight lines across the mouths are done with. So is that short guide to the hole. I use O S to select them one at a time.|652,62 ~1.2 114,311 ~1.3 485,311 ~1.1 299,230
+Cleanup|See how the three pieces light up. A right-click brings up Edits. I choose Delete, and there are the two open notches.|~1.4 340,330,r ~1.15 444,358 ~0.45 385,340,m|77,193,466,238
+Dimensions|I'll use yellow for the sizes. Under Dimensions, I set the arrow size to point three six. That sets the lettering height, too.|530,28 546,157 ~1.2 350,28 376,116 ~0.7 =0.36 ~0.35 !ret
+Dimensions|For the overall length, I take the Ortho Dimension tool and snap to the two bottom corners.|652,205 ~0.7 529,86 114,403 ~1.0 529,86 485,403
+Dimensions|I put the dimension a little over one inch below the board. There it reads twelve inches.|485,438,m =1.1 ~0.55 !ret ~0.65 652,134|72,280,480,254
+Dimensions|The rounded cut gets a radius dimension. I pick the left arc and put the number inside the board. That's an inch and a half.|693,205 ~0.7 160,312 ~0.75 218,335 ~0.55 652,134|75,243,308,161
+Dimensions|For the stock width, I take the two corners on the right, from the bottom to the top, and put the dimension out to the side.|652,205 529,86 485,403 ~0.65 529,86 485,218 ~0.45 522,218,m =1.2 ~0.35 !ret 652,134
+Dimensions|Six inches. That gives me both sizes for the scrap of plywood.|556,382,m|345,201,260,220
+Dimensions|The drill size gets a leader. I type the words first. Then I can tell Just Cad where to put the arrow.|775,205 ~0.65 "=1/2 IN. HOLE" ~0.35 !ret ~0.65 320,242,m
+Dimensions|Snap Object sets the point of the arrow on the rim. I put the shoulder where the words have room.|570,86 306,249 ~0.7 350,280 ~0.6 652,134|237,195,250,137
+Lettering|I switch to white for the lettering. Under Text, I set the name a little larger than the rest.|535,27 548,175 406,27 424,56 ~0.4 =0.55 ~0.25 !ret ~0.55 652,134 ~0.4
+Lettering|T P places the title over the board. I click for the starting point and type the name.|734,182 114,165 ~0.4 "=MASON'S LINE WINDER" ~0.5 !ret ~0.85 560,180,m ~0.5 652,134|86,109,465,251
+Lettering|I bring the text size down and put the plywood thickness just below the title.|406,27 421,55 ~0.4 =0.32 ~0.25 !ret ~0.55 734,182 114,194 ~0.4 "=1/2 IN. PLYWOOD" ~0.5 !ret ~0.85 570,194,m ~0.5 652,134|86,109,465,251
+Lettering|A short note by the radius tells whoever cuts it to use that size for both notches.|734,182 231,344 ~0.4 "=BOTH NOTCHES" ~0.5 !ret ~0.85 561,346,m ~0.5 652,134|77,255,258,131
+Save and check|From the File menu, I choose Save Drawing, and give it the name winder.|13,27 ~0.5 50,99 ~0.75 280,138,d ~0.4 290,156,d ~0.4 314,466 !ctrl-a =winder.jcd
+Save and check|I press Enter to accept the name, and Enter again to write the Just Cad drawing.|!ret ~0.85 !ret ~0.65 252,86 584,489,m
+Save and check|I'll close that sheet, then open the same file again to make sure it saved.|13,27 38,73 ~0.8 13,27 55,57 ~0.85 298,308,m
+Save and check|There it is, with the title, the hole, and the sizes still on it.|298,308 ~0.65 518,468 ~0.85 580,488,m
+Save and check|One last check. I choose Measure Distance, then snap to the middle of each arc.|124,28 148,55 ~0.75 611,86 90,324 ~1.0 611,86 491,324 575,488,m|0,0,629,364
+Save and check|Nine inches between the bottoms. Twelve inches of stock, less an inch and a half at each end. That comes out right.|~0.2|0,0,629,364
+Save and check|Now I can lay it out on the plywood.|652,134 252,86 584,489,m
