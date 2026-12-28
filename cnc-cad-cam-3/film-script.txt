@@ -1,0 +1,53 @@
+I need a full-size pattern for a canoe paddle. It's got a narrow neck to mark where the shaft goes, and a round end six inches across.
+
+This is C N C CAD CAM Package Three, for I B M P C DOS, from nineteen ninety-five. I'm drawing it in Trailblazer.
+
+I'll lay the paddle sideways. This upright icon asks for an X. The first goes at zero, at the end of the neck.
+
+The tool stays on. Put the next upright at six. That's where the neck comes up to the full width of the blade.
+
+For the blade edges I need the horizontal line. This one takes a Y. Down from the middle is minus three.
+
+Now minus point seven five, and plus point seven five. That gives me an inch and a half for the neck.
+
+Then plus three for the far edge. From one outside line to the other, that's six inches.
+
+The tip comes from a circle. I'll set its center at X twenty-one, right on the middle at Y zero.
+
+For the radius, give it three. That's half the blade width.
+
+The circle touches both outside lines. Its farthest point is at twenty-four inches. That sets the length of the pattern.
+
+So far I've got a set of guides. The pencil lets me pick a route through them. I'll start at the bottom left, where the neck ends.
+
+Follow the bottom edge of the neck to the next upright. Then turn down the shoulder to the edge of the blade.
+
+I want to go straight to the circle. Pick its lower side, a little to the right of where it touches the edge. Trailblazer finds the joint.
+
+There's a little circle beside the arrows now. The next move can go around the tip. Click the curved arrows until the lower one is blue. That's counterclockwise.
+
+From the bottom, counterclockwise takes me around the right half. Pick just to the right of the top contact. There it goes.
+
+Come back along the upper edge of the blade. At that six-inch upright, turn in to the neck.
+
+Go back to the end of the neck, and come down to the point where I started. That's one trip around the whole pattern.
+
+I'll keep that. The disk opens the file panel.
+
+I'll call it Paddle. Click Save. That keeps the guides and the path together, and writes the moves out as code.
+
+Now the hand opens the exit panel. Choose C N C Transedit to look at the file it just wrote.
+
+There's Paddle dot C N C in the list. F six opens the editor. Press Enter to load the file that's already named.
+
+The straight run goes out to X twenty-one, Y minus three. That's the bottom of the arc.
+
+The next line says G oh three. That's counterclockwise, coming back to the same X, at Y plus three. J three puts the center three inches above the start of that move.
+
+The straight moves take it home. There's X zero and Y minus point seven five again. That's the corner I started from.
+
+Back at the list, leave Paddle selected and press F nine for the drawing.
+
+Here's the drawing again. The blue guides give me the whole circle. The green route keeps just the half I need.
+
+The round end meets both long sides without a corner. I've got the full-size pattern for my blank.

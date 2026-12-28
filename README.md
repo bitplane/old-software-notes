@@ -106,6 +106,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [DynaCADD 2.04 (Amiga, 1993)](dynacadd-amiga/) | no, layout known | yes | yes | a cradle for a cream can | made, not uploaded |
 | [EasyCAD 4.50 (Windows 3.1, 1996)](easycad/) | no, layout known | yes | yes | a gasket for a cistern | made, not uploaded |
 | [Claris CAD 2.0v3 (Macintosh, 1991)](claris-cad/) | no, layout known | yes | yes | a screen for drying seeds | made, not uploaded |
+| [CNC-CAD-CAM 3 (DOS, 1995)](cnc-cad-cam-3/) | no, layout known | yes | yes | the blade of a canoe paddle | made, not uploaded |
 
 ## What is in a folder
 
