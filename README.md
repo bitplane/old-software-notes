@@ -109,6 +109,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [CNC-CAD-CAM 3 (DOS, 1995)](cnc-cad-cam-3/) | no, layout known | yes | yes | the blade of a canoe paddle | made, not uploaded |
 | [FelixCAD 5 LT (Windows, 2011)](felixcad/) | no, layout known | yes | yes | a trough cover in two halves | made, not uploaded |
 | [Softree Terrain Tools 3.11 (Windows 3.1, 2000)](softree-terrain-tools/) | no, layout known | yes | yes | a ditch beside a farm lane | made, not uploaded |
+| [AutoSketch 5.01 (Windows 95, 1998)](autosketch/) | no, layout known | yes | yes | a hanging sign for a harness shop | made, not uploaded |
 
 ## What is in a folder
 

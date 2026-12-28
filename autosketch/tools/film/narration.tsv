@@ -1,0 +1,30 @@
+A1	The old sign's gone, but the bracket's still up. I'll make a new one to fit those two hooks.
+A2	This is AutoSketch five point oh one, for Windows ninety-five, from nineteen ninety-eight.
+B1	The board's three feet wide and a foot high. I'll draw it full size. Drawing Options is under Tools.
+B2	On the Scale tab, one inch on paper stands for five inches on the board. That lets me see the whole thing while I work.
+C1	I'll put in the two straight edges first. I pick Single Line and press A to enter the points. X goes across. Y goes up.
+C2	The top edge starts at seven, fourteen. I type those two numbers, in inches, and press Enter.
+C3	The other end is at thirty-one, fourteen. There it is. The bottom edge runs the same length at Y equals two.
+D1	A three-point arc will take me around the right end. I start at the bottom edge and go through the farthest point out, at thirty-seven, eight.
+D2	I finish at the top edge. That gives me a six-inch radius. The left end is the same size.
+D3	I'll fit the view now that the outline's all there. View, Extent brings the whole board up where I can see it.
+E1	The black line is where I'll cut. The red line is where the paint stops. I'll pick a heavier pen for that.
+E2	The straight paint lines go half an inch in from the edge. The upper one is at thirteen and a half and the lower one is at two and a half.
+E3	The two arcs keep their centers. I take half an inch off each radius as well. That keeps the border the same width around the bends.
+F1	The hooks are eighteen inches apart. I'll put the first hole nine inches left of the middle and two inches below the top.
+F2	I give the circle its center, then a point a quarter inch to the right. That gives me a half-inch hole.
+F3	Now I select it and use Mirror. I check Copy to keep the hole I just made.
+F4	Both points on the mirror line have X set to nineteen. The other hole lands nine inches right of the middle.
+G1	I'll set the lettering on that same middle line. The first word starts off to the right of the point.
+G2	I pick the word, change the font to Georgia and set the height. That's sixty-five hundredths of an inch on paper.
+G3	I choose Center Bottom. Now the word sits over the middle.
+G4	I'll set the second line smaller and leave a little space between its letters. It uses the same center line as the first one.
+G5	Those short red lines fill out the space on either side. That's the face the painter will see.
+H1	I'll put the numbers on for the fellow making the board. First I choose Horizontal Dimension for the hole spacing.
+H2	I choose C for Centerpoint snap and touch the edge of each hole. AutoSketch takes the two centers. There it is. Eighteen inches.
+H3	For the width I pick the two farthest points. The number's right, but the line is in the way.
+H4	I double-click the dimension to edit it, then turn snap off with S. Now I can drag the line below the board, where there's room to read it.
+H5	For the height I use Vertical Dimension and pick the top and bottom. I'll move that line out past the round end.
+H6	I choose Diameter and pick the rim of the right hole. The little mark gives me half an inch. Both holes take the same bit.
+I1	I'll save this as an AutoSketch drawing and open it once more.
+I2	There's the board and there's the spacing off the old bracket. I can put the holes in before I paint it.
