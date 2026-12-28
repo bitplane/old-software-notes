@@ -1,0 +1,47 @@
+# Start time | Narration
+0.8 | The sail on the skiff is worn through. I've got a roll of cloth up in the loft. Before I cut into it, I want to see where the seams will go.
+13.8 | This is Sailcut CAD, version one point two point four, for thirty-two bit P C's running Debian Linux, from two thousand six.
+24.0 | Start a new sail. Under View, open Dimensions.
+30.6 | Main Sail is already selected. The lengths go in millimeters.
+35.0 | The skiff is forty-six hundred overall.
+38.6 | The tack is twelve eighty back from the stem and three eighty up.
+43.9 | Set the base and hoist of the fore triangle. The mast leans back thirty-five millimeters.
+50.0 | I'll give this one a name so I can find it again.
+55.3 | The luff runs up the mast. Twenty-eight fifty.
+60.0 | The foot runs back from the tack. Sixteen fifty.
+64.6 | The leech comes down the back. Thirty-one eighty.
+69.3 | Give the short top edge five hundred eighty, at fifty-eight degrees from the luff.
+76.7 | Those lengths go straight from corner to corner.
+81.5 | The little round figures give the edges their curve. I'll put forty-two millimeters of round in the leech.
+92.3 | Keep Cross Cut. That puts the seams across the sail.
+97.0 | Start with a roll one thousand millimeters wide.
+101.9 | Give the seams twelve millimeters to join on.
+106.1 | I'll leave twenty for the hem down the leech and ten on the other edges.
+113.1 | Set ten degrees of twist.
+117.5 | Compute gives me the corner positions.
+123.0 | The area comes out a shade over three point four square meters.
+130.5 | Open Mould. There's a section up high, one in the middle, and one down by the foot.
+139.5 | I'll bring the middle depth up from eight to eleven percent.
+145.4 | That's eleven percent of the distance across the section. See the curve rise.
+154.8 | Now turn the sail a little and you can see the shape in it.
+164.5 | Open Development. Here are the pieces laid flat.
+170.1 | Turn on Labeling and count from the foot.
+176.0 | Zero, one, two, three. Four pieces on the meter roll.
+184.0 | I'll save that layout so I can come back to it.
+194.2 | Back to Dimensions. The roll in the loft is six hundred millimeters wide.
+201.2 | Change that one number and let Sailcut work it out.
+208.2 | Here are six pieces now. That's five seams to sew.
+215.1 | The sail still has the same dimensions, and the seams have moved to fit the narrower cloth.
+226.6 | Come in close on that edge.
+229.0 | A click sets the center. Then I can zoom in on the seam.
+234.0 | The blue line is the finished edge of the piece.
+240.0 | Red is where the shears go.
+245.3 | The cloth between those lines gets used up in the join or turned under in the hem.
+254.0 | I want both lines on the drawing when I lay this out.
+261.0 | Save this one under its own name.
+270.0 | Under Export Development I'll take D X F.
+275.0 | It carries the flat outlines to a plotter drawing.
+281.0 | I'd set the units to millimeters and plot full size, then measure the paper before cutting cloth.
+291.0 | Open the narrow sail again.
+297.0 | Here it is with the panels back together.
+303.3 | I can use the roll I've got. I know where the five seams go and I've got the lines to cut the six pieces.

@@ -116,6 +116,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [Drafix Windows CAD 1.00 (Windows, 1989)](drafix/) | no, layout known | yes | yes | a mud scraper that lifts out of a doorstep | made, not uploaded |
 | [Floorplan Construction Set 2.0 (Amiga, 1990)](floorplan-construction-amiga/) | no, layout known | yes | yes | a lending library in an old depot | made, not uploaded |
 | [PolyWog 1.94 (Amiga, 1995)](polywog/) | no, layout known | yes | yes | a wire cloche for a seed bed | made, not uploaded |
+| [Sailcut CAD 1.2.4 (Linux, 2006)](sailcut-cad/) | no, layout known | yes | yes | the mainsail of a pond skiff | made, not uploaded |
 
 ## What is in a folder
 
