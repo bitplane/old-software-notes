@@ -1,0 +1,35 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Print\Environments\Windows NT x86\Drivers\Version-3\PSFile]
+"Driver"="wineps.drv"
+"Data File"="psfile.ppd"
+"Configuration File"="wineps.drv"
+"Datatype"="RAW"
+"Version"=dword:00000003
+
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Print\Environments\Windows x64\Drivers\Version-3\PSFile]
+"Driver"="wineps.drv"
+"Data File"="psfile.ppd"
+"Configuration File"="wineps.drv"
+"Datatype"="RAW"
+"Version"=dword:00000003
+
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Print\Printers\PSFile]
+"Name"="PSFile"
+"Printer Driver"="PSFile"
+"Print Processor"="wineps"
+"Datatype"="RAW"
+"Port"="FILE:"
+"Attributes"=dword:00000040
+"Priority"=dword:00000001
+"Default Priority"=dword:00000001
+"Status"=dword:00000000
+
+[HKEY_CURRENT_USER\Software\Microsoft\Windows NT\CurrentVersion\Devices]
+"PSFile"="wineps.drv,FILE:"
+
+[HKEY_CURRENT_USER\Software\Microsoft\Windows NT\CurrentVersion\PrinterPorts]
+"PSFile"="wineps.drv,FILE:,15,45"
+
+[HKEY_CURRENT_USER\Software\Microsoft\Windows NT\CurrentVersion\Windows]
+"Device"="PSFile,wineps.drv,FILE:"

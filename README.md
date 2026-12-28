@@ -132,6 +132,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [Wild Things! 1.0 (Windows, 2003)](wild-things/) | no, layout known | yes | yes | not yet | not yet |
 | [Garment Designer 2.1.2 demo (Windows, 2006)](garment-designer/) | no, layout known | measurements only | yes | not yet | not yet |
 | [PatternMaster Boutique 2.2 demo (Windows, 2002)](patternmaster-boutique/) | no, layout known | design sheet DXF only | yes | not yet | not yet |
+| [Personal Patterns 4 Deluxe demo (Windows, 1999)](personal-patterns/) | no, layout known | yes | yes | not yet | not yet |
 
 ## What is in a folder
 
