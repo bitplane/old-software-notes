@@ -99,25 +99,25 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [JIL2D 1b (Atari ST, 1988)](jil2d/) | no, layout known | yes | yes | wrench for a feed grinder | [YouTube](https://youtu.be/hHLaEU78WNg) |
 | [Aegis DRAW 2000 1.00 (Amiga, 1988)](aegis-draw-2000/) | no, layout known | yes | yes | lid for a sap bucket | [YouTube](https://youtu.be/oav3hTVTtYU) |
 | [GFX-CAD 3.2 (Amiga, 1992)](gfx-cad/) | X-CAD's format | no, needs its hardware key | yes | barn door roller guide, planned | needs the key |
-| [DeltaCad 2.4 (Windows, 1997)](deltacad/) | no, layout known | yes | yes | a boat shuttle for a hand loom | made, not uploaded |
-| [DynamicCAD Rev 2.10 (Amiga, 1986)](dynamiccad/) | no, layout known | yes | yes | a faceplate for a letter box | made, not uploaded |
-| [JustCad 4.00 (Windows 95, 2001)](justcad/) | no, layout known | yes | yes | a winder for a mason's line | made, not uploaded |
-| [SunsetCAD 1.00 (Windows 3.1, 1992)](sunsetcad/) | no, layout known | yes | yes | a drain board for a cider press | made, not uploaded |
-| [DynaCADD 2.04 (Amiga, 1993)](dynacadd-amiga/) | no, layout known | yes | yes | a cradle for a cream can | made, not uploaded |
-| [EasyCAD 4.50 (Windows 3.1, 1996)](easycad/) | no, layout known | yes | yes | a gasket for a cistern | made, not uploaded |
-| [Claris CAD 2.0v3 (Macintosh, 1991)](claris-cad/) | no, layout known | yes | yes | a screen for drying seeds | made, not uploaded |
-| [CNC-CAD-CAM 3 (DOS, 1995)](cnc-cad-cam-3/) | no, layout known | yes | yes | the blade of a canoe paddle | made, not uploaded |
-| [FelixCAD 5 LT (Windows, 2011)](felixcad/) | no, layout known | yes | yes | a trough cover in two halves | made, not uploaded |
-| [Softree Terrain Tools 3.11 (Windows 3.1, 2000)](softree-terrain-tools/) | no, layout known | yes | yes | a ditch beside a farm lane | made, not uploaded |
-| [AutoSketch 5.01 (Windows 95, 1998)](autosketch/) | no, layout known | yes | yes | a hanging sign for a harness shop | made, not uploaded |
-| [3D Home Architect 1.1 (Windows 3.1, 1993)](3d-home-architect/) | no, layout known | yes | yes | a summer kitchen | made, not uploaded |
-| [PatternMaker 7.5 (Windows, 2016)](patternmaker/) | no, layout known | yes | yes | a seed pocket for an apron | made, not uploaded |
-| [MagnifiCAD 1.2 (Amiga, 1996)](magnificad/) | no, layout known | yes | yes | a board for two washhouse thermometers | made, not uploaded |
-| [Drafix Windows CAD 1.00 (Windows, 1989)](drafix/) | no, layout known | yes | yes | a mud scraper that lifts out of a doorstep | made, not uploaded |
-| [Floorplan Construction Set 2.0 (Amiga, 1990)](floorplan-construction-amiga/) | no, layout known | yes | yes | a lending library in an old depot | made, not uploaded |
-| [PolyWog 1.94 (Amiga, 1995)](polywog/) | no, layout known | yes | yes | a wire cloche for a seed bed | made, not uploaded |
-| [Sailcut CAD 1.2.4 (Linux, 2006)](sailcut-cad/) | no, layout known | yes | yes | the mainsail of a pond skiff | made, not uploaded |
-| [WinRail 5.0 (Windows, 2001)](winrail/) | no, layout known | yes | yes | a railway bridge over a farm lane | made, not uploaded |
+| [DeltaCad 2.4 (Windows, 1997)](deltacad/) | no, layout known | yes | yes | a boat shuttle for a hand loom | [YouTube](https://youtu.be/XYRnHeteWmY) |
+| [DynamicCAD Rev 2.10 (Amiga, 1986)](dynamiccad/) | no, layout known | yes | yes | a faceplate for a letter box | [YouTube](https://youtu.be/hhctyXMCUD8) |
+| [JustCad 4.00 (Windows 95, 2001)](justcad/) | no, layout known | yes | yes | a winder for a mason's line | [YouTube](https://youtu.be/ZuSAIxycKJk) |
+| [SunsetCAD 1.00 (Windows 3.1, 1992)](sunsetcad/) | no, layout known | yes | yes | a drain board for a cider press | [YouTube](https://youtu.be/Tn3WsdcVh68) |
+| [DynaCADD 2.04 (Amiga, 1993)](dynacadd-amiga/) | no, layout known | yes | yes | a cradle for a cream can | [YouTube](https://youtu.be/dLnAq_1Qs4Y) |
+| [EasyCAD 4.50 (Windows 3.1, 1996)](easycad/) | no, layout known | yes | yes | a gasket for a cistern | [YouTube](https://youtu.be/m-dNv5JtKKQ) |
+| [Claris CAD 2.0v3 (Macintosh, 1991)](claris-cad/) | no, layout known | yes | yes | a screen for drying seeds | [YouTube](https://youtu.be/PtBnGgVp2eU) |
+| [CNC-CAD-CAM 3 (DOS, 1995)](cnc-cad-cam-3/) | no, layout known | yes | yes | the blade of a canoe paddle | [YouTube](https://youtu.be/OYwrYMm1Mro) |
+| [FelixCAD 5 LT (Windows, 2011)](felixcad/) | no, layout known | yes | yes | a trough cover in two halves | [YouTube](https://youtu.be/INhLnaFK4Zw) |
+| [Softree Terrain Tools 3.11 (Windows 3.1, 2000)](softree-terrain-tools/) | no, layout known | yes | yes | a ditch beside a farm lane | [YouTube](https://youtu.be/oPyiCg-VgJg) |
+| [AutoSketch 5.01 (Windows 95, 1998)](autosketch/) | no, layout known | yes | yes | a hanging sign for a harness shop | [YouTube](https://youtu.be/faldx2CGGdo) |
+| [3D Home Architect 1.1 (Windows 3.1, 1993)](3d-home-architect/) | no, layout known | yes | yes | a summer kitchen | [YouTube](https://youtu.be/gq0DYe_DwiY) |
+| [PatternMaker 7.5 (Windows, 2016)](patternmaker/) | no, layout known | yes | yes | a seed pocket for an apron | [YouTube](https://youtu.be/krLrY3s0xHY) |
+| [MagnifiCAD 1.2 (Amiga, 1996)](magnificad/) | no, layout known | yes | yes | a board for two washhouse thermometers | [YouTube](https://youtu.be/823IKB-b2Ns) |
+| [Drafix Windows CAD 1.00 (Windows, 1989)](drafix/) | no, layout known | yes | yes | a mud scraper that lifts out of a doorstep | [YouTube](https://youtu.be/3AD9FIg71Kc) |
+| [Floorplan Construction Set 2.0 (Amiga, 1990)](floorplan-construction-amiga/) | no, layout known | yes | yes | a lending library in an old depot | [YouTube](https://youtu.be/RRu7stanJTM) |
+| [PolyWog 1.94 (Amiga, 1995)](polywog/) | no, layout known | yes | yes | a wire cloche for a seed bed | [YouTube](https://youtu.be/0kqiKOjPWzY) |
+| [Sailcut CAD 1.2.4 (Linux, 2006)](sailcut-cad/) | no, layout known | yes | yes | the mainsail of a pond skiff | [YouTube](https://youtu.be/oKBjipdOUek) |
+| [WinRail 5.0 (Windows, 2001)](winrail/) | no, layout known | yes | yes | a railway bridge over a farm lane | [YouTube](https://youtu.be/IkpQHWCNX7U) |
 | [Design 3D 1.0 (Amiga, 1988)](design-3d-infogrames/) | no, layout known | yes | yes | two ramps for a loading bay | made, not uploaded |
 | [Supercharged Easy-Draw 2.26 (Atari ST, 1988)](easy-draw-atari/) | no, layout known | yes | yes | a label for an egg carton | made, not uploaded |
 | [CADintosh 6.1.1 (Classic Mac OS, 2009)](cadintosh-classic/) | no, layout known | yes | yes | a scorekeeper for a horseshoe game | made, not uploaded |
