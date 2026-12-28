@@ -1,0 +1,47 @@
+A letter-box faceplate in DynamicCAD Rev 2.10
+
+
+The old plate
+
+00:01  The face on this letter box has rusted through. The door's sound, and the four screw holes are still there. I'll make a plate to fit them.
+00:10  This is Dynamic CAD on the Amiga. The slot has to pass folded mail, and the top corners have to follow the old plate.
+
+Set up the drawing
+
+00:20  Hold the right button along the top. Go to File, then New. Paper B is fine for this job. Unit size six twenty-five gives me a sixteenth of an inch.
+00:32  It needs a place it can write to. I’ll use Drawings. Press Return to set the directory. In the File box, call it Letterbox. Press Return there too, then click Do.
+00:45  Under Parameters, choose Grid Set. Pick the first square to snap to every unit. O, then K, puts coarse dots on the sheet so I can see my way.
+
+Clip the shoulders
+
+00:55  E starts entry, and L gives me a solid line. Click both ends. I stop three eighths of an inch short at each end of the top.
+01:04  Start again at the right-hand end. Come out three eighths and down three eighths for the slant. Then go straight down to the bottom.
+01:12  The bottom runs straight across, eight inches. Come up the left side and put in the other slant to close the outline.
+01:20  X ends line entry. Click Redraw to clear those dots off the sheet.
+
+Lay out the slot
+
+01:24  Two horizontal lines make the long sides of the slot. They're six inches long with an inch of daylight between them.
+01:35  At the left, put the pointer on the lower line and press E. Move to the upper line and press R.
+01:41  Now the bar asks for the center. That's halfway between the two lines. Press R again. X and N leave the tool and repaint the sheet.
+01:51  On the right, go from the top line to the bottom. That turns the curve the other way. The two half-inch ends make seven inches of opening.
+
+Match the holes
+
+02:00  The first screw hole goes half an inch in from the side and half an inch below the top. I want a quarter-inch hole.
+02:07  Put the pointer an eighth to the right of the center. Press E and R at that same spot. Move to the center and press R again. That's a full circle.
+02:18  The second one goes seven inches across. I use the same starting point twice, then move in an eighth for the center.
+02:26  The lower pair is two and a half inches down. That's where the old screws go, so that's where they stay.
+
+Measure and letter
+
+02:39  Point to the bottom edge and press L to pick it up. F asks for a dimension. H makes it horizontal. Move down to leave room under the plate.
+02:49  The first C centers the number. The second C computes it. There's our eight inches.
+02:58  E and F give me centered lettering. I’ll put the heading up top. For the second line I use E and F again. Seven by one for the slot. Four holes a quarter inch across.
+
+Save and reopen
+
+03:14  File Out writes the drawing and its settings as a pair. Check the name and the directory. Then press Out.
+03:25  Under File, choose Clear and pick All. The sheet's empty again. Now File In brings up the list of drawings.
+03:37  There it is. Pick Letterbox and press In. The lines, the sizes and the lettering all came back.
+03:45  The screws go in the old holes. The slot is seven inches wide and one high. That's the plate I'll take to the bench.
