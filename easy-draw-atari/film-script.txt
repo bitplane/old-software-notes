@@ -1,0 +1,29 @@
+01a | The egg cartons come back if we ask. I want a label for the lid, with an egg picture you can spot across the stand.
+01b | There's a place for the date, too. We pack on different mornings and we'll use the same label every time.
+01c | This is Supercharged Easy-Draw two point two six, for the Atari S T, from nineteen eighty-eight.
+02a | There's the blank sheet. Under Page, turn off Display in the Grid section. I can set the pieces by eye on this one.
+02b | In the Text menu I'll set twelve point while the sheet is empty. The small print can all start the same size.
+02c | The lid takes a label about five inches across and two and a half high. The outside line is where we'll trim it.
+02d | Right click on the paper and the drawing tools come up. The rounded rectangle is at the top on the right.
+02e | Pull diagonally from the top left to the bottom right. The outline is still floating when I let go. One right click settles it there.
+02f | Take the plain rectangle for the stamp. It needs enough room inside to take the whole date in one strike.
+03a | Text is at the foot of the palette on the right. I'll pull out a block below where the heading will go.
+03b | Right click to get the typing bar, then put in the return reminder. Right click again to see the words on the sheet.
+03c | A short line under the picture will say how many eggs are in the carton. That gets a text block of its own.
+03d | Packed On goes just above the little box, where the person with the stamp will find it.
+04a | Here's the big line at the top. It starts out at twelve point like the others. I'll type Farm Eggs and leave the block selected.
+04b | With the handles still showing, go to Text and choose twenty-four. That makes just this line bigger.
+04c | Back to Text for Bold. The heading ought to read from the far side of the table. The reminder can wait till folks pick up the carton.
+05a | Now for the eggs. The ellipse is in the second row on the right. It works from the center, so start in the middle of the first egg.
+05b | Pull down and to the right. A little more down than across gives us a tall egg. Right click to leave it there.
+05c | Same tool for the middle egg. I'll start this one a shade higher and make it a touch bigger.
+05d | The last one sits down where the first one does. The bottoms can run into the basket. It'll cover them in a minute.
+06a | Another rounded rectangle makes the basket. Bring its top up across the bottoms of the three eggs.
+06b | While the basket is selected, open Pattern and choose Styles. Look for the weave in the first row, third column.
+06c | One click puts the weave on the basket. The basket was drawn last, so its fill covers the ends of the eggs.
+06d | There it is. The white paper and the black lines do all the work. We only need the one ink.
+07a | Under File, choose Save. I'll call it Egg Label, all one word. The drawing goes down as a GEM metafile.
+07b | Let's see what comes back off the disk. Go to File, then Load, and choose Replace to open it in this window.
+07c | Pick Egg Label in the list and click O K. Give it a moment to draw the page again.
+08a | There's the stamp box, still clean. I've left a little white between the words and the trim line.
+08b | When the cartons come back next week, I can print the same label and stamp a fresh date.

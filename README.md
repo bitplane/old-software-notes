@@ -119,6 +119,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [Sailcut CAD 1.2.4 (Linux, 2006)](sailcut-cad/) | no, layout known | yes | yes | the mainsail of a pond skiff | made, not uploaded |
 | [WinRail 5.0 (Windows, 2001)](winrail/) | no, layout known | yes | yes | a railway bridge over a farm lane | made, not uploaded |
 | [Design 3D 1.0 (Amiga, 1988)](design-3d-infogrames/) | no, layout known | yes | yes | two ramps for a loading bay | made, not uploaded |
+| [Supercharged Easy-Draw 2.26 (Atari ST, 1988)](easy-draw-atari/) | no, layout known | yes | yes | a label for an egg carton | made, not uploaded |
 
 ## What is in a folder
 
