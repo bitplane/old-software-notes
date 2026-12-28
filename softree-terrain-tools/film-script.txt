@@ -1,0 +1,78 @@
+A Farm Lane Ditch in Softree Terrain Tools 3.11 (Windows 3.1, 2000)
+
+00:00  The washout and the finished plan
+
+[00:00] Every hard rain takes a little more gravel out of this lane. Before we open a ditch, I want to see where it'll empty.
+
+[00:11] That crooked line at the far end is the swale we have to reach.
+
+[00:20] This is Softree Terrain Tools three point eleven, for Windows three point one, from the year two thousand.
+
+
+00:29  Bring in the survey
+
+[00:29] I've got the field survey in a text file. Under File, I'll choose Import.
+
+[00:37] Here's Softree Terrain ASCII. Each row gives the line a name, then the station, two map coordinates, and a height. Terrain joins the rows that belong to the same line.
+
+[00:57] I'll bring the view in to one to nine hundred, and put north on the plan.
+
+[01:09] There's the barn and its drive. The two long lines are the edges of the lane.
+
+[01:16] The water has to get to the swale at the east end.
+
+
+01:22  Enter the ditch
+
+[01:22] I'll make one new feature and call it ditch.
+
+[01:27] Connected gives me a line through the points. Elevations lets me give each one a height. I'll use the keyboard for the numbers.
+
+[01:37] Twenty east, seventy-three north.
+
+[01:41] At the head, the ditch bottom is a hundred and two point four zero metres.
+
+[01:48] I'll put that height in the comment, too. That's what I want printed beside the point.
+
+[01:57] Add takes the point into the list and gives me another row.
+
+[02:03] Fifty-six east, sixty-five north.
+
+[02:08] The bottom at the bend is a hundred and one point seven five.
+
+[02:17] Ninety-six east, fifty-nine north.
+
+[02:22] That's where the swale starts. The survey puts it at a hundred and one point one zero.
+
+[02:33] That's the last point. I choose O K to take it into the drawing.
+
+
+02:42  Format the line and labels
+
+[02:42] I'll give the ditch a blue line so I can tell it from the survey.
+
+[02:51] In Labels I'll use the comments at the feature points.
+
+[02:57] In Advanced, I lift the words a little and turn off the connector, so the words sit clear of the line.
+
+[03:08] Ninety degrees from vertical lays the words across the plan. A size of thirteen makes them easier to read.
+
+
+03:24  Read the fall
+
+[03:24] I pick the head. Station zero. The exact height is in the label, a hundred and two point four zero.
+
+[03:34] Control N moves to the next point. At the bend the bottom is sixty-five centimetres lower. I check the middle to make sure there isn't a hump.
+
+[03:46] Control N again. The outlet is sixty-five centimetres lower still, at station seventy-seven point three.
+
+[03:55] That's a metre and thirty centimetres of fall over the two reaches. The ditch meets the swale at the surveyed height.
+
+
+04:07  Save and reopen
+
+[04:07] I'll save the plan as Lane.
+
+[04:13] I'll open it again and see whether the line and all three marks came back.
+
+[04:20] There they are. The next man can find the head, the bend, and the height where the ditch comes out.
