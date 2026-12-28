@@ -1,0 +1,31 @@
+# Narration for A lift-out mud scraper in Drafix Windows CAD 1.00
+# Each number is the start time in seconds from the filmed take.
+
+0.65 | This is Drafix Windows CAD, version one, for Microsoft Windows on the IBM PC, from nineteen eighty-nine.
+11.0 | There's a shallow recess at the doorstep. I want a grate I can lift out to sweep underneath. Six bars ought to do it, if I leave room for the dirt to fall through.
+24.0 | First I'll set the drawing limits. A little spare room on every side gives me somewhere to put the sizes.
+36.0 | The hole in the step measures twenty-five inches by fifteen. I'll use yellow dashes for the edge that's already there.
+48.0 | Rectangle takes two opposite corners. I'll start at zero, then go up to twenty-five by fifteen. The dial down below shows where I am.
+64.0 | I can turn off the dots now. Grid Point still snaps to the half-inch marks.
+75.0 | I'll leave half an inch all around. That makes the grate twenty-four by fourteen.
+84.0 | These two white rectangles are the rails. They're an inch wide apiece.
+97.0 | The first bar is an inch wide and twelve inches long. I'll use that diagonal hatch to show the iron.
+117.0 | Now I'll make a symbol. Under Edit, choose Symbol, then Create. Pick just the bar and finish the selection with the right button.
+130.0 | I'll call it scraper bar and save it in a library. I might need the same bar on the next doorstep.
+143.0 | The base point goes at the bottom left, where the bar meets the rail. That's the corner I'll put down each time.
+152.0 | I can erase the loose rectangle now. The symbol is ready to place.
+159.0 | Under Draw, choose Object, then List Selection. Pick the bar. Point placement puts its base right where I click.
+170.0 | There's the first one back. I step four inches along the rail for each of the next five.
+186.0 | One inch of iron out of every four leaves three inches open.
+197.0 | Inquire has a Symbol Count. Six in the drawing, and I only made the pattern once.
+211.0 | I'll set up the dimensions before I put them down. I want the figures above the lines, big enough to read.
+225.0 | For a horizontal dimension, pick the two ends of the lower rail and put the line underneath. Twenty-four inches.
+236.0 | The gap gets its own dimension, right where the dirt goes through. Three inches from edge to edge.
+246.0 | Use Vertical for the full depth on the right. Fourteen inches, from the outside of one rail to the outside of the other.
+258.0 | I'll use the block font for the title. An inch high should do.
+272.0 | The smaller yellow lettering tells the fellow cutting the rails what the dashed line stands for.
+289.0 | Fit everything with Extents Active. Save As keeps the drawing in Drafix's own CAD format.
+302.0 | Let's check the fit. Set Distance to two points, then pick the recess edge and the end of the rail.
+313.0 | Half an inch. That leaves room to lift the grate without scraping the edge of the step.
+323.0 | The In button lets me pick a box around the gap. There it is, three inches clear.
+337.0 | Back to the whole drawing. Two rails, six bars, and somewhere for the mud to go.

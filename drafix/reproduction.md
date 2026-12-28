@@ -1,0 +1,22 @@
+# Drafix preservation and filming notes
+
+## Copies
+
+- The collection archive drafix-windows-cad-demo.zip is the 1990 DOS slideshow. SHA-256 a0aa52495de968513c27ff3eb6f21420e088f2dd74123c0ff1d0410a7efd6273. Its two floppy images are identical, SHA-256 351440f21e0ea414884ee3e04761d66e5c02bfa4deff81c46ec3054177276ca3. [Archive listing](https://forum.winworldpc.com/discussion/14243/offer-drafix-windows-cad-demo-year-1990)
+- The editor is the three-disk Drafix 1.00 for Windows (1989) set, with archive SHA-256 b75a72fcf83b920cae7621e76805e119d0ef7bb9236d05f8e7fbc07db3e54323. Disk 1 is Setup, disk 2 here is Utilities and disk 3 is Symbols. The editor and binary files identify October 1989. [Editor disk set](https://winworldpc.com/download/3ae9b744-bde4-11f1-bc59-0200008a0da4)
+- The main run used DOSBox-X 2026.01.02 and the retail Windows 3.0 720K set, SHA-256 1cf2d7f93aa7498d0454302c7959b01ca11dde5d28d357c8b52e5f9195455ff6. The DOSBox-X mouse integration driver came from the DOSLIB binary release dated 2025-07-29, in windrv/dosboxpi/bin/win30. [Windows 3.0 media](https://winworldpc.com/download/4ac38344-36c2-b254-11c3-a4c2ac5a5404) · [DOSLIB binary release](https://github.com/joncampbell123/doslib/releases/tag/doslib-20250729)
+- The period Windows/286 2.11 run used a booted MS-DOS 4.01 floppy and a private 16 MiB hard disk image formatted from DOS. Running 2.11 from DOSBox-X's integrated DOS hung at startup. The working alternate configuration is win211-real-dos.conf in the job folder. It uses win211disk.img and dos401boot.img, with the CAD editor in C:\CAD. [Windows/286 2.11 media](https://winworldpc.com/download/e1a4f3ca-daee-11e8-9b71-fa163e9022f0) · [MS-DOS 4.01 media](https://winworldpc.com/download/818a50a5-4563-11eb-b764-0200008a0da4)
+
+The working copy for the editor is in the job folder under guest. From the job folder the editor.conf mounts that guest directory and starts Drafix in Windows 3.0 Standard mode. real.conf selects Real mode. The emulator configuration uses VGA-compatible SVGA, 16 MiB, the normal core, 20,000 fixed cycles and the DOSBox-X integration device. A future session can point its own hidden X display at a private copy. Make your own copy of the guest directory before launching another instance. For the slideshow, mount the extracted disk folder as A and run DEMO, then choose A.
+
+## Verified behaviors
+
+- The 1990 operator menu and DOS slideshow both ran. Starting or leaving the slideshow did not start Windows. The archive includes only the five slideshow files listed in the format notes. There is no CAD application on the disk and no time or key gate involved in its lack of saving.
+- The editor showed 1.00, October 1989. It ran in Windows 3.0 Standard and Real modes. Native revision 80 DEMOHOUS.CAD and revision 100 TUT5.CAD from the distribution both displayed their geometry. AutoSketch's later revision-300 CAD fixture was rejected with **Unsupported CAD file version 300**. The vendor samples were used only to check compatibility.
+- CAD drawings, POR, DXF and the PLATE SLB reopened after restarting Windows. The POR header had the guest export path reduced to a basename before the final reopen. The database text reports were opened as text, and LibreOffice Calc read the BIFF2 workbook as two label cells.
+- Macro Editor Save As wrote a zero-length DGL under Windows 3.0 with newly typed or reopened source, and under Windows/286 2.11 with newly typed source. The editor successfully loaded the hand-written DGL, and the interpreter produced MACLINE.CAD from it. The multiline Text Editor wrote a zero-length TXT with visible text under Windows 3.0. The Data Line could place text in the drawing after appending a space to avoid dropping the last character. The placed text saved in CAD.
+- Native files were checked against the reader and screenshots. Unknown fields were retained in the original bytes. The reader is an early native-format inspector whose geometry coverage is described in formats.md.
+
+## Film material
+
+The demo opening and the editor's About box establish which package is on screen. For an editor sequence, ONE is a clean introduction to construction and snap. RECT → HATCH shows a one-property change. PLATE → PLACED → XFORM shows definition, reuse, and a scaled/rotated placement. TAGGED → TAGVIS ties the data on the drawing to the small spreadsheet. See the testdata README for each screenshot and the guide for the live menu steps.

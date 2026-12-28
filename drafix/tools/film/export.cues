@@ -1,0 +1,9 @@
+# Start after opening a fresh Windows session with the take's CAD and SLB in DRAW.
+0 326,225 626,12 19,27 44,63
+3 text,SCRAPER.CAD 398,251 wait,0.5 471,453 575,382,m shot,SCRAPER-CAD
+
+# Convert the dimensions in the reopened drawing for interchange.
+8 65,27 76,226 165,190 209,262 249,379
+12 19,27 50,124 317,269 247,237 key,Home,shift+End text,SCRAPER.DXF 437,240
+20 19,27 50,124 236,269 247,237 key,Home,shift+End text,SCRAPER.POR 437,240
+27

@@ -1,0 +1,83 @@
+# Seconds from the take clock, followed by mouse and keyboard actions.
+# The m suffix moves without clicking. Right ends a running canvas tool.
+
+# Introduction and blank grid
+0 shot,about
+9 320,303
+10 19,27 29,45
+14 130,364,m
+20 320,213,m
+
+# Drawing limits and yellow dashed recess
+24 65,27 74,315 128,100
+28 key,minus,3,Tab,minus,5,Tab,2,8,Tab,2,0
+34 267,352 275,27 284,81
+40 45,435 35,351 111,435 98,303
+48 174,27 187,155 259,45
+52 132,331
+55 490,116,m
+58 490,116
+60 506,125,m right shot,recess
+
+# Hide grid dots and draw both rails
+64 298,27 301,264 350,238 350,310 236,395
+71 45,435 35,415 111,435 93,286 242,27 255,45
+79 140,324 482,310,m wait,0.8 482,310
+85 140,138 482,124,m wait,0.8 482,124
+91 500,122,m right shot,rails
+
+# Hatch one bar and define it as a symbol
+98 45,435 34,383 245,27 261,235
+104 168,225 240,340 245,27 255,45
+110 161,310 176,138,m wait,0.9 176,138
+115 184,145,m right shot,bar
+119 65,27 78,191 128,45
+124 208,118 161,220 right 250,378
+131 text,SCRAPERBAR 246,239 274,326
+137 text,SCRAPER.SLB 390,237
+143 288,280 161,310,m
+148 161,310
+152 65,27 75,64 128,45 471,453
+
+# Place six instances, then count them
+159 175,27 185,190 278,45
+164 267,359 232,107
+169 162,310,m wait,0.8 162,310
+175 218,310,m wait,0.6 218,310
+179 275,310,m wait,0.6 275,310
+183 333,310,m wait,0.6 333,310
+187 390,310,m wait,0.6 390,310
+191 447,310,m wait,0.6 447,310
+195 465,315,m right 341,27 369,82
+200 shot,count
+207 325,280
+
+# Dimension the width, the third opening, and the full depth
+211 45,435 34,415 65,27 79,154 139,70
+217 457,32 key,Home,shift+End text,0.65 458,82 key,Home,shift+End text,0.3 146,315 230,455
+225 216,27 235,208 278,45
+229 140,324 482,324 310,360,m wait,0.6 310,360
+237 290,245 333,245 311,224,m wait,0.6 311,224
+243 322,216,m right 278,27 279,63
+248 482,324 482,124 523,224,m wait,0.7 523,224
+253 548,226,m right shot,dimensions
+
+# Put in the lettering and save the native drawing
+257 211,27 212,136 280,91
+261 325,236 key,Home,shift+End text,1 264,380 263,27 273,45
+267 "text,LIFT-OUT MUD SCRAPER  " key,Return 133,81 key,Escape
+273 263,27 280,91 325,236 key,Home,shift+End text,0.6 264,380
+279 45,435 35,351 263,27 273,45
+283 "text,DASHED LINE = 25 X 15 RECESS  " key,Return 133,103 key,Escape
+289 307,27 340,101 471,453 shot,fitted
+294 19,27 47,125 shot,save-dialog
+297 text,SCRAPER.CAD 437,240 shot,save-result
+
+# Verify the clearance and box-zoom the three-inch gap
+303 550,435 550,415 358,27 379,143
+309 72,351 81,351 shot,clearance
+319 321,280 96,350,m right
+323 518,453 222,172 359,296,m wait,0.7 359,296
+330 551,390,m shot,gap
+337 309,27 315,135 471,453 584,383,m shot,finished
+350

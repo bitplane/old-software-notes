@@ -1,0 +1,7 @@
+# Run after shortening the POR header path. The CAD title persists after interchange imports.
+0 19,27 44,63 409,316 240,162 key,Home,shift+End text,SCRAPER.DXF 398,251
+7 471,453 575,382,m shot,SCRAPER-DXF
+9 19,27 44,63 409,341 240,162 key,Home,shift+End text,SCRAPER.POR 398,251
+16 471,453 575,382,m shot,SCRAPER-POR
+18 19,27 31,45 183,27 186,190 289,82
+23 text,SCRAPER.SLB 390,237 189,112 514,370,m shot,SCRAPER-SLB
