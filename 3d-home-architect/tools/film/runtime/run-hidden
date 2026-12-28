@@ -1,0 +1,43 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+display_number=${1:?Supply your assigned X display number without the colon}
+[[ $display_number =~ ^[0-9]+$ && $display_number -ge 100 ]]
+[[ -f retail-guest/3DHOME/3DHOME.EXE ]]
+config=$(realpath "$(dirname "$0")/retail.conf")
+export DISPLAY=:$display_number
+unset WAYLAND_DISPLAY WAYLAND_SOCKET
+export SDL_VIDEODRIVER=x11 SDL_AUDIODRIVER=dummy ALSOFT_DRIVERS=null
+export SDL_VIDEO_X11_XINPUT2=0 SDL_MOUSE_RELATIVE_MODE_WARP=1
+export DBUS_SESSION_BUS_ADDRESS=unix:path=/nonexistent
+if xdpyinfo >/dev/null 2>&1; then
+    echo "Display $DISPLAY is busy" >&2
+    exit 1
+fi
+
+Xvfb "$DISPLAY" -screen 0 1024x768x24 -nolisten tcp -extension GLX >xvfb.log 2>&1 &
+x_pid=$!
+cleanup() {
+    for pid in "${dos_pid:-}" "${wm_pid:-}" "$x_pid"; do
+        if [[ -n $pid ]]; then
+            kill "$pid" 2>/dev/null || true
+            wait "$pid" 2>/dev/null || true
+        fi
+    done
+}
+trap cleanup EXIT
+trap 'exit 130' INT
+trap 'exit 143' TERM
+for attempt in {1..50}; do
+    if xdpyinfo >/dev/null 2>&1; then break; fi
+    kill -0 "$x_pid"
+    sleep .1
+done
+xdpyinfo >/dev/null
+openbox >wm.log 2>&1 &
+wm_pid=$!
+sleep 0.8
+dosbox-x -conf "$config" -nomenu >dosbox.log 2>&1 &
+dos_pid=$!
+printf '%s\n' "$dos_pid" >dosbox.pid
+wait "$dos_pid"

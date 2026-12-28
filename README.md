@@ -110,6 +110,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [FelixCAD 5 LT (Windows, 2011)](felixcad/) | no, layout known | yes | yes | a trough cover in two halves | made, not uploaded |
 | [Softree Terrain Tools 3.11 (Windows 3.1, 2000)](softree-terrain-tools/) | no, layout known | yes | yes | a ditch beside a farm lane | made, not uploaded |
 | [AutoSketch 5.01 (Windows 95, 1998)](autosketch/) | no, layout known | yes | yes | a hanging sign for a harness shop | made, not uploaded |
+| [3D Home Architect 1.1 (Windows 3.1, 1993)](3d-home-architect/) | no, layout known | yes | yes | a summer kitchen | made, not uploaded |
 
 ## What is in a folder
 

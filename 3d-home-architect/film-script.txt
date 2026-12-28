@@ -1,0 +1,43 @@
+0.7	A summer kitchen gets walked through all day. I want a clear way from the yard door to the house.
+9.3	This is Three D Home Architect, version one point one, for Windows three point one, from nineteen ninety-three.
+20.7	I start with four standard walls.
+25.1	Hold the mouse button down and pull out the first one. The length shows up in the toolbar.
+33.5	Start the next right where that one stopped.
+39.2	Then across the bottom.
+44.0	The last wall meets the first one and closes the room.
+50.0	With the pointer, I double-click inside the walls.
+55.0	I set the room name to Kitchen. That gives me a vinyl floor.
+60.8	I'll leave the ceiling out of the three-D view so I can look down into the room.
+69.5	The yard door goes in the left wall, down near this end.
+76.2	The way into the house is straight across. Both openings start three feet wide.
+82.8	I select the yard opening and pull its lower handle into the room. That gives it an inward swing.
+92.8	The house side can stay an open doorway.
+97.2	The window goes up here, where there's light for washing.
+106.0	I put a base cabinet against the wall, right under the window.
+113.6	A double-click opens its settings.
+119.4	I make it thirty inches wide. That's my sink cabinet.
+129.8	The next cabinet gives me a little worktop between the sink and the range.
+139.0	The sink is in the fixture library.
+144.1	Under Kitchen Sinks, I pick the twenty-four-inch single bowl.
+153.0	Click below the window and the sink drops into the cabinet.
+162.5	Back to the library. Under Appliances, I go into Ranges and Ovens, then Ranges.
+171.4	This is the twenty-four-inch electric range.
+175.1	I set it at the end of the counter.
+181.6	Sink, worktop, stove. The whole run's on one wall.
+188.9	Show Items lets me turn on opening sizes and dimensions. I make sure text is showing, too.
+203.9	I'll mark which way each opening leads. Yard on this side.
+213.8	And house on the other.
+224.6	In Dimensions Setup, I put the numbers above the lines and leave out the eighth inches.
+231.0	I set the number height to eight inches so I can read them on the plan.
+240.0	Exterior Dimension measures the outside walls.
+245.4	The room comes to nineteen feet five inches by eleven feet seven.
+252.0	The openings line up. There's open floor all the way through.
+260.1	I save the first-floor plan.
+268.9	Now I ask for a plan overview.
+276.5	I raise the view angle and back away till the whole room fits.
+290.1	There's the sink under the window, the worktop, and the range.
+300.2	To see it from inside, I put a camera by the house side and drag it toward the counter.
+313.0	That gives me a better look at the sink and the worktop.
+322.4	Back in plan, I close the drawing.
+330.4	Then I open the saved first floor again.
+339.8	The two openings are still where I set them. There's room to carry a basket through while somebody's at the sink.
