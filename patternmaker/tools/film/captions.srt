@@ -1,0 +1,175 @@
+1
+00:00:00,800 --> 00:00:05,630
+The seed pocket tore off this garden apron. I
+can still see where it sat.
+
+2
+00:00:06,680 --> 00:00:11,345
+I'll make a paper pattern to fit the old
+stitch marks. I want round corners below and
+
+3
+00:00:11,345 --> 00:00:12,845
+a double fold at the mouth.
+
+4
+00:00:14,445 --> 00:00:19,739
+This is PatternMaker 7.5, for Windows, from
+2016.
+
+5
+00:00:20,739 --> 00:00:24,756
+It can take a couple of measurements and draw
+the pattern full size.
+
+6
+00:00:26,767 --> 00:00:31,968
+I made a little macro for this repair. The
+yellow garment button opens File, Macro.
+
+7
+00:00:34,700 --> 00:00:38,276
+Under Collections, go to Apron Repair and
+open Seed Pocket.
+
+8
+00:00:41,800 --> 00:00:46,946
+The finished width is eight inches. From the
+mouth down to the bottom, it was six and a
+
+9
+00:00:46,946 --> 00:00:47,245
+half.
+
+10
+00:00:49,645 --> 00:00:51,526
+Click OK and let it draw.
+
+11
+00:00:53,733 --> 00:00:58,805
+There's eight across the top and six and a
+half down the side. Those are the finished
+
+12
+00:00:58,805 --> 00:00:59,167
+sizes.
+
+13
+00:01:00,617 --> 00:01:04,262
+The guide follows the old pocket around both
+lower corners.
+
+14
+00:01:05,912 --> 00:01:10,984
+Up here, I set the blue guide half an inch
+above the finished mouth. That's the first
+
+15
+00:01:10,984 --> 00:01:12,553
+half of the hem allowance.
+
+16
+00:01:14,567 --> 00:01:19,245
+I want a line I can see on paper, so I'll set
+Line Width to two.
+
+17
+00:01:21,495 --> 00:01:25,048
+Under Draw, choose Offset. It asks for one
+object.
+
+18
+00:01:27,967 --> 00:01:32,309
+Touch the upper edge of the blue guide. The
+whole loop darkens when you have it.
+
+19
+00:01:34,409 --> 00:01:36,696
+Right-click and choose Done Selecting.
+
+20
+00:01:40,100 --> 00:01:44,907
+Enter zero point five. That's half an inch,
+in the drawing units.
+
+21
+00:01:47,157 --> 00:01:49,409
+Click OK to draw the outer line.
+
+22
+00:01:51,433 --> 00:01:55,880
+Down the side and round the corner, that half
+inch gives me cloth to turn under.
+
+23
+00:01:58,900 --> 00:02:03,802
+Along the top it puts the cut edge a full
+inch above the finished mouth. That will give
+
+24
+00:02:03,802 --> 00:02:04,542
+me two turns.
+
+25
+00:02:07,367 --> 00:02:11,569
+The inside blue line has done its work.
+Choose Edit, Erase.
+
+26
+00:02:13,919 --> 00:02:19,550
+Pick the inner edge. Right-click and choose
+Done Selecting. The wider outline stays.
+
+27
+00:02:22,533 --> 00:02:27,502
+Under Settings, choose Layers. Find Stitch
+and Folds in the second row.
+
+28
+00:02:29,502 --> 00:02:34,181
+Click Off to turn that row on, and click OK.
+The red marks come back.
+
+29
+00:02:37,233 --> 00:02:41,088
+At the mouth, fold the blue cut edge down on
+the upper red line.
+
+30
+00:02:43,188 --> 00:02:48,052
+Fold again at the lower red line. That's the
+finished mouth. Sew that hem down.
+
+31
+00:02:50,933 --> 00:02:54,196
+Turn the sides and bottom under along the red
+curve.
+
+32
+00:02:55,446 --> 00:03:00,125
+Cut one, with the arrow running along the
+grain. Pin the pocket over the old marks.
+
+33
+00:03:01,375 --> 00:03:05,241
+Stitch down the sides and around the bottom.
+Leave the mouth free.
+
+34
+00:03:08,067 --> 00:03:11,910
+I'll use File, Save As to keep this as a
+PatternMaker drawing.
+
+35
+00:03:15,567 --> 00:03:20,849
+Here it is opened again. The blue cut line is
+nine inches wide and eight inches high.
+
+36
+00:03:22,549 --> 00:03:27,387
+When I print at actual size, I'll put a ruler
+between the ends of the finished mouth. It
+
+37
+00:03:27,387 --> 00:03:28,888
+ought to read eight inches.

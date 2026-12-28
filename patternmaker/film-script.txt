@@ -1,0 +1,31 @@
+01 | The seed pocket tore off this garden apron. I can still see where it sat.
+02 | I'll make a paper pattern to fit the old stitch marks. I want round corners below and a double fold at the mouth.
+03 | This is PatternMaker seven point five, for Windows, from two thousand sixteen.
+04 | It can take a couple of measurements and draw the pattern full size.
+05 | I made a little macro for this repair. The yellow garment button opens File, Macro.
+06 | Under Collections, go to Apron Repair and open Seed Pocket.
+07 | The finished width is eight inches. From the mouth down to the bottom, it was six and a half.
+08 | Click O K and let it draw.
+09 | There's eight across the top and six and a half down the side. Those are the finished sizes.
+10 | The guide follows the old pocket around both lower corners.
+11 | Up here, I set the blue guide half an inch above the finished mouth. That's the first half of the hem allowance.
+12 | I want a line I can see on paper, so I'll set Line Width to two.
+13 | Under Draw, choose Offset. It asks for one object.
+14 | Touch the upper edge of the blue guide. The whole loop darkens when you have it.
+15 | Right-click and choose Done Selecting.
+16 | Enter zero point five. That's half an inch, in the drawing units.
+17 | Click O K to draw the outer line.
+18 | Down the side and round the corner, that half inch gives me cloth to turn under.
+19 | Along the top it puts the cut edge a full inch above the finished mouth. That will give me two turns.
+20 | The inside blue line has done its work. Choose Edit, Erase.
+21 | Pick the inner edge. Right-click and choose Done Selecting. The wider outline stays.
+22 | Under Settings, choose Layers. Find Stitch and Folds in the second row.
+23 | Click Off to turn that row on, and click O K. The red marks come back.
+24 | At the mouth, fold the blue cut edge down on the upper red line.
+25 | Fold again at the lower red line. That's the finished mouth. Sew that hem down.
+26 | Turn the sides and bottom under along the red curve.
+27 | Cut one, with the arrow running along the grain. Pin the pocket over the old marks.
+28 | Stitch down the sides and around the bottom. Leave the mouth free.
+29 | I'll use File, Save As to keep this as a PatternMaker drawing.
+30 | Here it is opened again. The blue cut line is nine inches wide and eight inches high.
+31 | When I print at actual size, I'll put a ruler between the ends of the finished mouth. It ought to read eight inches.
