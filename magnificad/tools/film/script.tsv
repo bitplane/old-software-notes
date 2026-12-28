@@ -1,0 +1,32 @@
+intro-board	hero	One dial for the wash water, and one for the rinse. I want both up on the same board, where I can read them side by side.
+intro-app	full	This is MagnifiCAD one point two, for the Amiga, from nineteen ninety-six.
+orient	full	The tools are down the left. The bottom line asks for the next point. Across and up are both in millimeters.
+rectangle	full	I'll start with Rectangle. It takes two opposite corners. Start low on the left, then come up to the right.
+board-size	initial	That's about three hundred and twenty millimeters by a hundred and eighty. The corners leave room for the screws that hold it up.
+cut-center	full	Circle starts at the center. The back of this dial is eighty-six millimeters across, so the hole needs a little clearance.
+cut-radius	radius	I'll go straight right until X reads about forty-five. That's the radius, so the opening is about eighty-nine across.
+first-pick	menu	With Pick, draw a box around just that circle. The status line says one element. Now, under Arrange, open Element Information.
+first-exact	info	I can see the radius down here. I'll set the center at a hundred and fifty across, and a hundred and seventy up.
+copy-tool	full	The square near the bottom has a Copy setting. Once I've chosen that, the little diagonal arrow below it gives me Move.
+copy-cut	full	Give it the first center for a reference point. Go about a hundred and sixty to the right, then click to set down the copy.
+pick-copy	menu	Pick ends the move. I'll select only the new circle and check where it landed.
+copy-exact	info	Set X to three hundred and ten. Y stays at a hundred and seventy. Now the centers are exactly a hundred and sixty apart.
+screw	full	A small circle down here makes the first screw hole. I'll use the same drill for all four.
+screw-copy	full	Pick that hole by itself. Copy is still set. With Move, take the center across to the other end of the board.
+screw-pair	full	Now I can pick both lower holes in one box. Two elements, it says. I'll copy them straight up and keep the same spread.
+screw-review	initial	That's all four mounting holes. Making them from one circle saves laying out the same radius three more times.
+layers-open	menu	The round rims are wider than the holes. I'll put those outlines on their own layer. Layers is under Arrange.
+layer-add	layers	Click Add. Give it number one, call it Rims, and press Return in the name box. Then close the requester.
+layer-select	menu	Open Layers again. Select the new Rims row and click OK to make it the working layer.
+rim-style	menu	Down below it says layer one, Rims. In the Lines menu I'll pick a dash. The board and cutouts can keep their solid lines.
+rim-color	menu	Under View, open the Color Palette. Blue will do. Once it's chosen, I can close the palette the same way.
+rim-left	full	I'll start at the first center again. The rim is about a hundred and eighteen across, so I go out about fifty-nine this time.
+rim-right	full	Same thing on the right. I can see where both dials will sit. That leaves just over forty millimeters between the rims.
+hide-rims	menu	Back in Layers, select Rims and change Show to Hide. The woodworker can see the cutting marks by themselves.
+cut-only	initial	That's the board edge, two openings for the thermometers, and four screw holes. This is the view I'd lay out on the wood.
+show-rims	menu	I'll turn the rims back on to keep the fitting check in the saved drawing.
+size	menu	Under Arrange, Size, I'll use Calculate. That sets the work area to fit around the drawing.
+zoom	menu	View, Zoom All. Now I can see the whole board up close.
+save	menu	Project, Save As. I'll give it the name Dial Board and keep it in the Drawings drawer.
+reopen	menu	Now Project, Open. I'll pick the saved drawing and make sure both layers come back.
+end-board	hero	There it is. Two equal openings, four holes to hold the board up, and enough room to get my fingers between the dials. I can take that to the bench.
