@@ -1,0 +1,54 @@
+[01 — Finished cloche]
+The hens have been in the seed bed again. I'll draw a wire cover that lifts off in one piece.
+This is Polywog one point nine four, for the Amiga, from nineteen ninety-five.
+
+[02 — Starting solid]
+I start with an icosahedron, under Polyhedra. That's twenty triangular faces.
+With Edge Length selected, I enter sixty. I'll count each unit as one centimeter.
+That's the size of the starting triangles. The cover will come out a little over a meter across.
+
+[03 — Front, Zoom All and Fake3D]
+I switch to Front and turn the grid off. Then I use Zoom All to fit the solid to the window.
+Fake Three D tips the drawing just enough to see which edges run behind the others.
+
+[04 — Frequency Tesselation]
+There are too few joints for a round cover yet. Under Operations, I choose Frequency Tessellation.
+I set the frequency to two. That will divide each big triangle into four.
+There go the new edges. The count at the bottom goes from twenty faces to eighty.
+Forty-two joints in all.
+
+[05 — Normalize all vertices]
+Those little triangles still lie on the old flat faces.
+I choose Normalize All Vertices. That puts the joints at the same distance from the center.
+See how the joints between the old corners have moved outward.
+
+[06 — Erase the lower half]
+I only need the upper half. Back in Front, with Fake Three D off, the center mark gives me the level of the bed.
+I turn off Require All Verts. Now a face comes away if any of its joints is selected.
+With Area Select, I box the joints below the center line. I leave the row on the line in place.
+Erase takes out seventeen joints and forty-four faces. That leaves the cover open underneath.
+
+[07 — Flatten the rim]
+Four joints around the rim still sit a little high. I box the whole bottom band, wide enough to catch them all.
+The console shows twelve selected.
+I switch to Top and choose Flatten under Operations. That takes the height out of the twelve selected joints.
+Back in Front, the rim sits flat. The crown is still up where it belongs.
+The rim can sit right down on the bed frame.
+
+[08 — Measure the span]
+From Top, I can measure between two opposite joints. I shut off Snap and press Shift R to show the reference line.
+I choose Ref Line, then double-click each of those opposite joints to fasten an end to it.
+Up in the corner, it's a hundred and two centimeters, near enough.
+That's the outside span across those two joints.
+
+[09 — Name and save]
+I put the ruler away and bring back the tilted view.
+In the Object List, I click Name and call it Cloche.
+Under Project, I save it as an N F F file. This one keeps the object name with the mesh.
+Twenty-five joints and thirty-six triangular panels.
+
+[10 — Reopen]
+Here is a fresh start. Under Project I choose Load from N F F and open the file I just saved.
+I pick Cloche in the Object List and bring back Front, Fake Three D, and Zoom All.
+There's the open bottom and the level rim. Each edge marks a length of wire.
+I can set the cover down on the frame and lift the whole thing when I need to get at the bed.
