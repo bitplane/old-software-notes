@@ -1,0 +1,88 @@
+00:00  Opening
+The lane needs to get around that old stone springhouse. Before the gravel goes down, I want a stake on either side, and I want to know which one stands lower.
+
+00:14  Controls
+This is Dizzy, for DOS, from nineteen ninety-four. I've got five points in a plain text file. The first point has a starting elevation. I leave the others for the road profile to settle.
+
+00:29  Sequence
+The order they go in is over here in the sequence. Two is where the bend starts. The minus sign tells Dizzy to use point three as the center of the circle. Four is where we come out of the bend.
+
+00:45  Profile
+Here's the grade up the middle. We start on a five percent climb. A sixty-foot vertical curve, centered at one plus twenty, eases us onto the level.
+
+00:56  Slopes
+The slope file is for the grade across the lane. On the approach, both sides fall away from the middle. From a hundred feet to a hundred and forty, the right side starts to come up.
+
+01:11  Open
+I'll open the coordinate file, use the first line of the sequence, and give it the profile name. Dizzy picks up the slope file with the same name.
+
+01:25  Defaults
+The first free point number is six. I'll start the stationing at zero and leave both offsets at zero for the middle.
+
+01:35  Middle Odd
+O is for an odd station. I'll ask for one plus twenty. That's a hundred and twenty feet along the road, measured around the bend.
+
+01:46  Middle Start
+There's point six. I'll put one at the start, too. An empty Enter takes me back to the menu.
+
+01:54  Middle Batch
+I'll press A. That gives me the rest at fifty-foot intervals. I start the range at one, since the start stake is already in. Two hundred and sixty-five takes in the far end.
+
+02:07  Junctions
+See how it puts in the beginning and end of the curve, at eighty and one seventy-four? Those are handy marks to have when you're out there with the stakes.
+
+02:20  Left Offset
+I'll change the horizontal offset to minus eight. That puts the stakes eight feet to my left as I go up the lane.
+
+02:31  Slope Offset
+In the vertical offset I type S. That tells Dizzy to use the cross slope at the station and on the side I'm staking.
+
+02:43  Left Odd
+Let's have one plus twenty again. Point sixteen, eight feet left. I'll put in the start of that edge as well.
+
+02:54  Left Batch
+Then I use the same fifty-foot intervals down the left edge. It'll pick up the curve junctions again.
+
+03:03  Right Offset
+Now I change minus eight to plus eight and leave the slope setting alone. Same stations on the right.
+
+03:13  Right Odd
+One plus twenty is point twenty-six this time. That gives me a pair I can compare across the road. I'll put in the start here, too.
+
+03:24  Right Batch
+I'll finish the right edge with the same interval. Now I've got the start, the far end, and the bend marked on both sides.
+
+03:34  Export Offsets
+Back to zero on both offsets. I want these exports to describe the middle of the road.
+
+03:42  Point List
+The T D S menu writes a point list. Give it a name, then answer N for the direct form. The list goes with the coordinate file.
+
+03:54  Road File
+Back in the same menu, R writes a road file. It can use the same name.
+
+04:02  Save
+G writes the roadline for the Geodimeter. Then I leave with E, so Dizzy writes the stakes into my coordinate file.
+
+04:14  Radius
+Here's the roadline. That minus sixty is a sixty-foot radius on a left turn.
+
+04:24  Readback
+Here's the saved stake file. At one plus twenty, read the elevation just ahead of the station label.
+
+04:32  Center Z
+The middle is one oh five point six two five.
+
+04:37  Left Z
+Left is one oh five point three eight five.
+
+04:42  Page Two
+
+04:45  Right Z
+Right is one oh five point seven oh five.
+
+04:50  Section
+I plotted the saved points and the roadline. At that stake line, the right edge is thirty-two hundredths of a foot higher than the left.
+
+05:02  Finish
+Now I know which side is low in the turn, and I've got the places to put the stakes.
