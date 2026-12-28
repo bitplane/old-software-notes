@@ -1,0 +1,43 @@
+01a | The cloth's worn through at the nose of this sleeve board. I'll make a paper pattern for a new top.
+01b | This is Valentina zero point three point three, for Linux, from two thousand fifteen.
+01c | The inside line is where the top will sew to the skirt. The outside line is where I'll cut.
+02a | Start a new pattern piece.
+02b | Pick individual measurements. That's the sewing machine on the right.
+02c | This version keeps the measurements in a separate file. Keep it beside the pattern.
+02d | I'll call this piece Sleeve Board and work in centimeters. The button beside Path makes the measurements file.
+02e | There is my first point, A. It'll be the upper corner at the square end.
+03a | Open the table of variables and go to Increments. That's where I'll put my own sizes.
+03b | Use the green plus for a new row. I'll name this one Cover W.
+03c | Set its base value to sixteen. That's the width across the sewing line.
+03d | Add another row for Cover L. The length from the square back to the tip is thirty-six centimeters.
+04a | Pick Point at Distance and Angle. Start from A and take the new point off to the right.
+04b | The straight side stops where the nose begins. Take half the width away from the full length.
+04c | That gives twenty-eight centimeters. Zero degrees sends it right. That's my first shoulder.
+05a | Use the same tool from the shoulder. The center of the nose is half the width down.
+05b | Two hundred seventy degrees points down. I'll choose the dotted line so I can tell it's a guide.
+05c | Now from the center, go down another half width, with the same angle and the same dotted line.
+05d | That gives me both shoulders and the center between them.
+06a | From the lower shoulder, go left at a hundred eighty degrees.
+06b | For the length, use Line A to A one. That's the length of the top edge. Both straight sides will stay the same length when the size changes.
+06c | With Line Between Points, join the two corners at the square end.
+07a | Pick Arc, and touch the center point.
+07b | Half the width gives me a radius of eight centimeters. Set the first angle to two hundred seventy and the second to ninety.
+07c | There it is. The nose meets both straight sides. The full length goes all the way to the tip.
+08a | Pick the Seam Allowance tool. Start at the upper square corner.
+08b | Go clockwise. Take the top shoulder, then the arc itself, then the bottom shoulder and the last square corner.
+08c | Check the list. Leave the center point out. I'll call the piece Cover Top.
+08d | Leave Closed checked so there's an allowance at the back, too. One centimeter will do.
+08e | Look under Details. The dotted guides are gone. Sew along the inside line and cut along the outside.
+08f | Save this first size.
+09a | Suppose the next board is two centimeters wider. I'll go back to Draw and open the table.
+09b | Back in Increments, change sixteen to eighteen. Leave the length at thirty-six.
+09c | Now the nose radius is nine, and both straight sides are a centimeter shorter.
+09d | The tip's at the same distance from the back. I'll save a second pattern for this board.
+09e | In Details, both outlines have followed the change.
+10a | Open Export Pattern, then click Layout.
+10b | Pick A three at ninety-six pixels per inch. Turn the long side across. That's forty-two by twenty-nine point seven centimeters.
+10c | Give the piece a centimeter of room in the layout and clear Rotate Workpiece.
+10d | The nose came out on the left. There's room for both lines on one sheet.
+11a | Use Save and choose PDF.
+11b | At the printer, choose Actual Size. Put a ruler across the sewing line before cutting cloth.
+11c | The straight sides ought to be eighteen centimeters apart. Cut along the outside line. That's the top ready to sew to its skirt.
