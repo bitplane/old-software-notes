@@ -1,0 +1,24 @@
+intro	11	This is Claris CAD two point oh, version three, for the Macintosh, from nineteen ninety-one.
+cupboard	14	I'm making a screen to dry seed on. It has to slide into a cupboard on the ledges that are already there. I've got sixteen and a quarter inches across and twelve and a quarter front to back.
+scale	12	Under Layout, I'll open Rulers. One inch on the sheet will stand for three on the work. That gives me room to put the sizes around the drawing.
+outside	13	I'll leave an eighth of an inch at each edge. That brings the frame to sixteen by twelve. With the rectangle tool, I drag from one corner to the other.
+inside	12	The rails are an inch and a half wide. I come in that far from each side and draw the second box. That leaves thirteen by nine clear in the middle.
+info	11	Here's Show Info under Layout. The outside comes out sixteen wide and twelve deep. Those are the sizes I'll cut to.
+first-miter	16	Now for the joints. With the line tool, I'll run a line from the outside corner down to the inside one. E tells Claris to find an end point. I use it at both ends.
+other-miters	15	The corners are the same distance apart each way, so that joint runs at forty-five degrees. I'll put the same joint at the other three corners.
+hatch-spacing	14	I want the middle to read as wire mesh. Under Pen, Hatches lets me make a pattern. I'll start with the iron lines. A quarter inch here sets the spacing on the sheet.
+hatch-definition	17	I add a copy. Set the first set of lines to zero, then step over and put the second at ninety. Those two sets make a square weave. I'll call it Screen Mesh.
+hatch-angle	8	I turn the whole pattern forty-five degrees so it stands out from the frame.
+hatch-apply	10	Select the inside box and choose Hatch from the Pen menu. The lines stop at the opening.
+overall	15	The straight dimension tool will take a size off an edge. I pull down from the bottom edge to put the width under the frame. I pull out from the right edge for the depth.
+dimension-format	15	I select both sizes, then open Show Dimensions. I'll put the inch marks in and use fractions. That way I can use the same setting for the rail.
+dimension-size	10	Eighteen point will read better here. Now I can turn the grid dots off.
+dimension-check	8	There's sixteen across and twelve front to back. Those numbers came right off the two edges.
+rail-span	16	I need one size across a rail. I press M to change methods. Now I can drag from the outside edge to the inside edge, and click above the rail to put the size down.
+rail-arrows	16	That's an inch and a half. It's tight between those two witness lines. I'll put the arrows outside and move the number over where it can be read.
+caption	11	I'll give the sheet a title in bold. Twenty-four point will set it apart from the sizes.
+notes	13	Under the drawing I'll write the clear opening and the cupboard allowance. An eighth at each edge gives the frame room to slide.
+pen	11	The outside gets a heavier pen. That makes it easier to pick out the cut edge from the wire.
+cut-check	12	The two pairs of rails get cut to the outside sizes, and each end gets its miter. I can cut all four from the same stock.
+save	16	I'll bring the drawing up a little bigger and save it as a Claris CAD drawing. That way I can come back to it for a size.
+finish	14	There's the screen. The outside sizes are there for the saw, and the opening is there for the wire. That's ready to lay out.

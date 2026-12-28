@@ -105,6 +105,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [SunsetCAD 1.00 (Windows 3.1, 1992)](sunsetcad/) | no, layout known | yes | yes | a drain board for a cider press | made, not uploaded |
 | [DynaCADD 2.04 (Amiga, 1993)](dynacadd-amiga/) | no, layout known | yes | yes | a cradle for a cream can | made, not uploaded |
 | [EasyCAD 4.50 (Windows 3.1, 1996)](easycad/) | no, layout known | yes | yes | a gasket for a cistern | made, not uploaded |
+| [Claris CAD 2.0v3 (Macintosh, 1991)](claris-cad/) | no, layout known | yes | yes | a screen for drying seeds | made, not uploaded |
 
 ## What is in a folder
 
