@@ -118,14 +118,14 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [PolyWog 1.94 (Amiga, 1995)](polywog/) | no, layout known | yes | yes | a wire cloche for a seed bed | [YouTube](https://youtu.be/0kqiKOjPWzY) |
 | [Sailcut CAD 1.2.4 (Linux, 2006)](sailcut-cad/) | no, layout known | yes | yes | the mainsail of a pond skiff | [YouTube](https://youtu.be/oKBjipdOUek) |
 | [WinRail 5.0 (Windows, 2001)](winrail/) | no, layout known | yes | yes | a railway bridge over a farm lane | [YouTube](https://youtu.be/IkpQHWCNX7U) |
-| [Design 3D 1.0 (Amiga, 1988)](design-3d-infogrames/) | no, layout known | yes | yes | two ramps for a loading bay | made, not uploaded |
-| [Supercharged Easy-Draw 2.26 (Atari ST, 1988)](easy-draw-atari/) | no, layout known | yes | yes | a label for an egg carton | made, not uploaded |
-| [CADintosh 6.1.1 (Classic Mac OS, 2009)](cadintosh-classic/) | no, layout known | yes | yes | a scorekeeper for a horseshoe game | made, not uploaded |
-| [Plans 3D 3.1 Demo (Amiga, 1994)](plans-3d/) | no, layout known | no | yes | a footbridge for a garden | made, not uploaded |
-| [Dizzy (DOS, 1994)](dizzy-road/) | no, layout known | yes | yes | a lane around a springhouse | made, not uploaded |
-| [DeedPlot 0.53 (DOS, 1995)](deedplot/) | no, layout known | yes | yes | the fence of a mill yard | made, not uploaded |
-| [QuikGrid 3.1 and 5.4 (Windows, 1996 and 2009)](quikgrid/) | no, layout known | yes | yes | a clay pit with two hollows | made, not uploaded |
-| [Valentina 0.3.3 (Linux, 2015)](valentina/) | no, layout known | yes | yes | a cover for a sleeve board | made, not uploaded |
+| [Design 3D 1.0 (Amiga, 1988)](design-3d-infogrames/) | no, layout known | yes | yes | two ramps for a loading bay | [YouTube](https://youtu.be/slq240-ggqA) |
+| [Supercharged Easy-Draw 2.26 (Atari ST, 1988)](easy-draw-atari/) | no, layout known | yes | yes | a label for an egg carton | [YouTube](https://youtu.be/enT0FhOSJkY) |
+| [CADintosh 6.1.1 (Classic Mac OS, 2009)](cadintosh-classic/) | no, layout known | yes | yes | a scorekeeper for a horseshoe game | [YouTube](https://youtu.be/b0GRqqUITPk) |
+| [Plans 3D 3.1 Demo (Amiga, 1994)](plans-3d/) | no, layout known | no | yes | a footbridge for a garden | [YouTube](https://youtu.be/j82Qf6sq448) |
+| [Dizzy (DOS, 1994)](dizzy-road/) | no, layout known | yes | yes | a lane around a springhouse | [YouTube](https://youtu.be/l5rc9qcWppg) |
+| [DeedPlot 0.53 (DOS, 1995)](deedplot/) | no, layout known | yes | yes | the fence of a mill yard | [YouTube](https://youtu.be/_H-oe-j_E8Q) |
+| [QuikGrid 3.1 and 5.4 (Windows, 1996 and 2009)](quikgrid/) | no, layout known | yes | yes | a clay pit with two hollows | [YouTube](https://youtu.be/Cu8xkSo-8qU) |
+| [Valentina 0.3.3 (Linux, 2015)](valentina/) | no, layout known | yes | yes | a cover for a sleeve board | [YouTube](https://youtu.be/dCDoN4l6dYI) |
 
 ## What is in a folder
 
