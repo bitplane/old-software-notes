@@ -114,6 +114,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [PatternMaker 7.5 (Windows, 2016)](patternmaker/) | no, layout known | yes | yes | a seed pocket for an apron | made, not uploaded |
 | [MagnifiCAD 1.2 (Amiga, 1996)](magnificad/) | no, layout known | yes | yes | a board for two washhouse thermometers | made, not uploaded |
 | [Drafix Windows CAD 1.00 (Windows, 1989)](drafix/) | no, layout known | yes | yes | a mud scraper that lifts out of a doorstep | made, not uploaded |
+| [Floorplan Construction Set 2.0 (Amiga, 1990)](floorplan-construction-amiga/) | no, layout known | yes | yes | a lending library in an old depot | made, not uploaded |
 
 ## What is in a folder
 

@@ -1,0 +1,26 @@
+intro|This old depot's going to be a lending library. It's one room. I want the person at the desk to see who comes in, and a place for two people to sit and read.
+program|This is Floorplan Construction Set two point oh, for the Amiga, from nineteen ninety. Let's start with the walls.
+line|The room's about sixteen feet by ten. I'll take Line. Hold the mouse down at one end, pull it across, and let go at the other.
+outer|Line takes one stroke at a time. The L key picks it up again. I'll stop short along the bottom for the door.
+inner|A second line shows the inside face of the wall. Up here I'll leave a wider break for the window, all the way through both lines.
+jambs|Two little strokes close the ends of the wall where the door jambs go.
+walls|Load Room brings up the sheets of parts. The little square beside Walls opens the sheet with the doors and windows.
+door_size|I'll take the thirty-six-inch door. That's the one on the far right, with its hinge on the right side.
+door_clip|I pull a box around the swing. The writing stays on the sheet.
+door_paste|Paste carries the piece on the pointer. One click sets it down. The hinge meets the right jamb, and the door opens into the room.
+window_clip|C is for Clip. That brings back the same sheet. I'll box the forty-eight-inch window.
+window_paste|Paste again, and the window bridges the break in the far wall. That's where the light comes in for reading.
+office|I'll go back to Load Room for the Office Furniture sheet. The desk is up in the left corner.
+desk_clip|Thirty by sixty inches. I'll take the solid top and leave those dotted guide marks behind.
+desk_paste|The desk goes to the left of the entrance. I'll leave room behind it for the clerk to get out.
+desk_flip|Here's the swivel chair. Flip Y turns it top to bottom. From that side of the desk you can look right across to the door.
+shelf_clip|There's a bookshelf on the same sheet. Sixteen inches deep and four feet long. It stands upright there on the sheet.
+shelf_turn|Turn ninety gives it a quarter turn. That little picture in the corner shows which way the clip sits. Now it'll fit along the far wall.
+shelf_paste|One goes down here. Paste again brings up the very same piece. I'll leave a little daylight between the two.
+dining|The Dining Room sheet has a four-foot round table. I'll take the big one.
+table_paste|It goes under the window. There's room for a chair above it and one below.
+chair_paste|Here's the armless chair. The curved back is at the top, so it already faces the table from this side.
+chair_flip|I'll flip the clip top to bottom for the near chair. Both seats face in, and the sides are open to walk around.
+route|Come in through the door and the desk's in plain sight. There's over four feet between the desk and the table. You can go on to the shelves while somebody's sitting down.
+save|Save I F F keeps the whole thing as a picture. I'll give it a name and put it on the drawings drive.
+finish|Once you've set a piece down, it's ink on the page. There's our little library.
