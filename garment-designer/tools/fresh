@@ -1,0 +1,4 @@
+#!/bin/bash
+# fresh - new maximised drawing
+H=$(dirname "$(readlink -f "$0")")
+"$H/x" "k ctrl+w" "w .8" "k ctrl+n" "w 1.5"; "$H/cb" max >/dev/null; sleep 1.5

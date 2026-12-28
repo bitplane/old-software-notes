@@ -1,0 +1,6 @@
+#!/bin/bash
+# shot NAME [WxH+X+Y]  - screenshot to $GD_WORK/shots/NAME.png, prints the path
+H=$(dirname "$(readlink -f "$0")"); source "$H/env.sh"
+f=$GD_WORK/shots/${1:?name}.png
+if [ -n "$2" ]; then import -window root -crop "$2" +repage "$f"; else import -window root "$f"; fi
+echo "$f"

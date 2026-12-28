@@ -1,0 +1,53 @@
+REGEDIT4
+
+[HKEY_LOCAL_MACHINE\System\CurrentControlSet\Control\Print\Environments\Windows NT x86\Drivers\Version-3\Laser]
+"Version"=dword:00000003
+"Driver"="wineps.drv"
+"Data File"="C:\\windows\\system32\\spool\\drivers\\w32x86\\3\\laser.ppd"
+"Configuration File"="wineps.drv"
+"Help File"=""
+"Dependent Files"=""
+"Monitor"=""
+"Datatype"="RAW"
+"Previous Names"=""
+
+[HKEY_LOCAL_MACHINE\System\CurrentControlSet\Control\Print\Environments\Windows x64\Drivers\Version-3\Laser]
+"Version"=dword:00000003
+"Driver"="wineps.drv"
+"Data File"="C:\\windows\\system32\\spool\\drivers\\x64\\3\\laser.ppd"
+"Configuration File"="wineps.drv"
+"Help File"=""
+"Dependent Files"=""
+"Monitor"=""
+"Datatype"="RAW"
+"Previous Names"=""
+
+[HKEY_LOCAL_MACHINE\System\CurrentControlSet\Control\Print\Printers\Laser]
+"Name"="Laser"
+"Description"="Laser,Laser,"
+"Attributes"=dword:00000044
+"Port"="FILE:"
+"Share Name"=""
+"Printer Driver"="Laser"
+"Location"=""
+"Separator File"=""
+"Print Processor"="winprint"
+"Datatype"="RAW"
+"Parameters"=""
+"Priority"=dword:00000001
+"Default Priority"=dword:00000000
+"StartTime"=dword:00000000
+"UntilTime"=dword:00000000
+"Status"=dword:00000000
+"dnsTimeout"=dword:00003a98
+"txTimeout"=dword:0000afc8
+
+[HKEY_CURRENT_USER\Software\Microsoft\Windows NT\CurrentVersion\Devices]
+"Laser"="wineps.drv,FILE:"
+
+[HKEY_CURRENT_USER\Software\Microsoft\Windows NT\CurrentVersion\PrinterPorts]
+"Laser"="wineps.drv,FILE:,15,45"
+
+[HKEY_CURRENT_USER\Software\Microsoft\Windows NT\CurrentVersion\Windows]
+"Device"="Laser,wineps.drv,FILE:"
+

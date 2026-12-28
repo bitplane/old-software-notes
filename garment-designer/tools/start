@@ -1,0 +1,38 @@
+#!/bin/bash
+# start [2.1|2002|setup2002|cmd PROGRAM ...]  - hidden X display + Wine (no network, no Z:) + the program in a 1024x768 desktop.
+# 2.1 (default) = the 2.1 demo of 2006. "2002" = the 2002 demo (run setup2002 once first).
+H=$(dirname "$(readlink -f "$0")"); source "$H/env.sh"
+mkdir -p "$GD_WORK/pids" "$GD_WORK/shots"
+if ! xdpyinfo -display "$DISPLAY" >/dev/null 2>&1; then
+  Xvfb "$DISPLAY" -screen 0 1024x768x24 -nolisten tcp >"$GD_WORK/pids/xvfb.log" 2>&1 &
+  echo $! > "$GD_WORK/pids/xvfb.pid"
+fi
+hidden_ready "$GD_DISPLAY" || exit 1
+if [ ! -d "$WINEPREFIX/drive_c" ]; then
+  unshare --map-current-user --net wineboot -i >/dev/null 2>&1; unshare --map-current-user --net wineserver -w
+fi
+rm -f "$WINEPREFIX/dosdevices/z:"
+# a pretend PostScript printer on FILE: - without one the program opens with "PrintDlg error 1008"
+if [ ! -f "$WINEPREFIX/drive_c/windows/system32/spool/drivers/x64/3/laser.ppd" ]; then
+  for a in x64 w32x86; do d="$WINEPREFIX/drive_c/windows/system32/spool/drivers/$a/3"; mkdir -p "$d"; cp "$H/laser.ppd" "$d/"; done
+  cp "$H/laser.reg" "$WINEPREFIX/drive_c/laser.reg"; cd "$WINEPREFIX/drive_c"; unshare --map-current-user --net wine regedit /S 'C:\laser.reg'; unshare --map-current-user --net wineserver -w
+fi
+# fresh copy of the 2.1 demo, only if it isn't there yet
+if [ ! -d "$WINEPREFIX/drive_c/gd21" ]; then
+  mkdir -p "$GD_WORK/unz" "$WINEPREFIX/drive_c/gd21"
+  [ -d "$GD_WORK/unz/Garment Designer 2.1 Demo" ] || 7z x -y -o"$GD_WORK/unz" "$GD_ORIG/Garment_Designer_2.1_Demo.zip" >/dev/null
+  cp -r "$GD_WORK/unz/Garment Designer 2.1 Demo/." "$WINEPREFIX/drive_c/gd21/"
+fi
+[ -f "$WINEPREFIX/drive_c/gdwindemo.exe" ] || cp "$GD_ORIG/gdwindemo.exe" "$WINEPREFIX/drive_c/"
+what=${1:-2.1}
+case $what in
+  2.1) dir="$WINEPREFIX/drive_c/gd21"; args=('C:\gd21\Garment Designer Demo.exe');;
+  setup2002) dir="$WINEPREFIX/drive_c"; args=('C:\gdwindemo.exe');;
+  cmd) shift; dir="$WINEPREFIX/drive_c"; args=("$@");;
+  2002) f="$WINEPREFIX/drive_c/Cochenille/Garment Designer Demo/Garment Designer Demo.exe"
+        [ -f "$f" ] || { echo "install it first: start setup2002 and click Next, Yes, Next, Next, Next, close the folder window, Close" >&2; exit 1; }
+        dir=$(dirname "$f"); args=("$f");;
+esac
+cd "$dir" || exit 1
+setsid unshare --map-current-user --net wine explorer /desktop=gd,1024x768 "${args[@]}" >"$GD_WORK/pids/wine.log" 2>&1 &
+echo started on "$DISPLAY"

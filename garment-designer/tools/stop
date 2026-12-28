@@ -1,0 +1,10 @@
+#!/bin/bash
+# stop [app]  - end everything in our own Wine prefix, then our X server (by id). "stop app" keeps the X server.
+H=$(dirname "$(readlink -f "$0")"); source "$H/env.sh"
+wineserver -k 2>/dev/null
+# the wineserver runs inside the unshare namespace; -k reaches it through the prefix's socket
+[ "$1" = app ] && exit 0
+if [ -f "$GD_WORK/pids/xvfb.pid" ]; then
+  p=$(cat "$GD_WORK/pids/xvfb.pid"); grep -qa "Xvfb" /proc/$p/cmdline 2>/dev/null && kill $p; rm -f "$GD_WORK/pids/xvfb.pid"
+fi
+echo stopped

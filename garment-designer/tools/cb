@@ -1,0 +1,12 @@
+#!/bin/bash
+# cb list | state | dlg | tree | set ID INDEX  - read/set the combo boxes of the front drawing (helper/cb.c)
+H=$(dirname "$(readlink -f "$0")"); source "$H/env.sh"
+C=$WINEPREFIX/drive_c; cd "$C" || exit 1
+if [ "$1" = set ]; then
+  timeout 30 wine explorer /desktop=gd 'C:\cb.exe' set "$2" "$3"; sleep 0.6
+else
+  f=cb-$$.txt
+  timeout 30 wine explorer /desktop=gd 'C:\cb.exe' "${1:-state}" "C:\\$f"
+  for i in $(seq 100); do grep -q '^END' "$f" 2>/dev/null && break; sleep .05; done
+  tr -d '\r' < "$f" | grep -v '^END'; rm -f "$C/cb-$$.txt"
+fi
