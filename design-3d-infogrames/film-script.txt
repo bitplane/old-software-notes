@@ -1,0 +1,51 @@
+00:00  This is Design Three D, version one, for the Amiga, from nineteen eighty-eight.
+
+00:06  I've got a sack truck to get up to the loading bay. There's a drain down the middle. I'll put a ramp under each wheel and leave that drain open.
+
+00:18  Hold the right mouse button for Preferences, and pick Parameters. Here are the units and the scale.
+
+00:26  Leave the scale at one. Here, each drawing unit stands for one centimeter.
+
+00:33  I've got a wedge blank to start from. Under Project, choose Load, then Object.
+
+00:42  Work is the disk with my drawings. I'll open Ramp Blank from there.
+
+00:51  Here's the front view, where you can see the slope. Here is the top view, where you can see the width. We'll use the lower right for perspective.
+
+01:04  Now size that wedge. Click the object tool, pick Info, and touch an edge in the top view.
+
+01:14  Position is at the top. X runs along the ramp. Y goes across the bay. I'll put the high end at zero in Z. The floor is twenty below that.
+
+01:28  The sizes go in the three boxes below. Eighty centimeters of run in X, twenty across in Y, and twenty of rise in Z.
+
+01:40  Click OK to apply it. Then open Info again to check what took.
+
+01:49  Eighty, twenty, twenty. The high end is at zero. That's the first ramp.
+
+01:56  I've saved the sized wedge as an Object. To get another one, load First Ramp from the Work disk. It lands right over the first one.
+
+02:08  Choose the object tool and Info, then pick the top outline. X is minus forty, so the two heels already line up.
+
+02:20  I'll put this ramp at Y ten and click OK. The old one ends at minus twenty, so there's thirty centimeters between them.
+
+02:33  I can check that in Info. The center lines are fifty apart. That puts one ramp under each wheel.
+
+02:44  Now bring in the bay edge. Click D R S to get back to the usual menus. Under Load Object, open the file called Bay.
+
+02:59  The blue piece runs across both ramps.
+
+03:04  From the front, the heels meet the lip at one height. From above, you can see the opening all the way back to the bay.
+
+03:15  I'll save the pieces together. Under Project, choose Save As, then Object. Call it Loading Ramps, so I can come back and change it.
+
+03:30  Back in Parameters, give X a turn of thirty-five degrees. Leave Y at zero, and set Z to minus fourteen.
+
+03:43  Confirm and click the little square in the perspective pane to make it bigger. Two clicks on the right X arrow center the wire view.
+
+03:56  Now click the cube for Solid Model. There's the blue bay lip, and a ramp coming down on either side of the drain.
+
+04:12  I'll open the saved Object in a clean editor and check the layout once more.
+
+04:21  Loading Ramps, from the Work disk.
+
+04:29  Both high ends meet the same edge. There's room down the middle. That's the layout I needed.
