@@ -1,0 +1,27 @@
+setup	First I'll make a new sheet. Letter paper, turned sideways. Set the units to inches and leave the scale at one. The origin can stay at zero.
+page	I'll fit the whole sheet with Zoom Page. The tools are in that little box at the left. I'll use the Draw menu to get to Box Entry, where I can type the sizes.
+box-start	For the starting corner, I'll go an inch and a half from the left and an inch and three quarters up. That leaves some paper around the board.
+box-size	Under Relative, put eight across and five up. That's the size the tray will take. The end corner works itself out.
+explode	The four sides pick as one piece. Click Explode, pick the box, then right-click to finish the pick. Now each side is a line of its own.
+fillet	The tray has round corners. Click Fillet and pick the two sides down here. Give it half an inch for the radius.
+radius	There it is. The arc comes in smooth against both straight edges. I'll use the same half inch on the other three corners.
+corners	The tool stays on after each corner, and it remembers the last radius. Pick two sides, check the number, and go on to the next one.
+circle	For the first drain hole, come in an inch from the bottom and an inch from the left. That puts the center at two and a half, two and three quarters.
+diameter	In Circle Entry, put three eighths in the diameter box. That's point three seven five. The radius is half that. Three eighths is the drill I'll want.
+pick-array	One hole is enough to start. Click Array, pick the rim of that circle, then right-click to finish picking. Use the rectangular array.
+array-counts	I want five columns and three rows. Give both of them an inch and a half between centers. The counts include the circle that's already there.
+array-result	That makes fifteen. The last column is an inch from the right edge, and the top row is an inch from the top. There's the same margin all the way around, measured to the centers.
+layer	I want a centerline each way, so I can lay this out from the middle of the board. Open Layer down in the status bar. I'll put the lines on layer one and call it Centerlines.
+layer-style	Dark blue will show up against the black outline. Pick Dash for the line style and leave Display on.
+snap	Snap goes in quarter-inch steps here. Go to Settings, Snap, and enter point two five. Make sure the Snap button is down before drawing.
+horizontal	With the Line tool, start a half inch outside the left edge, level with the middle row. Go right across the five centers. Right-click to end the line.
+vertical	Start below the middle column and go straight up through its three holes. Right-click again. Redraw clears the cursor marks off the sheet.
+title-layer	Back on layer zero for the lettering. I'll use Text Entry and center the title above the board. The middle of the board is at five and a half inches.
+title-size	A little over four tenths of an inch high, in bold. That'll leave room for the title between the board and the edge of the paper.
+footer	The second line goes underneath. It has the board size, the hole count, the drill size, and the distance between centers. I'll make this one smaller and turn Bold off.
+footer-read	Eight by five. Fifteen holes, three eighths of an inch, on inch-and-a-half centers. That's what I'll need when I go to mark the wood.
+hide	I can see the cut outline by itself if I turn off Display for layer one. The lines are still in the drawing. I'll turn them back on for the saved sheet.
+save	Choose Save As and call it Drain Board. SunsetCAD puts this drawing in an S S D file.
+reopen	Close the drawing and open that file again. I'll fit it to the page once more.
+closing	Five holes across and three up, and all four corners round. This can go out to the press bench.
+opening	The cloth in this cider press needs something flat to lie on. The juice has to get underneath, into the channel in the tray. Fifteen holes will do it. The tray is rounded at the corners, so the board has to be rounded too. I'll lay it out in Sunset CAD.
