@@ -1,0 +1,38 @@
+00:00  The farm lane
+The farm lane has to stay open when the railway goes in. I can get the track over it here, if I start the climb far enough back. That red truck is the one I have to leave room for.
+
+00:15  Board and first straight
+This is WinRail five point oh, for Windows ninety-five, from two thousand one. The H O track pieces are along the top. In View Properties I set the board to twenty-four hundred by a thousand millimeters. I put in the ties and turn off the grid so I can see where the ends meet. The first straight is two hundred millimeters long. I pick the blue placement arrow. I hold Control when I click, so I can put the first piece down by its coordinates.
+
+00:55  Joining track
+WinRail changes over to the join tool after the first piece. There. That little ring tells me the two ends are joined. I bring the pointer to the free end and click again. I can keep laying the same straight, one end at a time.
+
+01:18  Eight pieces
+Three more will make eight pieces altogether. I'll leave the lane crossing alone till I have the grade set.
+
+01:34  Set the rise
+I take the height tool and pick the far end. The low end is at zero. I put fifty-six in this box. This checkbox tells WinRail to work out the grade. When I press O K, it spreads the rise over all eight pieces.
+
+01:59  Check the grade
+The H button puts the numbers on the drawing. There's seven at the first joint, and fourteen at the next. It goes up seven millimeters at a time, right up to fifty-six. The length command gives me sixteen hundred millimeters of track. Fifty-six over sixteen hundred is three and a half percent.
+
+02:24  Build the embankment
+The arrow picks up the whole stretch. I use Ramp under the Special menu. Eight millimeters of extra width gives the ties a shoulder. The sides slope at forty-five degrees, down to the bottom of the fill. I'll use one shade for the top and a darker one for the sides. I want the fill to stop right at the bridge, so I make it before I lay the next piece.
+
+02:55  Level bridge track
+Now I join on the straight that goes over the lane. It takes its height from the end of the climb and stays level. One more straight carries the line onto the high side. Fifty-six all the way across.
+
+03:13  Place the crossing
+I made up the lane, the bridge and the truck as one scenery piece. I load that library from the Element menu. I use the placement arrow again, with Control, to put it under the first level straight. The lane goes across the track square. I select the scenery and send it to the back, so I can see the rails on top.
+
+03:45  Label the plan
+I use the text tool to put a heading on the sheet. Then I put the grade by the approach, where I can find it again. The bridge deck takes ten millimeters out of the fifty-six I climbed. That leaves an opening forty-six millimeters high. The truck stands forty-two. That's four millimeters to spare.
+
+04:22  View the approach in 3D
+I open the three-D view from the View menu. The green ground hides the road, so I switch it off. I tip the board down to see the fill from the side. You can follow the climb right up to where the bridge begins. The two pieces at the top lie level.
+
+04:46  Look under the bridge
+I'll zoom in on the lane and turn the board a little to see into the opening. I bring the crossing back to the middle. That's the truck, and there's the underside of the bridge. When I build it, that's the spot I'll check with the truck in my hand.
+
+05:09  Save and reopen
+Back in the plan, I use Save As and pick the WinRail drawing type. I open that same drawing again to make sure it comes back. There's the climb, the crossing, and the numbers I need before I cut the fill.

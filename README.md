@@ -117,6 +117,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [Floorplan Construction Set 2.0 (Amiga, 1990)](floorplan-construction-amiga/) | no, layout known | yes | yes | a lending library in an old depot | made, not uploaded |
 | [PolyWog 1.94 (Amiga, 1995)](polywog/) | no, layout known | yes | yes | a wire cloche for a seed bed | made, not uploaded |
 | [Sailcut CAD 1.2.4 (Linux, 2006)](sailcut-cad/) | no, layout known | yes | yes | the mainsail of a pond skiff | made, not uploaded |
+| [WinRail 5.0 (Windows, 2001)](winrail/) | no, layout known | yes | yes | a railway bridge over a farm lane | made, not uploaded |
 
 ## What is in a folder
 
