@@ -126,6 +126,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [DeedPlot 0.53 (DOS, 1995)](deedplot/) | no, layout known | yes | yes | the fence of a mill yard | [YouTube](https://youtu.be/_H-oe-j_E8Q) |
 | [QuikGrid 3.1 and 5.4 (Windows, 1996 and 2009)](quikgrid/) | no, layout known | yes | yes | a clay pit with two hollows | [YouTube](https://youtu.be/Cu8xkSo-8qU) |
 | [Valentina 0.3.3 (Linux, 2015)](valentina/) | no, layout known | yes | yes | a cover for a sleeve board | [YouTube](https://youtu.be/dCDoN4l6dYI) |
+| [Quilt-Pro 1.0 (Windows 3.1, 1994)](quilt-pro/) | no, layout known | yes | yes | not yet | not yet |
 
 ## What is in a folder
 
