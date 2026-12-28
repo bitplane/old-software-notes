@@ -1,0 +1,36 @@
+00.40	The tip's split on the shuttle for this little hand loom. We'll lay out another one.
+06.40	Two round ends to slip between the threads, and an opening for the bobbin.
+12.25	This is Delta Cad two point four, for Windows, from nineteen ninety-seven.
+19.40	Under File, take New. The default sheet at one to one will do. We'll work in inches.
+28.00	Under View, take Box. Give it two corners, far enough apart to see both ends of a twelve-inch shuttle.
+39.00	The second pair is measured from the first corner. The word Offset tells you when.
+47.60	On the Line tab, choose Thick, then take Continued. Each line picks up where the last one left off.
+57.00	Start three sixteenths in from the left tip and a quarter inch above the middle. You can type those fractions right in.
+67.40	Go up to the shoulder, then straight across six inches.
+75.50	Bring the line back down at the far end. An empty Enter lets go of it.
+84.00	Start the lower line a quarter inch below the middle. Same runs, with the rises and drops reversed.
+95.00	Across the middle again, then back up. That's the straight work done.
+104.00	The Circle tab has a Three Point Arc. Set the line weight to Thick here, too.
+113.00	Start on the lower line, go through the left tip at zero, and come back to the upper line.
+124.00	At the other end, start high and come back low. Now there's a round tip on both ends.
+135.00	Stay on Circle and take Ellipse. The middle is six inches in. Leave the angle at zero.
+146.00	Give it two and a half along the length and three quarters across. Those are the distances from the center.
+157.00	That makes an opening five inches long and an inch and a half wide.
+163.00	Come in close with View Box. I want a look at the two strips of wood beside the opening.
+175.00	There's only a quarter inch of wood on either side here. The bobbin will fit through a narrower opening.
+185.00	Take the Edit tab and touch the edge of the ellipse. The whole thing turns red when you've got it.
+196.00	The short radius is in the Y column. Change it to point six two five, which is five eighths.
+207.00	Both edges come in. That leaves three eighths of wood on each side at the middle.
+216.00	On Dimension, I'll use blue figures in bold so I can read them on the sheet.
+226.50	Take Vertical. Give it the bottom and the top of the opening, then put the figure a little to the right.
+239.50	One and a quarter. The first two points set the size. The third puts the figure where you can read it.
+249.00	Under View, take Previous to get the whole drawing back.
+254.50	Use Horizontal across the ends of the opening. Set the number above it. Five inches.
+264.30	Now measure from tip to tip and set the figure below. Twelve inches.
+274.70	Use Vertical again at the shoulder. The blank is two inches wide.
+284.60	Give the sheet a name, then mark the view and the units.
+294.00	I'll put the wood left at the center down here. That's where I'd check the blank before cutting.
+304.00	Keep this view for the next time we open it. Set the initial size and position to the current view.
+314.00	Use Save As and give it a name. Delta Cad keeps the ellipse and dimensions in its own drawing file.
+326.00	Close it, then open it again. There's the pattern.
+335.00	Two round ends, five inches for the bobbin, and three eighths of wood beside it where the opening's widest.
