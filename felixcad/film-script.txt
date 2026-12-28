@@ -1,0 +1,82 @@
+00
+The fill pipe comes straight down into this stone trough. A lid with a hole through it would be caught under the pipe.
+I'll split the lid down the middle, so I can lift either half.
+
+01
+This is Felix CAD five L T, Second Edition, for Windows, from twenty eleven.
+I'll start with a blank drawing and call it Trough Cover.
+I've got six hundred millimeters by three hundred and sixty to cover.
+
+02
+I'll draw the left half first. Polyline keeps the edges together as one outline.
+I can give it the points down here at the prompt. Across comes first, then up. I'll use the lower left corner for zero.
+The bottom edge goes three hundred across. The next point is still three hundred across, and a hundred and forty up the joint.
+
+03
+Here's where the pipe goes. I click Arc, then Three Point.
+The last point I entered starts the curve. The next one's forty millimeters into the board.
+Then I come back to the joint at two twenty. Now it takes straight lines again.
+Go up to the far end, at three sixty. Then across to the left edge.
+Close draws the last side back to the start. That's one board.
+
+04
+Mirror takes that whole outline with one pick.
+I give it two points on the joint, both three hundred across.
+There's the other half. The two cutouts make an eighty-millimeter opening. The pipe is seventy-five, so there's a little room all the way around it.
+Both outlines are still whole. I'll need them that way when I lift a half off in a minute.
+
+05
+Each half gets a place for my fingers. I'll zoom in to draw the first one.
+Start at the bottom of the handhold. Arc and Three Point turn the right end. The point farthest right is at two hundred.
+Go straight across the top. At the other end, I'll use Arc and Three Point again, this time through a hundred.
+Close draws the lower edge and joins it up.
+
+06
+Felix CAD calls a reusable shape a part. I'll name this one Handhold.
+Replace by Instance leaves a copy in the drawing.
+I give it the center for a base point. That's a hundred and fifty across and a hundred and eighty up.
+Pick its outline and press Enter. Now I can place the next one by its center too.
+
+07
+Back out to the whole cover. I'll use Paste Internal Part, one to one.
+Pick Handhold and set it in the middle of the right half, at four fifty, one eighty.
+That gives me the same opening on both pieces.
+
+08
+Let's pull one half aside. I pick the outside edge, then its handhold. The two things I'm moving should both turn magenta.
+I give Move two points seventy millimeters apart. Redraw brings back the edge they shared.
+There are two pieces, and each has an open notch. That's what lets one piece come away from the pipe.
+I'll undo the move before I put the sizes on.
+
+09
+I'll give the sizes their own layer, and set it to cyan. That way I can tell the notes from the cut lines.
+The starting dimension figures are tiny for a drawing this size. In Dimension Type, I set the lettering to sixteen.
+I'll make the arrows bigger, too. Then I set Dim Zin to eight to drop the trailing zeroes.
+
+10
+Horizontal Dimension takes two points and a place to put the number. Six hundred goes below the bottom edge.
+The vertical size goes out to the left. I press Enter to take the number Felix CAD measured.
+
+11
+I'll come in close again for the openings.
+I measure the pipe opening from one end of the notch to the other. That's eighty along the joint.
+It only takes one set of sizes for the handholds. A hundred end to end.
+Then measure between the straight sides. That's thirty-two across.
+The round ends take a sixteen-millimeter radius. I'll put that right above the slot.
+
+12
+Back out to the whole plan. I'll put the title at the top with the text command.
+The measurements are all in millimeters. I'll put that at the top, too.
+The first note says where the handholds go.
+And here's which opening clears the pipe.
+Then I'll save the whole cover.
+
+13
+Write Part File lets me save the handhold on its own.
+I choose Handhold from the list. It comes out as a little Felix CAD drawing I can bring into another job.
+Let's open that file and zoom in. There's just the handhold, centered on its own zero.
+
+14
+Reopening right after writing the part hid the handholds and sizes. A fresh start clears that up. I'll open the cover again.
+There's the joint through the pipe hole, and a handhold on either side.
+I can lift either half while the pipe stays right where it is.
