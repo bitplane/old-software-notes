@@ -1,0 +1,137 @@
+# A cistern cleanout gasket in EasyCAD 4.50
+
+## 0:00 Opening
+
+The cleanout cover on the cistern is sound. The gasket has split. I've got the cover on the bench, and the four studs are staying where they are. I'll draw the replacement from the sizes off the cover.
+
+## 0:14 Intro
+
+This is EasyCAD, version four point five, for Windows three point one, from nineteen ninety-six. I'll start with a clean sheet.
+
+## 0:24 Polygon
+
+Under Draw, go to Paths and Polys, then Polygon. That will join the last point back to the first for me.
+
+## 0:32 Bottom
+
+The blank is eight inches wide and six high. I start half an inch in along the bottom. Across to seven and a half, then up half an inch as I reach the right side.
+
+## 0:44 Corners
+
+On up the side, over the next corner, and back along the top. Two points for each corner give me the same little forty-five degree cut.
+
+## 0:54 Outline
+
+Enter closes the last cut. Zoom Window brings up the outline and leaves me room for the sizes I'll add later.
+
+## 1:02 Ellipse
+
+For the opening, choose Ellipses, then Center and Axis Points. I'll use the same origin I used for the blank.
+
+## 1:11 Axes
+
+Four over and three up puts the center in the middle. The long end is two and a half inches to the right. The short end is an inch and a half above the center.
+
+## 1:22 Oval
+
+There's the whole oval. Five inches wide and three high.
+
+## 1:27 Circle
+
+The stud hole is half an inch across. Under Circles, pick Diameter and Center. EasyCAD asks for the diameter first.
+
+## 1:37 Seed
+
+The center is an inch from the left and an inch up. That's the one hole I'll draw by hand. Enter finishes the circle command.
+
+## 1:47 Array
+
+On the Copy menu, pick Rectangular Array. Choose Each so I can give it just that little circle.
+
+## 1:54 Pick
+
+I click the rim, then right click to finish picking. The circle goes gray when it's selected. Click Do It.
+
+## 2:02 Rows
+
+Two columns and two rows, counting the one I drew. Give it the first center, then the center across the far diagonal.
+
+## 2:10 Spacing
+
+That puts the other holes six inches over and four inches up. Those are the two spacings I'll check against the cover.
+
+## 2:19 Style
+
+The four circles, the oval and the rim give me six closed outlines. I want to see the sheet that stays. I'll pick cyan and set up an entity style for the hatch.
+
+## 2:32 Fill
+
+Give the style a name. Keep Outline On, and turn Fill On. In the fill list, pick the open diagonal pattern.
+
+## 2:41 Pen
+
+I'll set the outline to two pixels so it stands clear of the hatch. Accept the new style, then use it for the next entity.
+
+## 2:51 Multipoly
+
+Under Draw, pick MultiPoly. Select All, then Do It. EasyCAD treats the five inner outlines as holes in the sheet.
+
+## 3:01 Cutouts
+
+You can see where the punch and the knife go. The hatch runs right up to the rim of each hole.
+
+## 3:07 Notes
+
+The sizes go on a layer of their own. I'll go back to a plain white line, open Layers and make a new one called Notes.
+
+## 3:18 Dimstyle
+
+Set Notes current. In Dimension Style I'll make a shop style with bigger type and two decimal places.
+
+## 3:31 Width
+
+Under Draw, Dimensions, choose Horizontal. Give it the two ends of the sheet, then a point below to set the line out of the way. Eight inches.
+
+## 3:41 Height
+
+A vertical dimension outside the right edge gives me the overall height. Six inches, from the bottom to the top.
+
+## 3:49 Stud Width
+
+Up top I'll give it the two stud centers instead. Six inches across, center to center.
+
+## 3:57 Stud Height
+
+Same idea up the left side. Four inches between the studs. That puts the stud sizes opposite the overall sizes.
+
+## 4:07 Title
+
+Now a name across the top. Type the words in the text box, then give EasyCAD the point where the lettering should start.
+
+## 4:17 Oval Label
+
+I'll letter the oval size right inside the opening. A little smaller, in yellow, so I can find it quickly.
+
+## 4:26 Shop Note
+
+Down below go the half-inch holes, the half-inch corner cuts and a word about inches. I'd check those marks with the cover laid right over the blank.
+
+## 4:38 Hide
+
+Make Standard the current layer again. Hide Notes for a minute, and there's the gasket by itself.
+
+## 4:46 Show
+
+Four little holes, the big oval and four clipped corners. Show Notes again, and the same piece carries the sizes for the bench.
+
+## 4:57 Save
+
+I'll use File, Save As. The type is EasyCAD Drawing. Call it Gasket.
+
+## 5:04 New
+
+Start a fresh sheet, then open the saved drawing.
+
+## 5:10 Readback
+
+The hatch, the lettering and all four sizes came back. There's enough here to lay out a new gasket and try it on the cover.

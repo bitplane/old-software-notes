@@ -1,0 +1,38 @@
+#!/usr/bin/env bash
+set -euo pipefail
+windows_c=$(realpath "${1:?Supply the C directory of the Windows 3.1 installation}")
+package=$(realpath "${2:?Supply programs/easycad/original/ecad45/x}")
+cd "$(dirname "$(realpath "$0")")"
+
+if [[ -e C ]]; then
+    echo "C already exists. Use a fresh work directory." >&2
+    exit 1
+fi
+if [[ ! -f "$windows_c/WINDOWS/WIN.COM" || ! -f "$package/ECW.EX_" ]]; then
+    echo "Could not find Windows 3.1 or the packed EasyCAD 4.50 files." >&2
+    exit 1
+fi
+mkdir -p C/EC450
+rsync -a "$windows_c/WINDOWS" C/
+cp "$windows_c/AUTOEXEC.BAT" "$windows_c/CONFIG.SYS" C/
+
+while read -r packed installed; do
+    msexpand < "$package/$packed" > "C/$installed"
+done <<'FILES'
+ECW.EX_ EC450/ECW.EXE
+ECWCTRL.DL_ EC450/ECWCTRL.DLL
+ECWCUI.DL_ EC450/ECWCUI.DLL
+ECAD.MN_ EC450/ECAD.MNU
+ECAD.MA_ EC450/ECAD.MAC
+ECAD.HL_ EC450/ECAD.HLP
+ECW1.XP_ EC450/ECW1.XP
+DXFIN.XP_ EC450/DXFIN.XP
+DXFOUT.XP_ EC450/DXFOUT.XP
+UPDATE.XP_ EC450/UPDATE.XP
+C_UTILS.XP_ EC450/C_UTILS.XP
+STYLE.EX_ EC450/STYLE.EXE
+SEDIT.DL_ EC450/SEDIT.DLL
+CTL3DV2.DL_ WINDOWS/SYSTEM/CTL3DV2.DLL
+FILES
+printf '%s\r\n' '[Modules]' 'C:\EC450\ECW1.XP=' 'C:\EC450\DXFIN.XP=' \
+    'C:\EC450\DXFOUT.XP=' 'C:\EC450\UPDATE.XP=' 'C:\EC450\C_UTILS.XP=' > C/WINDOWS/ECAD.INI

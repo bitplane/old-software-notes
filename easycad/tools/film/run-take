@@ -1,0 +1,21 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$(realpath "$0")")"
+export EC_DISPLAY=${1:?Supply an assigned hidden display number}
+shift
+./run-hidden "$EC_DISPLAY" &
+launcher=$!
+cleanup() {
+    kill "$launcher" 2>/dev/null || true
+    wait "$launcher" 2>/dev/null || true
+}
+trap cleanup EXIT
+trap 'exit 130' INT
+trap 'exit 143' TERM
+sleep 5
+if [[ "${1:?Supply record, rehearse or exports}" == exports ]]; then
+    shift
+    python3 -u exports.py "$@"
+else
+    python3 -u take.py "$@"
+fi

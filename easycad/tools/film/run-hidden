@@ -1,0 +1,44 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$(realpath "$0")")"
+display_number=${1:?Supply an assigned hidden X display number}
+[[ "$display_number" =~ ^[0-9]{3,5}$ ]] || exit 2
+[[ -f C/EC450/ECW.EXE && -f C/WINDOWS/WIN.COM ]] || exit 2
+export DISPLAY=:$display_number
+unset WAYLAND_DISPLAY WAYLAND_SOCKET
+export SDL_VIDEODRIVER=x11 SDL_AUDIODRIVER=dummy ALSOFT_DRIVERS=null
+export SDL_MOUSE_RELATIVE_MODE_WARP=1
+export DBUS_SESSION_BUS_ADDRESS=unix:path=/nonexistent
+export XDG_CONFIG_HOME="$PWD/config" XDG_CACHE_HOME="$PWD/cache"
+export XAUTHORITY="$PWD/xauthority"
+umask 077
+touch "$XAUTHORITY"
+xauth -f "$XAUTHORITY" add "$DISPLAY" . "$(mcookie)"
+Xvfb "$DISPLAY" -screen 0 640x480x24 -extension GLX -nolisten tcp -auth "$XAUTHORITY" > xvfb.log 2>&1 &
+display_pid=$!
+guest_pid=
+cleanup() {
+    if [[ -n "$guest_pid" ]]; then
+        kill "$guest_pid" 2>/dev/null || true
+        for attempt in {1..12}; do
+            kill -0 "$guest_pid" 2>/dev/null || break
+            sleep .1
+        done
+        kill -KILL "$guest_pid" 2>/dev/null || true
+        wait "$guest_pid" 2>/dev/null || true
+    fi
+    kill "$display_pid" 2>/dev/null || true
+    wait "$display_pid" 2>/dev/null || true
+}
+trap cleanup EXIT
+trap 'exit 130' INT
+trap 'exit 143' TERM
+for attempt in $(seq 50); do
+    kill -0 "$display_pid" 2>/dev/null || exit 1
+    if xdpyinfo >/dev/null 2>&1; then break; fi
+    sleep .2
+done
+xdpyinfo >/dev/null
+dosbox-x -nomenu -conf easycad.conf > dosbox.log 2>&1 &
+guest_pid=$!
+wait "$guest_pid"
