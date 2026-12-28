@@ -103,6 +103,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [DynamicCAD Rev 2.10 (Amiga, 1986)](dynamiccad/) | no, layout known | yes | yes | a faceplate for a letter box | made, not uploaded |
 | [JustCad 4.00 (Windows 95, 2001)](justcad/) | no, layout known | yes | yes | a winder for a mason's line | made, not uploaded |
 | [SunsetCAD 1.00 (Windows 3.1, 1992)](sunsetcad/) | no, layout known | yes | yes | a drain board for a cider press | made, not uploaded |
+| [DynaCADD 2.04 (Amiga, 1993)](dynacadd-amiga/) | no, layout known | yes | yes | a cradle for a cream can | made, not uploaded |
 
 ## What is in a folder
 

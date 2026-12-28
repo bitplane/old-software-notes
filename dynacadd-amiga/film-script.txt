@@ -1,0 +1,28 @@
+shot	seconds	framing	narration
+open-shot	19	full	This is DynaCADD two point oh four, for the Amiga, from nineteen ninety-three. A cream can will roll clear across a wagon bed if you let it. This one has to ride on its side. I'll cut two boards to catch it and tie them together with skids.
+params	8	full	I'm drawing on an A four sheet in centimeters. I'll leave the sheet scale at one to one and give each view a scale of its own.
+front	12	full	Under Define View, I set the scale to point three four and choose Front. I give it an origin and two corners. This view looks straight down the length of the can.
+iso	12	full	The second view is an isometric, at point two eight. I set it alongside the first so I can see the thickness and the spacing as I work.
+plane	11	full	I switch to three D and set the working plane to Front. Now the three numbers I enter are width, height, and depth. The first board starts at zero depth.
+edge	13	full	I pick Line. Return opens the coordinate box. The middle of the board is at zero, so the bottom edge goes from minus eighteen to plus eighteen. That's thirty-six centimeters across.
+shoulder	12	work	At the right end I go up sixteen, then come in six for the shoulder. The bottom of the vee goes in the middle, four centimeters up from the bottom edge.
+close	11	work	The other slope comes back up the same amount. I put in the left shoulder and the end of the board, then finish the chain. Now there's a closed outline.
+project	13	full	I choose Project and set the depth to three centimeters. With Faces turned on, it makes a surface all the way around the edge. You can see the thickness in the right-hand view.
+first-cap	11	full	The broad sides are still open. I start with a triangle, from the two bottom corners to the low point of the vee. I finish it after the third point.
+second-cap	10	work	Four corners make the next face. That fills one wing of the board, from the bottom edge up to the shoulder and down into the cut.
+caps	13	work	I do the same on the other wing, then close the back in three pieces. I'll step through those repeated entries a little quicker. The seams lie in the same plane.
+copy-tool	11	full	That is one board. For the second I choose Translate and turn on Copy. I leave the face switch off so the space between the boards stays clear.
+copy	12	full	I give the copy twenty-two centimeters along the depth axis. In the end view the boards sit right over each other. In the isometric you can see the gap.
+skid-boxes	14	full	I put the skids on a layer of their own. For each one I draw a box four centimeters wide and three high. Both start two centimeters in front of the first board.
+skid-project	12	full	I project them together, this time twenty-nine centimeters. The faces go along the sides of both skids. There's still an opening at each end.
+skid-caps	10	work	I close those openings with four-corner faces. The front ends are at minus two and the back ends are at twenty-seven.
+wire	8	work	I turn the board layer back on. Both skids reach two centimeters past the boards at either end.
+hidden-settings	13	full	There are a lot of lines through that wood. In Hidden Line I ask for two-D objects and tell it to merge faces. Only the two views on my sheet are selected.
+hide	9	work	DynaCADD works out which edges you can see. The two cuts and the gap between the boards come through now.
+paper	10	full	I show the new lines by themselves and go back to two D. I'll put the can and the deck on another layer. White paper makes the blue pencil easier to see.
+circle	15	full	The can is twenty-four centimeters in diameter. That makes the radius twelve on the can and four point oh eight on this view. I put the circle on the center line.
+deck	9	full	The straight line under the skids is the wagon deck. It goes three centimeters below the bottom of the board, the height of a skid.
+labels	11	full	I give the can its diameter and the gap its own label. Both measurements are for the work itself. The lines on the paper are drawn to scale.
+title	11	full	I mark which view is which and title the sheet. Then I turn off the frames and origin marks so the two drawings are easier to read.
+measure	11	end	The circle touches both slopes. From the bottom of the can down to the deck, I have just about twelve centimeters of clearance.
+reveal	10	sheet	That gives me the two cuts to make. The isometric shows where the skids go and how far apart to set the boards.
