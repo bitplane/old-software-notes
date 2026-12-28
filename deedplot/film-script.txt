@@ -1,0 +1,24 @@
+01-yard	I've got a fence to put round the old mill yard. There's a stone wall that takes the corner off it. Before I set any posts, I want to see if these calls bring me back to the gate.
+02-menu	This is Deed Plot, version zero point five three, for DOS, from nineteen ninety-five. The menu works by letter. S is Shoot.
+03-start	Leave the name prefix empty. Turn automatic numbering on and start at double zero. I'll call this Mill Yard Fence, and put Gate Post on the first corner. I'm working in feet. The map can wait till all five calls are in.
+04-east	A call gives a direction and a distance. Take the station numbers in parentheses. From the gate, ninety degrees is east. Go two hundred and forty feet and mark that South Fence.
+05-north	For the second call, put in zero for north and go a hundred and twenty feet. That's the east side of the yard.
+06-stone	Here's the stone wall. The deed says north, thirty-six degrees, fifty-two minutes, eleven seconds west. Put slashes between the three numbers. Deed Plot shows that as an angle measured clockwise from north. Take that bearing for a hundred feet.
+07-west	From the end of that wall, turn west a hundred and eighty feet. West is two hundred and seventy degrees.
+08-south	Then it's south a hundred and eighty feet, by the copy I've got here. Give the return its own station number, oh five. That way I can compare it with the gatepost.
+09-save	At the next To prompt, type Q and press Enter to finish. W writes the plot to disk. I'll call this first pass Mill Gap.
+10-map	M draws the map. Say no to the printer and it goes straight to the screen.
+11-corner	There's the slant up on the right where the wall takes off the corner.
+12-gap	Down at the gate, the bottom fence comes in from the right. The left-hand fence stops short of it.
+13-close	C checks the closure. The first and last stations ought to be the same place. I'll take double zero and oh five, and say all the stations are on the loop.
+14-error	Oh five is twenty feet north of the gate. That's two point four percent of eight hundred and twenty feet. It offers to spread the error around the directions. I'll leave the calls alone and find where those twenty feet went.
+15-display	D brings up what I typed. Show the original calls with the remarks and send them to the screen.
+16-discrepancy	There it is on the bottom line. A hundred and eighty feet back to the gate. The old description says two hundred. I copied the wrong length.
+17-reenter	I've started a fresh pass and put the first four calls back in. On the last one, keep the direction south and change the distance to two hundred. Then quit at the next To prompt.
+18-write	W saves the corrected calls. I'll call this one Mill Yard and keep the first pass alongside it.
+19-zero	Try the closure again. Same stations, same loop. Now the run is eight hundred and forty feet and the error rounds to zero.
+20-area	For the area, go ahead with the direction closure. Say yes to the area, and confirm that each station follows the one before it in a single loop. Deed Plot gives one point zero five acres.
+21-reopen	To check the disk copy, T throws out the data in memory. Then R reads the saved Mill Yard plot back in.
+22-list	Use L to list the coordinates. Keep the remarks and send the list to the screen. Deed Plot gives north first, then east.
+23-coordinates	The wall ends at about two hundred north and a hundred and eighty east. The last station is back at the gate to within rounding.
+24-joined	One last look at the map. There's the stone wall, and down here the two fences meet at the gate. That's the copy I'll take out to the yard.
