@@ -137,6 +137,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [Dress Shop 4 Lite (Windows, 2001)](dress-shop-4/) | no, layout known | measurements only | yes | not yet | not yet |
 | [My Pattern Designer 1.05 demo (Windows, 2006)](my-pattern-designer/) | no, layout known | measurements only | yes | not yet | not yet |
 | [BeckerCAD ST US-1.29 and 1.2 (Atari ST, 1989)](beckercad-st/) | no, layout known | yes | yes | not yet | not yet |
+| [LandScape 1.0 (Amiga, 1991)](landscape-amiga/) | no, layout known | yes | yes | not yet | not yet |
 
 ## What is in a folder
 
