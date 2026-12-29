@@ -1,0 +1,265 @@
+# the film's first session: from power-on to the saved drawing.  Positions are screen dots, cam is centre x, y and width in picture dots
+rec p02
+cam 140 108 384 0
+wait 150
+say 02a 0
+on 1.5
+k SPACE 6 80
+k 2 6 90
+k 5 6 100
+lock
+type DSK1.CAD1
+wait 40
+k ENTER 6 60
+hush 10
+say 02b 0
+hush 20
+stop
+wait 1500
+rec p02c
+wait 45
+say 02c 0
+cam 140 80 230 1.5
+on 0.6
+k X 14 30
+k X 14 40
+k E 14 30
+k E 14 20
+hush 0
+k ENTER 14 40
+cam 140 108 384 1.2
+k 6 14 30
+say 03a 10
+on 1.0
+cam 145 100 250 1.5
+hush 0
+say 03b 12
+on 0.1
+hold D 50 6
+on 1.35
+hold X 38 6
+on 2.6
+hold S 50 6
+on 3.9
+hold E 38 6
+hush 0
+say 03c 12
+on 0.2
+hold C 22 10
+on 0.9
+hold Z 26 10
+on 1.7
+hold W 40 10
+on 3.2
+hold D 40 10
+hold X 30 10
+hush 6
+say 03d 12
+on 0.5
+k 2 14 30
+on 2.0
+cam 140 108 384 1.2
+k FCTN+4 14 30
+hush 20
+say 04a 10
+go 72 128
+on 2.6
+cam 100 130 220 1.6
+k CTRL+P 14 20
+hush 5
+say 04b 20
+on 0.3
+k 7 14 20
+on 0.9
+cam 122 160 200 1.4
+hush 0
+say 04c 14
+on 1.5
+hold D 14 20
+go 94 128
+hush 20
+say 05a 14
+on 0.2
+cam 180 80 250 1.3
+on 3.2
+k 6 14 20
+hush 0
+say 05b 14
+cam 100 136 210 1.2
+on 0.4
+k CTRL+C 14 200
+hush 20
+stop
+rec p06
+say 06a 20
+on 1.8
+cam 140 108 384 1.5
+hush 0
+say 06b 16
+on 0.2
+k 7 14 20
+cam 128 156 214 1.4
+go 182 128
+hush 20
+say 06c 14
+on 0.1
+k 6 14 14
+k CTRL+P 14 14
+on 1.9
+go 204 128
+k CTRL+C 14 200
+hush 10
+say 07a 14
+cam 140 108 384 1.4
+on 3.2
+k CTRL+B 14 30
+hush 0
+say 07b 14
+box 46 96 208 103
+hush 0
+say 07c 16
+on 1.8
+k F 14 90
+hush 10
+say 08a 14
+cam 110 90 260 1.4
+box 50 30 100 96
+hush 0
+k F 14 260
+say 08b 14
+on 0.5
+box 62 40 88 62
+hush 10
+say 08c 10
+on 0.0
+k I 14 60
+hush 20
+stop
+rec p09
+say 09a 14
+cam 130 90 300 1.3
+box 44 24 106 30
+hush 0
+k F 14 60
+say 09b 14
+cam 170 90 280 1.5
+box 190 58 208 96
+hush 0
+k F 14 100
+say 09c 14
+box 195 36 203 58
+hush 0
+k F 14 60
+say 09d 8
+box 191 32 207 36
+hush 0
+k F 14 60
+say 10a 14
+box 142 52 154 62
+hush 0
+k F 14 60
+k CTRL+B 14 20
+say 10b 14
+cam 160 90 280 1.3
+on 1.4
+go 100 62
+k CTRL+P 14 10
+go 190 62
+k CTRL+K 14 30
+hush 10
+say 11a 14
+cam 204 128 180 1.5
+go 208 104
+k CTRL+P 14 14
+go 226 148
+k CTRL+K 14 30
+go 208 148
+k CTRL+K 14 30
+go 208 104
+k CTRL+K 14 30
+hush 10
+say 11b 14
+on 0.4
+go 214 148
+k CTRL+D 14 30
+go 220 148
+k CTRL+D 14 30
+hush 10
+stop
+rec p12
+say 12a 14
+cam 140 122 260 1.4
+go 182 128
+k CTRL+P 14 14
+go 187 128
+k CTRL+C 14 90
+go 72 128
+k CTRL+P 14 14
+go 77 128
+k CTRL+C 14 90
+hush 0
+say 12b 10
+k CTRL+B 14 20
+box 72 127 182 129
+hush 0
+k F 14 60
+k CTRL+B 14 20
+say 13a 14
+cam 140 108 384 1.4
+go 30 151
+wait 20
+k 1 20 24
+go 238 151
+k 2 20 24
+hush 0
+say 13b 14
+go 208 23
+k CTRL+P 14 14
+go 212 23
+k CTRL+C 14 90
+go 220 17
+k CTRL+P 14 14
+go 227 17
+k CTRL+C 14 130
+go 238 12
+k CTRL+P 14 14
+go 248 12
+k CTRL+C 14 160
+hush 10
+stop
+rec p14
+say 14a 14
+go 114 12
+k CTRL+T 14 135
+type RIDE-ON ENGINE
+wait 20
+k ENTER 14 60
+hush 10
+say 14b 14
+go 93 142
+k CTRL+T 14 135
+type AXLES 22 IN APART
+wait 20
+k ENTER 14 60
+cam 140 140 200 1.4
+hush 60
+cam 140 108 384 1.2
+png done.png
+dump done.vdp
+say 15a 20
+on 0.1
+k FCTN+9 14 40
+on 2.4
+k X 14 26
+k X 14 26
+k X 14 26
+k X 14 26
+hush 0
+cam 110 140 240 1.4
+k ENTER 14 30
+say 15b 14
+hush 60
+stop
+wait 2600
+png saved.png
+quit

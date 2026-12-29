@@ -1,0 +1,64 @@
+# the second session: a fresh start, load, and the opening shot
+wait 150
+wait 90
+k SPACE 6 80
+k 2 6 90
+k 5 6 100
+lock
+type DSK1.CAD1
+wait 40
+k ENTER 6 2100
+k ENTER 14 60
+k 2
+rec p16a
+cam 140 108 384 0
+wait 20
+say 16a 0
+hush 10
+k FCTN+9 14 110
+say 16b 10
+k X 14 40
+k X 14 40
+k ENTER 14 60
+hush 20
+stop
+wait 2500
+rec p16b
+wait 20
+k E 14 40
+k E 14 40
+k ENTER 14 30
+say 16c 0
+hush 20
+say 17a 14
+cam 140 112 270 2.0
+on 0.4
+go 72 128
+on 2.0
+go 182 128
+on 3.8
+go 226 152
+hush 10
+say 17b 14
+cam 140 108 384 2.5
+on 0.4
+go 238 166
+hush 150
+stop
+png reopened.png
+wait 30
+rec p01
+cam 140 108 330 0
+wait 20
+say 01a 0
+cam 140 108 384 7
+on 3.5
+go 182 128
+go 72 128
+hush 0
+say 01b 18
+on 0.3
+go 100 170
+hush 40
+stop
+quit

@@ -1,0 +1,45 @@
+01a|The ride-on engine at the nursery school finally gave out. The sides are split, but the two pairs of wheels are still good.
+01b|I'll draw a new engine around those wheels, so I know where the axles go before I cut a board.
+02a|This is Cad Master, version one point nine, for the Texas Instruments ninety-nine four A. There's no year on the disk. A mail-order catalog had it in nineteen ninety-two.
+02b|It takes half a minute to come off the floppy.
+02c|E and X move the bar. I want Draw, so I press Enter.
+03a|There's no mouse. I steer that pencil with the letters.
+03b|D goes right, X goes down, S goes left, and E goes up.
+03c|C, Z and W take the slants. It starts with the point down, so it leaves a line wherever I go.
+03d|Two lifts the pencil. Function four wipes the sheet, and it doesn't ask first.
+04a|I'll start with the back wheel. Control P leaves a pointer where the pencil is. That's the middle of the axle.
+04b|Seven gets out the tape measure, down here at the bottom. The scale is one inch to the foot.
+04c|My wheels are nine inches across, so I go out four and a half. That's point three seven of a foot.
+05a|It throws some specks up in the corner while it measures. Six puts the tape away, and the specks go with it.
+05b|Now Control C, and it swings the circle. The sides come out a little dotted. I can live with that.
+06a|The old engine had both axles back under the cab, and it tipped over when somebody sat up front. So this time the other one goes under the front end.
+06b|Seven again. I'm after twenty-two inches. That's one point eight three.
+06c|Six, and a new pointer. Out four and a half, same as before, and draw the circle.
+07a|Next is the frame, a board that sits just above the wheels. Control B gives me a box, with four little marks for corners.
+07b|Three moves the whole box. One stretches it.
+07c|When it's the size I want, F fills it in.
+08a|The cab is a box too. I move it over the back wheel, bring it up to size, and fill it solid.
+08b|Now I press two, and the same keys pull the corners in. That's about right for a window.
+08c|I turns everything inside the marks around, white to blue. Now somebody can see out.
+09a|The rest of the engine goes the same way. A roof over the cab, hanging out a little on both sides.
+09b|A solid block for the front end. That's a short piece of four by four.
+09c|Then the smokestack.
+09d|And a cap to go on top.
+10a|I'll put a dome up here, for something to hold on to.
+10b|The boiler only needs a line. Pointer at the cab, pencil over to the front, and Control K. That's where the children sit, so it stays low.
+11a|Now the cowcatcher. Control K draws the line and brings the pointer along, so I can go right around the corners.
+11b|Control D draws a line and leaves the pointer where it was. That way the slats all fan out from the one spot.
+12a|A small circle on each axle.
+12b|And one long thin box between them, for the side rod.
+13a|One puts the point back down. I hold D, and there's the floor.
+13b|The smoke isn't on the cut list, but the children will want to see it. Three circles, each one a little bigger.
+14a|Control T opens a line for lettering. I type it, press Enter, and it goes down where the pencil is.
+14b|Then the one number I came for. The axles go twenty-two inches apart.
+15a|Function nine brings back the menu. Save Drawing is at the bottom. It doesn't ask for a name. This is screen one, and there's room for nine.
+15b|It doesn't tell me when it's finished, either. I wait for the disk drive to stop.
+16a|I shut the machine off and started over, to be sure. The sheet is empty.
+16b|Load Drawing, give it a minute, and then Draw.
+16c|There's the engine.
+17a|Nine-inch wheels, twenty-two inches from axle to axle, and three feet from end to end.
+17b|It ought to stay on its wheels this time. I can cut the boards now.
+06d|The pencil drags its feet when the tape is out. It has to work out a new number at every step.
