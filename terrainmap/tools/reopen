@@ -1,0 +1,14 @@
+#!/bin/bash
+# reopen FILE... - with the program running and maximised: a new window per file, load it, Fit, screenshot
+# r_NAME_EXT (Fit, then one Zoom Out so that the whole drawing shows). The files must be in C:\tmap. Menu mnemonics are used, so window positions do not matter.
+# Grids are also turned into contours (Grid > Grid To Contour, defaults) so the picture shows their heights.
+T=$(dirname "$(readlink -f "$0")")
+for f in "$@"; do
+  case ${f##*.} in
+    TIN) m="alt+t l";; GRD) m="alt+g l";; CTO) m="alt+c l";; TGC) m="alt+f o";;
+  esac
+  "$T/x" "k alt+f n" "w 1" "k $m" "w 1.2" "t $f" "k Return" "w 2" "k alt+v f" "w 1.5"
+  [ ${f##*.} = GRD ] && "$T/x" "k alt+g c" "w 1" "k Return" "w 2"
+  # Fit fills the window to the pixel and loses the outer edges, so zoom out one step (button OUT, then a click)
+  "$T/x" "k alt+v f" "w 1" "c 113 90" "w 0.5" "c 512 450" "w 1.5" "s r_${f//./_}"
+done

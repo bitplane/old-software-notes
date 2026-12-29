@@ -1,0 +1,20 @@
+#!/bin/bash
+# hidden X display + own Wine prefix (no Z:, no network) + TerrainMap in a 1024x768 Wine desktop.
+# Unzip TMAP20.ZIP into $W/unpack first.
+source "$(dirname "$(readlink -f "$0")")/env.sh"
+if ! xdpyinfo -display "$DISPLAY" >/dev/null 2>&1; then
+  Xvfb "$DISPLAY" -screen 0 1024x768x24 -nolisten tcp >"$W/pids/xvfb.log" 2>&1 & echo $! > "$W/pids/xvfb.pid"
+fi
+hidden_ready $D || exit 1
+if [ ! -d "$WINEPREFIX/drive_c" ]; then
+  # HOME is an empty folder here, so Wine's Documents, Desktop etc. never point into the real home
+  HOME=$W/home unshare --map-current-user --net wineboot -i >/dev/null 2>&1
+  unshare --map-current-user --net wineserver -w
+fi
+# no Z: drive (moved aside, not deleted)
+[ -L "$WINEPREFIX/dosdevices/z:" ] && mv -f "$WINEPREFIX/dosdevices/z:" "$W/pids/z-drive-link"
+mkdir -p "$WINEPREFIX/drive_c/tmap"
+[ -f "$WINEPREFIX/drive_c/tmap/TMAP.EXE" ] || cp "$W"/unpack/* "$WINEPREFIX/drive_c/tmap/"
+cd "$WINEPREFIX/drive_c/tmap" || exit 1
+HOME=$W/home setsid unshare --map-current-user --net wine explorer /desktop=tm,1024x768 'C:\tmap\TMAP.EXE' >"$W/pids/wine.log" 2>&1 &
+echo started

@@ -1,0 +1,7 @@
+#!/bin/bash
+# sheet OUT COLSxROWS NAME... - several screenshots on one labelled sheet, half size
+source "$(dirname "$(readlink -f "$0")")/env.sh"
+out=$1 tile=$2; shift 2
+args=(); for n in "$@"; do args+=(-label "$n" "$W/shots/$n.png"); done
+montage "${args[@]}" -tile "$tile" -geometry 512x384+4+4 "$W/shots/$out.png"
+echo "$W/shots/$out.png"

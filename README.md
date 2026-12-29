@@ -142,6 +142,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [Professional Power CADD 6.5 (DOS, 1992)](power-cadd/) | no, layout known | yes | yes | not yet | not yet |
 | [Drafix 1.00 (Atari ST, 1988)](drafix-atari/) | no, layout known | yes | yes | not yet | not yet |
 | [Key CAD Complete 6.0 (DOS, 1993)](keycad/) | no, layout known | yes | yes | not yet | not yet |
+| [TerrainMap 2.0 (Windows 95, 1996)](terrainmap/) | no, layout known | yes | yes | not yet | not yet |
 
 ## What is in a folder
 

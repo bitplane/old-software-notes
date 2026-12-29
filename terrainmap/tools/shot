@@ -1,0 +1,6 @@
+#!/bin/bash
+# shot NAME [WxH+X+Y] - screenshot into $W/shots
+source "$(dirname "$(readlink -f "$0")")/env.sh"
+f=$W/shots/${1:?name}.png
+if [ -n "$2" ]; then import -window root -crop "$2" +repage "$f"; else import -window root "$f"; fi
+echo "$f"
