@@ -227,6 +227,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [Cad Master 1.9 (TI-99/4A, year unknown)](cad-master-ti99/) | no, layout known | yes | yes | not yet | not yet |
 | [TigerCad 1.004 (Windows, 2003)](tigercad/) | no, layout known | yes | yes | not yet | not yet |
 | [Design Your Own Home: Interiors (Apple IIGS, 1989)](design-your-own-home-interiors/) | no, layout known | yes | yes | not yet | not yet |
+| [Design Your Own Home: Landscape (Apple IIGS, 1990)](design-your-own-home-landscape/) | no, layout known | yes | yes | not yet | not yet |
 
 ## What is in a folder
 
