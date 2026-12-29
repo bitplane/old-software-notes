@@ -1,0 +1,21 @@
+01a | The seed room gets cold, and a sweater helps. Trouble is, a loose cuff brushes the pan when you reach over the scale. I'll draw a pullover with the sleeves up out of the way.
+01b | This is Garment Designer two point one, for Windows, from two thousand six.
+01c | The green lines mark the body. The black lines are the pattern it draws around it. The sleeve is in the middle.
+02a | Leave it on Basic and Average. Under Size Group, choose Standard Men's. That gives us size thirty-two, with a thirty-two inch chest.
+02b | For the neck, pick V, then Medium. There's the opening over the front of the shirt.
+02c | Under Options, open Top Dress Length. Set it to twenty-five inches, measured down from the shoulder at the neck.
+03a | In Display, turn on Show Dimensions. The long sleeve has seventeen and three-eighths inches below the armhole.
+03b | Change Sleeve Length from Long to Medium. Now it's eight and three-quarters down that same side. The sleeve cap still measures six and an eighth inches.
+04a | Open Additions and Standard Bands. Make the neck band three-quarters of an inch and the hip band an inch and a half. Put one inch in Wrist Band for the cuff.
+04b | The bands show up in blue. The black line moved up at the cuff, and the band takes up the last inch of the sleeve.
+05a | In Display, switch to Show Pattern. Then open Pieces. Check Right for the front and the back, and leave both set to Joined.
+05b | There's the whole front and the whole back, with one sleeve between them.
+06a | Under Generate, open Pattern Pixel Per Stitch Graphics. Those little purple shapes are made of stitches and rows. Click the sleeve to pick it out.
+06b | Ask for Shaping Instructions with the sleeve selected.
+06c | This demo figures five stitches and seven rows to the inch. Before knitting this in earnest, I'd work a swatch and see if my wool comes out that way.
+06d | Go to the bottom of the chart and read up. At row eight, the main sleeve starts with sixty-five stitches, where it meets the cuff. At row ten, the plus says to add one on that side.
+06e | Higher up, take stitches away on both sides to round off the cap. At row one hundred and four, bind off the last eighteen.
+07a | Close the chart and the purple picture. Open Band Pixel Per Stitch Graphics. Pick the little wrist band and ask for its own shaping instructions.
+07b | Cast on sixty-three stitches at row zero. At row seven, bind them off. That gives us the one inch we set aside for the cuff.
+08a | Back to the drawing. In Display, choose Final Pattern. It fills in the pieces and puts notches around the seams.
+08b | The demo leaves the pattern on the screen. I'd try the first sleeve on over the shirt and reach over the pan before I knit its mate.
