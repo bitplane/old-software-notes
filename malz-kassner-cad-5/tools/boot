@@ -1,0 +1,6 @@
+#!/bin/bash
+# boot [wine arguments] - start, then click through the start boxes (slow machine: long waits). Then maximises the window (screen 1280x900).
+H=$(dirname "$(readlink -f "$0")"); . "$H/env.sh"
+bash "$H/start" "$@"
+sleep 50
+bash "$H/x" "R Message" "w 4" "c 640 527" "w 15" "R Message" "w 4" "c 358 750" "w 15" "R Order" "w 4" "k Escape" "w 12" "R 32bit" "w 4" "c 495 767" "w 8" "M" "w 10" "s ${BOOTSHOT:-boot}"

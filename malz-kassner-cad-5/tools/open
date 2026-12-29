@@ -1,0 +1,4 @@
+#!/bin/bash
+# open WINDOWS-PATH SHOT : File > Open (Ctrl+O) with a typed path, then a screenshot
+H=$(dirname "$(readlink -f "$0")")
+bash "$H/x" "k ctrl+o" "w 10" "d 540 545" "w 1" "k End shift+Home" "t $1" "k Return" "w ${3:-12}" "s $2"

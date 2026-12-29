@@ -1,0 +1,7 @@
+#!/bin/bash
+# stop [app] - end the sandbox (and Wine in it) by id; without "app" also openbox and Xvfb
+. "$(dirname "$(readlink -f "$0")")/env.sh"
+k() { p=$(cat "$W/$1.pid" 2>/dev/null); [ -n "$p" ] && grep -qa "$2" /proc/$p/cmdline 2>/dev/null && kill $p; rm -f "$W/$1.pid"; }
+k app sandbox
+[ "$1" = app ] && exit 0
+k openbox openbox; k xvfb Xvfb; echo stopped
