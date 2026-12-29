@@ -1,0 +1,1168 @@
+# ME10 11.00: all typed commands and functions
+
+A companion to the user guide. Every entry of the index of the program's own help (`locale\en\me_help\`), with what it does in a few words. These lines are **retold from the help** (where a help page is empty, from the name), not tested, except those marked **+**, which were also used in the program. For the syntax see the help page of the same name (`HELP name`, or the HTML files).
+
+`(topic)` marks a help chapter rather than a command; `dialog:` a command that opens a window.
+
+
+## Operators
+
+- `*`: multiplies numbers; scales a point
+- `+` **+**: adds numbers or points, joins strings
+- `/`: divides numbers; scales a point down
+- `<`: true (1) if the first is less
+- `<=`: less than or equal
+- `<>`: not equal
+- `=`: equal
+- `>`: greater than
+- `>=`: greater than or equal
+
+## A
+
+- `ABS`: absolute value
+- `ACCEPT_CONNECTIONS`: accept network connections from other programs (X11 version)
+- `ACCEPT_NAMED_CONNECTIONS`: the same, only for named connections
+- `ACCESS_MELS`: 1 or 0: whether a licence can be had from the licence server
+- `ACCESS_MELS_FREE_LICENSE`: releases such a licence
+- `ADD`: adds elements to the current selection
+- `ADD_CURRENT_INFO`: adds an info text that new elements will get
+- `ADD_CURRENT_URL`: adds a web address that new elements will get
+- `ADD_DIM_POSTFIX`: adds text after the number of existing dimensions
+- `ADD_DIM_PREFIX` **+**: adds text before the number of existing dimensions
+- `ADD_DIM_SUBFIX`: adds text below the number of existing dimensions
+- `ADD_DIM_SUPERFIX`: adds text above the number of existing dimensions
+- `ADD_DIM_TOLERANCE` **+**: adds a tolerance to existing dimensions
+- `ADD_ELEM_INFO` **+**: attaches an info text to selected elements
+- `ADD_ELEM_URL`: attaches a web address to selected elements
+- `ADD_PART_URL`: attaches a web address to a part
+- `ADD_SPEC_CHAR`: adds a character to the special-character browser
+- `ADU_ACCURACY`: tolerance for comparing drawings (associative documentation update)
+- `ADU_CHECK`: compares two parts and marks what differs
+- `ADU_CHECK_VIEW_POSITIONS`: checks that all views are still where the update expects them
+- `ADU_CONFIRM_ANNOS`: accepts the annotations updated automatically
+- `Adu_load_update`: loads an annotated drawing and a new geometry file for updating
+- `ADU_MASTER_FOR_GEOMETRY_ATTRIBUTES`: which drawing decides colours and line types in an update
+- `ADU_MASTER_FOR_PARTNAMES`: which drawing decides part names in an update
+- `Adu_show_diff`: shows the differences found by the last update
+- `ADU_UPDATE_ANNOS`: moves annotation from old to new geometry
+- `ADU_UPD_COLOR_AND_MENU`: refreshes colours and menu of the update module
+- `AFFINE`: transformation mapping three points to three others (shear, stretch)
+- `ANALYZE_BSPLINE`: shows curvature and other properties of a B-spline
+- `AND`: logical and
+- `ANG`: angle of a vector from the X axis
+- `ANSI`: loads the ANSI drafting standard
+- `ARC` **+**: draws an arc
+- `ARCCOS`: arc cosine
+- `ARCSIN`: arc sine
+- `ARCTAN`: arc tangent
+- `ARC_RESOLUTION`: smoothness of arcs when a display list is used
+- `AREA_PROPERTY`: area, mass, centre of gravity and moments of a face, given a density
+- `ARROW_CURSOR`: chooses the pointer shape
+- `ARROW_FILL`: filled or open dimension arrows
+- `ASSOCIATIVE DOCUMENTATION UPDATE`: (topic) updating a drawing when the model changed
+- `AUTO PLACE`: menu switch: place dimension texts automatically
+- `AUTO_NEW_SCREEN`: whether the screen is redrawn automatically
+- `AUTO_STORE_TIME`: minutes between automatic saves
+
+## B
+
+- `BEEP`: sounds a beep
+- `BEEPER`: switches the program's sounds on or off
+- `BINDTEXTDOMAIN`: tells where the translations for a text domain are
+- `BITMAP_TO_FILE` **+**: saves the screen or a box of it as a picture file
+- `BROWSE_URL`: opens a web address in the browser
+- `Browse_elem_url`: opens the address attached to an element
+- `Browse_part_url`: opens the address attached to a part
+- `Browse_global_url`: opens the drawing's global address
+- `Browse_current_url`: opens the current address
+- `BSPLINE` **+**: draws a B-spline through given points
+- `BSPL_ADD_C_PNT`: adds a control point to a spline
+- `BSPL_ADD_I_PNT`: adds a point on the curve
+- `BSPL_DEL_C_PNT`: deletes control points
+- `BSPL_DEL_I_PNT`: deletes curve points
+- `BSPL_DEL_TANGENT`: removes a tangent condition
+- `BSPL_MOVE_C_PNT` **+**: moves a control point
+- `BSPL_MOVE_I_PNT`: moves a point of the curve
+- `BSPL_MOVE_PNT`: moves a control or curve point
+- `BSPL_POINT_LENGTH`: finds points at given lengths along a spline
+- `BSPL_POLYGON_FEEDBACK`: shows or hides the control polygon while editing
+- `BUTTON_TRIGGER`: whether buttons act on press or release
+
+## C
+
+- `CALCULATOR`: opens the calculator
+- `CALIBRATE_TABLET`: calibrates a digitising tablet's menu overlay
+- `CANCEL`: aborts everything and returns to the idle prompt
+- `CANCEL_EDIT_DIM_TEXT`: undoes an edit of a dimension text
+- `CATALOG`: lists the files of a directory
+- `CATALOG_LAYOUT`: sets the layout of that listing
+- `CATCH` **+**: sets the snap mode
+- `CENTERLINE` **+**: adds centre lines to a circle or arc
+- `CHAMFER` **+**: chamfers a corner
+- `CHANGE_COLOR` **+**: changes the colour of elements
+- `CHANGE_CURRENT_INFO` **+**: replaces one of the current info texts (current layer)
+- `CHANGE_CURRENT_URL`: replaces part of the current web address
+- `CHANGE_DIMLINE_ZERO_POINT_OFFSET`: moves the zero-point offset of datum or coordinate dimension lines
+- `CHANGE_DIM_ARROW`: changes dimension terminators
+- `CHANGE_DIM_COLOR`: changes dimension line colour
+- `CHANGE_DIM_FORMAT`: changes number format of dimensions
+- `CHANGE_DIM_FRAME`: boxed, ballooned or no frame
+- `CHANGE_DIM_OFFSET_LINE`: changes the dimension line offset
+- `CHANGE_DIM_OFFSET_PNT`: changes the gap between extension line and geometry
+- `CHANGE_DIM_PENSIZE`: changes pen size of dimension lines
+- `CHANGE_DIM_PLACES`: changes the number of digits shown
+- `CHANGE_DIM_TEXTS` **+**: changes font, size and style of dimension texts
+- `CHANGE_DIM_TEXT_LOCATION`: moves the number above, on or below the line
+- `CHANGE_DIM_TEXT_ORIENTATION`: turns the number (horizontal, aligned...)
+- `CHANGE_DIM_VERTEX`: reattaches an extension line to another vertex
+- `CHANGE_ELEM_INFO`: replaces an info text on elements (moves them between layers)
+- `CHANGE_ELEM_URL`: replaces part of element web addresses
+- `CHANGE_FILLET`: changes a fillet's radius
+- `CHANGE_GLOBAL_INFO`: replaces a drawing-wide info text
+- `CHANGE_GLOBAL_URL`: replaces part of the drawing-wide web address
+- `CHANGE_HATCH_ANGLE` **+**: changes a hatch's angle
+- `CHANGE_HATCH_COLOR`: changes a hatch's colour
+- `CHANGE_HATCH_DIST`: changes hatch line spacing
+- `CHANGE_HATCH_LINETYPE`: changes a hatch's line type
+- `CHANGE_HATCH_PATTERN`: changes a hatch's pattern
+- `CHANGE_HATCH_REF_PT`: changes the point hatch lines run through
+- `CHANGE_LEADER_ARROW`: changes a leader's arrow type
+- `CHANGE_LEADER_ARROW_SIZE`: changes a leader's arrow size
+- `CHANGE_LINESIZE`: changes line width of elements
+- `CHANGE_LINETYPE` **+**: changes line type of elements
+- `CHANGE_LOCALE`: switches the language settings
+- `CHANGE_PART_REF_PT`: sets a part's reference point
+- `CHANGE_PART_URL`: replaces part of part web addresses
+- `CHANGE_PENSIZE`: changes pen size of elements
+- `CHANGE_REFLINE_VERTEX`: reattaches a reference line
+- `CHANGE_TEXT`: replaces the content of texts
+- `CHANGE_TEXT_ADJUST`: changes where texts are anchored
+- `CHANGE_TEXT_ANGLE`: changes text direction
+- `CHANGE_TEXT_FILL`: filled or outline lettering
+- `CHANGE_TEXT_FONTNAME`: changes the font of texts
+- `CHANGE_TEXT_FONTNAME_2BYTE`: changes the two-byte (Asian) font
+- `CHANGE_TEXT_FRAME`: changes the frame around texts
+- `CHANGE_TEXT_LINESPACE`: changes line spacing
+- `CHANGE_TEXT_RATIO`: changes character width to height
+- `CHANGE_TEXT_SIZE`: changes character height
+- `CHANGE_TEXT_SLANT`: changes slant
+- `CHANGE_VIEWPORT_COLOR`: changes a viewport's background colour
+- `CHANGE_VIEWPORT_SIZE`: resizes the current viewport
+- `CHAR_LAYOUT`: redefines what keyboard characters produce
+- `CHECK_3D_GEO_MODIFY`: warns before geometry that came from a 3D model is changed
+- `CHECK_BREAK`: 1 if Break was pressed while ignored
+- `CHECK_DIM_DETAIL`: switch for marking dimensions in detail views
+- `CHECK_DIM_DRWSCALE`: switch for checking dimensions against drawing scale
+- `CHECK_DIM_SYMBOL`: switch for checking dimensions in symbol parts
+- `CHECK_DIM_TEXT`: switch for marking hand-edited dimension texts
+- `CHECK_ERROR`: 1 if a trapped error happened
+- `CHECK_FONT_FILLABLE`: tests whether a font's characters can be filled
+- `CHECK_WINDOW`: switch for the check of view window limits
+- `CHG LINES`: menu page for changing lines
+- `CHG TEXTS`: menu page for changing texts
+- `CHG_CENLINE`: lengthens or shortens centre lines
+- `CHG_PIXEL_COLOR`: changes colours inside a picture
+- `CHG_SYMLINE`: lengthens or shortens symmetry lines
+- `CHR`: the character with a given code
+- `CIRCLE` **+**: draws a circle
+- `CLEANUP_DIMS`: deletes dimensions that no longer mean anything
+- `CLEAN_DRAWING` **+**: removes duplicate, stacked, staggered elements and closes gaps
+- `CLEAR_INFO_NAMESPACE_REGISTRY`: forgets registered info namespaces
+- `CLEAR_KEYS`: removes all special-key definitions
+- `CLEAR_POSTFIX`: stops adding the default postfix to new dimensions
+- `CLEAR_PREFIX`: the same for the prefix
+- `CLEAR_SUBFIX`: the same for the subfix
+- `CLEAR_SUPERFIX`: the same for the superfix
+- `CLEAR_TOLERANCE`: the same for the tolerance
+- `CLIPBOARD_GLOBAL_SEL`: whether copying to the clipboard takes the whole drawing
+- `CLIPBOARD_INVERSE_BW`: swaps black and white in clipboard pictures
+- `CLIPBOARD_SIZE`: plotting size used for the clipboard
+- `CLOSE_ALL_CONNECTIONS`: closes all network connections
+- `CLOSE_CONNECTION`: closes one network connection
+- `CLOSE_FILE`: closes a file opened by a macro
+- `CL_ABS_OFFSET`: centre lines: fixed overhang beyond the circle
+- `CL_COLOR`: centre lines: default colour
+- `CL_LINETYPE`: centre lines: default line type
+- `CL_PENSIZE`: centre lines: default pen size
+- `CL_REL_OFFSET`: centre lines: overhang relative to the radius
+- `CMD_BG_COLOR`: background colour of the status line
+- `CMD_TXT_COLOR`: text colour of the status line
+- `CMP_ACCURACY`: tolerance used by = on numbers and points
+- `Color functions`: red, green, blue, hue, saturation, luminosity of a colour
+- `COLOR function`: sets the current colour of geometry and text
+- `COLOR screen menu`: menu button listing colours
+- `COLOR_LTAB`: colours a cell of a user table
+- `COMMENT`: text in { } is ignored
+- `COMPANY`: loads the company drafting standard
+- `CONFIGURE_EDITOR`: chooses and sets up the text editor
+- `CONNECT_TABLE`: connects a display table to data
+- `CONTOUR` **+**: trims crossing elements into a closed outline
+- `CONTROLZ_IS_EOF`: whether Ctrl+Z ends input files
+- `CONVERT_C_TO_B_SPLINE`: turns an old C-spline into a B-spline
+- `CONVERT_DIM_TOLERANCE`: changes an existing tolerance to another kind
+- `CONVERT_DIM_UNIT`: changes the units of existing dimensions
+- `CONVERT_SPLINE`: converts a spline to another representation
+- `CONVERT_TO_ME10_FONT`: makes an ME10 font from a TrueType font
+- `COORDINATE SYSTEM`: (topic) the input coordinate system
+- `COPILOT`: (topic) automatic constraints and help while drawing
+- `COPY_FILE`: copies a file
+- `COPY_TO_CLIPBOARD`: copies elements to the Windows clipboard
+- `COS`: cosine
+- `Create`: (topic) the create menus
+- `CREATE_DETAIL`: makes an enlarged detail view as a part
+- `CREATE_DIRECTORY`: makes a folder
+- `CREATE_LTAB`: makes a user table
+- `CREATE_SUBPART`: makes a subpart from existing elements
+- `CREATE_TERMINAL`: makes a text viewport
+- `CREATE_VIEWPORT`: makes a new viewport
+- `CS_AXIS`: redefines the X and Y axes of input
+- `CS_MIRROR`: mirrors an input axis
+- `CS_REF_PT` **+**: moves the input origin
+- `CS_ROTATE`: rotates the input axes
+- `CS_SET`: sets input origin and axis angle together
+- `CS_SYMBOL`: shows a coordinate-system marker
+- `CURRENT_DIM_TEXTS`: style of texts in new dimensions
+- `CURRENT_DIM_UNITS`: units of new dimensions
+- `CURRENT_DIRECTORY`: changes the current folder
+- `CURRENT_FONT`: font for new texts
+- `CURRENT_FONT_2BYTE`: two-byte font for new texts
+- `CURRENT_HATCH_PATTERN`: pattern for new hatches
+- `CURRENT_MENU`: chooses the screen menu
+- `CURRENT_SCREEN`: screen number in a non-interactive session
+- `CURRENT_SPOTLIGHT_ATTR`: how highlighted elements look
+- `CURRENT_TMENU`: chooses the tablet menu
+- `CURRENT_VERTEX_COLOR`: colours in which vertices are shown
+- `CURRENT_VIEWPORT`: chooses the active viewport
+- `CURSOR`: small or large (full-screen) cursor
+- `CURSOR_COORDINATES`: shows coordinates beside the cursor
+- `CUT_MIDDLE`: cuts a piece out of the middle of an element
+- `CUT_TO_CLIPBOARD`: moves elements to the clipboard
+- `C_CIRCLE` **+**: draws construction circles
+- `C_COLOR`: colour for construction geometry
+- `C_LINE` **+**: draws construction lines
+- `C_LINETYPE`: line type for construction geometry
+
+## D
+
+- `DATE`: current date and time as a string
+- `DA_DB_ADD`: dimension database: adds a part
+- `DA_DB_DELETE`: dimension database: removes an entry
+- `DA_DB_EXPORT`: dimension database: copies an entry into the drawing
+- `DA_DB_INQ`: dimension database: values for INQ
+- `DA_DB_LOAD`: loads a dimension database
+- `DA_DB_LOC_SCALE`: scale dimension positions taken from the database, on/off
+- `DA_DB_MATCH`: dimensions a part like a similar stored one
+- `DA_DB_STORE`: saves the dimension database
+- `DA_DB_UNLOAD`: unloads it
+- `DA_DB_WIN_CREATE`: opens a window showing the database
+- `DA_DB_WIN_LOC`: places that window
+- `DA_DIMENSION`: keyword of the direct dimensioning commands
+- `DA_DIM_ANGLE`: angle dimension with placement help
+- `DA_DIM_ARC`: arc length dimension with placement help
+- `DA_DIM_AUTO_LOC`: automatic placement of dimension elements
+- `DA_DIM_AUTO_STRATEGY`: strategy used by automatic placement
+- `DA_DIM_CHAIN`: chain dimensions with placement help
+- `DA_DIM_CHAMFER`: chamfer dimension with placement help
+- `DA_DIM_COORD`: coordinate dimensions with placement help
+- `DA_DIM_DATUM_LONG`: datum dimensions, long, with placement help
+- `DA_DIM_DATUM_LONG_SYM`: the same for symmetrical parts
+- `DA_DIM_DATUM_SHORT`: datum dimensions, short, with placement help
+- `DA_DIM_DELETE`: deletes dimension elements and tidies the rest
+- `DA_DIM_DIAMETER`: diameter dimension with placement help
+- `DA_DIM_DTAN`: tangential dimensions
+- `DA_DIM_GEO_SENSE`: dimensions chosen elements automatically by their shape
+- `DA_DIM_HOLE_INSERTION`: how a new dimension fills a gap among others
+- `DA_DIM_INCLINE`: turns a horizontal or vertical dimension into an inclined one
+- `DA_DIM_INSERT`: inserts a further point into a chain or datum dimension
+- `DA_DIM_LINE`: linear dimension with placement help
+- `DA_DIM_LINE_SYM`: the same for symmetrical parts
+- `DA_DIM_PD_SCAN`: dimensions elements from their parametric constraints
+- `DA_DIM_RADIUS`: radius dimension with placement help
+- `DA_DIM_SHORT_SPACE`: dimension line length when space is tight
+- `DA_FILTER_ACTIVATE`: dimension selection filter on/off
+- `DA_FILTER_ADD`: adds a rule to the filter
+- `DA_FILTER_CLEAR_GEOTYPES`: removes geometry-type rules
+- `DA_FILTER_CLEAR_LINETYPES`: removes line-type rules
+- `DA_FILTER_DEL_COLOR`: removes colour rules
+- `DA_FILTER_DEL_LINESIZE`: removes line-width rules
+- `DA_FILTER_DEL_ORIENT`: removes orientation rules
+- `DA_FILTER_DEL_PENSIZE`: removes pen-size rules
+- `DA_FILTER_INQ`: filter values for INQ
+- `DA_FILTER_REFRESH_LINESIZE`: refreshes the list of line widths
+- `DA_FILTER_REFRESH_ORIENT`: refreshes the list of orientations
+- `DA_FILTER_REFRESH_PENSIZE`: refreshes the list of pen sizes
+- `DA_FILTER_SET_NAME`: names the filter
+- `DA_FILTER_STORE`: saves the filter
+- `DA_MOVE_DIMENSION`: moves dimensions and rearranges neighbours
+- `DA_NULL`: does nothing
+- `DA_STYLE_APPLY`: applies the current dimension style to dimensions
+- `DA_STYLE_DEFER_UPDATE`: holds back updates of the style window
+- `DA_STYLE_ENABLE_UPDATE`: allows them again
+- `DA_STYLE_GET`: takes the style of an existing dimension
+- `DA_STYLE_INQ`: style values for INQ
+- `DA_STYLE_TYPE`: geometry shown in the style window
+- `DA_STYLE_UPDATE`: redraws the style window
+- `DA_STYLE_WIN_CREATE`: opens the dimension style window
+- `DA_STYLE_WIN_LOC`: places it
+- `DA_STYLE_WIN_RAISE`: brings it to the front
+- `DA_WRITE_DIM_SETTINGS_MACRO`: writes the dimension settings as a macro
+- `DB MATCH`: menu button for database matching
+- `DB_STORE_LAYOUT`: writes revision and layout data when storing to a database
+- `DDE_ADD_TOPIC`: Windows DDE: offers a new topic
+- `DDE_CLOSE`: ends a DDE conversation
+- `DDE_ENABLE`: lets ME10 act as a DDE server
+- `DDE_EXECUTE`: sends a command to another program
+- `DDE_INITIATE`: starts a DDE conversation
+- `DDE_REMOVE_TOPIC`: withdraws a topic
+- `DDE_REQUEST`: reads a value from another program
+- `DDE_SEND_ACK`: sends an acknowledgement
+- `DDE_WITHHOLD_ACK`: holds the acknowledgement back
+- `DEFINE` **+**: defines a macro, up to END_DEFINE
+- `DEFINE_CATALOG`: sets what a catalogue listing prints
+- `DEFINE_FONT`: makes a new text font
+- `DEFINE_KEY`: assigns text to a function or special key
+- `DEFINE_MOUSE_KEY`: assigns text to a mouse button
+- `DELETE` **+**: deletes elements
+- `DELETE screen`: menu button for deleting
+- `DELETE_CURRENT_INFO`: clears the current info texts
+- `DELETE_CURRENT_INFO_NAMESPACE`: clears current info texts of one namespace
+- `DELETE_CURRENT_URL`: clears the current web address
+- `DELETE_DIM_POSTFIX`: removes the postfix from dimensions
+- `DELETE_DIM_PREFIX`: removes the prefix
+- `DELETE_DIM_SUBFIX`: removes the subfix
+- `DELETE_DIM_SUPERFIX`: removes the superfix
+- `DELETE_DIM_TOLERANCE`: removes the tolerance
+- `DELETE_ELEM_INFO`: removes info texts from elements
+- `DELETE_ELEM_URL`: removes web addresses from elements
+- `DELETE_FONT`: removes a font
+- `DELETE_HATCH`: deletes a hatch
+- `DELETE_INV_RTL`: deletes invisible reference lines
+- `DELETE_LABEL`: removes generated labels
+- `DELETE_LOGFILES_ALL`: deletes all translator log files
+- `DELETE_LOGFILE_LAST_SHOWN`: deletes the log file shown last
+- `DELETE_LTAB`: deletes a user table
+- `DELETE_LTAB_ROW`: deletes a row of a table
+- `DELETE_MACRO`: forgets a macro, or all of them
+- `DELETE_MENU`: removes a screen menu
+- `DELETE_OLE`: deletes embedded OLE objects
+- `DELETE_PART_URL`: removes a part's web address
+- `DELETE_PIXMAP`: deletes pictures
+- `DELETE_SELECTED_LOGFILES_DL`: deletes chosen log files
+- `DELETE_TABLE`: deletes a named table
+- `DELETE_TERMINAL`: removes a text viewport
+- `DELETE_TMENU`: removes a tablet menu
+- `DELETE_VIEWPORT`: removes a viewport
+- `DGETTEXT`: translated text from a given domain
+- `DIMENSION`: (topic) overview of dimensioning
+- `Dimension Standard`: menu button choosing the standard
+- `Dimensioning Options`: (topic) options of the dimension menus
+- `DIM_ALIGN`: aligns lower tolerance under the upper
+- `DIM_ANGLE` **+**: angle dimension
+- `DIM_ARC` **+**: arc length dimension
+- `DIM_BREAK_RESTORE`: whether broken dimension lines are restored
+- `DIM_BROKEN`: break the dimension line when the text does not fit
+- `DIM_CATCH_LINES`: allow dimensioning from lines as well as points
+- `DIM_CATCH_RANGE`: catch range while dimensioning
+- `DIM_CHAIN` **+**: chain dimensions
+- `DIM_CHAMFER` **+**: chamfer dimension
+- `DIM_CHAMFER_POSTFIX`: default text after chamfer dimensions
+- `DIM_CHAMFER_PREFIX`: default text before chamfer dimensions
+- `DIM_COLOR`: colour of dimension and extension lines
+- `DIM_COORD` **+**: coordinate dimensions
+- `DIM_CURSOR_POSITION`: which part of the text follows the cursor
+- `DIM_DATUM_LONG` **+**: stacked datum dimensions
+- `DIM_DATUM_LONG_SYM`: the same for symmetrical parts
+- `DIM_DATUM_SHORT`: datum dimensions on one line
+- `DIM_DATUM_STEP`: spacing of stacked datum dimensions
+- `DIM_DIAMETER` **+**: diameter dimension
+- `DIM_DIA_ARC_BOTH_ARROWS`: two arrows on diameter dimensions of arcs
+- `DIM_EXTENSION_LENGTH`: how far extension lines run past the dimension line
+- `DIM_FORMAT`: number format and units shown
+- `DIM_FRAME`: frame around new dimension texts
+- `DIM_LINE` **+**: linear dimension: horizontal, vertical, parallel...
+- `DIM_LINE_SYM`: linear dimension for symmetrical parts
+- `DIM_MIN_SPACE`: smallest space before arrows move outside
+- `DIM_OFFSET_LINE`: default dimension line offset
+- `DIM_OFFSET_POINT`: default gap between geometry and extension line
+- `DIM_PENSIZE`: pen size of dimension lines
+- `DIM_POSTFIX`: default text after the number
+- `DIM_PREFIX`: default text before the number
+- `DIM_RADIUS` **+**: radius dimension
+- `DIM_SELECT_BY_TEXTBOX`: whether box selection goes by the text's box
+- `DIM_STAGGER_RESTORE`: whether staggered extension lines are restored
+- `DIM_SUBFIX`: default text below the number
+- `DIM_SUPERFIX`: default text above the number
+- `DIM_TAN`: tangential dimension between circles
+- `DIM_TEXT_FRAME_COLOR_MODE`: whether text frames follow the text colour
+- `DIM_TEXT_GAP`: gap between text and dimension line
+- `DIM_TEXT_LOCATION`: text above, on or below the line
+- `DIM_TEXT_ORIENTATION`: text horizontal or along the line
+- `DIM_TEXT_SPACE`: space between main and secondary text
+- `DIM_TOLERANCE`: kind of tolerance for new dimensions
+- `DIM_UNDERLINE_EDITED`: underline texts edited by hand
+- `DIM_UPDATE`: updating of dimensions after loading a drawing
+- `DIN`: loads the DIN drafting standard
+- `DIRECT`: angle dimension option: the angle picked
+- `DIRECT DIMENSIONING OPTIONS`: (topic)
+- `DISPLAY`: evaluates an expression and shows the result
+- `DISPLAY_ERROR`: shows a result in an error box
+- `DISPLAY_LAST_SHOWN_LOGFILE`: shows the last log file again
+- `DISPLAY_LIST`: faster redraw by display list, on/off
+- `DISPLAY_LOGFILE_ALL_LIST_OFF`: closes the log file list (all)
+- `DISPLAY_LOGFILE_DEL_LIST_OFF`: closes the delete list of log files
+- `DISPLAY_LOGFILE_LIST_OFF`: closes the log file list
+- `DISPLAY_NO_WAIT`: shows a result without waiting
+- `DISPLAY_SUBMENUS_OFF`: closes submenus
+- `DIV`: whole part of a division
+- `DOT_GRID` **+**: dot grid on/off
+- `DOWNLOAD`: copies a file from the HP-UX file system
+- `DRAWING SELECTION`: (topic)
+- `DRAWING_SCALE`: sets the drawing scale
+- `DRAW_CURR_PART_ON_TOP`: draw the active part over the others
+- `Dynamic Data Exchange (DDE)`: (topic) linking with other Windows programs
+
+## E
+
+- `ECHO`: writes what is processed to a file
+- `EDITOR`: (topic) the built-in text editor
+- `EDIT_CURRENT_INFO`: edits the current info texts in the editor
+- `EDIT_CURRENT_INFO_NAMESPACE`: the same for one namespace
+- `EDIT_CURRENT_URL`: edits the current web address
+- `EDIT_DIM_POSTFIX`: edits a dimension's postfix
+- `EDIT_DIM_PREFIX`: edits a dimension's prefix
+- `EDIT_DIM_SUBFIX`: edits a dimension's subfix
+- `EDIT_DIM_SUPERFIX`: edits a dimension's superfix
+- `EDIT_DIM_TEXT`: edits a dimension's number by hand
+- `EDIT_DIM_TOLERANCE`: edits a dimension's tolerance
+- `EDIT_ELEM_INFO`: edits the info texts of an element
+- `EDIT_ELEM_URL`: edits an element's web address
+- `EDIT_ENVIRONMENT`: edits the current settings as a command list
+- `EDIT_FILE`: edits a text file
+- `EDIT_MACRO`: edits a macro, or all macros
+- `EDIT_OLE`: moves, scales or orders embedded OLE objects
+- `EDIT_PART` **+**: makes another part active
+- `EDIT_PART_URL`: edits part web addresses
+- `EDIT_PIXMAP`: moves, rotates, scales, orders pictures
+- `EDIT_PORT`: chooses the viewport the editor uses
+- `EDIT_TEXT`: edits a text in the editor or on the drawing
+- `Ellipse` **+**: the ellipse macros (they draw splines)
+- `ENABLE_BREAK`: restores normal Break handling
+- `END` **+**: ends the current command
+- `END_PART`: back to the parent part
+- `ENTER`: evaluates an expression and puts the result on the input line
+- `ENTER_DIRECTORY`: asks for a folder
+- `ENTER_FILE_SELECTOR_ALL`: file selector with all files
+- `ENTER_FILE_SELECTOR_WILDCARD`: file selector with a pattern
+- `ENTER_LOGFILE_DIRECTORY`: asks for the log file folder
+- `ENTER_LOGFILE_USER_ID`: asks for the user of log files
+- `ENTER_NUMBER_OF_PLOTS`: asks how many plots
+- `EQUIDISTANCE` **+**: draws an offset contour
+- `ERROR_LOG`: log of warnings and errors
+- `ERROR_STR`: the first error message since the trap was set
+- `EXECUTE_STRING`: runs a string as commands
+- `EXIT` **+**: leaves the program (confirm)
+- `EXOR`: exclusive or
+- `EXP`: e to the power
+- `EXPRESSIONS`: (topic) how expressions are written
+
+## F
+
+- `FALSE`: the value 0
+- `FBROWSER`: file browser for macros
+- `FBROWSER_ICON`: icons for file types in the browser
+- `Fe_convert_space`: font editor: converts the space character
+- `Fe_create_2_byte_font`: font editor: new two-byte font
+- `Fe_create_arc`: font editor: draws an arc
+- `Fe_create_circle`: font editor: draws a circle
+- `Fe_create_font`: font editor: new font
+- `Fe_create_line`: font editor: draws a line
+- `Fe_create_point`: font editor: draws a point
+- `Fe_create_polygon`: font editor: draws a polygon
+- `Fe_create_rectangle`: font editor: draws a rectangle
+- `Fe_edit_char`: font editor: opens a character for editing
+- `Fe_load_me_font`: font editor: loads a font file
+- `Fe_new_font_name`: font editor: names the font
+- `Fe_new_uhw`: font editor: redefines height and width
+- `Fe_show_char`: font editor: shows a character
+- `Fe_show_font`: font editor: shows the whole font
+- `Fe_store_me_font`: font editor: stores the font
+- `Fe_updt_char`: font editor: puts the edited character back
+- `FILE`: (topic) files
+- `FILE NAME`: (topic) how file names are written
+- `FILES PRODUCED AUTOMATICALLY`: (topic) files the program writes by itself
+- `FILLET` **+**: rounds a corner with a given radius
+- `FILTER`: menu button for selection filters
+- `FOLLOW`: cursor following on/off
+- `FONT_EDITOR`: (topic) the font editor
+- `FORMAT_MESSAGE`: builds a string from a pattern and values
+- `FRACT`: fractional part of a number
+
+## G
+
+- `GATHER` **+**: brings elements into the active part
+- `GATHER_DIM`: brings dimensions into the active part
+- `GEOM TYPE`: menu button for geometry types
+- `GETENV`: value of an environment variable
+- `GET_ELEM_INFO`: takes an element's info texts as current
+- `GET_PID`: process number of the program
+- `GET_PROPERTIES`: takes an element's colour, line type etc. as current
+- `GETTEXT`: translated text
+- `GET_TYPE`: type of a value
+- `GOBACK_TO_LOGFILE_LIST_DHLC`: back to the log file list
+- `GRID_FACTOR` **+**: grid spacing
+
+## H
+
+- `HATCH` **+**: hatches a face
+- `HATCH_ANGLE` **+**: angle of new hatches
+- `HATCH_COLOR (OLD)`: old way of setting the hatch colour
+- `HATCH_DIST` **+**: line spacing of new hatches
+- `HATCH_LINETYPE (OLD)`: old way of setting the hatch line type
+- `HATCH_REF_PT`: reference point of new hatches
+- `HELP`: shows the help page of a command
+- `HIDDEN-2D-CAPABILITIES`: (topic) the 2D hidden-line module
+- `HIDE_PART`: hides parts
+- `HIGHLIGHT_LTAB`: highlights a cell of a table
+- `HL_CHANGE_COLOR`: colour of all hidden lines
+- `HL_CHANGE_LTYPE`: line type of all hidden lines
+- `HL_CHANGE_PENSIZE`: pen size of all hidden lines
+- `HL_DEFAULT_FACE_COLOR`: default colour of covering faces
+- `HL_DELETE_FACE`: deletes covering faces
+- `HL_GENERATE_FACE`: defines a covering face
+- `HL_GENERATE_HIDDEN`: computes and draws the hidden lines
+- `HL_GEN_ALL_PART`: gives a whole part a height and faces
+- `HL_INQ_CURR_Z_VALUE`: the current height value
+- `HL_INQ_FACE_COLOR`: a face's colour
+- `HL_INQ_LOAD_VALUE`: how loaded parts get heights
+- `HL_INQ_RELATION_OFFSET`: the current height offset
+- `HL_INQ_Z_VALUE`: height of an element or part
+- `HL_REDRAW_MODE`: normal or hidden-line display
+- `HL_SET_COLOR`: colour of hidden lines
+- `HL_SET_CURR_Z_VALUE`: height for what comes next
+- `HL_SET_FACE_COLOR`: background colour of faces
+- `HL_SET_KEEP_COLOR`: keep element colours in hidden lines
+- `HL_SET_LINETYPE`: line type of hidden lines
+- `HL_SET_LOAD_VALUE`: height given to loaded parts
+- `HL_SET_PENSIZE`: pen size of hidden lines
+- `HL_SET_RELATION_OFFSET`: height offset between related parts
+- `HL_SET_Z_VALUE`: gives elements or shared parts a height
+- `HL_SHOW_HIDDEN`: shows or hides the computed hidden lines
+- `HL_VISUALIZE`: shows what lies at a given height
+- `HP OPENSPOOL`: (topic) HP print spooler
+- `Hyperbola` **+**: the hyperbola macros
+
+## I
+
+- `ICONIFY_WINDOW`: minimises the window
+- `IF ... ELSE_IF ... ELSE ... END_IF`: conditional in macros
+- `IGNORE_BREAK`: makes a macro ignore Break
+- `INFO`: the info text of an element
+- `Infotext namespaces`: (topic) keeping info texts of applications apart
+- `Infotext namespace specification`: (topic) how to name a namespace
+- `Infotexts`: (topic) invisible texts attached to elements
+- `INIT_PART` **+**: new empty part under Top
+- `INIT_SUBPART` **+**: new empty part inside the active one
+- `INPUT` **+**: runs commands from a file
+- `INQ`: reads a value from the last inquiry
+- `INQ_ELEM`: inquires an element's data
+- `INQ_ENV`: inquires a setting
+- `INQ_MENU`: inquires screen menu data
+- `INQ_NEXT_ELEM`: next element of a selection
+- `INQ_PART`: inquires a part's data
+- `INQ_PIX`: inquires a picture's data
+- `INQ_SELECTED_ELEM`: data of selected elements
+- `INQ_TABLE`: inquires a display table
+- `INQ_TOOLBAR`: inquires a toolbar
+- `INQ_TOOLBAR_ITEM`: inquires a toolbar item
+- `INQ_TOOLBAR_LAYOUT`: inquires the toolbar layout
+- `INSERT_LTAB_ROW`: inserts a row in a user table
+- `INSERT_OLE`: embeds an OLE object
+- `INT`: largest whole number not above
+- `ISO`: loads the ISO drafting standard
+- `ISOMETRIC`: builds an isometric view from three views
+
+## J
+
+- `JIS`: loads the JIS drafting standard
+
+## K
+
+- `KEEP_CORNER`: whether fillet and chamfer keep the corner lines
+- `KNOB_BOX`: hardware knob box (UNIX)
+- `KNOB_BOX_FACTOR`: sensitivity of the knobs
+
+## L
+
+- `LABEL`: makes labels for selected elements
+- `LAST_POSTFIX`: reuses the last postfix
+- `LAST_PREFIX`: reuses the last prefix
+- `LAST_SUBFIX`: reuses the last subfix
+- `LAST_SUPERFIX`: reuses the last superfix
+- `Last_table`: shows the previous table
+- `LAST_TOLERANCE`: reuses the last tolerance
+- `LAST_WINDOW`: previous view
+- `LEADER_ARROW`: arrow type of new leaders
+- `LEADER_LINE` **+**: draws a leader
+- `LEN`: length of a string or vector
+- `LET` **+**: assigns a value to a macro name
+- `LG`: base-10 logarithm
+- `LICENSE_CHECK_TIME`: how often the licence is checked
+- `LICENSE_HOLD_TIME`: how long a module licence is held
+- `LICENSE_SERVER`: chooses the licence server
+- `LINE` **+**: draws lines
+- `LINE SLOPE`: menu button for line directions
+- `LINEPATTERN`: defines line patterns
+- `LINESIZE`: line width of new elements
+- `LINESIZE SCREEN`: menu button for line widths
+- `LINETYPE`: menu button for line types
+- `LINETYPE (OLD)`: old way of setting the line type
+- `LINE_GRID`: line grid on/off
+- `LIST_FONTS`: lists the fonts
+- `LIST_GLOBAL_INFO`: lists drawing-wide info texts
+- `LIST_GLOBAL_INFO_NAMESPACE`: the same for one namespace
+- `LIST_MACRO_NAMES`: lists all macros
+- `LN`: natural logarithm
+- `LOAD` **+**: loads a drawing or part file
+- `LOAD SCREEN`: menu page for loading
+- `LOAD_FONT`: loads fonts from a file
+- `LOAD_HPGL`: loads an HPGL/2 plot as drawing
+- `LOAD_MACRO`: loads macros from a file
+- `LOAD_MODULE`: switches on an add-on module
+- `LOGFILE LIST TO DELETE`: list of log files to delete
+- `LOGFILE LIST TO REVIEW`: list of log files to view
+- `LOOP ... EXIT_IF ... END_LOOP`: loop with a test in the middle
+- `LOWER_WINDOW`: puts the window behind others
+- `LTAB_COLUMNS`: number of columns of a table
+- `LTAB_ROWS`: number of rows of a table
+- `LTAB_TITLES`: number of title rows
+- `LWC`: lower-case copy of a string
+
+## M
+
+- `M_REDO` **+**: redoes undone steps
+- `M_UNDO` **+**: undoes several steps
+- `MAKE_TMP_NAME`: an unused temporary file name
+- `MAPPING OPTIONS IN MODIFY AND STRETCH`: (topic) move, rotate, mirror, scale
+- `MATCH`: pattern match of strings
+- `MAX_FEEDBACK`: limit of the drag preview
+- `MEASURE_ANGLE` **+**: angle between two lines
+- `MEASURE_AREA` **+**: area inside a curved element
+- `MEASURE_COORDINATE` **+**: coordinates of a point
+- `MEASURE_DISTANCE` **+**: distance between two points
+- `MEASURE_LENGTH` **+**: length of an element
+- `MEASURE_RADIUS` **+**: radius of an arc or circle
+- `MEDIR`: the program's installation folder variable
+- `ME_HOME_DIRECTORY`: ME10's home folder
+- `MEMORY`: (topic) running out of memory
+- `MENU`: defines screen menu buttons
+- `MENU 1`: first dimensioning menu page
+- `MENU 2`: second dimensioning menu page
+- `MENU 3`: third dimensioning menu page
+- `MENU_LAYOUT`: shape and place of menus
+- `MENU_STATUS`: enables, highlights or greys menu buttons
+- `MERGE` **+**: joins two elements into one
+- `Meview_reset`: resets the viewer version's defaults
+- `MIRR`: a point mirrored in an axis
+- `MIRROR`: mirror transformation in MODIFY
+- `MOD`: remainder of a division
+- `MODIFY` **+**: moves, rotates, mirrors, scales, copies elements
+- `MODIFY  SCREEN`: menu page for modifying
+- `MODIFY_DIM_LINES`: breaks or joins dimension and extension lines
+- `MOVE`: move transformation in MODIFY
+- `MOVE_DIMENSION`: moves a dimension or its text
+- `MOVE_DIM_HIDDEN_ZERO_POINT`: moves the hidden zero point of a dimension
+- `MOVE_TABLE`: moves a table on the screen
+- `MOVE_VIEW`: moves a view
+- `Move_view_horizontal`: moves a view horizontally, keeping projection
+- `Move_view_vertical`: moves a view vertically
+- `MUSTREAD_PLOTDEFS`: forces the pen definitions to be read again
+
+## N
+
+- `NAME`: (topic) rules for names
+- `NEW_SCREEN`: redraws the whole screen
+- `NOT`: logical not; also inverts a selection
+- `NOT  SCREEN`: menu button NOT
+- `NUM`: character code of the first character
+- `NUMBER`: (topic) how numbers are written
+- `NUMERICAL FIELD`: (topic) menu number fields
+
+## O
+
+- `OFFSET`: qualifier of the create menu
+- `OLD`: (topic) keywords kept for old files
+- `OLE_LIST`: lists embedded objects
+- `ON_ERROR`: commands to run when an error happens
+- `OPEN_INFILE`: opens a file for reading (UNIX)
+- `OPEN_OUTFILE`: opens a file for writing
+- `OR`: logical or
+- `ORIGIN`: shows the origin symbol
+- `OUTPUT DESTINATIONS`: (topic) where output can go
+- `OUTPUT SPECIFICATION`: (topic) SCREEN, file, DEL_OLD, APPEND
+- `OUTPUT_STRING`: soft keys in command-line use
+- `OVERDRAW` **+**: draws lines and arcs over construction geometry
+
+## P
+
+- `Parabola` **+**: the parabola macros
+- `PARAMETER NAME` **+**: (topic) names of parametric values
+- `PARAMETRIC DESIGN`: (topic) parametric design module
+- `PART NAME`: (topic) how parts are named
+- `Parts`: (topic) introduction to parts
+- `Parts menu`: (topic) the parts menu
+- `PARTS_LIST` **+**: writes the list or tree of parts
+- `PARTS_LIST_FORMAT`: layout of that list
+- `PART_DRW_SCALE` **+**: drawing scale of parts
+- `PART_DRW_SCALE_REF`: point the part scaling starts from
+- `PART_ICON`: collapses or opens a branch of the part tree
+- `PART_NUMBER_OFFSET`: numbering offset for loaded subparts
+- `PASTE_FROM_CLIPBOARD`: pastes from the clipboard
+- `PB_HIGHLIGHT`: highlighting in the part browser
+- `PD_AUTO_ANGLE_TOLERANCE`: parametrics: angle tolerance
+- `PD_AUTO_SAME_DISTANCE_TOLERANCE`: parametrics: equal-distance tolerance
+- `PD_AUTO_SYMMETRY_COLOR`: parametrics: colour of lines treated as symmetry lines
+- `PD_AUTO_SYMMETRY_LINE`: parametrics: detect symmetry lines on/off
+- `PD_AUTO_SYMMETRY_LINETYPE`: parametrics: line type of symmetry lines
+- `PD_AUTO_TANGENT_TOLERANCE`: parametrics: tangency tolerance
+- `PD_AUTO_ZERO_DISTANCE_TOLERANCE`: parametrics: zero-distance tolerance
+- `PD_DEFAULT_DIM_COLOR`: colour of parametric dimensions
+- `PD_DEFAULT_DIM_TEXT_SIZE`: text height of parametric dimensions
+- `PD_FIX`: adds a constraint
+- `PD_FREE`: removes constraints
+- `PD_HIDE_DIMENSIONS`: hides parametric dimensions
+- `PD_INFO_CONSTRAINT`: highlights what a constraint refers to
+- `PD_INFO_ELEMENT`: says how an element is determined
+- `PD_MAKE_DIMENSIONS`: shows parametric dimensions
+- `PD_MODIFY_DIMENSION`: gives a parametric dimension a new value
+- `PD_NEW_C_LINE_COLOR`: colour of generated construction lines
+- `PD_NEW_C_LINE_LINETYPE`: their line type
+- `PD_NEW_C_LINE_VISIBILITY`: whether they show
+- `PD_NEW_POINT_COLOR`: colour of generated points
+- `PD_NEW_POINT_LINETYPE`: their line type
+- `PD_NEW_POINT_VISIBILITY`: whether they show
+- `PD_PARAM_ADD`: adds a named parameter
+- `PD_PARAM_FIX`: sets a parameter's value or formula
+- `PD_PARAM_INQ`: reads a parameter
+- `PD_PARAM_REMOVE`: removes a parameter
+- `PD_PARAM_SAVE`: saves parameters as a macro
+- `PD_PARAM_SHOW`: shows constraints using a parameter
+- `PD_PREVIEW_COLOR`: colour of the solution preview
+- `PD_RESOLVE`: generates constraints or solves the zone
+- `PD_RESOLVE_MERGE_TOLERANCE`: when solving merges points
+- `PD_RIGID_ADD`: defines a rigid group
+- `PD_RIGID_REFRESH_TABLE`: updates the rigid-group table
+- `PD_RIGID_REMOVE`: removes members of a rigid group
+- `PD_RIGID_SHOW`: highlights a rigid group
+- `PD_SHOW`: shows constraints
+- `PD_SHOW_CLEAR`: hides constraints
+- `PD_SHOW_COLOR`: colour of constraint marks
+- `PD_SHOW_LABEL_SIZE`: size of constraint labels
+- `PD_SHOW_MOVE_TEXT`: moves constraint labels
+- `PD_SHOW_USE_POSTFIX`: show postfixes in constraint labels
+- `PD_USE_DIMENSION`: turns a parametric dimension into a drafting one
+- `PD_ZONE_ADD`: adds elements to the modify zone
+- `PD_ZONE_REMOVE`: takes them out
+- `PD_ZONE_SHOW`: highlights the zone
+- `PENSIZE`: pen size of new elements
+- `PENSIZE  SCREEN`: menu button for pen sizes
+- `PERMANENT_KNOBBOX`: keeps the knob box active
+- `PI`: 3.14159...
+- `PICK_VP_PNT`: imitates a pick in a given viewport
+- `PIXMAP_EDITOR`: opens the pixmap browser
+- `PIXMAP_LIST`: lists loaded pictures
+- `PLOT` **+**: plots the drawing
+- `PLOT Configuration menu`: (topic) plot configuration menu
+- `PLOT MENUS`: (topic) the plot menus
+- `PLOT Settings menu`: (topic) plot settings menu
+- `PLOTTER_TYPE`: chooses or adds a plotter type
+- `PLOT_AUTO_ROTATE`: turns the plot to suit the paper
+- `PLOT_CENTER`: centres the plot on the paper
+- `PLOT_DESTINATION` **+**: file or queue the plot goes to
+- `PLOT_FORMAT`: size of the plotting area
+- `PLOT_IMAGE_QUALITY`: colour depth and quality of pictures in plots
+- `PLOT_LINETYPE_LENGTH`: dash lengths on paper
+- `PLOT_PEN_TABLE (OLD)`: old mapping of line colours to pens
+- `PLOT_SCALE`: plot scale factor
+- `PLOT_STOP_ON_ERROR`: whether plotting stops at errors
+- `PLOT_TRANSFORMATION`: maps colour, width, type to pens
+- `PLOT_VIEWPORT`: places the plot viewport
+- `PNT_RA`: point from length and angle
+- `PNT_XY` **+**: point from x and y
+- `PNT_XYS`: point from x, with y from another source
+- `PNT_XYZ`: 3D point
+- `POINT` **+**: draws points
+- `POINT TOKEN`: (topic) how points are written
+- `POLYELEM`: joins elements into a polyline element
+- `POP_DOWN_LTAB`: hides a table
+- `POP_UP_LTAB`: shows a table
+- `POS`: position of a substring
+- `PRE_VIEW`: preview while drawing on/off
+- `PRESELECT`: select elements before choosing the command
+- `PRINT_TABLE`: prints a table
+- `PROBLEM`: (topic) common problems and remedies
+- `PROCESS Control menu`: (topic) process control
+- `PRP`: creates projected reference points
+- `PRP_ATTR`: defaults of projected reference points
+- `PRP_CHANGE_ATTR`: changes existing ones
+- `PROMPT_LIST`: keeps a list of past prompts
+- `PRT_EDITOR`: opens the part structure browser
+- `PUNCH_HOLE`: cuts a hole into an existing hatch
+- `PURGE_FILE`: deletes files (confirm)
+- `PUT_PROPERTIES`: gives elements the current properties
+
+## Q
+
+- `QUALIFIERS`: (topic) words kept for compatibility
+
+## R
+
+- `RAISE_WINDOW`: brings the window to the front
+- `RC_ACCURACY`: revision check: tolerance
+- `RC_CHECK`: revision check: compares two parts
+- `Rc_clean_up`: removes comparison results
+- `RC_CMP_DIMLINES`: whether dimension lines are compared
+- `RC_comp macro`: compares the two loaded revisions
+- `RC_Load macro`: loads original and revision
+- `Rc_show_diff`: shows the differences found
+- `RC_UPD_COLOR_AND_MENU`: refreshes colours and menu of revision check
+- `RC_VIEW`: shows original, revision or both
+- `READ` **+**: asks the user for a value in a macro
+- `READ_FILE`: reads a line from an open file
+- `READ_LTAB`: reads a table cell
+- `RECALL_BUFFER`: keeps past input lines for recall
+- `RECALL_WINDOW`: returns to a stored view
+- `REDRAW`: redraws the viewport
+- `REDRAW_MODE`: draw parts as boxes to redraw faster
+- `REDRAW_USE_DOUBLE_BUFFER`: flicker-free redraw
+- `REFLINE` **+**: draws a reference line from a text to an element
+- `REGISTER_INFO_NAMESPACE`: assigns old info texts to a namespace
+- `REG_QUERY_TYPE_KEY`: type of a Windows registry value
+- `REG_QUERY_VALUE_EX`: reads a Windows registry value
+- `REJECT_CONNECTIONS`: refuses network connections
+- `RENAME_PART` **+**: renames the active part
+- `RENOVATE`: restores viewport contents
+- `REPEAT ... UNTIL`: loop with the test at the end
+- `REQUEST_PRINT_SETUP`: whether the printer dialog appears before printing
+- `RESET`: menu button that clears selection settings
+- `RESET_PART_NUMBER`: renumbers parts
+- `RESET_SYSTEM`: clears title and state for a new drawing
+- `REVISION CHECKING CAPABILITIES`: (topic) revision checking
+- `RND`: random number
+- `ROT`: a point rotated about the origin
+- `ROTATE`: rotate transformation in MODIFY
+- `ROTATE_DIM_TEXT`: turns a dimension text
+- `Rotate_view`: rotates a view
+- `ROUND`: rounds to the nearest whole number
+- `RPT`: a string repeated
+- `RTL_COLOR`: reference lines: colour
+- `RTL_DST_GAP`: reference lines: gap at the target
+- `RTL_LINETYPE`: reference lines: line type
+- `RTL_OFFSET`: reference lines: length of the horizontal stub
+- `RTL_OLD_BEHAVIOUR`: reference lines: old behaviour
+- `RTL_PENSIZE`: reference lines: pen size
+- `RTL_SRC_GAP`: reference lines: gap at the text
+- `RULER` **+**: ruler on/off
+- `RUN`: starts an external program
+- `RUN_TERMINAL`: restarts a program terminal viewport
+
+## S
+
+- `SAVE`: saves the drawing (older form of STORE)
+- `SAVE_ENVIRONMENT`: writes current settings as commands
+- `SAVE_FONT`: writes fonts to a file
+- `SAVE_LTAB`: writes a user table
+- `SAVE_MACRO` **+**: writes macros to a file
+- `SAVE_MENU`: writes the screen menu definition
+- `SAVE_TABLE`: writes a display table
+- `SAVE_TMENU`: writes the tablet menu definition
+- `SAVE_VIEWPORT`: writes the viewport definitions
+- `SCALE`: scale transformation in MODIFY
+- `Scale_view`: scales a view
+- `SCREEN_MAPPING`: maps a tablet to the screen
+- `SCREEN_TRANSFORMATION`: colour and line mapping for screen display
+- `SCROLL_LTAB`: scrolls a table
+- `SEARCH`: folders searched for files
+- `SECURE_LTAB`: write-protects a user table
+- `SECURE_MACRO`: hides and protects macros
+- `SECURE_TABLE`: protects a display table
+- `SELECT`: starts an explicit selection
+- `SELECTION FILTER COLOR TABLE`: (table) selection filter by colour
+- `SELECTION FILTER LINESIZE TABLE`: (table) filter by line width
+- `SELECTION FILTER ORIENTATION TABLE`: (table) filter by orientation
+- `SELECTION FILTER PENSIZE TABLE`: (table) filter by pen size
+- `SELECT_DIM_ARROW`: arrow used in new dimensions
+- `SELECT_DRAWINGS_ALL`: database: selects all drawings
+- `SELECT_DRAWINGS_RESET_DS`: database: clears the selection
+- `SELECT_FROM_LTAB`: picks rows from a user table
+- `SELECT_LOGFILE_FOR_DELETE`: chooses a log file to delete
+- `SET LINES`: menu page for line settings
+- `SET_FILE_NAME`: sets the drawing's file name
+- `SET TEXTS`: menu page for text settings
+- `SET_TITLE`: sets the window caption
+- `SETUP`: (menu) setup functions
+- `SET_LOGFILE_DETAIL_DL`: chooses the log file detail
+- `SET_SHOW_C_GEO_DS`: database view: show construction geometry
+- `SET_SHOW_DIM_DS`: database view: show dimensions
+- `SET_SHOW_HATCH_DS`: database view: show hatching
+- `SET_SHOW_TEXT_DS`: database view: show text
+- `SGN`: sign of a number
+- `SHARE_PART` **+**: makes a part shared
+- `SHOW` **+**: turns the display of element kinds on or off
+- `SHOW_CPOLY`: shows spline control polygons
+- `SHOW_INV_RTL`: shows invisible reference lines
+- `SHOW_LOGFILE_ON_SCREEN`: displays a log file
+- `Show menu`: (topic) the show menu
+- `SHOW_PART`: shows parts, or boxed ones
+- `SHOW_TABLE`: shows or removes a display table
+- `SIMILAR`: similarity transformation in MODIFY
+- `SIN`: sine
+- `SL_COLOR`: symmetry lines: colour
+- `SL_LINETYPE`: symmetry lines: line type
+- `SL_OFFSET`: symmetry lines: overhang
+- `SL_PENSIZE`: symmetry lines: pen size
+- `SMASH_POLY`: splits a polyline or polygon into single elements
+- `SMASH_SUBPART` **+**: dissolves a subpart into the active part
+- `SNID`: product and serial number (UNIX)
+- `SORT_LTAB`: sorts a user table
+- `SPLINE` **+**: draws a cubic C-spline
+- `SPLINE_CONVERSION`: convert old splines to B-splines on loading
+- `SPLIT` **+**: cuts elements in two
+- `SPLITTING`: automatic splitting and merging on/off
+- `SPOTLIGHT`: dims everything outside the active part
+- `SQR`: square
+- `SQRT`: square root
+- `STANDARD`: (menu) drafting standard
+- `STATLINE_RESET`: switches the status line back on
+- `status line`: (topic) what the status line shows
+- `STORE` **+**: writes the drawing: MI, DXF, DWG, IGES, DWF, VRML
+- `STORE  SCREEN`: menu page for storing
+- `STORE_240`: writes MI version 2.40
+- `STORE_250` **+**: writes MI version 2.50
+- `STORE_260` **+**: writes MI version 2.60
+- `STORE_270` **+**: writes MI version 2.70
+- `STORE_FONT`: writes fonts to a file
+- `STORE_IN_RECALL_BUFFER`: puts a line into the recall buffer
+- `STORE_KEYS`: saves the key definitions
+- `STORE_MACRO`: saves macros
+- `STORE_WINDOW`: remembers the current view
+- `STR`: a value as a string
+- `STRETCH` **+**: drags vertices, stretching what hangs on them
+- `STRING`: (topic) how strings are written
+- `STYLE`: menu button for dimension styles
+- `STYLE TABLE`: (table) dimension styles
+- `SUBSTR`: part of a string
+- `SYMBOL_PART` **+**: makes a part keep its size on paper
+- `SYMLINE` **+**: draws symmetry lines
+- `S_OF`: screen number of a point
+
+## T
+
+- `TABLET_DEFAULTS_AUTO_DYN_OFF`: tablet: dynamic view off
+- `TABLET_DEFAULTS_AUTO_DYN_ON`: tablet: dynamic view on
+- `TABLET_DEFAULTS_AUTO_DYN_ON_KNOBS`: tablet: dynamic view with knobs
+- `TABLET_DEFAULTS_CURR_VIEW`: tablet: applies to the current view
+- `TABLET_DEFAULTS_SEL_VIEW`: tablet: applies to a chosen view
+- `TABLET_RESET`: re-connects the tablet
+- `TABLE_COLUMN`: attributes of table columns
+- `TABLE_LAYOUT`: creates a display table
+- `TABLE_SCROLL_STEP`: scroll step of tables
+- `TABLE_STATUS`: enables or highlights table cells
+- `TABLE_TITLE`: attributes of table titles
+- `TAN`: tangent
+- `TECHO`: writes prompts and input to a file
+- `TEXT` **+**: creates text
+- `Text`: (topic) the text menu
+- `TEXT_ADJUST`: anchor point of new text
+- `TEXT_ANGLE` **+**: angle of new text
+- `TEXTDOMAIN`: sets the translation domain
+- `TEXT_FEEDBACK`: how text is previewed while placing
+- `TEXT_FILL`: filled lettering on/off
+- `TEXT_FRAME`: frame of new text
+- `TEXT_HOLE_INSERTION`: whether new text opens a hole in hatching
+- `TEXT_LINESPACE`: line spacing of new text
+- `TEXT_RATIO`: character width to height
+- `TEXT_SIZE` **+**: height of new text
+- `TEXT_SLANT`: slant of new text
+- `TEXT_TO_GEO`: turns text into lines
+- `TIME`: seconds since midnight
+- `TINPUT`: input from a file with tablet tracking
+- `TMENU`: defines tablet menu fields
+- `TM_PORT_LARGE_SLASH_SMALL`: tablet: large or small viewport
+- `TOKEN`: (topic) the units of input
+- `TONE`: plays tones
+- `TOOLBAR`: creates or changes toolbars
+- `TOOLBAR_CASCADE_TIME`: delay before submenus open
+- `TOOLBAR_ITEM`: creates or changes a toolbar entry
+- `TOOLBAR_ITEMS_LIST`: lists toolbar entries
+- `TOOLBAR_LAYOUT`: resets the user interface layout
+- `TOOLBARS_LIST`: lists the toolbars
+- `TOOLBAR_LOAD`: loads toolbars from a file
+- `TOOLBAR_SAVE`: saves the toolbar layout
+- `TOOLBAR_TOOLTIPS`: tooltips on/off
+- `TOOLBOX:`: (topic) toolboxes
+- `TRACE` **+**: records processed commands to a file
+- `TRAP_ERROR`: lets a macro handle errors itself
+- `TRIM`: string without leading and trailing blanks
+- `TRIMMING`: whether splines are trimmed or re-shaped
+- `TRIM_ONE` **+**: trims or extends one element to another
+- `TRIM_TWO` **+**: trims or extends two elements to their corner
+- `TRUE`: the value 1
+- `TRUE_COLOR_PLOTTING`: plot with real colours
+- `TRUNC`: cuts off the fraction
+- `TR_ASSIGN`: title block: links a text to a reference name
+- `TR_CHANGE_CASE_CONV`: title block: changes a field's upper/lower-case rule
+- `TR_CHANGE_LINES`: title block: maximum lines of a field
+- `TR_CHANGE_PRECISION`: title block: maximum decimals
+- `TR_CHANGE_WIDTH`: title block: maximum characters
+- `TR_CHANGE_WORD_WRAP`: title block: word wrapping of a field
+- `TR_EXTRACT_VALUE`: title block: reads all field values out
+- `TR_SET_CASE_CONV`: title block: case rule for new fields
+- `TR_SET_LINES`: title block: line limit for new fields
+- `TR_SET_PRECISION`: title block: decimal limit for new fields
+- `TR_SET_WIDTH`: title block: width limit for new fields
+- `TR_SET_WORD_WRAP`: title block: word wrap for new fields
+- `TR_SHOW`: title block: shows field information
+- `TR_UNASSIGN`: title block: unlinks a text
+- `TR_UPDATE`: title block: refreshes the field texts
+- `TYPE`: type of a value
+
+## U
+
+- `UA_ANGLE_GRID`: COPILOT: angle step
+- `UA_CENTER_CATCH_RANGE`: COPILOT: range for catching centres
+- `UA_COPILOT`: COPILOT drawing help on/off
+- `UA_DESIGN_INTENT`: record design intent as constraints, on/off
+- `UA_DIMENSION_FEEDBACK`: COPILOT: show dimensions while drawing
+- `UA_DISTANCE_GRID`: COPILOT: length step
+- `UA_GET_DESIGN_INTENT`: whether design intent is recorded
+- `UA_PERPENDICULAR_CATCH_RANGE`: COPILOT: range for perpendiculars
+- `UA_SET_CATCH_DELAY`: COPILOT: delay before catching
+- `UA_TANGENT_CATCH_RANGE`: COPILOT: range for tangents
+- `UNDO`: takes back a step inside a command
+- `UNDOCUMENTED KEYWORDS:`: (list) keywords without help
+- `UNITS` **+**: length, angle and time units
+- `UNLOAD_MODULE`: switches off a module
+- `UNSHARE_ACCURACY`: tolerance when un-sharing
+- `UNSHARE_BACK`: repairs sharing from very old versions
+- `UNSHARE_PART` **+**: makes a shared part independent
+- `UPC`: upper-case copy of a string
+- `UPDATE_SCREEN`: draws pending graphics now
+- `UPLOAD`: copies a file to the HP-UX system
+- `URL Format`: (topic) form of web addresses
+- `URL Examples`: (topic) examples
+- `URL and Infotexts`: (topic) how addresses are stored
+- `USE_MULTILINE_HATCH`: hatches of several line families, on/off
+- `USE_NEW_FILE_FEATURES`: new file format features on/off
+
+## V
+
+- `VAL`: the value written in a string
+- `VARIO`: (topic) VARIO filing compatibility
+- `VERSION`: shows version information
+- `VIEW`: shows one part alone in the viewport
+- `VIEW_CURRENT_URL`: table of current web addresses
+- `VIEW_ELEM_URL`: an element's web addresses
+- `VIEW_GLOBAL_URL`: the drawing's web addresses
+- `VIEW_PART_URL`: a part's web addresses
+- `Viewport calculation and emulated classic menus`: (topic) window sizes with classic menus
+- `VIEWPORT_CATCH`: whether picks work across viewports
+
+## W
+
+- `WAIT`: pauses a macro
+- `WHILE ... END_WHILE` **+**: loop
+- `WINDOW` **+**: sets the view
+- `WINEXEC`: starts a Windows program
+- `WIN_PRT_MGR`: configures the printer driver
+- `WRITE_FILE`: writes a value to an open file
+- `WRITE_LTAB`: writes into a user table
+- `WUI_AREA_PROPERTY_SCREEN`: dialog: area properties
+- `WUI_CALCULATOR`: opens the Windows calculator
+- `WUI_CENTER_LINE_SETTINGS`: dialog: centre line settings
+- `WUI_CHANGE_DIM`: dialog: change dimensions
+- `WUI_CHANGE_HATCH_MULTI`: helper for the multiple hatch change
+- `WUI_CHANGE_HIDDEN_FACE`: dialog: change covering faces
+- `WUI_CHANGE_HIDDEN_LINE`: dialog: change hidden lines
+- `WUI_CHANGE_TEXT`: dialog: change text properties
+- `WUI_CLASSIC`: switches to the classic interface look
+- `WUI_COLOR`: colour helper for dialogs
+- `WUI_CONSTRUCTION_SETTINGS`: dialog: construction geometry settings
+- `WUI_CONVERT_FONT`: dialog: convert a font
+- `WUI_CREATE_SYMBOLS`: helper for creating symbols
+- `WUI_DA_DB_MATCH`: dialog: dimension database matching
+- `WUI_DIMENSION_SETTINGS`: dialog: dimension settings
+- `WUI_DIM_SET_TEXT_EXT`: dialog: texts around dimensions
+- `WUI_EDIT_CURRENT_URL`: dialog: current web address
+- `WUI_EDIT_ELEM_URL`: dialog: element web address
+- `WUI_EDIT_GLOBAL_URL`: dialog: drawing web address
+- `WUI_EDIT_PART_URL`: dialog: part web address
+- `WUI_EDIT_TEXT`: dialog: edit a text
+- `WUI_ENTER_TEXT`: dialog: enter a text
+- `WUI_EXIT`: asks, then leaves the program
+- `WUI_FILE_DIALOG`: file selection dialog for macros
+- `WUI_FILE_NAVIGATOR`: folder and file dialog for macros
+- `WUI_FONT_EDITOR_SELECT`: dialog: new or existing font
+- `WUI_GEOMETRY_SETTINGS`: dialog: geometry settings
+- `WUI_GRID_SETTINGS`: dialog: grid and ruler
+- `WUI_HATCH_SETTINGS`: dialog: hatch settings
+- `WUI_HIDDEN_SETTINGS`: dialog: hidden-line settings
+- `WUI_HIDDEN_SHOW_RANGE`: dialog: show a height range
+- `WUI_HL_Z_VALUES`: dialog: height values
+- `WUI_ICON_EDITOR`: opens the image editor
+- `WUI_INFO_BROWSER`: dialog: info namespaces
+- `WUI_INPUT`: dialog: run a macro file
+- `WUI_INSERT_PART`: dialog: load a drawing as part
+- `WUI_KEYS_SETTINGS`: dialog: key definitions
+- `WUI_LINETYPE`: line type helper for dialogs
+- `WUI_LOAD_FONT`: dialog: load a font
+- `WUI_LOAD_MACRO`: dialog: load a macro
+- `WUI_LOAD_IMAGE`: dialog: load a picture
+- `WUI_NEW`: clears for a new drawing
+- `WUI_OLE_BROWSER`: dialog: embedded objects
+- `WUI_OPEN_FILE`: dialog: open a drawing
+- `WUI_PARTS_SPOTLIGHT`: dialog: spotlight colours
+- `WUI_PART_BROWSER`: dialog: part tree
+- `WUI_PD_ADVANCE_CONSTRAINTS`: dialog: advanced constraints
+- `WUI_PD_CURRENT_CONSTRAINTS`: dialog: current constraints
+- `WUI_PD_DISPLAY`: dialog: parametric display
+- `WUI_PD_GENERATE_CONSTRAINTS`: dialog: generate constraints
+- `WUI_PD_ICONS`: dialog: constraint icons
+- `WUI_PD_RIGIDS`: dialog: rigid groups
+- `WUI_PIXMAP_BROWSER`: dialog: pictures
+- `WUI_PRINT`: dialog: print
+- `WUI_RC_COLOR_SETTINGS`: dialog: revision colours
+- `WUI_RC_LOAD_FILES`: dialog: open original and revision
+- `WUI_REFLINE_SETTINGS`: dialog: reference line settings
+- `WUI_SAVE_AS_FILE`: dialog: save as
+- `WUI_SAVE_FILE`: saves under the current name
+- `WUI_SAVE_FONT`: dialog: save a font
+- `WUI_SAVE_MACRO`: dialog: save macros
+- `WUI_SELECT`: dialog: selection
+- `WUI_SET_TITLE`: sets the window title
+- `WUI_SHOW`: dialog: what is shown
+- `WUI_SPEC_CHAR_BROWSER`: dialog: special characters
+- `WUI_STORE_FONT`: dialog: store a font
+- `WUI_STORE_MACRO`: dialog: store macros
+- `WUI_STORE_PART`: dialog: store a part
+- `WUI_SYMMETRY_LINE_SETTINGS`: dialog: symmetry line settings
+- `WUI_SYSTEM_SETTINGS`: dialog: system settings
+- `WUI_TEXT_SETTINGS`: dialog: text settings
+- `WUI_TOOLBAR_LOAD`: dialog: load toolbars
+- `WUI_TOOLBAR_LOAD_ALL`: dialog: load the whole layout
+- `WUI_TOOLBAR_SAVE`: dialog: save toolbars
+- `WUI_TOOLBAR_SAVE_ALL`: dialog: save the whole layout
+- `WUI_TOOLS_CUSTOMIZE`: dialog: customise the interface
+- `WUI_VIEWPORT_SETTINGS`: dialog: viewport settings
+
+## X
+
+- `X_OF`: x of a point
+- `XIM_INITIALIZE`: sets up the X input method for Asian text
+
+## Y
+
+- `Y_OF`: y of a point
+
+## Z
+
+- `Z_OF`: z of a 3D point
