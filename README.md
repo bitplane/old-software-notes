@@ -218,6 +218,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [INPUT-CAD V4 (Commodore 64, 1986)](input-cad-c64/) | no, layout known | yes | yes | not yet | not yet |
 | [tbxCAD 2.23 demo (Atari ST, 1993)](tbxcad-atari/) | no, layout known | no | yes | not yet | not yet |
 | [CAD System C+4 (Commodore Plus/4, year unknown)](cad-system-plus4/) | no, layout known | yes | yes | not yet | not yet |
+| [Knitwear Designer (BBC Micro, 1987)](knitwear-designer-bbc/) | no, layout known | yes | yes | not yet | not yet |
 
 ## What is in a folder
 
