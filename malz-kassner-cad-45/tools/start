@@ -1,0 +1,16 @@
+#!/bin/bash
+# start [FILE] - hidden display, openbox (no Wine desktop!), program in tools/sandbox (no network). FILE is a Windows path.
+HERE=$(dirname "$(readlink -f "$0")"); . "$HERE/env.sh"
+mkdir -p "$W/shots" "$W/locale"
+[ -d "$W/locale/de_DE.UTF-8" ] || localedef -i de_DE -f UTF-8 "$W/locale/de_DE.UTF-8"   # a German locale is needed
+if ! xdpyinfo >/dev/null 2>&1; then
+  setsid Xvfb :$D -screen 0 1024x768x24 -nolisten tcp >"$W/xvfb.log" 2>&1 & echo $! >"$W/xvfb.pid"
+  for i in $(seq 50); do xdpyinfo >/dev/null 2>&1 && break; sleep .2; done
+  setsid openbox >"$W/openbox.log" 2>&1 & echo $! >"$W/openbox.pid"
+  sleep 1
+fi
+rm -f "$W/$PREFIX/dosdevices/z:"
+cp "$HERE/inner.sh" "$W/inner.sh"
+env WINEPREFIX="$W/$PREFIX" WINEDEBUG=-all LANG=de_DE.UTF-8 LC_ALL=de_DE.UTF-8 WINEDLLOVERRIDES="winebrowser.exe=d;winemenubuilder.exe=d;mscoree,mshtml=" \
+  setsid "$SHOP/tools/sandbox" --display $D --user "$WINUSER" "$W" -- env W_="$W" bash "$W/inner.sh" "$@" >"$W/wine.log" 2>&1 &
+echo $! >"$W/app.pid"
