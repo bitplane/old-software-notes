@@ -1,0 +1,5 @@
+exec(open(__import__("os").path.expanduser("~/work/micro-cad/scripts/lib.py")).read())
+def shot(n): do("w:3", M(46,-46), "w:2", "s:"+n)
+do("m:360,300", "c", "w:6", "c", "w:5", "i:portfolio", "w:6"); shot("x_reopen")
+do("i:print", "w:25", "i:windows", "w:8"); shot("x_windows")
+do("i:dos", "w:6", "c", "w:6")

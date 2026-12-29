@@ -1,0 +1,32 @@
+0:00  Stove wood's been sittin' on my porch boards all fall, soakin' up wet from underneath. I aim to build it a rack, right under the kitchen window.
+0:08  This is MicroCAD, two point oh, for DOS, from nineteen ninety-two. The whole program is twenty-nine thousand bytes.
+0:16  No menus. Thirty-two little pictures down the side, and two mouse buttons. Rest on one, and it says up top what each button does.
+0:26  First I zoom in, twice. That's four times normal.
+0:30  Then I ask for the windows. Front, side and top, and a big one that shows it in three D.
+0:37  Right click that same picture three times, and it'll write the sizes on what I draw, in feet and inches. One step is one inch.
+0:45  And this one has the colors cover each other, 'stead of mixin'.
+0:49  Porch floor first, with the level line. I'll paint it red. I don't care how long it is, so one tap on erase takes the number off and leaves the line.
+0:58  Now here's what settles everything. My window sill is four feet off that floor. Stack wood past that, and there goes my window.
+1:07  The window sets on top of that line. Drag a box corner to corner, and take its numbers off.
+1:14  Then a bar up and a bar across, for the panes. It ain't for looks. It's so I can see the rack stays under it.
+1:23  The rack rides up on two skids, so the wet can't get to it. MicroCAD makes a box as deep as it is wide. My wood's cut sixteen inches, so I drag this one sixteen wide.
+1:36  Then I take hold with the right button and squeeze it to four. It stays sixteen deep. That's the whole trick to boxes here.
+1:43  Skids don't need numbers. Then clone it, and drag the copy down to the other end.
+1:50  The bed is a two inch plank. Same trick. Draw it short, then pull it out to five foot four. The sizes run along down below while I drag.
+1:59  Next an end board, three feet tall. Draw it fat, then squeeze it down to two inches, same as the skid.
+2:07  Clone that one, too, and set it at the far end.
+2:11  Now, does she clear the window? To the top of the end board, three foot six. From there up to the sill, six inches. That'll do.
+2:20  Time to fill it. A stick of split wood is a box, too. Draw it, squeeze it down to eight by eight, paint it orange, and take its numbers off.
+2:30  Clone it and drag, clone it and drag. A clone don't bring along numbers you took off. Each copy makes the next one. Six across is a row.
+2:40  I don't care to copy sticks one at a time. So I pick find, then hold the right button on each stick in the row. They blink, and now they're one bunch.
+2:50  Clone the bunch, and set it on top. Again. And once more. I put each row a hair off, 'cause nobody stacks wood that neat.
+3:00  It wants a name, or come spring I won't know what I was lookin' at. Pick the letters, click where it starts, and type. Then paint that green.
+3:09  Now I put the windows away, and have a look at her.
+3:13  Right click the crossed lines for other ways of lookin'. First this one, at a slant. Click again, and it's what they call isometric.
+3:21  There's my rack. Two skids, a bed, two ends, and twenty-four sticks. Every box of it is drawn in three D, just from those few drags.
+3:32  Once more takes me back to plain perspective.
+3:35  Hold the right button on the spin picture, and the view swings round for as long as you hold on.
+3:41  Right click the square one to set it straight. That puts the zoom back too, so in I go again.
+3:48  There ain't a save button. Right click the erase picture for a clean screen, and it writes the drawin' to disk on the way out.
+3:55  This little stack of pages fetches it back, with the date, the time, and its number.
+4:01  Five foot four of rack, three foot six high, and six inches shy of the sill. I'll cut boards Saturday, if it don't rain on the pile first.
