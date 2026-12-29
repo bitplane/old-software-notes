@@ -129,7 +129,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [Quilt-Pro 1.0 (Windows 3.1, 1994)](quilt-pro/) | no, layout known | yes | yes | not yet | not yet |
 | [CADTERNS 5.0 (Windows, 2006)](cadterns/) | no, layout known | no | yes | a recital skirt for an organist | made, not uploaded |
 | [PCQuilt for Windows 1.0 demo (Windows 3.1, 1997)](pc-quilt/) | no, layout known | no | yes | not yet | not yet |
-| [Wild Things! 1.0 (Windows, 2003)](wild-things/) | no, layout known | yes | yes | not yet | not yet |
+| [Wild Things! 1.0 (Windows, 2003)](wild-things/) | no, layout known | yes | yes | a clothesline apron with a bellows pocket | made, not uploaded |
 | [Garment Designer 2.1.2 demo (Windows, 2006)](garment-designer/) | no, layout known | measurements only | yes | not yet | not yet |
 | [PatternMaster Boutique 2.2 demo (Windows, 2002)](patternmaster-boutique/) | no, layout known | design sheet DXF only | yes | not yet | not yet |
 | [Personal Patterns 4 Deluxe demo (Windows, 1999)](personal-patterns/) | no, layout known | yes | yes | not yet | not yet |

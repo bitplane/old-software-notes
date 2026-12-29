@@ -1,0 +1,83 @@
+01-hook
+When I hang out the wash, I want my clothespins where I can reach them. An apron with a deep pocket ought to do it.
+
+02-intro
+This is Wild Things, version one, for Windows, from two thousand three. Give it a style and a few measurements, and it draws the sewing pattern. I'll click Create Wild Things to start.
+
+03-apron
+Down under Wraps, choose Apron. It starts at thirty-five inches long and twenty inches wide. That's more apron than I need out at the line.
+
+04-pieces
+That long piece is the apron itself. The narrow strip is a pattern to cut three times. Two strips tie around the waist, and the third goes around the neck.
+
+05-length
+Open the Finished Length list. I'll take twenty-six inches, measured from the top of the bib to the hem. A shorter apron stays out of the way when I bend down to the basket.
+
+06-width
+Open Finished Width and pick eighteen inches. That's the width across the hem. The body redraws as I change those numbers.
+
+07-patch
+Over under Pocket, I'll start with Patch. The plain patch is flat. It's a good place to start when you want to see what the fold adds.
+
+08-height
+Open Height and bring it up to six inches. The pocket sizes go in half-inch steps.
+
+09-width
+Set Width to seven inches. Those are finished measurements. See the rounded bottom corners on that patch?
+
+10-bellows
+Now click Bellows. It keeps the same height and width, and drafts a square-cornered pocket. Those three lines down the middle mark the fold. There's extra cloth in there to open out when I fill the pocket.
+
+11-flap
+I'll leave Flap clear. I want to put a hand straight in while I've got the wash in the other. The pocket is drafted as a separate piece.
+
+12-print
+Click Print up at the left. I'll start with ordinary letter paper, standing up. Choose Okay to get to the print screen. The apron and the pocket have separate tabs.
+
+13-portrait
+Here's the Pocket tab. See that dashed red line down the middle? It's the join between two sheets. The red border shows the paper edges.
+
+14-seams
+The outside line is where I cut. The line just inside it is where I sew. Wild Things leaves three eighths of an inch between them. That dark line running across the mouth is where the top turns over for the hem.
+
+15-landscape
+The pocket is wider than it is tall. Go back into Print Setup from the toolbar, and turn the paper sideways. Letter, Landscape, then Okay.
+
+16-one-sheet
+With the paper turned, the pocket fits on one sheet. Up at the left it still says Full Scale. Keep that for a pattern you're going to cut from.
+
+17-pocket-confirm
+Click the printer button. The box says Pocket, one page. That's the one I want. Click Yes.
+
+18-patterns
+Now go back to the Patterns tab. Here's the upright apron and its strip. The red grid is three sheets across and four down.
+
+19-twelve
+The print box calls for twelve sheets. I'll say No for now. There's a way to bring the pieces closer without shrinking either one.
+
+20-rotate
+Leave Piece Select on. Click inside the apron so it turns red, then click Rotate. A quarter turn puts the bib to the left and the hem to the right.
+
+21-move-body
+I'll take hold of the red apron and slide it straight up a little. Click the gray to let go of that piece. The strip is still down at the bottom.
+
+22-move-strip
+Select the strip, and drag it up under the apron. Leave a bit of white between them, so each piece has a clear cut line.
+
+23-grid
+Now it's three sheets across and three down. The pieces are still at Full Scale. All I've changed is where they sit on the paper.
+
+24-nine
+Click the printer again. This time it says nine pages. I'll go ahead. On the paper, match the little black corner squares as you tape the sheets together.
+
+25-style-tab
+There's one more tab, Style Sheet. It has a sketch of the apron and a record of the settings. I'll keep a copy with the paper pattern.
+
+26-style-detail
+Length twenty-six. Width eighteen. Bellows pocket, six by seven. There's the seam allowance at the bottom. Those are the settings I'll need if I ever have to draw it again.
+
+27-style-print
+The style sheet takes just one page. Print it, then use Close to go back to the drawing.
+
+28-finish
+There's the apron. One body, three strips, and a pocket deep enough for a handful of pins. I'll sew the pocket on where my hand falls easy. Then I can pick up the wash with both hands.
