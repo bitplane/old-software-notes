@@ -203,6 +203,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [ESCAD A.63 (Atari ST, 1994)](escad-atari/) | no, layout known | yes | yes | not yet | not yet |
 | [GFA-DRAFT plus 1.5E (Atari ST, 1987)](gfa-draft-plus-15e/) | no, layout known | yes | yes | not yet | not yet |
 | [Malz++Kassner CAD 5 (Windows, 2001)](malz-kassner-cad-5/) | no, layout known | no | yes | not yet | not yet |
+| [myHouse 9 demo (Windows, 2008)](myhouse/) | no, layout known | no | yes | not yet | not yet |
 
 ## What is in a folder
 
