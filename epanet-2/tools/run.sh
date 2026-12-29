@@ -1,0 +1,3 @@
+# start something in wine in the background and note its pid (run inside tools/box). usage: run.sh PROGRAM...
+cd ~/work/epanet-2
+setsid scripts/wine.sh "$@" >run.log 2>&1 </dev/null & echo $! >run.pid
