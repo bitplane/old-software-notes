@@ -1,0 +1,31 @@
+# id|view|line  (view: full, paper, fig, bell)
+a01|full|This here is View three D, for the Sinclair Z X Spectrum, from nineteen eighty two.
+a02|full|The dinner bell off our back porch split in the hard freeze. Now it just goes clunk.
+a03|full|A fella two counties over casts bells out of brass, and he wants to see the shape before he carves his pattern. So I'm gonna draw him one.
+a04|full|Here's the notion. You draw one flat outline. Then you step down through it, a slice at a time, changing its size as you go, and the machine skins it over.
+a05|full|There ain't any mouse. It's all keys. Press one, then enter, for a new figure.
+a06|paper|This is the board. Two hundred forty steps across, a hundred forty four up. I'm calling a step an eighth of an inch.
+a07|paper|O, for open. That gets me a cross to steer. Keys five, six, seven and eight move it. Left, down, up, and right.
+a08|paper|I start at the top of the bell, the little knob it hangs by. Over twelve with the eight key, and S sets the first corner.
+a09|fig|A round thing has to be made out of flats, and twelve will do. Move, then press L for a line.
+a10|fig|I figured all these corners on squared paper first. Caps shift makes the cross creep, one step at a time, so you can land it.
+a11|fig|Across the top, and down the other side. L, every time.
+a12|fig|The last side I don't draw. E, for end, closes it up.
+a13|paper|Now for depth. N takes me to the next slice, one eighth further down the bell. The Z at the bottom keeps count.
+a14|paper|At eight, M, for magnify, just once. That's the foot of the knob.
+a15|paper|Two more slices, then M nine times, and she jumps out to the shoulder. Six inches across.
+a16|paper|Round that shoulder off. Three taps at fourteen, two more at twenty.
+a17|paper|Then a long way down the side with next to nothing. Thirty slices, and two taps.
+a18|paper|Here's where a bell earns its keep. It kicks out. Four at sixty six. Six more at seventy six.
+a19|paper|Three at eighty, and that's the lip. Twelve inches across, and ten inches from the knob to the mouth.
+a20|paper|C, for close. It asks do I want the top open. By top it means this last slice, and that's the mouth. So, yes.
+a21|full|Q gets me out to the main menu. Five saves it, and I'll call it bell. Start the recorder, then press any key but space. Space means stop.
+a22|full|Six, for display. There's my bell, looked at from the knob end. Might as well be a target.
+a23|paper|Seven tips it over, seven degrees a touch, till it stands up like a bell ought to.
+a24|paper|M makes it bigger.
+a25|bell|Tip it a little further and you can see up under the lip. Then I set it back with the six key.
+a26|bell|P, for picture. H takes out the lines you couldn't see if it was solid.
+a27|paper|It's a brass bell, so C, for colour. Blue border, blue and white up top, black paper, yellow ink.
+a28|paper|Now S, for shade. It asks where the lamp is. A, for above. L, for the left.
+a29|bell|And it paints it, one face at a time. In eighty two, that was something to stand and watch.
+a30|bell|He can see the knob, the shoulder, and how hard the lip kicks. Twelve inches of brass. That ought to get 'em in from the field.
