@@ -1,0 +1,12 @@
+w 28
+dc 590 172
+w 8
+m 300 300
+rec ~/work/dyoh-land/film/p0.avi
+mark F
+w 1.2
+dc 118 155 1.2
+w 34
+stop
+w 42
+s L00
