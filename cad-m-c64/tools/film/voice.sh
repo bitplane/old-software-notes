@@ -1,0 +1,1 @@
+cd "$(dirname "$0")"; : "${WORKSHOP:?set to the workshop folder}"; grep -E "^(${1:-.*})\|"  script.txt | while IFS='|' read -r i t g; do echo "$i $($WORKSHOP/shared/voice/speak $PWD/voice/$i.wav "$t" </dev/null 2>&1 | tail -2 | tr '\n' ' ')"; done

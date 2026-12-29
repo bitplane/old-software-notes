@@ -1,0 +1,26 @@
+# id|line|seconds of quiet after it
+a1|The upstairs tap in this farmhouse barely dribbles. There's no pump to spare for it, so the water will have to come from a tank on legs, and I want to see how tall those legs ought to be.|0.4
+a2|This is CAD-M, for the Commodore 64, from nineteen eighty nine. It came on a magazine disk. It draws in three dimensions.|0.8
+b1|That's the box you work in, seen from the front. The menu's at the bottom. You push the joystick at a word and press the button.|0.5
+b2|First I want to work in feet. Menu two, then menu three. I take the second range and put the point after two figures. Now one foot reads as one, and the box is near thirty four feet across.|0.6
+c1|The house goes in first, gable end toward us. COORDS lets me type a place. Three and a half left, fourteen down for the ground, and eight toward me. Then PUT POINT.|0.5
+c2|Up fifteen feet to the eave. Up to the ridge, and down the other side the same way.|0.5
+c3|ENTER closes it up. It flashes, and that means it's the one I've got hold of.|0.6
+c4|Now the command that earns its keep. CUBE takes a flat shape and pulls it into a solid. I send the far end back sixteen feet, press ENTER, and there's a house.|0.8
+c5|BOX wants two corners. That's the upstairs window. The tap's on that floor, eleven feet off the ground.|0.8
+d1|For the stand, I look straight down from the top. Color two, so I can tell lumber from house. A box ten feet square, out in the side yard, five and a half feet clear of the wall.|0.6
+d2|CUBE again, and I send the other end up twenty feet. But straight legs make a tippy stand.|0.5
+d3|So before I press ENTER, I pick GROW and push away. The top draws in till it reads about seven feet, and the bottom stays at ten.|0.7
+d4|Back to the front view. That'll stand up in a wind.|0.9
+e1|Next the tank. Color three. I put the cursor over the middle of the stand and ask for a CIRCLE. Pull back on the stick and it swells. Eight feet across is what I want.|0.6
+e2|CUBE makes a barrel of it, six feet deep. It has eighteen faces to work out, so you give it a while.|0.8
+e3|The lid is the same trick. A circle a little wider, pulled up three feet, and shrunk down till it's nearly a point.|0.7
+e4|And there's a tank with a hat on.|1.0
+f1|Now the pipe. Down from the tank, along the ground, and up the wall to the tap. CAD-M always closes a shape back to where it started, so I come home the same way I went out.|0.8
+f2|Here's what I came for. The bottom of the tank is at plus six. The tap is at minus three. That's nine feet of fall.|0.6
+f3|You get a pound of pressure for every two and a third feet. So call it four pounds. It won't take the paint off, but it'll fill a basin.|0.8
+g1|BOUNDARY takes the box away. Now hold ROTATE, and lean on the stick to walk around it. Solid lines face you. The dotted ones are around the back.|1.0
+g2|HIDE drops those back faces, and it's easier to read. It won't hide one thing behind another, though. You have to do that part yourself.|1.0
+h1|Save it before somebody trips on the cord. DISC, then SAVE, and give it a name.|0.8
+h2|So it's twenty foot legs, on a ten foot base. If they want a proper shower up there, I'll have to come back and make them longer.|2.5
+e3b|GROW pulls the top in. It crawls as it gets small, so don't let go too soon.|0
