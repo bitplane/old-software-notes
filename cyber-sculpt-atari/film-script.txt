@@ -1,0 +1,42 @@
+# cue | narration
+01a|I have five teal decoys and a string made for six. The sixth went down the river with the ice.
+01b|I mean to carve another one to match. So I measured one of the five, and I'm building it here first, to get my patterns.
+02a|This is Cyber Sculpt, for the Atari S T, from nineteen eighty-eight. It makes shapes out of triangles, and then it lets you get your hands on them.
+02b|It wants to know about stereo glasses. No.
+03a|A decoy is two pieces of wood. I'll start with the body. That's Tools, and Sectional.
+03b|This strip is the body, tail on the left and breast on the right. Wherever I want a slice through it, I drag that question mark down.
+03c|One for the tip of the tail. One for the front. Then four in between, closer together where the breast rounds off.
+03d|The number on top says how far along it sits, out of a hundred. The body is ten inches long, and that's a thousand down there. So it's a hundred to the inch.
+04a|C is the fat one in the middle. I double-click the letter, and I get a clean sheet to draw that slice on.
+04b|I'll go in closer. Snap makes the points land even. Coords shows me where I am. And I don't need all those dots.
+04c|Eight points. I start at the bottom, go up the right side, across the back, and down the left.
+04d|The two numbers up top are across, and up. Two hundred twenty-four. That's two and a quarter inches out from the middle.
+04e|The right button closes it.
+04f|It's four and a half inches wide, and flat on the bottom so it'll sit still on the water.
+05a|Now the tail. It's a little bit of a thing. But it gets the same eight points, in the same order, so every corner has one to meet on the next slice.
+05b|The other four go the same way. I won't make you sit through every one.
+05c|There's the breast. I give it a name, and press Create.
+05d|It doesn't show you anything. But it's in there.
+06a|Now the head. Tools, Primitives, and a sphere.
+06b|Two inches through. Twelve sides, so there's a corner dead ahead, right where the bill goes.
+06c|It warns me about a drawing I haven't made. That's fine.
+06d|I save it before I touch anything. There's no Undo in this program. You get about one mistake.
+07a|Now the three D editor. This is the part I like.
+07b|It comes up small, and looking at him from the end. I go in closer, and around to the right side.
+07c|There's the body, and those are my six slices. The head is stuck in the middle of it, where it's no use to a duck.
+07d|Nothing on the screen tells you this next part. To pick something, you hold down Control. I set it to pick one object, hold Control, and click on the body.
+07e|Then Drag. I pull the body down, out from around the head.
+07f|Now the head's by itself, I can pick that the same way. And I slide it up front, over the shoulders.
+08a|Now the bill. This time I pick corners. I hold Control, and draw a box around the front corners of the head.
+08b|And I pull. That's a bill.
+08c|From above, it's wide enough for a shoveler. A teal has a neat little bill. H scale brings the sides in, and leaves the length alone.
+09a|Now look at that tail. It sticks straight out behind. On the old ones it turns up a little.
+09b|I could draw those slices over. But it has a magnet. I box in the back end of the bird, and turn the magnet down some, so it doesn't grab the whole works.
+09c|Then I take hold by the tail, and pull. The corners close by come along, and the ones farther off hang back. It's like bending a green willow stick.
+10a|A drake has a darker head than body. I pick the head, press Color, and take a dark one.
+10b|Then I look him over. From the end. From the top. And from the side again.
+10c|That'll do. I save it once more.
+11a|Cyber Sculpt only draws wires. But the same file opens in CAD three D, which goes along with it, and that one will fill it in.
+11b|I turn him around some, and ask for the big picture.
+11c|There he is. He'd fool me.
+12a|Six slices make six cardboard patterns. I have a block of cedar drying behind the stove. The other five can hold his place a while longer.
