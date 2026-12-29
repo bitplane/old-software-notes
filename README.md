@@ -156,6 +156,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [Free_Dee (Atari ST, 1989)](free-dee-atari/) | no, layout known | yes | yes | not yet | not yet |
 | [Sétra Piste 5 (Windows, 2004)](setra-piste/) | no, layout known | yes | yes | not yet | not yet |
 | [Malz++Kassner CAD 4.5 Economy (Windows, 1997)](malz-kassner-cad-45/) | no, layout known | yes | yes | not yet | not yet |
+| [MultiCAD 1.30 (Atari ST, 1995)](multicad-atari/) | no, layout known | yes | yes | not yet | not yet |
 
 ## What is in a folder
 
