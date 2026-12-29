@@ -134,6 +134,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [PatternMaster Boutique 2.2 demo (Windows, 2002)](patternmaster-boutique/) | no, layout known | design sheet DXF only | yes | not yet | not yet |
 | [Personal Patterns 4 Deluxe demo (Windows, 1999)](personal-patterns/) | no, layout known | yes | yes | not yet | not yet |
 | [VersaCAD Design 5.3 (DOS, 1988)](versacad/) | no, layout known | yes | yes | not yet | not yet |
+| [Dress Shop 4 Lite (Windows, 2001)](dress-shop-4/) | no, layout known | measurements only | yes | not yet | not yet |
 
 ## What is in a folder
 
