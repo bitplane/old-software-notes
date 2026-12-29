@@ -232,6 +232,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [Active Dimensions 3 v2.2 (Windows, 2000)](active-dimensions-3/) | no, layout known | yes | yes | not yet | not yet |
 | [AI-CAD 1.13 (PC-98 DOS, 1995)](ai-cad/) | no, layout known | yes | yes | not yet | not yet |
 | [ArchiCAD 5.0 demo, Polish (Windows, 1997)](archicad-5-demo/) | no, layout known | no | yes | not yet | not yet |
+| [ArchiCAD 6.0 R2 demo (Windows, 1998)](archicad-6-demo/) | no, layout known | no | yes | not yet | not yet |
 
 ## What is in a folder
 

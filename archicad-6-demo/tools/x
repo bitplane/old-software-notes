@@ -1,0 +1,22 @@
+#!/bin/bash
+# tools/box timeout 90 bash x "c X Y" "d X Y" "r X Y" "m X Y" "k ctrl+s" "t text" "w 2" "drag X1 Y1 X2 Y2" "kd shift" "ku shift" "s name" "l"
+W=${WORK:-$HOME/tmp/oc-learn-archicad-6-demo}; export DISPLAY=:${DPY:-178}
+for a in "$@"; do
+  set -- $a; op=$1; shift
+  case $op in
+    c) xdotool mousemove $1 $2; sleep 0.4; xdotool mousedown 1; sleep 0.15; xdotool mouseup 1; sleep 1.2;;
+    d) xdotool mousemove $1 $2; sleep 0.4; xdotool click --repeat 2 --delay 120 1; sleep 1.5;;
+    r) xdotool mousemove $1 $2; sleep 0.4; xdotool click 3; sleep 1.2;;
+    m) xdotool mousemove $1 $2; sleep 0.8;;
+    md) xdotool mousemove $1 $2; sleep 0.4; xdotool mousedown 1; sleep 1.5;;
+    mu) xdotool mouseup 1; sleep 1;;
+    k) xdotool key --delay 150 "$@"; sleep 1.2;;
+    kd) xdotool keydown "$1"; sleep 0.3;;
+    ku) xdotool keyup "$1"; sleep 0.3;;
+    t) xdotool type --delay 80 -- "${a#t }"; sleep 0.8;;
+    w) sleep $1;;
+    drag) xdotool mousemove $1 $2; sleep 0.4; xdotool mousedown 1; sleep 0.3; xdotool mousemove $3 $4; sleep 0.5; xdotool mouseup 1; sleep 1.5;;
+    s) import -window root $W/shots/$1.png;;
+    l) for i in $(xdotool search --onlyvisible --name . 2>/dev/null); do echo "$i $(xdotool getwindowname $i) $(xdotool getwindowgeometry $i | tail -2 | tr '\n' ' ')"; done;;
+  esac
+done
