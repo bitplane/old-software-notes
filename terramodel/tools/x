@@ -1,0 +1,15 @@
+#!/bin/bash
+# run in the box: x "c X Y" "d X Y" "r X Y" "m X Y" "k KEY" "t TEXT" "w SEC" "s NAME"
+W=$HOME/work/terramodel; export DISPLAY=:145
+for a in "$@"; do set -- $a; op=$1; rest=${a#* }
+ case $op in
+  c) xdotool mousemove $2 $3 sleep .15 click 1;;
+  d) xdotool mousemove $2 $3 sleep .15 click --repeat 2 --delay 80 1;;
+  r) xdotool mousemove $2 $3 sleep .15 click 3;;
+  m) xdotool mousemove $2 $3;;
+  k) xdotool key $rest;;
+  t) xdotool type --delay 40 -- "$rest";;
+  w) sleep $2;;
+  s) import -window root $W/shots/$2.png;;
+ esac; sleep .25
+done

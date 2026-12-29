@@ -211,6 +211,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [CoCreate OneSpace Drafting (ME10) 11.00 (Windows, 2002)](cocreate-drafting/) | no, layout known | yes | yes | not yet | not yet |
 | [Imagine 4.0 (Amiga, 1995)](imagine-amiga/) | no, layout known | yes | yes | not yet | not yet |
 | [MiniCAD 7 demo (Windows, 1997)](minicad/) | no, layout known | no | yes | not yet | not yet |
+| [Trimble Terramodel 10.60 (Windows, 2008)](terramodel/) | no, layout known | yes | yes | not yet | not yet |
 
 ## What is in a folder
 

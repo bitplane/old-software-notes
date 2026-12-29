@@ -1,0 +1,26 @@
+Terramodel 10.60 reports, Reports > List, on testdata/base.pro. COPIED BY HAND FROM THE SCREEN (saving in P3Pad did nothing under Wine),
+so the spacing is not the program's own. Each report starts with the date and time and "PROJECT: C:\d\base.pro".
+
+== Layers ==
+Layer        Color/Pnt Color    Linetype    #Objects
+0            15   15            SOLID       4
+CIRC         15   15            SOLID       1
+LINES        15   15            SOLID       1
+Maximum database record: 6
+
+== Objs (all six selected) ==   message pane: "Retrieved 6 records"
+Layer   Type    Name   Elements   Color   Linetype
+0       PT      P1                15
+0       PT      P2                15
+0       PT      P3                15
+0       PT      P4                15
+LINES   PLINE          4          15      SOLID
+CIRC    PLINE          6          15      SOLID
+
+== Points (1-4) ==   message pane: "Retrieved 4 records"
+Point Coordinates Listing
+Point      North      East       Elev    Name
+1          1000.00    1000.00    10.00   P1
+2          1000.00    1100.00    12.00   P2
+3          1100.00    1100.00    14.00   P3
+4          1100.00    1000.00    11.00   P4
