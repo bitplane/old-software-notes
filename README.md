@@ -151,6 +151,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [MiniDraft 1.10 (Atari ST, 1992)](minidraft-atari/) | no, layout known | yes | yes | not yet | not yet |
 | [SolveSpace 2.0 (Windows, 2013)](solvespace-2/) | no, layout known | yes | yes | not yet | not yet |
 | [Easymodel 2.1 (Windows 95, 2000)](easymodel/) | no, layout known | yes | yes | not yet | not yet |
+| [Fast Plans 6.1 (Windows, 2000)](fast-plans/) | no, layout known | yes | yes | not yet | not yet |
 
 ## What is in a folder
 
