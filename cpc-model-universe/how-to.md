@@ -1,10 +1,10 @@
 # Model Universe in Caprice32
 
 Emulator: the CPC kit (patched Caprice32, CPC 6128). See `programs/cpc-dr-draw/new/try/` for how it is built.
-Work folder `~/tmp/oldcad-box/oc-JOB` with: `kit/`, `a.dsk` (a **copy** of side A), `b.dsk` (`kit/cpcdsk.py new b.dsk`),
+Work folder `~/work/model-universe` with: `kit/`, `a.dsk` (a **copy** of side A), `b.dsk` (`kit/cpcdsk.py new b.dsk`),
 and the files of `notes/tools/` (`start.sh`, `h.sh`, `mu.py`, `glyphs.json`). Put it all under `tools/box`.
 
-    tools/box timeout 170 bash ~/tmp/oldcad-box/oc-JOB/start.sh        # ends at the MAIN MENU, keyboard control
+    tools/box timeout 170 bash ~/work/model-universe/start.sh        # ends at the MAIN MENU, keyboard control
     EXTRA='-O system.printer=1' ...                                     # printer output to printer.dat
 
 By hand: `run"disc`, `y` (colour screen), `1` (program), wait 45 s, `k` (keyboard). `run"model2` is the other loader
