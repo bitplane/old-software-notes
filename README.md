@@ -206,6 +206,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [myHouse 9 demo (Windows, 2008)](myhouse/) | no, layout known | no | yes | not yet | not yet |
 | [ProCAD+ 1.08 evaluation copy (RISC OS)](procad-plus/) | no, layout known | no | yes | not yet | not yet |
 | [Richpeace Garment CAD 8.0 (Windows, 2017)](richpeace-garment-cad/) | no, layout known | yes | yes | not yet | not yet |
+| [Sierra LandDesigner 3D 7.0 (Windows, 2000)](sierra-landdesigner/) | no, layout known | yes | yes | not yet | not yet |
 
 ## What is in a folder
 
