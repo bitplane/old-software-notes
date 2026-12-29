@@ -1,0 +1,17 @@
+01a | A skirt for the organ bench has to hang right when she stands and give her room to reach the pedals when she sits. I'll start with a plain skirt block.
+01b | This is CADTERNS five point oh, for Windows, from two thousand six. Choose Program, then click the blank page for New.
+02a | Under Apparel Type, pick Womenswear. Then Skirt, Close for the fit, and centimeters for the units.
+02b | I'll enter a height of one hundred sixty-five, a bust of ninety-two, a waist of seventy-two, and a hip of ninety-eight. Tab after each number to set it.
+03a | Open Measurements. CADTERNS estimates the rest from those four figures. Here it puts the knee fifty-eight point nine centimeters down from the waist.
+03b | Open Sloper Preview. The pieces come up small at a hundred percent. I'll take the zoom up to a hundred eighty.
+03c | The back is on the left, with two darts. The front has one dart. That long narrow piece is the waistband. The blue line marks the hip level.
+04a | She measured fifty-four from her waist down to where she wants the finished hem. Back in Measurements, I'll put fifty-four in the Waist to Knee box.
+04b | Open the preview again. Look at the tops of the two panels. The hems stay down there on the screen, and the waist comes down. We've taken just under five centimeters off the length.
+05a | Now for room to sit. From Measurements, open Tools, then Options.
+05b | Overlay Slopers is grayed out. I'll close the dialog, click in the measurements, and open Options again. Now I can turn the overlay on.
+05c | The hips still measure ninety-eight. The ease column is how much room we add to that. It started at eight point two. I'll put twelve there. That makes a hundred ten around the hips at the stitching line. The waist ease stays at two.
+06a | Open the preview. There are two side seams on the back, just above the blue hip line. The outside one is the roomier cut.
+06b | Back to Measurements, then Tools and Options. Clear Overlay Slopers and click OK.
+06c | Now open the preview and drop the zoom to a hundred seventy. That redraws just the skirt we're keeping.
+07a | Sew on the dashed green line. Cut on the black line outside it. That gap is the seam allowance. It's one centimeter here. This Limited Version can't save a custom pattern, so I'd keep the measurements handy.
+07b | I'd make the first one in scrap cloth. Have her sit at the bench and try the far pedals with both feet before cutting the good cloth.
