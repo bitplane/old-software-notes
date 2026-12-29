@@ -1,0 +1,29 @@
+id	seconds	framing	narration
+01-rocker	10	full	The kitchen rocker could use a lap quilt. I want it wide enough to cover my knees and short enough to stay clear of the floor.
+02-intro	7	full	This is Quilt-Pro, for Windows three point one, from nineteen ninety-four.
+03-snap	11	full	I'll make one pinwheel and have the program lay out the rest. Those little boxes are half an inch. Snap makes the corners meet at the crossings.
+04-tool	8	full	Blue first. Over here in the Patches window is the right triangle. I'll take the dark blue from the palette.
+05-preview	9	full	The first click is the square corner. The second sets the length of one leg. Quilt-Pro draws the other leg at a right angle.
+06-clockwise	14	block	There's the first blade. For the next one, I go a quarter turn around the middle. Same length every time, an inch and a half on the grid. And the last blade goes down here.
+07-center	7	block	The four blue points all meet at the center. There's room for a white triangle behind every blade.
+08-white	9	full	I'll take white and keep the same tool. This time I start on the opposite corner and bring the mouse to the middle.
+09-fill	10	block	Same two clicks for the rest. One on the square corner and one at the center. The white fills up the open halves.
+10-save-block	11.5	full	Four blue and four white make the block. I'll save it under Block so I can use it again. Rocker pinwheel will do for a title.
+11-layout	10	full	I've drawn it small enough to work on here. The finished size goes in Quilt Layout. I'll pick red first, for the strips.
+12-block-size	9	layout	Give each block twelve inches on a side. Three blocks across and four down ought to cover the knees.
+13-dimensions	11	layout	The sashing is the skinny strip between blocks. One inch there, and two inches for the border. The box says forty-two wide by fifty-five high.
+14-repeat	8	full	There they go. Twelve pinwheels from the one I drew. You can see the red between them and all the way around.
+15-save-project	9.5	full	Save Project keeps the whole quilt together. I'll call this one Rocker lap quilt.
+16-yardage-menu	8.5	full	Now let's see what the top takes. Under Calc Yardage, I'll choose All Except Backing. That's just the top.
+17-yardage-settings	7	yard-settings	The cloth on hand is forty-four inches wide. I'll leave a quarter inch for the seams.
+18-blue-red	8.5	yard-results	Forty-eight patches of blue take a yard and a half. Five eighths of a yard of red will do the strips and border.
+19-white-total	10	yard-results	White takes another yard and a half. I've got two yards each of blue and white, and a yard of red. That leaves a little to spare.
+20-print-yardage	10.5	full	I'll print those figures while I've got them in front of me. This printer writes the sheet to a file. Yardage will do for the name.
+21-select-patch	9	full	I still need a pattern for a triangle. Under Select, choose Patch Template. Then pick one blue blade up in the corner.
+22-template-menu	8	full	Block, then Template. The block is twelve inches square, so those short sides finish at six inches.
+23-seam	7	template-settings	Leave the seam allowance at a quarter inch. The print puts that extra cloth around the patch.
+24-print-pattern	7.5	full	I'll give the pattern a file of its own. That's the one I'll print full size at the cutting table.
+25-patch-proof	7.5	proof-inset	There's the pattern. The little block at the top shows which blade I picked. It's the one marked A.
+26-cutting-proof	9	proof-corner	The solid line is where I'll sew. The dashed line is where I'll cut. All eight triangles use that same shape.
+27-reopen	9	full	Back in Quilt-Pro, I'll open the project I saved. That brings the whole layout back up.
+28-finish	9.5	quilt	I've got the size, the count of cloth, and a pattern to cut by. Now I can get on with it.

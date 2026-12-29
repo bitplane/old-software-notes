@@ -1,0 +1,33 @@
+#!/usr/bin/env bash
+set -euo pipefail
+if (( $# != 3 )); then
+    echo "Usage: prepare NEW-TAKE-DIRECTORY CLEAN-WINDOWS-DIRECTORY QUILT-PRO-1.0-ZIP" >&2
+    exit 2
+fi
+tools_dir=$(cd "$(dirname "$(realpath "$0")")" && pwd)
+take=$1
+windows=$(realpath "$2")
+archive=$(realpath "$3")
+[[ -f "$windows/WIN.COM" && -f "$windows/WIN.INI" && -f "$archive" ]] || exit 2
+mkdir -- "$take"
+cd -- "$take"
+mkdir C A shots
+cp -a -- "$windows" C/WINDOWS
+mkdir -p C/WINDOWS/TEMP
+unzip -p "$archive" '*/QuiltPro.img' > QuiltPro.img
+7z x -y -oA QuiltPro.img
+install -m 755 "$tools_dir/run-hidden" "$tools_dir/guest" .
+install -m 644 "$tools_dir/install.conf" "$tools_dir/quilt.conf" .
+python3 - <<'PY'
+from pathlib import Path
+
+path = Path("C/WINDOWS/WIN.INI")
+lines = path.read_bytes().splitlines()
+start = next(i for i, line in enumerate(lines) if line.strip().lower() == b"[windows]")
+end = next((i for i in range(start + 1, len(lines)) if lines[i].startswith(b"[")), len(lines))
+keys = {b"mousespeed", b"load", b"run"}
+values = [b"MouseSpeed=0", b"load=", b"run="]
+section = [line for line in lines[start + 1:end] if line.split(b"=", 1)[0].strip().lower() not in keys]
+lines[start + 1:end] = values + section
+path.write_bytes(b"\r\n".join(lines) + b"\r\n")
+PY

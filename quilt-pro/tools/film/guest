@@ -1,0 +1,59 @@
+#!/usr/bin/env bash
+set -euo pipefail
+base=$(cd "$(dirname "$(realpath "$0")")" && pwd)
+number=${QP_DISPLAY:?Set QP_DISPLAY to the assigned Xvfb display number}
+[[ "$number" =~ ^[0-9]{3,5}$ ]] || exit 2
+export DISPLAY=:$number XAUTHORITY="$base/xauthority-$number"
+state="$base/pointer-$number"
+relative() {
+    local dx=$1 dy=$2
+    local limit=${QP_MOUSE_STEP:-85}
+    local distance=$(( ${dx#-} > ${dy#-} ? ${dx#-} : ${dy#-} ))
+    local steps=$(( (distance + limit - 1) / limit ))
+    local x=0 y=0 next_x next_y
+    for (( i=1; i<=steps; i++ )); do
+        next_x=$(( dx * i / steps ))
+        next_y=$(( dy * i / steps ))
+        xdotool mousemove_relative -- "$(( next_x - x ))" "$(( next_y - y ))"
+        sleep .055
+        x=$next_x y=$next_y
+    done
+}
+goto_guest() {
+    local x y
+    read -r x y < "$state"
+    relative "$(( $1 - x ))" "$(( $2 - y ))"
+    printf '%s %s\n' "$1" "$2" > "$state"
+}
+while (( $# )); do
+    case $1 in
+        anchor)
+            for i in {1..8}; do
+                xdotool mousemove_relative -- -100 -100
+                sleep .085
+            done
+            printf '0 0\n' > "$state"
+            shift ;;
+        capture)
+            xdotool mousemove --window "$(xdotool getwindowfocus)" 320 240
+            xdotool click 1
+            shift ;;
+        click|right|double|move)
+            action=$1
+            goto_guest "$2" "$3"
+            sleep .12
+            case "$action" in
+                click) xdotool mousedown 1; sleep .09; xdotool mouseup 1 ;;
+                right) xdotool mousedown 3; sleep .09; xdotool mouseup 3 ;;
+                double) xdotool click --repeat 2 --delay 130 1 ;;
+            esac
+            shift 3 ;;
+        key) xdotool key --delay 120 "$2"; shift 2 ;;
+        type) xdotool type --delay 45 -- "$2"; shift 2 ;;
+        wait) sleep "$2"; shift 2 ;;
+        shot) import -window root "$2"; shift 2 ;;
+        align) xdotool windowmove "$(xdotool getwindowfocus)" 0 0; shift ;;
+        *) printf 'Unknown guest action %s\n' "$1" >&2; exit 2 ;;
+    esac
+    sleep .12
+done

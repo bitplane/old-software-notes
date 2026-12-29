@@ -1,0 +1,42 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$(realpath "$0")")"
+number=${1:?Supply an assigned hidden X display number}
+[[ "$number" =~ ^[0-9]{3,5}$ ]] || exit 2
+config=${QP_CONFIG:-quilt.conf}
+[[ -f C/WINDOWS/WIN.COM && -f "$config" ]] || exit 2
+[[ ! -e /tmp/.X11-unix/X"$number" && ! -e /tmp/.X"$number"-lock ]] || exit 2
+export DISPLAY=:$number
+unset WAYLAND_DISPLAY WAYLAND_SOCKET
+export SDL_VIDEODRIVER=x11 SDL_AUDIODRIVER=dummy ALSOFT_DRIVERS=null
+export SDL_MOUSE_RELATIVE_MODE_WARP=1
+export DBUS_SESSION_BUS_ADDRESS=unix:path=/nonexistent
+export XDG_CONFIG_HOME="$PWD/config" XDG_CACHE_HOME="$PWD/cache"
+export XAUTHORITY="$PWD/xauthority-$number"
+umask 077
+touch "$XAUTHORITY"
+xauth -f "$XAUTHORITY" add "$DISPLAY" . "$(mcookie)"
+Xvfb "$DISPLAY" -screen 0 "${2:-640x480}x24" -extension GLX -nolisten tcp -auth "$XAUTHORITY" > "xvfb-$number.log" 2>&1 &
+xvfb_pid=$!
+dosbox_pid=
+cleanup() {
+    if [[ -n "$dosbox_pid" ]]; then
+        kill "$dosbox_pid" 2>/dev/null || true
+    fi
+    kill "$xvfb_pid" 2>/dev/null || true
+    if [[ -n "$dosbox_pid" ]]; then
+        wait "$dosbox_pid" 2>/dev/null || true
+    fi
+    wait "$xvfb_pid" 2>/dev/null || true
+}
+trap cleanup EXIT
+trap 'exit 130' INT TERM
+for attempt in $(seq 50); do
+    kill -0 "$xvfb_pid" 2>/dev/null || exit 1
+    if xdpyinfo >/dev/null 2>&1; then break; fi
+    sleep .2
+done
+xdpyinfo >/dev/null
+dosbox-x -nomenu -conf "$config" > "dosbox-$number.log" 2>&1 &
+dosbox_pid=$!
+wait "$dosbox_pid"
