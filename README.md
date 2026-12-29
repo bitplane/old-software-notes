@@ -179,6 +179,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [Hi-Eddi Plus (Commodore 64, 1985)](hi-eddi-plus/) | no, layout known | yes | yes | not yet | not yet |
 | [PageRender3D 1.0 (Amiga, 1989)](pagerender-3d/) | no, layout known | yes | yes | not yet | not yet |
 | [AGeo-CAD 0.78b (Amiga, 2000)](ageo-cad/) | no, layout known | yes | yes | not yet | not yet |
+| [CAD GEM (Commodore 64, 1985)](cad-gem-c64/) | no, layout known | yes | yes | not yet | not yet |
 
 ## What is in a folder
 
