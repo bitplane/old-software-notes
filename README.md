@@ -243,6 +243,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [Perspektive 1.1 (Atari ST, about 1990)](perspektive-pd-atari/) | no, layout known | yes | yes | not yet | not yet |
 | [RiscCAD Professional 8f demo (RISC OS, 2005)](risccad-demo/) | no, layout known | no | yes | not yet | not yet |
 | [VariCAD 5.1 demo (Windows, 1997)](varicad-1997-demo/) | no, layout known | no | yes | not yet | not yet |
+| [VariCAD 6.0 demo (Windows, 1998)](varicad-1998-demo/) | no, layout known | no | yes | not yet | not yet |
 
 ## What is in a folder
 
