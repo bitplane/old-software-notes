@@ -1,0 +1,38 @@
+01a | That's the view out of a kitchen window. The barn isn't built yet. The henhouse has been there for years.
+01b | There's a fox around, so whoever's at the sink wants to be able to see that henhouse door. I'm finding out where the barn can go before anybody digs a footing.
+01c | This is Perspektive one point one, for the Atari S T, from around nineteen ninety. It's German, and whoever wrote it gave it away for free.
+02a | You can't draw in it. You give it a file of numbers, and it shows you how that would look from where you're standing. I've typed two files. This one's the henhouse.
+02b | The first line is where I stand. Nothing across, nothing forward, and two up. That's my eye at the window. I paced the place off, so it's all in yards.
+02c | The next line is the spot I'm looking at. The third is what goes in the middle of the screen. I use the same spot for both.
+02d | Then come the corners. A number, then how far across, how far forward, and how high. Corner one is four across, twenty-six forward, and eight tenths off the ground. The henhouse stands on legs.
+02e | Four nines ends the corners. Below that are the walls. Eleven is only a label. Then it's corner one, two, three, four, five, and back to one. That's the front.
+02f | You go around clockwise, the way you'd see it from outside. Go the wrong way and the wall disappears on you later.
+03a | The barn is typed the same way. It has sixty-seven corners, and that took an evening. Now I'll start the program.
+03b | Datei is file. Laden is load. I'll take the barn.
+03c | There it is, all in wires. A barn with a silo behind it, a big door, and three windows down the side. You can see right through it.
+03d | Under Flags there's Hidden. That one's already English. It leaves out every line you couldn't really see.
+03e | It works its way around, one line at a time. Now it's a barn.
+04a | Next I want the henhouse in with it. But both files count their corners from one, and they'd get tangled. So under Support I take number offset.
+04b | I give it a hundred. Now the barn's corners start at a hundred and one. The button says Mach hin. That means get on with it.
+04c | Back to Datei. Zuladen is load more. It adds a file to what's already there.
+04d | The henhouse file has me standing at the kitchen window, so now that's where I am.
+04e | And that's a fine view of a barn. There's no henhouse in it.
+04f | I'll turn Hidden off again. There it is, right behind the barn. The fox would like that.
+05a | So the barn has to move over. I load it again, by itself.
+05b | Under Parameter, the last one is Transformationen. The left side turns things. The right side says Verschiebung. That's shifting.
+05c | X is across. I want five yards to the right. The box only knows digits, so you type every zero.
+05d | And the button says Let's Fetz. That's about half German. It means let's go.
+05e | The barn has moved, but the file on the disk hasn't. Sichern is save. I'll give this one its own name, barn five.
+06a | Now the same as before. Number offset, a hundred, and get on with it.
+06b | Load more, and the henhouse.
+06c | I'm back at the window. Now Hidden, and we'll see.
+06d | There's the henhouse door, and the ramp in front of it. The barn covers half of the little window, and I can live with that.
+06e | It could go over farther, but every yard is one more to carry hay.
+07a | Sicht is view. Vogelperspektive is a bird's-eye view.
+07b | There's the henhouse at the top, then the barn, and the silo beside it. The silo leans because the bird's only fifty yards up.
+07c | Standort is where you stand. I'll go out by the lane. Twelve yards to the left, two forward, and seven up. I'd need a ladder for that.
+07d | That's the picture for whoever's going to build it. This key makes it bigger.
+08a | I save the whole yard as one file. It keeps where I'm standing, too.
+08b | Under Support it can save the flat picture for a drawing program. Save Campus makes a file of plain lines.
+08c | To get out, you look under Datei for a banana. Banane. It quits right then and doesn't ask, so save first.
+09a | So the barn goes five yards over, and the hens stay where somebody can see them.
