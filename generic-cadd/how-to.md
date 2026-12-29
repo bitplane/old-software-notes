@@ -27,3 +27,7 @@ Autodesk's product range has moved on from the DOS Generic CADD line. The archiv
 The workshop also holds the five 720 KB retail floppies at [generic-cadd-60](../../../generic-cadd-60/info.json). The [retail installation steps](../guide.md#retail-60) show the conventional installer and the tested recovery using its `INSTALL.DAT` file list. English VGA ran in a private DOSBox-X drive with the default IBM VGA driver and a three-button mouse. The editor needed its full font path for dimensions and attributes. `F10` is the native DOS key to finish the list in Attribute Create. In this emulator session the host key did not reach that prompt, and delivering the standard BIOS F10 key in the guest completed it.
 
 The original fixtures were saved in retail, and the GCD header labels the writer 6.0.1. The Limited Demo loaded the retail ellipse, hatch and component fixtures and still refused `DS`. The full edition loaded its own Level 3 DWG and DXF from disk. The [fixture catalogue](../testdata/README.md) links the reopened pictures and records the driver-specific output.
+
+## Mouse in DOSBox-X
+
+With `[sdl] autolock=false` the crosshair sits well away from the pointer and the menu is out of reach. With `autolock=true`, click once in the window and the mouse moves the crosshair pixel for pixel. The middle button runs the highlighted menu entry, whatever the crosshair's position across the screen. At a Y/N prompt the left button is yes and the middle is no. F10, which closes Help and ends Attribute Create, did not get through from `xdotool`.
