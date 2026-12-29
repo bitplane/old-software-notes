@@ -154,6 +154,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [Fast Plans 6.1 (Windows, 2000)](fast-plans/) | no, layout known | yes | yes | not yet | not yet |
 | [FelixCAD 3.1b (Windows 95, 1997)](felixcad-31b/) | no, layout known | yes | yes | not yet | not yet |
 | [Free_Dee (Atari ST, 1989)](free-dee-atari/) | no, layout known | yes | yes | not yet | not yet |
+| [Sétra Piste 5 (Windows, 2004)](setra-piste/) | no, layout known | yes | yes | not yet | not yet |
 
 ## What is in a folder
 
