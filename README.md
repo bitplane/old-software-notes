@@ -187,6 +187,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [Elite Software Drawing Board 6.01 (Windows, 2011)](elite-drawing-board/) | no, layout known | yes | yes | not yet | not yet |
 | [Pythagoras 10.21 demo (Windows, 2004)](pythagoras-cad/) | no, layout known | no | yes | not yet | not yet |
 | [AllyCAD 3.6 Freeware (Windows, 2008)](allycad/) | no, layout known | yes | yes | not yet | not yet |
+| [Vectoria 3D 1.2 (Amstrad CPC 6128, 1987)](cpc-vectoria-3d/) | no, layout known | yes | yes | not yet | not yet |
 
 ## What is in a folder
 
