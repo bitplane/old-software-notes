@@ -224,6 +224,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [GFA-Draft 2.0, French version (Atari ST, 1986)](gfa-draft-20-fr/) | no, layout known | yes | yes | not yet | not yet |
 | [Home Plan 3.1 (DOS, 1997)](home-plan-dos/) | no, layout known | yes | yes | not yet | not yet |
 | [Anim8or 0.9 (Windows, 2005)](anim8or/) | no, layout known | yes | yes | not yet | not yet |
+| [Cad Master 1.9 (TI-99/4A, year unknown)](cad-master-ti99/) | no, layout known | yes | yes | not yet | not yet |
 
 ## What is in a folder
 
