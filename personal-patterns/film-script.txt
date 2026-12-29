@@ -1,0 +1,48 @@
+# Cue | spoken beat. Repeated cue IDs continue the same shot.
+01a|A long cuff would drag in the clay when I reach across the wheel. I want a work blouse with the sleeves up out of the way.
+01a|This is Personal Patterns Four Deluxe, for Windows, from nineteen ninety-nine.
+01b|It starts with a woman's standard size thirty-four already loaded.
+01b|That's near enough for this trial. I'll keep the body measurements and give the upper arm a little more room.
+02a|Here in Edit Sleeve Measurements, I can see where to put the tape.
+02a|Go around the fullest part of the upper arm. Mine comes to thirteen inches.
+02a|This box calls for two more inches for ease, which gives me fifteen.
+02b|I'll make that change in Interactive Measurements so I can watch the pattern. Pick Sleeve.
+02b|The biceps box starts at fourteen. Change that to fifteen.
+02b|Then press Update and watch the curve at the sides.
+02c|It opens out a little across the upper arm. The wrist and the two lengths stay where they were.
+02c|Press Keep, then Save with a Different Name.
+02c|I'll call these measurements Clay, so I can come back to them for another draft.
+03a|Open Blouses and take Semi-fitted blouse. Here's the front.
+03a|I'll try the V neck for a look, then go back to the plain round jewel neck.
+03a|That slender wedge coming up from the bottom is the waist dart. I'll keep it there.
+03a|The small curved piece at the right is the facing. That's the strip that finishes the neckline.
+03b|Show Sleeve Pattern brings up the long sleeve.
+03b|Now change Long Sleeve to Short Sleeve.
+03b|See how the lower part goes away, while the curved top still has to go into the armhole.
+03c|Here's the back, and here's the front again. They're separate pieces, each with its own neck curve.
+03c|The little yellow sketch shows how the short sleeve sits on the blouse.
+03c|I'll go back to the sleeve to put a length to it.
+04a|Press Draw with the sleeve showing. The pattern comes over as little points joined by lines.
+04a|In Measure, take Between Two Points.
+04a|I'll pick at the crown on the inside line, straight down to the hem fold.
+04b|Twelve point one nine inches on the screen. That's the length down the middle to the fold.
+04b|I'll hold that much up against my arm to see where the sleeve will come before I cut it out.
+04c|That straight line inside the piece runs with the grain.
+04c|I'll put a little arrow at the shoulder end to keep my bearings when I trace it.
+04c|Choose Line and make two short strokes that meet at the top.
+04d|Close asks me to save the changed drawing.
+04d|Say Yes and call it Sleeve.
+04d|The drawing keeps that mark. The measurements have their own file, so I can still make a fresh draft whenever I need one.
+05a|Show Front Pattern again and press Print. This demo gives me the semi-fitted front.
+05a|I'll tick Print Front and leave five eighths of an inch for the seam allowance.
+05a|First I'll run off a small proof at thirty-five percent.
+05b-proof|That puts the outline and its neck facing on one sheet.
+05b-proof|It gives me a look at the shape and where the dart lands. I can check those on paper before I use up six sheets.
+05b|For a piece I can cut from, I'll go back to Print and leave the scale at a hundred percent.
+05b|I'll use the same five eighths for the seams.
+05c|This time the front takes six sheets. The printed pages run down each strip.
+05c|One over two, three over four, and five over six.
+05c|Trim at Cut Paper Here, and match the pattern lines as you tape the strips together.
+05c|When you send the file to a printer, choose Actual Size. Fitting it to the page would change the size of the pattern.
+06|Set Short Sleeve again after printing. There's the blouse I'm after.
+06|I'll use the front to check that waist dart in scrap cloth, and keep the sleeve drawing handy for checking where the hem falls.

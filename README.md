@@ -132,7 +132,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [Wild Things! 1.0 (Windows, 2003)](wild-things/) | no, layout known | yes | yes | a clothesline apron with a bellows pocket | made, not uploaded |
 | [Garment Designer 2.1.2 demo (Windows, 2006)](garment-designer/) | no, layout known | measurements only | yes | not yet | not yet |
 | [PatternMaster Boutique 2.2 demo (Windows, 2002)](patternmaster-boutique/) | no, layout known | design sheet DXF only | yes | not yet | not yet |
-| [Personal Patterns 4 Deluxe demo (Windows, 1999)](personal-patterns/) | no, layout known | yes | yes | not yet | not yet |
+| [Personal Patterns 4 Deluxe demo (Windows, 1999)](personal-patterns/) | no, layout known | yes | yes | a potter's work blouse | made, not uploaded |
 | [VersaCAD Design 5.3 (DOS, 1988)](versacad/) | no, layout known | yes | yes | not yet | not yet |
 | [Dress Shop 4 Lite (Windows, 2001)](dress-shop-4/) | no, layout known | measurements only | yes | not yet | not yet |
 | [My Pattern Designer 1.05 demo (Windows, 2006)](my-pattern-designer/) | no, layout known | measurements only | yes | not yet | not yet |
