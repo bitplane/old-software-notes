@@ -139,7 +139,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [BeckerCAD ST US-1.29 and 1.2 (Atari ST, 1989)](beckercad-st/) | no, layout known | yes | yes | not yet | not yet |
 | [LandScape 1.0 (Amiga, 1991)](landscape-amiga/) | no, layout known | yes | yes | not yet | not yet |
 | [Campus Draft and ZZ-Draft 1.0 (Atari ST, 1988)](campus-draft-atari/) | no, layout known | yes | yes | not yet | not yet |
-| [Professional Power CADD 6.5 (DOS, 1992)](power-cadd/) | no, layout known | yes | yes | not yet | not yet |
+| [Professional Power CADD 6.5 (DOS, 1992)](power-cadd/) | no, layout known | yes | yes | a hand wheel for an irrigation headgate | made, not uploaded |
 | [Drafix 1.00 (Atari ST, 1988)](drafix-atari/) | no, layout known | yes | yes | not yet | not yet |
 | [Key CAD Complete 6.0 (DOS, 1993)](keycad/) | no, layout known | yes | yes | not yet | not yet |
 | [TerrainMap 2.0 (Windows 95, 1996)](terrainmap/) | no, layout known | yes | yes | not yet | not yet |
