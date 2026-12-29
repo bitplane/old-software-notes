@@ -42,7 +42,7 @@ Copy `notes/tools/{xstart.sh,start.sh,d.sh,lowmem.c,meminfo}` to `W/steps/`, and
   unmaximized (x 190-758, y 22-540). Close the Resources palette with its X (258,37). Free drawing area
   with the other palettes where they are: about x 310-720, y 110-500.
 - Menus at y=11: File 15, Edit 46, Tool 79, Organize 125, Page 175, Text 213, Model 252, View 293,
-  Window 338, Help 382. (In `screens/file-menu.png` and `export-greyed.png` the window is still small.)
+  Window 338, Help 382. (In and `export-greyed.png` the window is still small.)
 - Ctrl+O opens the file box; type a full path (`C:\MC7Demo\...\ASSEMBLY.MCD`) and Return. The printer
   message comes again: click OK (512,427).
 - Dialogs ignore Escape; Return presses OK.

@@ -7,7 +7,7 @@ their open marks. A symbol is selected with the **<<** button in Resources.
 
 State after four explore agents (the fourth, last 2D round: records, database worksheet, chamfer, attribute
 dialogs, drawing size, save sheet), 29 December 2026. 3D and MiniPascal are in `explored-3d.md`. Workspace:
-**7STANDRD**. Screenshots in `screens/` (third agent: `edit-`; fourth: `data-`, `attribute-`, `chamfer-`,
+**7STANDRD**. Screenshots in (third agent: `edit-`; fourth: `data-`, `attribute-`, `chamfer-`,
 `save-sheet`); import pictures in `../testdata/`. Help topic numbers are the `[n]` in `help.txt`.
 Marks: **[x]** tried to completion; **[~]** tried in part, or dialog/menu seen and effect not tried; **[ ]** open.
 Later sections **at the end** (third, then fourth agent) replace older open marks above. No further explore
@@ -177,7 +177,7 @@ protractor | tape measure.
 - [~] Protractor: "Protractor Tool. Drag between two segments to define angle." (2 modes); not used
 - [ ] Unconstrained Dim, Angular Dim, Center Mark, Circular Dimension, Tape Measure
 
-## Menus (as shown on screen, `screens/menus-7standrd.png`)
+## Menus (as shown on screen)
 Menu x positions at y=11 (full window): File 15, Edit 46, Tool 79, Organize 125, Page 175, Text 213,
 Model 252, View 293, Window 338, Help 382.
 
@@ -216,7 +216,7 @@ Model 252, View 293, Window 338, Help 382.
 ### Tool (items below Scale Objects are grey with nothing selected)
 - [x] Move >: Move... (Ctrl+M): the selection moved. Typing straight away does not go into X Offset (typed
   2", Tab, 1" moved 1" right only): click in the box first. It opens **Move Selection**: Cartesian (X Offset, Y Offset) or Polar (Distance,
-  Angle). [ ] Move 3D..., Nudge (Ctrl+,)
+  Angle). [ ] Move 3D..., Nudge (Ctrl+)
 - [ ] Send >: Forward, Backward, to Front (Ctrl+F), to Back (Ctrl+B)
 - [ ] Align >: Align Objects... (Ctrl+=), Align to Grid (Ctrl+-)
 - [~] Rotate >: Rotate..., Rotate 3D... (grey in plan view), Rotate Left 90° (Ctrl+L), Rotate Right 90°, Flip
@@ -292,22 +292,22 @@ Set-up: `steps`-free restart with `tools/restart.sh`, then Ctrl+I and Obj Info m
 ### 2D editing tools (rows 213 to 257 of the 2D palette)
 - [x] **Trim Tool** (213 left). Select the cutting object(s) first (a rectangle), pick Trim, click the other object
   on the part that is to go. The line across the rectangle lost its part right of the edge; Obj Info: Line ±X 2 1/8".
-  `screens/edit-trim.png`
+ 
 - [x] **Offset Tool** (flyout on the same button). Mode bar: "Offset by distance mode." | point mode | settings
   (x 83, y 84) > **Offset Tool**: Offset 0", Multiple Objects, Cancel, OK. Select object, set 1/4", click outside:
   rectangle 2 1/8 x 1 1/2 gave 2 5/8 x 2; a second click, 3 1/8 x 2 1/2 (each from the last copy). The copy is
   filled and lies on top, so the smaller original is hidden under it. With 0: "In offset by distance mode, the
-  offset distance must be non-zero". With nothing selected: "Select object to offset." `screens/edit-offset.png`
+  offset distance must be non-zero". With nothing selected: "Select object to offset."
   [ ] Offset by point mode (help [252]).
 - [x] **Extend Tool** (same flyout). Select the boundary (vertical line), pick Extend, second mode button
   (44,84) "Extend to selected boundary object(s).  Click on object to extend.", click the line: it grew to the
   boundary. First mode "Extend object to boundary object. Click on the object to extend.": see crash below, did
-  not work here. `screens/edit-extend.png`
+  not work here.
 - [x] **Fillet Tool** (235 left). Modes (y 84): x 23 "Places fillet without affecting other objects.", x 48 split
   (help [264]), x 73 "Trims or extends lines/arcs to meet the fillet endpoints."; settings button x 107 >
   **Fillet Settings**: Fillet Radius 0", OK, Cancel. Click first line, click second line. Radius 1/2" on two
   lines meeting at a right angle: an Arc (Obj Info: Ctr X -1 5/8", Ctr Y 1 1/8", Radius 1/2", Dia.); in trim mode
-  the 2 1/8" line became 1 5/8". `screens/edit-fillet.png`
+  the 2 1/8" line became 1 5/8".
 - [~] **Chamfer Tool** (flyout on the Fillet button). "Places chamfer without affecting other objects.";
   settings (118,84) > **Chamfer Settings**: Entry Options: First and Second Lines / First Line and Angle
   [default]; Chamfer Values: First Line 0", Angle 0° (or Second Line). Trim mode "Trims or extends lines to meet
@@ -315,15 +315,15 @@ Set-up: `steps`-free restart with `tools/restart.sh`, then Ctrl+I and Obj Info m
   must be selected." and no chamfer. Not got further.
 - [x] **Mirror Tool** (257 left). Modes: "Mirror Tool" (x 20) / "Mirror and Duplicate" (x 44). Select, click the two
   ends of the axis. A rectangle 1 x 3/4 gave a second object of the same size, which Obj Info calls **Polygon**.
-  `screens/edit-mirror.png`
+ 
 - **Crash seen once:** after Extend's first mode with nothing selected ("Click on bounday object.", sic) and a
   click on the arrow tool and drawing: "Microsoft Visual C++ Runtime Library ... Runtime Error! Program:
   C:\MC7Demo\MINICAD.EXE abnormal program termination". Cause not established.
 - [x] **2D Rotate** ("Rotate Selection Tool", 257 right): select, click two points (a handle line), move, click.
-  A rectangle 2 x 1 became a **Polygon**, box 2.2" x 2". `screens/edit-rotate.png`
+  A rectangle 2 x 1 became a **Polygon**, box 2.2" x 2".
 - [x] **Clipping Tool** (flyout on 213 right). Modes (y 84) x 20 "Removes area inside of marquee from selected
   object(s).", x 44 outside, x 70 "Splits selected object(s) at the marquee boundary." Select, click two corners of
-  the marquee. Inside: rectangle 2 x 2 lost a corner, now Polygon; split: two Polygons. `screens/edit-clip-tool.png`
+  the marquee. Inside: rectangle 2 x 2 lost a corner, now Polygon; split: two Polygons.
 - [~] **2D Reshape** (same flyout). "Moves handles of polygons."; mode bar (y 84): move x 19, "Change vertex to
   corner point." x 46, "Add a corner vertex to the object." x 70, delete x 96, hide edges x 122, vertex types
   x 158-234, settings x 269. Rectangles are not reshaped (help [253]); after Tool > Convert to Polygons handles
@@ -336,18 +336,18 @@ Intersect 230, Convert to Lines 247, to Polygons 263, Combine 280. Edit y: Undo 
 Duplicate 210, Duplicate Array 227, Select All 245, Smoothing 261, Lock 288, Unlock 304.
 - [x] Rotate Left 90° (Ctrl+L): rectangle 2 x 1 became 1 x 2, still Rectangle.
 - [x] Scale Objects: X Factor, Y Factor, [ ] Scale text, [ ] Entire drawing. 2 and 0.5 turned 1 x 2 into 2 x 1.
-  `screens/edit-scale-undo-join.png`
+ 
 - [x] **Undo is one level**: Ctrl+Z took back the scale; a second Ctrl+Z put it back.
 - [x] Join (Ctrl+J): two lines that did not meet were extended to a corner; they stay two "Lines".
 - [x] Clip Surface: square behind, circle in front, both selected: the square gets the circle's bite (move the
-  circle away to see it); result "Polyline", 2 x 2. `screens/edit-clip-surface.png`
+  circle away to see it); result "Polyline", 2 x 2.
 - [x] Convert to Polygons: rectangle's Obj Info then says Polygon.
 - [ ] Combine Into Surface (help [448]; grey for one object), Convert to Lines, Trim (Ctrl+T)
 - [x] Align Objects (Ctrl+=): **Align Objects**: X: Left Sides [chosen] / L/R Centers / Right Sides; Y: Tops /
-  T/B Centers / Bottoms. Three squares lined up on the leftmost side. `screens/edit-align-group.png`
+  T/B Centers / Bottoms. Three squares lined up on the leftmost side.
 - [~] Group (Ctrl+G): Obj Info says Group. Ctrl+U Ungroup not seen.
 - [x] Lock (Edit > Lock): Obj Info fields grey; Delete and Select All + Delete leave the locked object.
-  `screens/edit-lock-array.png`
+ 
 - [x] Duplicate Array > **Duplicate**: Linear Array (Number) / Rectangular Array (Rows, Columns) / Circular Array
   (Number, Angle 45°); Offset: Next Mouse Click / Manual X, Y; Resize (X Scale, Y Scale); Rotate (Angle).
   Rectangular 2 x 3 with X, Y 3/4" on a 1/2" square: squares at 3/4" pitch, original at lower left, copies to the
@@ -359,7 +359,7 @@ Duplicate 210, Duplicate Array 227, Select All 245, Smoothing 261, Lock 288, Unl
 - [x] Text menu (items x 227 when text is selected): Font > (the PC's installed fonts), Size > Set Size..., 6, 9,
   10, **12** (ticked), 14, 18, 20, 24, 28, 36, 48, 72, 96, 144; Style > **Plain Text**, Bold, Italic, Underline;
   **Left** / Center / Right; **Single Space** / 1-1/2 Space / Double Space / Other...; lower case / UPPER CASE (y 243,
-  turned "Plain text 123" into "PLAIN TEXT 123") / Title Caps. `screens/edit-text-menus.png`
+  turned "Plain text 123" into "PLAIN TEXT 123") / Title Caps.
 
 ### Attributes palette (Window > Attributes; here moved to 870,30)
 Top to bottom: fill style (914,64), fill colour (918,91), pen style (914,113), pen colour (918,136), line weight
