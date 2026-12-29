@@ -10,7 +10,7 @@ usage: h.py CMD [CMD...]; each CMD is one of
   s:NAME[,X,Y,W,H] picture into shots/NAME.png
   down up          left button down, up"""
 import ctypes,math,os,random,subprocess,sys,time
-D=os.path.expanduser('~/tmp/student-cad2-learn'); DISP=':581'
+D=os.path.expanduser('~/work/student-cad2-data'); DISP=':208'
 X=ctypes.CDLL('libX11.so.6'); T=ctypes.CDLL('libXtst.so.6'); P=ctypes.c_void_p
 X.XOpenDisplay.restype=P; X.XFlush.argtypes=[P]; X.XStringToKeysym.restype=ctypes.c_ulong; X.XKeysymToKeycode.argtypes=[P,ctypes.c_ulong]; X.XKeysymToKeycode.restype=ctypes.c_ubyte
 T.XTestFakeMotionEvent.argtypes=[P,ctypes.c_int,ctypes.c_int,ctypes.c_int,ctypes.c_ulong]; T.XTestFakeButtonEvent.argtypes=[P,ctypes.c_uint,ctypes.c_int,ctypes.c_ulong]; T.XTestFakeKeyEvent.argtypes=[P,ctypes.c_uint,ctypes.c_int,ctypes.c_ulong]
@@ -67,7 +67,7 @@ def do(c):
     elif k=='g': move(*v[:2]); time.sleep(.2); btn(1,1); time.sleep(.55); move(*v[2:]); time.sleep(.2); btn(1,0)
     elif k=='i':   # i:MENU,ROW - choose from a pull-down: D M S E Z B X, first row is 1
         n,r=a.split(','); x={'A':38,'D':76,'M':140,'S':204,'E':264,'Z':312,'B':370,'X':428}[n]
-        move(x,9); time.sleep(.35); y=11+16*int(r); move(x+4,y); time.sleep(.2); press(); time.sleep(.6)
+        move(x,9); time.sleep(.35); y=11+16*int(r); move(x+4,y); time.sleep(float(os.environ.get('MENU','.2'))); press(); time.sleep(.6)
     elif k=='down': btn(1,1)
     elif k=='up': btn(1,0)
     elif c.startswith('raw'): raw(c[4:],c[3]=='+')

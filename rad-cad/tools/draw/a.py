@@ -1,0 +1,10 @@
+exec(open(__file__.replace('a.py','k.py')).read())
+def f():
+    s.start()
+    base(); done('base')
+    s.shift((150,160),(350,160)); done('mov')
+    s.undo((350,160)); s.undo((150,160)); done('movuu')
+    s.copy((350,160),(350,340)); done('movcopy')
+    base(); s.scale('Uniform',(150,160),(300,320)); done('scu')
+    base(); s.scale('Differential',(150,160),(300,340)); done('scd')
+run(f)

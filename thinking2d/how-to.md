@@ -25,3 +25,6 @@ appears at mouse release.
 The 3.0 About box and the freeware About box gave the two version
 numbers. The archive timestamps for 3.0 disagree with its 2000 help
 and copyright text. The recorded year follows the package text.
+
+In the box (29 December 2026): start Xvfb with `-extension MIT-SHM` (Wine crashed without it) and set the Wine registry value
+`HKCU\Software\Wine\X11 Driver`, `GrabPointer=N` (drags drew nothing before).

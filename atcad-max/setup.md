@@ -61,3 +61,19 @@ The utility includes the date and current filename in the raster. To put only th
 basename on the page, run it in a private copy of the program directory with a copy
 of the drawing in that directory. Give the utility the basename through its handoff
 file, for example `Echo "plate-hole.atc" >RAM:Druck` followed by `Printer`.
+
+## In the box (29 December 2026)
+
+Job folder `~/work/atcad-max-data`. `amiga/` has `start.sh`, `stop.sh`, `drive.py` and
+`amiga.fs-uae` from `programs/x-cad-designer/new/try/`, with the settings of step 3 above in the
+`.fs-uae` file, `--hard_drive_1_label=Work`, a 1440x900 display and a 25 s wait. `amiga/sys` is
+`shared/amiga/emu-master/lite` plus Picasso96 (from Aminet): `rtg.library`, `uaegfx.card`,
+`Picasso96API.library`, and the `Picasso96` monitor renamed `DEVS:Monitors/uaegfx` (it worked with no
+icon or tool type). No Workbench is needed: the startup-sequence ends `DEVS:Monitors/uaegfx`,
+`IPrefs`, `CD Work:ATcadMAX`, `Assign ATcad: Work:ATcadMAX`, `Stack 20000`, `Execute CAD-Start`.
+`Work:ATcadMAX` is `amiga/results/ATcadMAX` on the host.
+
+`tools/drive.py SCRIPT` (copy it into the job folder) drives the editor on display 218, one step per
+line: tool names, `p X Y`, `save NAME`, `open NAME`, `shot NAME`. Converters run when
+`Echo "x.atc" >RAM:dxfout` + `DXF_Out` (or `RAM:plot` + `Plotter`, or `DXF_in`, `HPGL_In`) come before
+`Execute CAD-Start` in the startup-sequence.

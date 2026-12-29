@@ -93,3 +93,69 @@ and `invert-y.2d` writes Y′ = −20396 − Y at the tested window size.
 `zoom-in.2d` stores both coordinates scaled by 1.25 and truncated toward
 zero. The explicit test of a right-button pan written using Save As
 gave identical bytes, as did switching the display to Low Metric.
+
+## Additions (from `testdata/fine/`)
+
+Offsets are from the start of a file that holds one object: two bytes of count, then
+`ff ff 03 00`, a two-byte name length and the class name, then the data. All values are
+little-endian, 32-bit unless said.
+
+### CPolygon (new: not in any sample or earlier drawing), 40 data bytes, file of 56
+
+| Offset | Field | Settled by |
+| ---: | --- | --- |
+| 16 | x1, y1, x2, y2: the base line | `polygon` |
+| 32 | colour | |
+| 36 | x3, y3: the third point | `polygon` / `polyoff` differ at 36–37 |
+| 44 | pen width | `polywide`: 4 instead of 1 |
+| 48 | pen style | `polydash`: 1 instead of 0 |
+| 52 | always 2. A constant in the program's constructor call; the drawing code branches on it (1 to 4) | |
+
+It comes from the last button of the lower toolbar, which has no tooltip (command 32842).
+Replay draws the base line only. `read_2d.py` now reads it.
+
+### CTrigon, data at 15
+
+Offset 35 is the Thread Distance value d (10, 13, 20 in `thr-a`, `-b`, `-c`), offset 39 the
+vertical flag. The curve is a cosine that is fixed to the sheet, not to the drag. In High
+Metric units, with Y counted down and the box (x1, y1)-(x2, y2), centre (xc, yc), width w
+and height h:
+
+- flag 0: `y(x) = yc - (h/2) * cos(x / (25*d))` for x from x1 to x2
+- flag 1: `x(y) = xc + (w/2) * cos(y / (25*d))` for y from y1 to y2
+
+So the period is `2*pi*25*d` (1571, 2042, 3142 units). This was compared by eye with the four
+reopened pictures and agrees to a few pixels. It was not tried in other units or after zooming.
+
+### CMeasure
+
+The 32-bit value after the string was 1 for horizontal, vertical, diagonal and hand-labelled
+dimensions, so it is not orientation or custom-label. Meaning still open. Only the automatic
+label ends in a space.
+
+### CText
+
+String length byte at 33, characters from 34, Windows-1252 (`text-8bit`). The program keeps
+at most 20 typed characters: with 300 typed (one trial) the length was 23 and the last three
+bytes were `bc 14 45`, apparently read past the end of an unterminated 20-byte buffer. A
+reader should not assume that bytes past the 20th are text. The Add Your Text box opens with
+the previous text still in it.
+
+### CLine colour, CFloodFill
+
+Colour at 29 is R, G, B, 0 (`col-org`: `ff 80 40 00`). In the two-object flood files the
+brush fill style is at offset 86 (`flood-a` 1, `flood-b` 4).
+
+### What is not stored
+
+- View → Centre: `cen-on` and `cen-off2` are identical, and the first of the three fields
+  after a CRectangle's colour is 1 in both. So that "centre flag" is not the menu setting.
+- History position: saving after Go Back keeps every step (`back` = `two`).
+
+### Classes in the program
+
+`2DCad.exe` registers these serializable classes, all schema 3: CLine, CRectangle, CRectFill,
+CRectRound, CRectRoundFill, CCircle, CCircleFill, CArc, CChord, CChordFill, CPie, CPieFill,
+CBezier, CMeasure, CPolygon, CTrigon, CText, CFloodFill (and the base CFigure, schema 2).
+Only CChordFill has not been produced: Filled Chord, from the button and from the menu,
+writes CPieFill. `read_2d.py` does not read CChordFill.

@@ -71,3 +71,51 @@ The separate LAYERS/PROTECT/HIDDEN series isolates the two layer flags while pre
 Data after the records varies in size. One controlled text insertion added a NUL-terminated five-letter string near a table of font names. The mechanism linking type-5 records to strings, the grouping tables and most page settings are unresolved. An attempted empty save reported a write error and stopped exactly at 0xAB4. That partial file is unsuitable as an empty SSD fixture.
 
 Some unassigned bytes in the entity area and tail repeat fragments of the editor's dialog templates. Examples include parts of the Line and Box menu labels and a fragment of the Save As dialog. This occurs in brand-new drawings and after trying a fresh CAD session, a reduced font set, and mouse-only drawing. Similar fragments occur in the bundled sample records. The padding or scratch fields should be treated as opaque. The [controlled SSDs](../testdata/README.md) are original unmodified editor outputs. A string audit found no workshop file paths or account identifiers. The reader leaves the opaque bytes alone.
+
+## Additions (finer test drawings, `testdata/fine/`)
+
+These settle several points left open above. Offsets inside a record count from its first byte; records are 42 bytes from 0xAB4.
+
+### Text object, type 4
+
+| Offset | Type | Meaning | Pair |
+|---|---|---|---|
+| +2, +6 | float | insertion X, Y | |
+| +10, +14 | float | width, height as typed | TBASE / TWIDE, TTALL |
+| +18 | float | angle, radians | TBASE / TANG90 |
+| +22 | float | index (0-based) of this object's first string in the string pool | TTWOOBJ, TTHREE (0, 1, 2) |
+| +26 | float | font index into the font table (0 Sans, 1 Mono, 2 Serif, 3 Marlett here) | TMONO, TSERIF, TTHREE |
+| +32 | u16 | alignment: 0x434F Left, 0x4351 Centre, 0x4353 Right, 0x4355 Middle | TCENTRE, TRIGHT, TMIDDLE |
+
+The words at +36 and +38 are 1 and a varying value (0x220, 0x20, 0x200, 0x2200) that does not follow anything typed.
+
+### Text line, type 5
+
+It follows its type-4 record. +2 to +14 are min X, min Y, max X, max Y and +18, +22 are the box's size in X and Y. The Y extent follows the height and the number of lines, but the X extent does not follow the real string width (TBASE stores 4 to 4 for `AB`, TLONG 4 to 5). +36 was 0 in all our files. **+38 is the style, as bits: 1 bold, 2 italic, 4 underline, 8 strike-out** (TBOLD, TITALIC, TUNDER, TSTRIKE). +30, +32 and the group word +34 hold values that look left over from memory.
+
+Our drawings hold one type-5 record and one string per text object, with the two lines joined by CR LF (TTWOL, TTHREE). The supplied ORDER.SSD has several type-5 records after one type-4, and its type-4 indices (0, 2, 5, ...) count those lines.
+
+### Strings and fonts
+
+In all our files with text, and in SUPPORT.SSD, the end of the file is:
+
+1. u16 bytes used, u16 bytes free (together 2048), at 114 bytes before the string pool.
+2. The string pool: `used` bytes of NUL-terminated strings.
+3. The font table: 8 names here, 30 bytes each, NUL padded.
+4. 118 bytes ending in the drawing settings described above.
+
+So in these files the pool starts at `file length - 358 - used`. The number of fonts depends on the fonts installed, and a field giving it has not been identified. A search by this rule did not match ORDER.SSD or JACK.SSD.
+
+### Arcs, layers
+
+- Arcs are shown counterclockwise from the stored start (+18, +22) to the stored end (+26, +30) (ARCCCW, ARCREV, ARC270).
+- Colour indices 0 to 15 are stored as typed in the table at 0x102 (COLOURS). In order: black, dark blue, dark green, teal, dark red, purple, olive, grey, dark grey, blue, green, cyan, red, magenta, yellow, white.
+- Line styles 0 to 4 at 0x582 are Solid, Dash, Dot, Dash Dot, Dash Dot Dot (STYLES2).
+
+### Reader
+
+`read_ssd.py` was run on the arc, colour and style drawings and on TBASE, and what it reports matches what was typed. It does not read strings, font, alignment or style.
+
+### Running it
+
+On a hidden X server inside the box, turn MIT-SHM off (`Xvfb ... -extension MIT-SHM`): with it the Toolbox draws as garbage and Wine can exit with `BadValue ... X_ShmPutImage`.

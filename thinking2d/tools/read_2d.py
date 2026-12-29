@@ -70,7 +70,7 @@ class DrawingReader:
             "CLine", "CRectangle", "CRectRound", "CCircle", "CCircleFill",
             "CArc", "CChord", "CPie", "CPieFill",
             "CRectFill", "CRectRoundFill", "CBezier", "CTrigon", "CText", "CMeasure",
-            "CFloodFill",
+            "CFloodFill", "CPolygon",
         }
         if schema != 3 or name not in supported:
             raise ValueError(f"unsupported {name} schema {schema} at byte {start}")
@@ -98,6 +98,9 @@ class DrawingReader:
                 item["fill_style"], item["center_flag"] = self.unpack("II")
             else:
                 item["center_flag"], item["width"], item["pen_style"] = self.unpack("III")
+        elif name == "CPolygon":
+            item["points"].append(list(self.unpack("ii")))
+            item["width"], item["pen_style"], item["kind"] = self.unpack("III")
         elif name == "CTrigon":
             item["parameters"] = list(self.unpack("ii"))
         else:

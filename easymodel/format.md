@@ -26,3 +26,25 @@ int32 F; F x 92-byte face, as in .emd (1108 bytes for our box; nothing left over
 
 # Modeller file .mdd
 int32 P; P x (int32 x, y, z) points in the modeller's pane coordinates; int32 F; F x (int32 a, b, c) zero-based point numbers. Checked on our 9-point, 8-face grid (212 bytes, nothing left over).
+
+## Additions (pairs in ../testdata/fine/; where they differ from the above, these are right)
+
+**Face, 92 bytes.** Three vertices at +0, +24, +48: float32 x, y, z, u, v; +20 byte **point selected** (0/1); +21..23 leftover memory (ignore). Then +72 colour, **+76 int32 = number of the object the face belongs to, from 0** (OBJ3: 0, 1, 2; all 0 after Collect in OBJ1; renumbered after Delete in OBJDEL), +80 face selected, +81 smooth, +82..83 padding, +84 texture, +88 reflection.
+Selecting points (PTSEL) flags only those vertices, and sets +80 on every face that has one.
+
+**Object, 84 bytes.** +0 first face, +4 last face, **+8 int32 selected** (BOX 0, BOXSEL/PTSEL/FACESEL 1), +12 min, +24 max, +36 centre (3 x float32 each), +48 12 zero bytes, +60 String[23]. The string is the colour chosen **when the object was made** (BLUEBOX: `COL:R:0 G:0 B:255`). Mirror updates min/max but not the centre (MIRRBOX: centre still x 360, faces at 500-580).
+
+**Texture u,v** (pixels). Flat: u = x - 320, v = y - 300 on our box (from the selection's top left; z ignored). Resize Larger 10 %: u, v x 0.9. Move Right: u - 10; Move Down: v - 10. Wrap around Width && height: u runs round the sides (0..257), top and bottom get u 0..80 with v over the depth (0..40). Width: u runs round every face, top and bottom included. Height: v runs round (0..217). Applying a second material over all faces drops the first from the texture list.
+
+**.obq** = int32 F + F x face. No texture list and no object record. Faces keep +84 = 1 (TEXOBJ) but importing gives a scene with no textures and +84 = 0 (OBQIMP). TWOOBJ keeps +76 = 0 and 1.
+
+**easymodel.cfg** (1 + n + 36 bytes; 40 with path `C:\`). Byte n, n bytes of default search path; then, counting from 1+n: +0 int16 Grid; +2 float32 Degrees; +6 selection colour R,G,B (3 bytes); +9 background R,G,B; +12 float32 survey Y-rotation; +16 X-rotation; +20 Z-rotation; +24 survey Scale; +28 float64, 1.0 in every file, also when "Scale 1 :" showed 2.00 at Save settings. The toolbox "Resize" value is not stored (25 gave the same bytes).
+
+**Not stored in .emd:** Shadow (choosing None changed nothing in the file). Settings "Scale 1 :" 2.00 + Ok left the scene's coordinates unchanged.
+
+**Exports, from the one triangle TRI and box.3ds** (min/max over the scene; .emd y points down):
+- VRML: X = x - minx, Y = -(y - miny), Z = z.
+- 3DS: X = x - minx, Y = z, Z = maxz - (y - miny) (fits box and triangle; only these two checked).
+- DXF: X = x - minx, Y = z, Z = y - miny (not negated, so with Z up the drawing is upside down). Each 3DFACE lists the face's corners in reverse order, 3, 2, 1, with corner 1 repeated as the fourth (checked on TRI.dxf and the two front faces of box.dxf).
+
+**Open:** the float64 in the .cfg; .mdd and .obq beyond the above.

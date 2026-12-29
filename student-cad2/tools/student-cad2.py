@@ -2,12 +2,18 @@
 """student-cad2.py FILE... - reads drawings of STudent-CAD2 3.x (Atari ST), 110 bytes a record, and lists or draws them.
   -v       also the pointers and what is left over behind names and texts
   -o PNG   draw the drawing (needs Pillow); -s UNITS per pixel, 10 as on the program's screen at factor 1.0
+E1 (beta, used for sharp s in the sample files) reads as sharp s too.
 Every record is read to its last byte. Anything not seen in a file of ours is reported with '??'."""
 import struct,sys,math
 KIND='fbox fround fcircle fellipse pie epie arc earc line polyline free text box round circle ellipse'.split()
 WORDS='rechteckf rechteckrf kreisSf ellipsf kreisflf ellipsflf kreisbog ellipsbog linieS linienS frei texte rechteck rechteckr kreisS ellips'.split()
+# the Atari ST's letters, 80 to FF. Python has no codec for them, and cp437 gets sharp s and section sign wrong
+ATARI=('ÇüéâäàåçêëèïîìÄÅ' 'ÉæÆôöòûùÿÖÜ¢£¥ßƒ' 'áíóúñÑªº¿⌐¬½¼¡«»' 'ãõØøœŒÀÃÕ¨´†¶©®™'
+       'ĳĲאבגדהוזחטיכלמנ' 'סעפצקרשתןךםףץ§∧∞' 'αßΓπΣσµτΦΘΩδ∮ϕ∈∩' '≡±≥≤⌠⌡÷≈°∙·√ⁿ²³¯')
+assert len(ATARI)==128
+def atari(b): return ''.join(chr(c) if c<128 else ATARI[c-128] for c in b)
 def cstr(b):
-    a,_,rest=b.partition(b'\0'); return a.decode('cp437').rstrip(),rest.strip(b'\0')
+    a,_,rest=b.partition(b'\0'); return atari(a).rstrip(),rest.strip(b'\0')
 def read(data,say=print):
     if len(data)%110: say('?? length is no multiple of 110')
     out=[]

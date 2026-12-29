@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 """Reader for TurboDraw .DRW files: python3 -I drw.py FILE... [-v]. Layout: see ../format.md."""
-import struct, sys
+import math, struct, sys
 
 SIZES = "A B C D E W A' B' C' D' E' W' W2 W3 W4 W2' W3' W4'".split()
+
+NPTS = {1: 2, 2: 2, 3: 3, 6: 1, 7: 1, 8: 2, 11: 1, 13: 2}    # points used by each type
 
 def read(path):
     d = open(path, 'rb').read()
@@ -32,7 +34,12 @@ def decode(group):
         return typ, sty, [(x, y)], s.split(b'\0')[0].decode('cp437').replace('\r', '\\r')
     raw = data + b''.join(r[3] for r in group[1:])
     w = struct.unpack('<%dH' % (len(raw) // 2), raw)
-    return typ, sty, [(w[i], w[i+1]) for i in range(0, len(w) - 1, 2)], None
+    pts = [(w[i], w[i+1]) for i in range(0, len(w) - 1, 2)]
+    note = None
+    if typ == 13:                                        # arc: start, end, signed sweep code
+        s = w[4] - 65536 if w[4] > 32767 else w[4]
+        note = 'sweep %.1f deg %s' % (4 * math.degrees(math.atan(abs(s) / 796)), 'cw' if s < 0 else 'ccw')
+    return typ, sty, pts[:NPTS.get(typ, len(pts))], note    # the other words are leftover memory
 
 def style(s):
     return 'font/line %d colour %d' % (s & 7, s >> 3 & 7)
@@ -48,5 +55,5 @@ if __name__ == '__main__':
         print(path.split('/')[-1], 'sheet', SIZES[size] if size < len(SIZES) else size, 'records', len(recs), 'types', count)
         if verbose:
             for typ, sty, pts, text in els:
-                while len(pts) > 1 and pts[-1] == (0, 0): pts = pts[:-1]
-                print('  type %2d %02x [%s]' % (typ, sty, style(sty)), pts, '' if text is None else repr(text))
+                while typ == 4 and len(pts) > 1 and pts[-1] == (0, 0): pts = pts[:-1]
+                print('  type %2d %02x [%s]' % (typ, sty, style(sty)), pts, '' if text is None else text if typ == 13 else repr(text))

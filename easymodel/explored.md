@@ -1,7 +1,7 @@
 # Easymodel 2.1: what has been explored
 
 ## For the writer
-**Sources.** The program's help file (EASYMODEL.HLP) explains every command. Menus, dialogs, captions and tooltips below come from the program's resources. Screenshots are in `~/work/easymodel/shots/`; pictures of results in `../testdata/`.
+**Sources.** `help.txt` = the program's whole help file (EASYMODEL.HLP) as text: read it, it explains every command. Menus, dialogs, captions and tooltips below come from the program's resources. Screenshots are in `~/work/easymodel/shots/`; pictures of results in `../testdata/`.
 
 **Tried:** every drawing shape; New, Save (all 7 types), Load (.emd, DXF, VRML1, VRML2, 3DS), Exit; Select all, Delete, Undo, Center, Unsmooth, Material > Apply (Flat); colours; Degree; Settings (opened).
 **Tried (second pass, details under "Second pass" below):** object, area (Objects, Points) and Face selection; deselect with "off"; Move, Copy, resize buttons, resize drag, resize rectangle, Rotate ball; Zoom, Windows, Cross; Walk through; w/f/g/p; Light position; Reflection; Modeling (facepoints, matrix, pointz line, save/load .mdd, Ok).
@@ -76,7 +76,7 @@ Front view at 100 %: scene x = screen x + 220, y = screen y + 180.
 - [x] Windows > Front- Top - Side window / Only front window / Survey view (ticked)
 - [x] Cross > On, Off (crosshair lines through the pointer)
 ### Help
-- [ ] Help...
+- [ ] Help... (text in help.txt)
 - [x] About...: shown at start: "Version 2.1 (Beta version)", "By J.Thesing". Help: also shows numbers of objects and faces.
 
 ## Views

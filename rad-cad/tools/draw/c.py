@@ -1,0 +1,17 @@
+exec(open(__file__.replace('c.py','k.py')).read())
+def sp(clean=True):
+    s.clear(); s.lines((200,100),(240,200)); print(s.spin((220,150),(150,80),(150,220),7))
+    if clean: print(s.cleanup())
+P=(220,150)
+def f():
+    sp(False); done('sp')
+    s.copy(P,(470,150)); done('spcopy')
+    sp(); done('spclean')
+    sp(); s.shift(P,(320,250)); done('spmov')
+    sp(); s.scale('Differential',P,(330,250)); done('spsca')
+    sp(); s.turn('Y',P,(150,150),30); done('spry30')
+    sp(); s.turn('X',P,(150,150),30); done('sprx30')
+    s.cleanup(); s.turn('Y',P,(150,150),30); done('sprxy')
+    sp(); s.turn('X',P,(150,150),30); s.cleanup(); s.turn('Z',P,(150,150),90); done('sprxz')
+    s.clear(); s.lines((40,200),(140,200)); done('offbase'); s.turn('Z',(90,200),(40,200),180); done('off')
+run(f)
