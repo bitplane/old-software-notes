@@ -1,0 +1,66 @@
+Frost got into the old birdbath and split it clean down the side.
+There's a potter over the ridge who'll make me another. But he wants a drawing first.
+This is Vectoria three D, for the Amstrad C P C, from nineteen eighty-seven.
+It's a French program, so all its words are French. That line there says to press a key.
+Here's my paper, in four parts. Front view.
+Side view.
+And looking straight down from above.
+The fourth corner has no name on it. That's where the thing shows up with some depth to it.
+The menu runs down the right. Creat means make something.
+And down here is revol. That works like the potter's own wheel.
+I draw half the outline, and the program spins it round.
+The little cross is my pencil. I push it with the arrow keys, ten units to a step.
+I'm calling each step two inches.
+The numbers at the bottom say where I am. Sixty out, eighty up.
+That's the rim. Twelve inches from the middle, so it's two foot across.
+In a little and down, for the side of the bowl.
+Then in underneath. I'm keeping it shallow. A sparrow doesn't want to swim.
+Down to the neck. Four inches thick.
+A straight run for the stem. That's twelve inches of it.
+And I flare the foot out, so the wind won't tip it over.
+That's the outline. There's an empty box over the word fin. I press that to say I'm done.
+Nombre de repetition. How many steps to take, going round.
+It offers me two. Two would make a flat plank.
+I press the arrow until it says twelve. That's round enough for clay.
+Back on the number, and Return.
+Now the angle. It starts at zero, and every press is worth five degrees.
+All the way round is three hundred and sixty. That's seventy-two presses, and I can't just type it in. I've had worse jobs.
+There. Three sixty.
+Return on the number, and round she goes.
+Well, there's a birdbath.
+It did all four views at once. I only drew six points.
+Next, the water. Fin takes me back a menu, and ellip is an ellipse.
+I set the center in the view from above.
+Fifty across.
+And fifty up. The same both ways makes it a circle.
+It still needs a height. I give it that in the front view.
+Seventy. So the water stands two inches below the rim.
+There's the water line.
+The ground's soft out there, so it wants a slab to stand on. Recta, a rectangle.
+One corner here.
+And the far corner across from it. Sixteen inches square.
+The height is minus sixty, right where the foot ends.
+So far that slab is thin as paper.
+Eleva raises a flat shape into a solid one. It goes down just as well.
+Two steps lower. That's a slab four inches thick.
+That'll stand.
+Now, I'm looking down on it awful steep. I'd like to see it the way you would from the garden path.
+Fin, and fin again, to get back to the front.
+Outil is the tools. Obser is the observer. That's me.
+Verti is the up and down angle. It's at forty-five.
+Four presses makes it sixty-five.
+And I come down off my ladder.
+That's better.
+Persp gives you perspective. Let's see what that does.
+Huh. Looks like the frost got to that one, too.
+Paral puts it back straight.
+That'll do for a drawing. I'd better save it.
+Disk, and then sauve.
+It wants a name. Birdbath. Eight letters is all you get, and that's eight.
+It's on the disk. Now I'll make it bigger, for the potter.
+Zoom, and two presses.
+It has to draw every line over again, one at a time. It's a small computer. I don't hold that against it.
+Then affic, for display, and G ecr. That's the big screen.
+There it is. Two foot across the rim. Thirty-two inches tall, with the slab.
+The water sits up top, where the cat has to work for it.
+He can start on the clay. I'll go and tell the birds.
