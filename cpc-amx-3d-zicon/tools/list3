@@ -1,0 +1,4 @@
+verify drive load:box shot:shots/v_box.png clear load:tri shot:shots/v_tri.png clear load:oct shot:shots/v_oct.png clear load:boxrot shot:shots/v_boxrot.png clear load:boxmove shot:shots/v_boxmove.png clear load:boxwide shot:shots/v_boxwide.png clear load:two shot:shots/v_two.png clear load:0 shot:shots/v_sketch.png
+boxpt drive load:box lasso at_m:462,283 shot:shots/lasso0.png click:353,450 wait:3 shot:shots/lasso1.png lasso wait:2 save:boxpt
+skz drive sketch at_m:250,250 at_x:400,250 at_x:400,350 zpre:100 shot:shots/skz1.png click:152,450 wait:4 shot:shots/skz2.png save:skz
+trim drive load:tri mirror:Next,z,z shot:shots/trim0.png save:trim

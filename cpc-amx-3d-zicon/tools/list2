@@ -1,0 +1,5 @@
+sk drive sketch at_m:250,250 at_x:400,250 at_x:400,350 shot:shots/sk0.png zval:0 save:sk
+skz drive sketch at_m:250,250 at_x:400,250 at_x:400,350 zval:100 shot:shots/skz0.png click:152,450 wait:4 save:skz
+boxwide drive load:box mag:200,100,100 save:boxwide
+two drive load2:box,tri status:shots/status.png wait:3 save:two
+screen drive load:box screen:pic shot:shots/scr0.png gfx:pic2 wait:8 shot:shots/gfx0.png f0

@@ -1,0 +1,6 @@
+oct drive tube:8,2,50,100 save:oct
+box3 drive tube:4,3,100,100 save:box3lev
+ball drive sphere:8,200 wait:30 shot:shots/ball0.png save:ball
+boxrot drive load:box click:216,450 wait:4 save:boxrot
+boxmove drive load:box click:417,450 wait:4 save:boxmove
+trimx drive load:tri mirror:Next,z,z shot:shots/trimx0.png save:trimx

@@ -1,0 +1,30 @@
+diff --git a/src/cap32.cpp b/src/cap32.cpp
+index bd57d45..bf9435b 100644
+--- a/src/cap32.cpp
++++ b/src/cap32.cpp
+@@ -2943,7 +2943,12 @@ int cap32_main (int argc, char **argv)
+            }
+          }
+          if (processed) continue;
++            if ((event.type == SDL_KEYDOWN || event.type == SDL_KEYUP) && event.key.keysym.sym == SDLK_PAGEDOWN) {
++              if (event.type == SDL_KEYDOWN) keyboard_matrix[9] &= ~0x40; else keyboard_matrix[9] |= 0x40;
++              continue;
++            }
+          switch (event.type) {
++
+             case SDL_KEYDOWN:
+                {
+                   CPCScancode scancode = CPC.InputMapper->CPCscancodeFromKeysym(event.key.keysym);
+@@ -3253,6 +3258,12 @@ int cap32_main (int argc, char **argv)
+          }
+       }
+ 
++      // oldcad workshop patch: write a changed disk back to its .dsk file once the drive motor has stopped
++      if (!FDC.motor && driveAltered()) {
++         if (driveA.altered) { dsk_save(CPC.driveA.file, &driveA); driveA.altered = false; fprintf(stderr, "saved A: %s\n", CPC.driveA.file.c_str()); }
++         if (driveB.altered) { dsk_save(CPC.driveB.file, &driveB); driveB.altered = false; fprintf(stderr, "saved B: %s\n", CPC.driveB.file.c_str()); }
++      }
++
+       if (!CPC.paused) { // run the emulation, as long as the user doesn't pause it
+          dwTicks = SDL_GetTicks();
+          if (dwTicks >= dwTicksTargetFPS) { // update FPS counter?
