@@ -1,0 +1,77 @@
+00:00  The doctor's waiting room had a wooden pull-along engine. Somebody's boy rode it down the front steps. I said I'd make another.
+
+00:08  I've got part cans of red, yellow and blue. I want to see it painted before I cut any wood.
+
+00:15  This is Real three D, version one point three, for the Commodore Amiga, from nineteen ninety. It's the free demo. Click O K and it lets you in.
+
+00:26  You get three looks at the same thing. From the front, from the side, and straight down.
+
+00:31  Down here is the list of parts. Next to it are the tools. Boxes, balls and cylinders. That's about all a toy engine is.
+
+00:41  Paint first. Hold the right button on Colors, and let go on red.
+
+00:46  The bed is a box. Click the tool, then one corner, then the other. Two hundred and twenty millimeters long. It makes everything a hundred deep by itself, and that suits me.
+
+00:57  Dark blue for the boiler. That's a cylinder lying down. I click where it starts, up against the cab.
+
+01:05  Then I draw the round end in the side view. The center, then the edge. Seventy across, and it sits right on the bed.
+
+01:13  The cab's another box. Yellow, and as tall as I need for a window.
+
+01:24  A red roof goes on top. I let it hang over at both ends. It doesn't rain in a waiting room, but it looks wrong without.
+
+01:33  The smokestack I'd turn on a lathe. So does the program. Two clicks give it the center line.
+
+01:39  Then the outline of one side. Straight up, and flare it out at the top. The right button says that's all, and it spins me a stack.
+
+01:49  A yellow ball for the steam dome. Half of it sinks into the boiler. Out in the shed that takes a gouge. In here nobody minds.
+
+01:58  Now the wheels. I start a new group for them, so I can handle all three together later on.
+
+02:04  One wheel, fifty across, on the outside of the bed.
+
+02:11  It comes out a hundred thick, same as everything. G is for stretch. Hold the inside face still, take hold further out, and push it in till it's eighteen.
+
+02:22  C makes a copy. It lands right on top of the first, so you'd swear nothing happened. M moves it along.
+
+02:29  Once more for the third. That leaves eighteen between the rims, so a small finger can come back out.
+
+02:36  Now I click the name of the group and copy the whole lot. In the top view, I move it to the far side. Six wheels, and I only drew one.
+
+02:46  Click the name at the top to come back out. There's the whole engine in the list.
+
+02:52  The cab wants a window. You don't draw a hole in this program. You make a plug the size of the hole.
+
+03:02  Stretch it till it sticks out of both sides of the cab.
+
+03:07  Then Modify, Operations, And Not. That means, keep this, but not that.
+
+03:13  The plug was picked first. Now I pick what gets cut. That's the cab, cube two. Then O K.
+
+03:20  The plug is still sitting in the hole, so I throw it out. D, and one click to say I mean it.
+
+03:27  It ought to stand on something. An orange board will do for a shelf.
+
+03:39  Stretch that too, so it's deep enough for the wheels.
+
+03:43  Q takes me to the rendering. I leave it on Fast and click Render. That's the quick look, with no lamp in it.
+
+03:50  Black through the window, so the cut went clean through. There's no undo in here, so I look often. Control, Exit, and back to the editor.
+
+04:00  From the side it's flat as a postcard. A turns things. I pick the middle, take hold of the front end, and swing it toward me.
+
+04:08  Once more in the side view, to tip it forward and see the roof.
+
+04:13  S sizes it. Everything I've drawn grows together, so it fills more of the picture.
+
+04:21  Then a lamp. I put it up high, and move it out toward me twice, so it lights the side and the nose both.
+
+04:37  Back to rendering. This time I take Normal. That's the one that follows the light and works out the shadows.
+
+04:44  It fills in a bit at a time. I've cut most of the waiting out.
+
+04:49  There she is. The roof shades the cab, the stack flares like I wanted, and the wheels stand clear of each other.
+
+04:58  The demo won't save anything, so I write the sizes down. A bed of two hundred and twenty, a boiler of seventy, wheels of fifty.
+
+05:06  Now I'll go and see how hard that blue paint has got.

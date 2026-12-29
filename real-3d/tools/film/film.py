@@ -1,0 +1,45 @@
+# film.py [film]: the wooden engine, from an empty screen to the traced picture. The numbers in seg() are the lines of script.py.
+from lib import *
+import sys
+c=R3("take","film" in sys.argv); F1="film" in sys.argv; TOP=(564,421)
+def L(i,shot=None): c.seg(i); 
+def exitr(): c.menu((190,36),(200,60),(215,94)); c.settle(1,8)
+c.click(185,241) if not F1 else c.hold(1)
+if F1: L(0); c.click(185,241,w=2)
+L(1); c.to(300,140); c.to(320,300); c.to(760,200); c.hold(1)
+L(2); c.to(420,520); c.hold(1); c.to(808,462); c.to(808,632); c.hold(1)
+L(3); c.color('red'); 
+L(4); c.at(T(0,0)); c.I('cube'); c.click(*F(-110,-20)); c.click(*F(110,-40),pace=1.6); c.hold(1); c.shot('g1')
+L(5); c.color('deep'); c.at(F(-5,15)); c.I('cyl'); 
+L(6); c.click(*S(50,15)); c.click(*S(50,50),pace=1.6); c.hold(1); c.shot('g2')
+L(7); c.color('yellow'); c.at(T(-100,0)); c.I('cube'); c.click(*F(-100,60)); c.click(*F(-5,-20),pace=1.6)
+L(8); c.color('red'); c.I('cube'); c.click(*F(-112,70)); c.click(*F(8,60),pace=1.6); c.shot('g3')
+L(9); c.at(T(60,50)); c.I('lathe'); c.click(*F(60,45)); c.click(*F(60,100))
+L(10); c.click(*F(71,45)); c.click(*F(71,80)); c.click(*F(84,100)); c.click(*F(84,100),b=3); c.hold(1); c.shot('g4')
+L(11); c.click(*TOP); c.color('yellow'); c.I('sph'); c.click(*F(25,48)); c.click(*F(25,62)); c.shot('g5')
+L(12); c.menu((120,57),(125,80),(200,82),(225,82))
+L(13); c.at(T(-68,100)); c.I('cyl'); c.click(*F(-68,-50)); c.click(*F(-68,-25),pace=1.6); 
+L(14); c.key('g'); c.click(*S(100,-50)); c.click(*S(150,-50)); c.click(*S(109,-50),pace=1.6); c.hold(1); c.shot('g6')
+L(15); c.key('c'); c.key('m'); c.click(*F(-68,-50)); c.click(*F(0,-50),pace=1.4)
+L(16); c.key('c'); c.key('m'); c.click(*F(0,-50)); c.click(*F(68,-50),pace=1.4); c.shot('g7')
+L(17); c.click(*TOP); c.key('c'); c.key('m'); c.click(*T(0,109)); c.click(*T(0,-9),pace=1.6); c.hold(1); c.shot('g8')
+L(18); c.click(*TOP); c.click(*TOP); c.to(690,540); c.hold(1)
+L(19); c.color('white'); c.at(T(-52,-20)); c.I('cyl'); c.click(*F(-52,28)); c.click(*F(-52,48),pace=1.6); c.shot('g9')
+L(20); c.key('g'); c.click(*S(-20,28)); c.click(*S(50,28)); c.click(*S(90,28),pace=1.6); c.hold(1); c.shot('g10')
+L(21); c.menu((344,57),(347,141),(430,141),(430,193)); 
+L(22); c.click(*R(6)); c.click(570,699); c.hold(1); c.shot('g11')
+L(23); c.click(*R(0)); c.key('d'); c.click(160,370); c.hold(1); c.shot('g12')
+L(24); c.color('orange'); c.at(T(0,0)); c.I('cube'); c.click(*F(-155,-75)); c.click(*F(155,-85),pace=1.4)
+L(25); c.key('g'); c.click(*S(50,-80)); c.click(*S(100,-80)); c.click(*S(155,-80),pace=1.4); c.hold(1); c.shot('g13')
+L(26); c.key('q',most=6); time.sleep(3); c.hold(1); c.shot('g14'); c.click(804,519); c.to(915,560); print('fast',c.wait_change(12)); c.shot('g15')
+L(27); c.hold(1); exitr(); c.shot('g16'); c.click(644,519); c.settle(1,8)
+L(28); c.click(*TOP); c.key('a'); c.click(*T(0,50)); c.click(*T(110,50)); c.click(*T(90,113),pace=1.8); c.hold(1); c.shot('g17')
+L(29); c.key('a'); c.click(*S(50,0)); c.click(*S(150,0)); c.click(*S(144,-34),pace=1.8); c.hold(1); c.shot('g18')
+L(33); c.at(T(0,50)); c.click(*TOP); c.click(*TOP); c.key('s'); c.click(*F(0,-40)); c.click(*F(80,-40)); c.click(*F(115,-40),pace=1.6); c.hold(1); c.shot('g19')
+L(30); c.color('white'); c.at(T(30,100)); c.I('lamp'); c.click(*S(150,110)); c.click(*S(150,102))
+for i in 1,2: c.key('m'); c.click(*S(-50,0)); c.click(*S(100,27),pace=1.3)
+c.hold(1); c.shot('g20')
+L(31); c.key('q',most=6); time.sleep(3); c.hold(1); c.click(290,228); c.hold(1); c.shot('g21')
+L(32); c.click(804,519); c.to(915,560); print('normal',c.wait_change(40,every=.5)); c.shot('g22')
+c.to(1010,740); c.hold(1); time.sleep(1); c.hold(1); c.shot('final')
+c.end()
