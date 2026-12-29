@@ -196,6 +196,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [geoPaint 2.0 (Commodore 64, 1988)](geopaint-c64/) | no, layout known | yes | yes | not yet | not yet |
 | [3D Graphics Drawing Board (Commodore 64, 1985)](3d-graphics-drawing-board-c64/) | no, layout known | yes | yes | not yet | not yet |
 | [ARKEY CAD 1.30 demo (Atari ST, 1987)](arkey-atari/) | no, layout known | yes | yes | not yet | not yet |
+| [CAD 64 by Orpheus (Commodore 64, 1985)](cad-64-orpheus/) | no, layout known | yes | yes | not yet | not yet |
 
 ## What is in a folder
 
