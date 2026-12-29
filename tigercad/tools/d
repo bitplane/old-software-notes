@@ -1,0 +1,4 @@
+#!/bin/bash
+# inside box: d "c X Y" "k key" "t text" "w s" "s name" ... ; resumes the program, pauses it at the end
+. ${W:-$HOME/work/tigercad}/tools/lib.sh
+cont; trap pause EXIT; x "$@"

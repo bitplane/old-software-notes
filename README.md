@@ -225,6 +225,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [Home Plan 3.1 (DOS, 1997)](home-plan-dos/) | no, layout known | yes | yes | not yet | not yet |
 | [Anim8or 0.9 (Windows, 2005)](anim8or/) | no, layout known | yes | yes | not yet | not yet |
 | [Cad Master 1.9 (TI-99/4A, year unknown)](cad-master-ti99/) | no, layout known | yes | yes | not yet | not yet |
+| [TigerCad 1.004 (Windows, 2003)](tigercad/) | no, layout known | yes | yes | not yet | not yet |
 
 ## What is in a folder
 
