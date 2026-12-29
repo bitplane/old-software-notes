@@ -1,0 +1,3 @@
+#!/bin/sh
+# v NAME - screenshot sh/NAME.png and a small copy NAME.s.png (inside the box)
+W=$(cd "$(dirname "$0")/.." && pwd); DISPLAY=:104 import -window root $W/sh/$1.png; convert $W/sh/$1.png -crop 1024x720+0+0 +repage -resize 75% $W/sh/$1.s.png

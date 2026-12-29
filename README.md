@@ -152,6 +152,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [SolveSpace 2.0 (Windows, 2013)](solvespace-2/) | no, layout known | yes | yes | not yet | not yet |
 | [Easymodel 2.1 (Windows 95, 2000)](easymodel/) | no, layout known | yes | yes | not yet | not yet |
 | [Fast Plans 6.1 (Windows, 2000)](fast-plans/) | no, layout known | yes | yes | not yet | not yet |
+| [FelixCAD 3.1b (Windows 95, 1997)](felixcad-31b/) | no, layout known | yes | yes | not yet | not yet |
 
 ## What is in a folder
 
