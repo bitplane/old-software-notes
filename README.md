@@ -237,6 +237,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [BobCAD-CAM 16 demo (Windows 3.1, 1997)](bobcad/) | no, layout known | no | yes | not yet | not yet |
 | [CADja 1.2 demo (Atari ST, 1989)](cadja-atari/) | no, layout known | no | yes | not yet | not yet |
 | [CAD project 1.3 demo (Atari ST, 1987)](cad-professional-atari/) | no, layout known | yes | yes | not yet | not yet |
+| [DynaCADD 2.04 demo (Amiga, 1992)](dynacadd-amiga-demo/) | no, layout known | no | yes | not yet | not yet |
 
 ## What is in a folder
 

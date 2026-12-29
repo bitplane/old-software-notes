@@ -1,0 +1,12 @@
+C:SetPatch >NIL:
+FailAt 21
+C:MakeDir >NIL: RAM:T RAM:ENV RAM:ENV/Sys
+C:Assign >NIL: ENV: RAM:ENV
+C:Assign >NIL: T: RAM:T
+C:Assign >NIL: ENVARC: SYS:Prefs/Env-Archive
+C:Copy >NIL: ENVARC: ENV: ALL NOREQ
+C:IPrefs >NIL:
+C:Wait 2
+Stack 60000
+CD SYS:DynaCADD
+DynaCADD >NIL:

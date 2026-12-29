@@ -1,0 +1,12 @@
+[fs-uae]
+amiga_model = A1200
+fast_memory = 8192
+bsdsocket_library = 0
+window_width = 960
+window_height = 720
+fullscreen = 0
+automatic_input_grab = 0
+mouse_integration = 1
+video_sync = off
+floppy_drive_volume = 0
+zoom = full
