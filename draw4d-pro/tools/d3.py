@@ -1,0 +1,1 @@
+exec(open(__file__.replace('d3.py','d2.py')).read().replace('time.sleep(.9)','time.sleep(.3)').replace('time.sleep(1.0)','time.sleep(.3)').replace('"2.5"','"1"').replace('time.sleep(.3)\n        time.sleep(1.5)','time.sleep(.3)'))
