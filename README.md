@@ -146,6 +146,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [FloorPlan Plus for Windows 2.0 (Windows 3.1, 1995)](floorplan-plus/) | no, layout known | yes | yes | not yet | not yet |
 | [3D Landscape 1.0 (Windows 3.1, 1994)](landscape-3d-btw/) | no, layout known | yes | yes | not yet | not yet |
 | [Technobox CAD4 bhv Edition 4.1 (Windows 3.1, 1996)](technobox-cad4-win/) | no, layout known | yes | yes | not yet | not yet |
+| [MicroCAD 2.0 (DOS, 1992)](micro-cad/) | no, layout known | yes | yes | not yet | not yet |
 
 ## What is in a folder
 
