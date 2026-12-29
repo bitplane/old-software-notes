@@ -193,6 +193,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [A9CAD 2.2.1 (Windows, 2005)](a9cad/) | no, layout known | yes | yes | not yet | not yet |
 | [AMX 3D Zicon 1.1 (Amstrad CPC, 1986)](cpc-amx-3d-zicon/) | no, layout known | yes | yes | not yet | not yet |
 | [Cyber Sculpt 1.0 (Atari ST, 1988)](cyber-sculpt-atari/) | no, layout known | yes | yes | not yet | not yet |
+| [geoPaint 2.0 (Commodore 64, 1988)](geopaint-c64/) | no, layout known | yes | yes | not yet | not yet |
 
 ## What is in a folder
 
