@@ -1,0 +1,29 @@
+cue	seconds	narration
+01-preview	16	This is VersaCAD Design five point three, for DOS, from nineteen eighty-eight. The face board on the shop clock has split. The dial's still sound. There are four good screw blocks in the case. I'll make a board to fit what's left.
+02-launcher	6	D opens Drafting. Look for the capital letter in each menu name. That's the key for it.
+03-base	15	I'll bring the drawing area in close. Under Units, Base sets the edges of the screen. Minus two on the left, sixteen on the right, and minus one and a half at the bottom. The drawing itself is in inches.
+04-line	9	Add, then Line. F one opens the input menu. A takes absolute coordinates. Give it X first, then Y.
+05-left	10	The top of the left side is at one, seven. I'll come straight down to one, one. That leaves a little room below the board.
+06-right	13	The bottom is eight inches across. That's nine, one. Then up the right side to nine, seven. Both shoulders are six inches above the bottom.
+07-keep	8	Line keeps taking points. F one, M gives me the menu keys again. Q keeps the three lines.
+08-arch	12	Now Arc. Three Points asks for the two ends first. Right shoulder, nine, seven. Left shoulder, one, seven.
+09-crown	11	The third point is halfway across and four inches higher. Five, eleven. That makes a half circle, straight up where it joins each side.
+10-dial	10	Under Circle, take Diameter. I'll give it the two ends of the dial opening. The first is two and a half across, six and a half up.
+11-opening	10	Seven and a half across is the other end. Same height. That's a five-inch opening, right down the middle of the board.
+12-seed	13	One screw hole first. F two, Increment. With a quarter-inch snap, I can pick two, two. That's an inch in from the left edge and an inch up from the bottom.
+13-radius	11	Choose Radius. Three sixteenths is point one eight seven five. That gives us a three-eighths hole. Click once to keep it.
+14-repeat	13	Under Modify, the last thing drawn is already selected. Copy, Repeat, Two Directions. Enter two across and two up, counting the hole we have.
+15-steps	16	Move to the next block, six inches to the right. Click. Then go back to the left and five inches up from where we started. Click there. Now there's a hole for each block.
+16-style	10	I'll make the dimensions green. In Properties, Color three does that. A little more height and width on the lettering will make the sizes easier to read.
+17-width	13	Dimension, Linear, Single, Object. Pick near the left end of the bottom edge. Then move across to the right end. The program uses the exact endpoints of the line.
+18-width-place	11	Choose X Axis for the horizontal size. Pull the dimension below the board. Set the depth, choose Inches, then click once more to place the number.
+19-width-detail	5	Eight inches across. There's the width of the piece I need to cut.
+20-height	12	For the height, choose Two Points. Give it the bottom right corner at nine, one, then the top of the crown at five, eleven.
+21-height-place	11	Back to mouse input. Y Axis measures the rise between those points. I'll put this one outside the right edge, with room for the number.
+22-height-detail	5	Ten inches from the bottom to the top of the arch.
+23-title	15	Now the shop notes. Back in Properties, I'll set the lettering to white. Add, Text. Type Clock Face Board, then give the title a place beside the drawing.
+24-notes	17	Three-quarter-inch pine will put the face back where it belongs. Put that on the sheet first. Then write down the four-inch radius. I'll add the dial size beside it, so those sizes go with the board.
+25-pattern	12	The mark for the first hole is an inch in from both edges. Then six across and five up. The case already has those blocks, so there's no sense drilling them twice.
+26-save	11	Filer, Save, All. I'll call it Face. That way I can clear the working drawing and still get the board back by name.
+27-get	12	Here's a fresh Drafting session. Filer, New clears the workfile. Then Get, and the name Face. There's the board again.
+28-finish	9	Eight by ten, with the dial and all four holes in place. The new board can go right back on the old blocks.
