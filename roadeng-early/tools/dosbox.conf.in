@@ -1,0 +1,25 @@
+[sdl]
+autolock=true
+mouse_emulation=always
+sensitivity=100
+output=surface
+[dosbox]
+machine=svga_s3
+memsize=32
+quit warning=false
+[cpu]
+core=normal
+cputype=486
+cycles=fixed 60000
+[sblaster]
+sbtype=none
+[speaker]
+pcspeaker=false
+[dos]
+int33=true
+[autoexec]
+mount c @W@/C
+c:
+cd \ROADENG\BIN
+set path=C:\WINDOWS;C:\ROADENG\BIN
+win SURVEY.EXE
