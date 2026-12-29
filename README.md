@@ -170,6 +170,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [RoadEng 3.138 (Windows 3.1, 2002)](roadeng-early/) | no, layout known | yes | yes | not yet | not yet |
 | [Spectrum C.A.D. (ZX Spectrum, 1984)](zx-spectrum-cad/) | no, layout known | yes | yes | not yet | not yet |
 | [Campus CAD 1.2a (Atari ST, about 1987)](campus-cad-12es/) | no, layout known | yes | yes | not yet | not yet |
+| [3D-Dreh (Amstrad CPC, 1986)](cpc-3d-dreh/) | no, layout known | yes | yes | not yet | not yet |
 
 ## What is in a folder
 

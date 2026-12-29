@@ -1,0 +1,8 @@
+- [x] run, three instruction pages: tried, texts read off the screen
+- [x] d path with the example; angles 10,0,45 / 0,0,0 / 90,0,0 / 90,80,45: tried (about 35-40 s each)
+- [x] b path: cursor keys, readout, SPACE, ENTER; dot erases axes: tried
+- [x] capital B goes to DATA: tried
+- [x] ESC ESC, print of x(t),y(t) (after the DATA path): tried
+- [x] save ,a / plain save, merge, load after restart: tried
+- [x] st=30, 600 rem, our 3D change (lines 130, 140, 280): tried
+- [ ] delete line 65; 280 rem alone; f0/f1; readout leftovers; point limit; DATA exhausted: from the listing only
