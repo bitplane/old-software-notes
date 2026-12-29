@@ -1,0 +1,35 @@
+01	Apples start comin' off the trees in September, and I've got four pickers comin' to get 'em down. Last year they slept in the barn. They weren't shy about mentionin' it.
+02	This is Fast Plans six point one, for Windows, from two thousand. It draws house plans. This here's the free demonstration copy.
+03	I start a new drawing. It warns me the demonstration's got limits on walls, windows and rooms. There's plenty in there for one bunkhouse.
+04	I call it bunkhouse. I'll draw the outside walls first, and I want feet and inches, same as the lumber yard.
+05	Six inch walls. That's studs with a skin on both sides.
+06	It asks which side the inside line goes. Below suits me. Then I put the pointer where a corner belongs and hit Enter.
+07	I don't drag these walls out. I press the arrow for the way I want to go, and type how far. Twenty eight feet east.
+08	Sixteen feet south. Then twenty eight back west.
+09	The last one it already knows. Just Enter.
+10	There's the shell. It lettered the sizes by itself and figured the area, four hundred and forty eight square feet. Says I ought to check it. Twenty eight times sixteen. It's right.
+11	Now the part I like. I don't draw the inside walls. I make rooms as loose blocks, and shove 'em around till they suit me. Walls between 'em are four inches.
+12	First block is a bunk room. Nine foot wide, fifteen deep, in the bedroom color.
+13	It lands down in the corner. I take hold of it, off to one side of the writing, and haul it up into the house. Let go, and it snugs up to the walls on its own.
+14	The other bunk room is the same size. Two pickers to a room. It goes to the far end.
+15	The washroom goes between 'em. Eight foot four by six, in the wet color.
+16	Up against the back wall. Eight four is exactly what's left, so it drops in like a drawer.
+17	When I'm satisfied, I press Finish. The blocks turn into real walls, with the sizes written in every room.
+18	Doors next. Hinged, thirty six inches. A man totin' a bushel basket shouldn't have to turn sideways.
+19	It wants to know which way the door swings. The yard door opens in. I point between the two lines of the wall, and hit Enter.
+20	Each bunk room gets a door up toward the front, swingin' into the room, out of the walkin' space.
+21	And one on the washroom. I'd hang that one first.
+22	Windows. Four foot by three for the sleepers. I type it in, point at the wall, and Enter. It cuts the wall and letters the size on it.
+23	Same again at the other end.
+24	The washroom gets a little one, two foot square. Nobody wants a view in there.
+25	Now to see if the furniture fits. It's got a drawer full of it. Furniture, single bed.
+26	It shows me the bed down here. I click one corner of it, click where that corner goes, and Enter.
+27	Another one for this room, on the front wall.
+28	And two across the way, pillows against the inside wall. Same trip each time. Libraries, Furniture, single bed, and click it down.
+29	Washroom. Plumbing, this time. Shower in the far corner.
+30	A toilet over on the left. And a basin under it, so they can wash the apple juice off their hands before they sit down to supper.
+31	Last, a table in the middle room. It comes with the chairs already around it.
+32	Four beds, a table and a shower, and the doors still swing. There's a little over two foot past the end of a bed. That's tight, but they're here to pick, not dance.
+33	It'll tell me the floor area any time I ask. Four hundred forty eight, measured outside the walls.
+34	Under Display Mode there's solid walls. The program says that's for advertisin'. Well, I've got to sell this to the bank.
+35	There she is. Two bunk rooms, a washroom, and a place to eat. It's been savin' itself the whole while, so all that's left is to order lumber, and give the cat her barn back.
