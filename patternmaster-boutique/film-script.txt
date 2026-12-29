@@ -1,0 +1,28 @@
+opening|It's raining, and the hens still need tending. I'd like a cape I can pull on over my coat. This is Pattern Master Boutique two point two, for Windows. It's the demo from two thousand two.
+chart|It starts with a measurement chart. This demo gives us a sample set to work with.
+bust|Click the bust measurement and it shows where the tape goes. Straight around, level with the floor. This chart gives us forty inches.
+next|I'll leave the sample measurements as they stand and click Next.
+coat|It opens on Blouses. Click Coats, down the side. There's the classic coat, with darts to draw in the waist and shape the front.
+cape|Pick Cape in the silhouette list. The darts are gone, and the sides flare out below the shoulder.
+sketch|Green is the back. Blue is the front. The little sketch shows how they go together.
+length|Twenty-four inches is short for what I have in mind. In the length box, go down to thirty-eight. That's from the back of the neck to the finished hem.
+zipper|In Closures, go past Double Breasted to Front Zipper. I'll be glad of a zipper when it's raining.
+zip-sketch|There go the buttons. The opening runs down the middle, so I can put it on without pulling it over my head.
+loose|A coat has to fit underneath. Open Fit Options and go from Close down to Loose.
+ease|The chest and hips each get twelve inches of ease. The waist gets nine. Ease is room added to the chart measurements. I'll try that in scrap cloth before I count on it.
+jewel|The Jewel neck sits up close. I'll leave that alone and open Collar.
+hood|Pick Hood. The two little facings give way to a hood pattern, and now the hood shows up on the sketch.
+allowance|Up top is Seam Allowances. Change five eighths to three quarters of an inch. That gives us a little more cloth outside the stitching line.
+big-hood|The big view gives the whole piece some room. You can see the crown up here and the notch at the neck below.
+zoom-hood|Pick Zoom Window and draw a box round the bottom of the hood.
+dart|That black wedge is the dart. Sew the two sides of it together to give the hood some shape.
+edges|There are two purple lines along the bottom. The inside one is where you sew. The outside one is where you cut.
+back-to-torso|Fit the whole hood in the window again. Go back to the small view, then open Torso for the cape itself.
+sloper|That red square puts the fitting shape over the cape. See where the red stops. The cape has a ways to go yet.
+panels|Turn the red lines off and open the big view again. There's our back in green and front in blue, with both hems in sight.
+sheet|Back to the small view. The little blue eye opens the design sheet. It starts at full scale.
+fit-paper|Choose Fit to Paper. Now we can see the whole sheet on one page.
+sheet-detail|There's Front Zipper, thirty-eight for the finished length, and Hood for the collar. That gives me the settings I need to make the draft again.
+print|Click the printer. That's one Letter page. I'll print it to a file and call it Cape.
+print-limit|The demo also writes the sheet as a D X F. The full-size cutting pieces stay on the screen.
+closing|There's the shape I wanted. I'll try it over a coat before I cut the rain cloth.
