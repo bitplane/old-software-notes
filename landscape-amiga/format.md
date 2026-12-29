@@ -41,7 +41,7 @@ Multiply relative X and Y by the scale for centimetres relative to the saved ori
 
 `plant-red.dat`, `plant-blue.dat` and `plant-multi.dat` independently place a Small Flower at (195, 68, 0) on the same boundary and scale. Their only differing byte is at file offset 87, the low byte of the colour field. The reopened plan symbols are pixel-identical. **What is** reads the current planting colour preference. It called separately saved red and blue Small Flowers red at startup, then called both blue after choosing Blue in **Plant** without placing a plant. A blue fixture's resave retained the blue code. `plant-coincident.dat` stores two independent records, an earlier multi-coloured Small Flower and a later Dwarf Deciduous, at the same exact anchor. The editor initially picks the flower. Its deletion makes the tree accessible at the same position. [Colour query evidence](explored.md#c-plant-types)
 
-The record preserves a built-in generator choice and a flower-colour mode. It has no stored plant geometry. LandScape's manual and release notes describe the procedural construction and say **Multi** chooses a colour independently for each bloom. The garden file contains no explicit seed, bloom placements, heights or camera. Finished renders of the red and blue fixtures used their respective stored colours regardless of the **What is** result. Rendering the same red fixture on two fresh launches at the same viewpoint changed 40 image pixels, all in the flower. Keep the numeric subtype and colour even when a renderer can draw only a generic plan symbol. Preserve distinct plants with shared anchors. [Enlarged render comparison](screen/draw/flower-pixels.png)
+The record preserves a built-in generator choice and a flower-colour mode. It has no stored plant geometry. LandScape's manual and release notes describe the procedural construction and say **Multi** chooses a colour independently for each bloom. The garden file contains no explicit seed, bloom placements, heights or camera. Finished renders of the red and blue fixtures used their respective stored colours regardless of the **What is** result. Rendering the same red fixture on two fresh launches at the same viewpoint changed 40 image pixels, all in the flower. Keep the numeric subtype and colour even when a renderer can draw only a generic plan symbol. Preserve distinct plants with shared anchors. Enlarged render comparison
 
 ### Reader
 
@@ -73,4 +73,4 @@ FFmpeg independently decoded the IFFs as `iff_ilbm`. The testdata PNGs show the 
 ffmpeg -i testdata/area-plan.iff -frames:v 1 area-plan.png
 ```
 
-[Plan bitmap reopened](../testdata/screen/area-plan-reopened.png) · [Perspective bitmap reopened](../testdata/screen/area-render-reopened.png) · [LandScape rejects the plan IFF](screen/draw/iff-rejection.png)
+[Plan bitmap reopened](../testdata/screen/area-plan-reopened.png) · [Perspective bitmap reopened](../testdata/screen/area-render-reopened.png) · LandScape rejects the plan IFF
