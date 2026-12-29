@@ -128,7 +128,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [Valentina 0.3.3 (Linux, 2015)](valentina/) | no, layout known | yes | yes | a cover for a sleeve board | [YouTube](https://youtu.be/dCDoN4l6dYI) |
 | [Quilt-Pro 1.0 (Windows 3.1, 1994)](quilt-pro/) | no, layout known | yes | yes | a pinwheel lap quilt | made, not uploaded |
 | [CADTERNS 5.0 (Windows, 2006)](cadterns/) | no, layout known | no | yes | a recital skirt for an organist | made, not uploaded |
-| [PCQuilt for Windows 1.0 demo (Windows 3.1, 1997)](pc-quilt/) | no, layout known | no | yes | not yet | not yet |
+| [PCQuilt for Windows 1.0 demo (Windows 3.1, 1997)](pc-quilt/) | no, layout known | no | yes | a wall quilt with nine apples | made, not uploaded |
 | [Wild Things! 1.0 (Windows, 2003)](wild-things/) | no, layout known | yes | yes | a clothesline apron with a bellows pocket | made, not uploaded |
 | [Garment Designer 2.1.2 demo (Windows, 2006)](garment-designer/) | no, layout known | measurements only | yes | a pullover for a seed store | made, not uploaded |
 | [PatternMaster Boutique 2.2 demo (Windows, 2002)](patternmaster-boutique/) | no, layout known | design sheet DXF only | yes | a hooded rain cape | made, not uploaded |

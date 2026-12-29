@@ -1,0 +1,43 @@
+# Nine apples in PCQuilt for Windows 1.0 Demo
+
+## The job
+wall | There's a bare spot behind the cider counter. I've got room for a quilt thirty inches square. Nine apples will do, with light cloth between them.
+intro | This is P C Quilt for Windows, version one, on Windows three point one. This demo is from nineteen ninety-seven.
+
+## The grid
+areas | I draw one block in the square on the left. The right side shows how it repeats across the quilt.
+white | Control W makes the background white. That's my light cloth.
+grid | I click the Grid button, type eight, and press Enter. In an eight-inch block, each space will stand for an inch.
+line | The Line tool snaps each corner to a crossing. I'll use it for all four pieces of the apple.
+
+## Four patches
+stem | Brown for the stem. I start at the dip in the apple, go up two spaces, across one, and down one. A right-click closes and fills the piece.
+leaf | Green for the leaf. It starts at the top of the stem, runs two spaces to the right, and comes back on a slant. One space of white above it.
+left_start | Now a bright red. I start back at the dip. Up one and over one gets me to the shoulder. Then I come round the side and along the foot.
+left_close | I stop at the middle, one space up from the foot, and right-click. That leaves half of the little notch at the bottom.
+right_start | The other half gets a deeper red. I start at the very same dip and work the other way around. Same shoulder, same foot.
+right_close | I come back to the same point at the notch and close it. With both ends on the same crossings, there's no white sliver down the middle.
+
+## Two blocks
+repeat | The magenta quilt button fills the quilt with this block. Every leaf points to the right.
+flip | Under Blocks, I open Flip Block and choose Horizontal Flip. The big block turns over. The little box below keeps the old one.
+alternate | The button with both colors alternates the two blocks. Now the leaves take turns, left and right.
+
+## Thirty inches
+layout | Under Quilts, I choose Customize. The size is in inches.
+count | Three blocks across and three down. That gives me nine apples.
+block | Eight inches to a block. That's twenty-four inches across the three apples.
+strip | An inch of stripping in between. Two gaps add two inches.
+border | Two inches of border. That's another four inches across, counting both sides.
+size | The size at the bottom reads thirty by thirty. I'll write that down. The border looks wider in the drawing, and this box goes back to twelve for the border if I open it again.
+apply | I click OK. There's the three-by-three quilt, with room for the strips.
+
+## Cloth colors
+yellow | Pale yellow for the strips. I pick the swatch, take the Paint Can, and click between two apples. One click colors all the strips.
+brown | The little squares at the crossings take a color of their own. I'll give them the brown from the stems.
+green | The leaves and the border can come out of the same green cloth. One click in the margin does the whole edge.
+
+## The finished quilt
+preview | The printer button brings up a draft. That's the preview behind the message. The demo has saving and printing turned off.
+return | I'll close the message and look at the quilt once more.
+end | Nine eight-inch blocks, one-inch strips, and a two-inch border. Before I cut the cloth, I'll add seam allowances to each piece.
