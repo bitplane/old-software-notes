@@ -215,6 +215,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [C.A.O. by Loriciels (Amstrad CPC, 1986)](cpc-cao-loriciels/) | no, layout known | yes | yes | not yet | not yet |
 | [Giga-CAD 1.0 (Commodore 64, 1986)](giga-cad/) | no, layout known | yes | yes | not yet | not yet |
 | [GIGA-CAD Plus (Commodore 64, 1986)](giga-cad-plus/) | no, layout known | yes | yes | not yet | not yet |
+| [INPUT-CAD V4 (Commodore 64, 1986)](input-cad-c64/) | no, layout known | yes | yes | not yet | not yet |
 
 ## What is in a folder
 
