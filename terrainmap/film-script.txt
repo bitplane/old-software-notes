@@ -1,0 +1,26 @@
+01	I've got a rise out behind the barn, and I want a stock tank up on it. Water will run down to the trough on its own, if the ground is high enough.
+02	This is Terrain Map two point oh, for Windows ninety five, from nineteen ninety six. You give it heights, and it gives you the lay of the land.
+03	I walked the lot with a level and a rod. One reading to a line. How far east, how far north, and how high, all in feet. This is just Notepad.
+04	I've got the last three to put in. Then I save it. That's a hundred and seventeen readings.
+05	Over in Terrain Map, New gets me an empty window. The button marked X, Y, Z turns a file of points into triangles.
+06	I type the name, and open it.
+07	There's every reading, joined to its neighbors, and flat in between. The program calls that a tin. A triangle net.
+08	There's a dry gully runs down through here, and triangles don't know it. They'll bridge right across. So I put readings down the bottom of it in a second file, and the B R K button brings it in as a break line.
+09	Press Fit to draw it over. Now the triangles have to meet along the red line.
+10	Fit runs it clear to the edges. So I back off with Out, then pick Sel and drag a box around the whole piece.
+11	Now just point. Down along the bottom it tells you east, north, and height, wherever the arrow is.
+12	Next, T two C. Tin to contours. It shows me the lowest and highest. I'll start at ninety, with a line every two feet.
+13	And there's the ground. Every line holds one height. Where they crowd, it's steep. Where they spread out, it's easy.
+14	The Set button says which layers show. I'll tick the contour labels.
+15	Every fifth line comes out red, and now it's numbered. That ring on top is a hundred and forty. These lines that bend uphill are the gully.
+16	So here's what I came for. Down by the barn it reads about a hundred and one.
+17	Up on the knoll, near enough a hundred and forty. That is thirty eight feet of fall. Each foot is worth a bit under half a pound, so better than sixteen pounds at the trough. That will work a float valve.
+18	I'd like to see it standing up. T two G makes a grid. Thirty one across and twenty one up puts a height every twenty feet.
+19	Under Rot is the three dee setting. Heights three times over, tipped back sixty degrees, and hidden lines taken out.
+20	Then I turn off everything but the grid, and give it a darker color. Pale gray is hard on the eyes.
+21	Now V three D, and Fit. There's the knoll, and the gully cutting down past it.
+22	Turn it thirty degrees, and you're looking from another corner.
+23	Back to the flat map, and save. Type the ending yourself. It won't add one, and it won't warn you before it writes over something.
+24	That file holds the triangles and contours. The grid has to go in a file of its own.
+25	I shut it down and started it again. Open, and there's my map. The labels want ticking again.
+26	So the tank goes on the knoll, and the pipe comes down the west side and over the gully. Now I can figure how much pipe to buy.
