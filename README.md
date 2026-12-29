@@ -217,6 +217,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [GIGA-CAD Plus (Commodore 64, 1986)](giga-cad-plus/) | no, layout known | yes | yes | not yet | not yet |
 | [INPUT-CAD V4 (Commodore 64, 1986)](input-cad-c64/) | no, layout known | yes | yes | not yet | not yet |
 | [tbxCAD 2.23 demo (Atari ST, 1993)](tbxcad-atari/) | no, layout known | no | yes | not yet | not yet |
+| [CAD System C+4 (Commodore Plus/4, year unknown)](cad-system-plus4/) | no, layout known | yes | yes | not yet | not yet |
 
 ## What is in a folder
 
