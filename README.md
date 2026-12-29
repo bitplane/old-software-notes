@@ -182,6 +182,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [CAD GEM (Commodore 64, 1985)](cad-gem-c64/) | no, layout known | yes | yes | not yet | not yet |
 | [3D Studio by Cobra Soft (Amstrad CPC, 1987)](cpc-cobra-3d-studio/) | no, layout known | yes | yes | not yet | not yet |
 | [Flexidraw 5.5 (Commodore 64, 1987)](flexidraw-c64/) | no, layout known | yes | yes | not yet | not yet |
+| [ZPCAD 1.00 (Atari ST, 1990)](zpcad-atari/) | no, layout known | yes | yes | not yet | not yet |
 
 ## What is in a folder
 
