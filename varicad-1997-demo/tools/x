@@ -1,0 +1,4 @@
+#!/bin/bash
+# run one script in the box with a timeout: x SCRIPT ARGS...   (V=97 x start.sh)
+s=$1; shift
+cd ~/oldcad-data && tools/box timeout ${TMO:-150} env V=${V:-98} bash "$HOME"/tmp/oldcad-box/oc-learn-varicad-9798/s/$s "$@"
