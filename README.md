@@ -221,6 +221,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [Knitwear Designer (BBC Micro, 1987)](knitwear-designer-bbc/) | no, layout known | yes | yes | not yet | not yet |
 | [LayOut 4.0 (DOS, 1993)](layout-dos/) | no, layout known | yes | yes | not yet | not yet |
 | [Draw4D-Pro 1.0 (Amiga, 1991)](draw4d-pro/) | no, layout known | yes | yes | not yet | not yet |
+| [GFA-Draft 2.0, French version (Atari ST, 1986)](gfa-draft-20-fr/) | no, layout known | yes | yes | not yet | not yet |
 
 ## What is in a folder
 
