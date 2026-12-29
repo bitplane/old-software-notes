@@ -1,0 +1,15 @@
+MemTotal:         262144 kB
+MemFree:          196608 kB
+MemAvailable:     196608 kB
+Buffers:               0 kB
+Cached:                0 kB
+SwapCached:            0 kB
+Active:            32768 kB
+Inactive:          32768 kB
+SwapTotal:        262144 kB
+SwapFree:         262144 kB
+Committed_AS:      65536 kB
+CommitLimit:      393216 kB
+Mapped:            16384 kB
+Shmem:                 0 kB
+Slab:               8192 kB
