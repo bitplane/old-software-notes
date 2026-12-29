@@ -1,0 +1,138 @@
+{
+ "intro": {
+  "text": "The grange hall's closing, and its piano is coming to our front parlor. It takes four men to carry it. So I want to know where it goes before they've got hold of it.",
+  "sec": 9.26
+ },
+ "program": {
+  "text": "This is Design Your Own Home, Interiors, for the Apple Two G S, from nineteen eighty-eight. You give it a room, and it hands you the furniture.",
+  "sec": 8.95
+ },
+ "new": {
+  "text": "File, New. Our parlor's sixteen feet wide, thirteen deep, and eight feet to the ceiling.",
+  "sec": 6.03
+ },
+ "tabs": {
+  "text": "Tab steps over the inches. Ours came out even, which is the only thing in that house that did.",
+  "sec": 6.11
+ },
+ "plan": {
+  "text": "That's it from above. I'll turn on the rulers, up in Options. They read in feet.",
+  "sec": 5.47
+ },
+ "door": {
+  "text": "D is for door. Everything comes in at the middle of the room, and you drag it where it belongs. Ours is in the front wall.",
+  "sec": 7.73
+ },
+ "stove": {
+  "text": "The wood stove doesn't have a key of its own. It's under Objects, Living, on the second page.",
+  "sec": 6.01
+ },
+ "stove2": {
+  "text": "There it is, the gray one. The chimney's in the far corner, so that's where it stays.",
+  "sec": 5.48
+ },
+ "lock": {
+  "text": "Apple L locks it down. See that little padlock? Now I can't bump it.",
+  "sec": 4.88
+ },
+ "piano": {
+  "text": "Back to Objects for the piano. It's a grand, and it brings its own bench.",
+  "sec": 4.45
+ },
+ "wrong": {
+  "text": "It'd look handsome right here in the middle. But that's three feet from the stove, and dry heat will split a soundboard.",
+  "sec": 6.3
+ },
+ "right": {
+  "text": "So it goes in the left corner. Now there's eight feet between them. A piano can live with that.",
+  "sec": 5.47
+ },
+ "window": {
+  "text": "W is a window. It goes in the far wall, about halfway between the two.",
+  "sec": 4.92
+ },
+ "sofa": {
+  "text": "S is the sofa. It ought to face the piano, so it's Adjust, Rotate Right, and over against the right-hand wall.",
+  "sec": 7.37
+ },
+ "chair": {
+  "text": "A is an armchair. Same quarter turn. That one's mine, so it goes closer to the music.",
+  "sec": 5.78
+ },
+ "lamp": {
+  "text": "E is an end table, and L is a lamp. The lamp comes in a foot and a half off the floor, so it sits right on top of the table.",
+  "sec": 7.89
+ },
+ "path": {
+  "text": "From the door to the piano there's nothing in the way. That's the part the four men will care about.",
+  "sec": 5.38
+ },
+ "views": {
+  "text": "Down here in the corner is what I like best. The square is the plan, and each triangle looks in from one side.",
+  "sec": 6.5
+ },
+ "front": {
+  "text": "So here it is from the front. The piano, the lamp, and the stove off by itself. What's farther back sits higher up.",
+  "sec": 7.04
+ },
+ "left": {
+  "text": "The triangle on the left looks across from that side. You can see how much room a person needs on the bench.",
+  "sec": 6.21
+ },
+ "back": {
+  "text": "And back around to the front.",
+  "sec": 1.65
+ },
+ "picture": {
+  "text": "You can hang things in this view, too. P is a picture. It comes in out in the room, so I push it back to the wall.",
+  "sec": 7.06
+ },
+ "height": {
+  "text": "This strip on the left is the height off the floor. Each click is an inch. A few more, and it hangs clear of the lid.",
+  "sec": 7.43
+ },
+ "save": {
+  "text": "I'll save it on the data disk. The program disk is full to the brim.",
+  "sec": 4.59
+ },
+ "tools": {
+  "text": "Now for the paint. Options, Use Finishing Tools, and you get a box of tools and sixteen colors.",
+  "sec": 6.32
+ },
+ "wall": {
+  "text": "Dupe copies one color over another. I'll drop this green on the cream, and the whole wall's green. Cheapest paint job I ever did.",
+  "sec": 8.29
+ },
+ "floor": {
+  "text": "The same trick with the brown, onto the light blue, and there's a floor.",
+  "sec": 4.32
+ },
+ "measure": {
+  "text": "I don't trust my own eye, so I'll have it measure. Show Measurements, then a line from the piano to the stove. Eight feet, on the nose.",
+  "sec": 7.67
+ },
+ "undo": {
+  "text": "Undo takes the line back out.",
+  "sec": 2.32
+ },
+ "label": {
+  "text": "And a few words on the wall, so nobody sets it down by the stove.",
+  "sec": 4.4
+ },
+ "rug": {
+  "text": "I'll scroll down for the last thing. An oval filled with a red pattern makes a rag rug, right out in the middle of the floor.",
+  "sec": 7.17
+ },
+ "fin": {
+  "text": "Saving again, it offers a new name with Fin on the end. That way the plain plan stays the way it was.",
+  "sec": 6.8
+ },
+ "full": {
+  "text": "See Full View puts everything else away. There's our piano, eight feet from the stove, with a seat for whoever's listening.",
+  "sec": 6.66
+ },
+ "end": {
+  "text": "They're bringing it Saturday. I'll show them the picture and hold the door.",
+  "sec": 4.52
+ }
+}

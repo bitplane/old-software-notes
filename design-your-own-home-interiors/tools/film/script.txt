@@ -1,0 +1,350 @@
+# = ID | what the narrator says ; then the steps of auto.lua, "cam X Y WIDTH SEC" (picture detail) and "hold SEC" (since the line began)
+= program | This is Design Your Own Home, Interiors, for the Apple Two G S, from nineteen eighty-eight. You give it a room, and it hands you the furniture.
+cam 320 200 0 0
+m 420 150 60
+hold 4
+m 240 210 70
+hold 7.5
+m 110 60 60
+= new | File, New. Our parlor's sixteen feet wide, thirteen deep, and eight feet to the ceiling.
+mn file 1
+w 1
+cam 290 170 430 1.2
+hold 2.8
+t 16
+w 0.4
+k tab
+w 0.3
+k tab
+hold 4.4
+t 13
+w 0.3
+k tab
+w 0.3
+k tab
+hold 5.6
+t 8
+= tabs | Tab steps over the inches. Ours came out even, which is the only thing in that house that did.
+m 410 116 50
+w 0.6
+m 410 176 50
+hold 4
+c 200 276 50
+off
+w 1.5
+on
+cam 320 200 0 1.2
+= plan | That's it from above. I'll turn on the rulers, up in Options. They read in feet.
+w 0.8
+mn options 3
+w 0.6
+cam 330 180 560 1.2
+m 262 90 50
+m 580 90 80
+= door | D is for door. Everything comes in at the middle of the room, and you drag it where it belongs. Ours is in the front wall.
+m 420 240 40
+hold 0.6
+k d
+hold 4
+d 354 227 320 353 80
+= stove | The wood stove doesn't have a key of its own. It's under Objects, Living, on the second page.
+hold 1.2
+mn objects 1
+off
+w 6
+still 2 25
+on
+cam 320 200 0 0.8
+m 160 328 40
+hold 5
+c 160 328
+off
+still 3 25
+on
+m 90 176 50
+= stove2 | There it is, the gray one. The chimney's in the far corner, so that's where it stays.
+hold 1.4
+c 90 176
+off
+w 4
+still 2 25
+on
+cam 400 210 440 1
+hold 3
+d 354 227 540 182 70
+= lock | Apple L locks it down. See that little padlock? Now I can't bump it.
+hold 0.8
+k oa+l
+cam 500 190 260 1.4
+hold 2.6
+m 552 220 40
+hold 4.5
+cam 330 200 0 1
+= piano | Back to Objects for the piano. It's a grand, and it brings its own bench.
+mn objects 1
+off
+w 6
+still 2 25
+on
+m 90 246 60
+hold 3
+c 90 246
+off
+w 4
+still 2 25
+on
+cam 380 210 480 1
+= wrong | It'd look handsome right here in the middle. But that's three feet from the stove, and dry heat will split a soundboard.
+d 344 222 405 210 60
+hold 3
+cam 470 200 330 1.2
+m 456 226 50
+hold 4
+m 522 226 60
+hold 5.4
+m 456 226 60
+= right | So it goes in the left corner. Now there's eight feet between them. A piano can live with that.
+cam 400 205 440 1
+d 405 210 306 210 80
+hold 3
+m 366 190 40
+m 522 190 90
+= window | W is a window. It goes in the far wall, about halfway between the two.
+hold 0.4
+k w
+hold 2
+d 354 227 440 157 60
+= sofa | S is the sofa. It ought to face the piano, so it's Adjust, Rotate Right, and over against the right-hand wall.
+hold 0.3
+k s
+hold 2.6
+cam 320 200 0 1
+mn adjust 4
+cam 400 220 440 1.2
+w 1.6
+hold 5.6
+d 354 227 542 304 70
+= chair | A is an armchair. Same quarter turn. That one's mine, so it goes closer to the music.
+hold 0.3
+k a
+hold 1.6
+mn adjust 4
+w 1.6
+hold 4.4
+d 354 227 460 290 60
+= lamp | E is an end table, and L is a lamp. The lamp comes in a foot and a half off the floor, so it sits right on top of the table.
+hold 0.3
+k e
+w 1.2
+d 354 227 390 246 40
+hold 2.9
+k l
+hold 4
+cam 200 170 420 1.2
+m 60 86 50
+hold 6.2
+cam 400 220 440 1.2
+d 354 227 390 246 50
+= path | From the door to the piano there's nothing in the way. That's the part the four men will care about.
+c 440 330 40
+m 318 340 40
+hold 1.6
+m 420 300 40
+m 420 210 40
+m 372 200 40
+hold 4
+m 330 330 50
+= views | Down here in the corner is what I like best. The square is the plan, and each triangle looks in from one side.
+cam 320 200 0 0.8
+mn options 3
+w 0.3
+cam 150 310 300 1.4
+m 32 368 60
+hold 5
+m 30 387 30
+= front | So here it is from the front. The piano, the lamp, and the stove off by itself. What's farther back sits higher up.
+c 30 386
+w 0.3
+cam 330 210 500 1.4
+off
+w 3
+still 2 25
+on
+m 290 250 50
+hold 3
+m 362 250 40
+hold 4
+m 516 230 60
+hold 6
+m 440 320 50
+m 512 222 70
+= left | The triangle on the left looks across from that side. You can see how much room a person needs on the bench.
+c 12 372 50
+w 0.3
+cam 330 230 480 1.2
+off
+w 3
+still 2 25
+on
+m 300 330 60
+hold 5.5
+m 380 330 40
+= back | And back around to the front.
+c 30 386 60
+w 0.3
+cam 330 210 500 1
+off
+w 3
+still 2 25
+on
+= picture | You can hang things in this view, too. P is a picture. It comes in out in the room, so I push it back to the wall.
+hold 2.4
+k p
+hold 5.8
+d 330 206 290 160 70
+w 1.5
+= height | This strip on the left is the height off the floor. Each click is an inch. A few more, and it hangs clear of the lid.
+hold 0.4
+cam 170 160 340 1.2
+m 34 72 50
+hold 3
+m 30 129 40
+c 30 129
+w 0.1
+c 30 129
+w 0.1
+c 30 129
+w 0.1
+c 30 129
+w 0.1
+c 30 129
+w 0.1
+c 30 129
+hold 6.6
+cam 320 200 0 1.4
+= save | I'll save it on the data disk. The program disk is full to the brim.
+c 160 340 40
+mn file 5
+off
+w 4
+still 2 25
+on
+c 500 225
+off
+w 3
+still 4 30
+on
+t parlor
+w 0.4
+k ret
+off
+w 6
+still 4 40
+on
+= tools | Now for the paint. Options, Use Finishing Tools, and you get a box of tools and sixteen colors.
+hold 1
+mn options 2
+off
+w 2
+still 2 25
+on
+m 32 150 60
+hold 4.6
+cam 380 300 440 1.2
+m 300 356 60
+m 555 356 70
+= wall | Dupe copies one color over another. I'll drop this green on the cream, and the whole wall's green. Cheapest paint job I ever did.
+c 212 354 50
+hold 2.4
+cam 380 240 500 1
+d 469 354 451 354 40
+off
+still 1 20
+on
+m 480 130 60
+= floor | The same trick with the brown, onto the light blue, and there's a floor.
+d 343 354 397 354 50
+off
+still 1 20
+on
+hold 3.5
+m 300 270 60
+= measure | I don't trust my own eye, so I'll have it measure. Show Measurements, then a line from the piano to the stove. Eight feet, on the nose.
+hold 2.4
+mn options 4
+w 1
+cam 340 190 480 1
+c 32 84 40
+hold 5
+m 343 214 40
+w 0.3
+down
+m 500 214 90
+w 0.5
+s MEAS
+cam 340 100 330 1
+hold 7.4
+up
+w 0.8
+s MEAS2
+= undo | Undo takes the line back out.
+cam 320 200 0 1
+c 120 354 50
+off
+w 1
+still 1 20
+on
+mn options 4
+off
+w 1
+still 1 20
+on
+= label | And a few words on the wall, so nobody sets it down by the stove.
+cam 330 200 0 1
+c 325 354 40
+c 32 276 40
+c 256 104 50
+t Piano goes here
+w 0.4
+c 32 60 40
+c 580 140 50
+= rug | I'll scroll down for the last thing. An oval filled with a red pattern makes a rag rug, right out in the middle of the floor.
+c 616 296 40
+c 616 296
+off
+w 0.6
+on
+c 616 296
+off
+w 1
+still 1 20
+on
+c 433 378 40
+c 32 180 50
+hold 4.6
+d 245 214 385 268 70
+w 0.6
+= fin | Saving again, it offers a new name with Fin on the end. That way the plain plan stays the way it was.
+c 32 60 40
+mn file 5
+off
+w 4
+still 2 25
+on
+hold 5.5
+k ret
+off
+w 6
+still 4 40
+on
+= full | See Full View puts everything else away. There's our piano, eight feet from the stove, with a seat for whoever's listening.
+c 560 100 40
+mn options 1
+off
+w 2
+still 1 20
+on
+hold 7
+w 0.5
+= end | They're bringing it Saturday. I'll show them the picture and hold the door.
+hold 2
