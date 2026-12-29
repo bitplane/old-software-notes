@@ -190,6 +190,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [Vectoria 3D 1.2 (Amstrad CPC 6128, 1987)](cpc-vectoria-3d/) | no, layout known | yes | yes | not yet | not yet |
 | [Inquire Design 2.05 (Windows, 1999)](inquire-design/) | no, layout known | yes | yes | not yet | not yet |
 | [Real 3D 1.3 demo (Amiga, 1990)](real-3d/) | no, layout known | no | yes | not yet | not yet |
+| [A9CAD 2.2.1 (Windows, 2005)](a9cad/) | no, layout known | yes | yes | not yet | not yet |
 
 ## What is in a folder
 
