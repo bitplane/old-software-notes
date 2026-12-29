@@ -1,0 +1,5 @@
+- [x] menu 1: all seven shapes read on screen; 6 used in the editor; 120/72/45/8 from the listing
+- [x] editor: cursor, SPACE, point count, refused double point, COPY ignored with one point, COPY draws
+- [x] menu 3 save, 2 load (listing of *.3D, a:name, wrong name message), 4 .PIC save and reload, 5 mode (3 refused, 1 and 2 drawn)
+- [x] steps 90, 60, 51 drawn; tip at x=50; BASIC editing with goto 90; 12-sided addition
+- [ ] 50-point limit, empty save/load loop, mode 0, 8-letter name cut: listing only
