@@ -1,0 +1,1 @@
+export DISPLAY=:111; for i in $(seq 1 ${1:-20}); do sleep 1.5; xdotool search --name '^Information$' >/dev/null 2>&1 && xdotool key Return; done; import -window root $HOME/work/allycad/shots/${2:-ret}.png
