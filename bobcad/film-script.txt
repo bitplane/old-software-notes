@@ -1,0 +1,37 @@
+L01	That's a fish. Fourteen inches of maple, with a little dish in its belly for sauce. The volunteer firemen raffle something off at their fish fry, and this year I said I'd make it.
+L02	This is Bob Cadd Cam, version sixteen, the demonstration, for Windows three point one, from nineteen ninety seven. You draw the part, and then it writes what the milling machine reads.
+L03	I'm working in inches, and I start with the sauce well. A circle, seven and a half inches back from the nose, on the center line, radius one and three eighths.
+L04	It's drawn small because the cutter runs with its middle on the line. A quarter inch cutter adds an eighth all round, and the well comes out three inches across.
+L05	Next is Clean Circle. I give it the distance between cuts, two tenths, a bit under the width of the cutter. Click the circle, and it winds a spiral from the middle out.
+L06	Now I open the other window, where the cutting program goes. It's plain G code, one move to a line.
+L07	A program needs a heading, and there's one ready made on the Custom menu. Then spindle on, four thousand five hundred turns a minute.
+L08	Tool depth. Lift a tenth of an inch to travel, and cut down a quarter inch for the dish.
+L09	With nothing on the screen but the well, I can tell it to machine all. There it is. Round the rim first, and then the spiral, out from the middle.
+L10	I'll put the program away for now and draw the fish. It'll wait.
+L11	The back is one arc. Center six inches along and four and a half down, radius seven and a half. It sweeps a quarter turn, from the tail to the nose.
+L12	Two lines make the top half of the tail. Out to the tip, and back in to the notch.
+L13	View All, to see what I've got so far.
+L14	I don't draw the belly. I put a box around the top half, mirror it in the X axis, and keep the copy.
+L15	Now it's a fish. A half inch circle for an eye, which is a hole to hang it by. A curve for the gill. And a point in the middle of the eye, for the drill to find.
+L16	Here's the part that matters. If the cutter ran right on the outline, the fish would come out an eighth small all round. So I offset it, one eighth.
+L17	I pick the outline, then click to the side I want it on, press the bracket key, and it follows the line all the way round.
+L18	There's the path for the cutter. It went round the points of the tail by itself.
+L19	Back to the program. The gill is only scratched in, a tenth deep, with the same cutter. Auto, pick the arc, and show it which way.
+L20	Then a tool change, for the half inch drill. The depth goes to eight tenths, just past a three quarter inch board.
+L21	Drill. G eighty one is the drilling cycle. I click the point, then the right button to say that's all of them.
+L22	It doesn't cancel the cycle, so I type G eighty myself. Leave that out, and the machine may drill a hole at the next place it goes.
+L23	Back to the quarter inch cutter. The outline goes last, because after this the fish is loose on the table. A quarter inch each pass.
+L24	And the ending, off the menu, the same as the heading.
+L25	Now read it. G zero is a quick move through the air. G one is a straight cut. G two and G three are arcs, one clockwise and one the other way. X and Y say where, Z says how deep, and F how fast.
+L26	One thing. This is the demonstration, and it won't save. Not the drawing, and not the program.
+L27	Whatever writes your code, read it. I did. After each tool change, nothing tells the spindle to start again, so I'd type S forty five hundred, M three, in below both of them.
+L28	There's the fish. I'll sand it, oil it, and take it down to the fire hall. If I don't win it back, somebody gets a good board.
+L08b	The speeds are set here too. Six inches a minute going down, and eight going along.
+L12b	I type the numbers and it puts the line there. No squinting.
+L14b	What I picked turns red. Make Copy leaves the top half where it was.
+L15b	The box keeps the last numbers, so I just type over them.
+L19b	That box again is how it knows how deep to go. I change it for every job.
+L20b	The Tools menu writes that line for me. Tool two, and M six, so the machine stops to swap.
+L21b	A tenth of an inch of clearance, and feed six.
+L23b	Auto runs along my offset line, and writes it out once for every pass.
+L27b	And nothing holds the fish once the outline is through. I would screw the board down through the waste, or leave tabs. Scrap pine first.
