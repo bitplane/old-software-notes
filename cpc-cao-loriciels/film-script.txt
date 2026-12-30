@@ -1,0 +1,63 @@
+This is C. A. O. by Loriciels, for the Amstrad C. P. C., from nineteen eighty-six. I need a roof over the firewood, and a deck that keeps the bottom row off the ground.
+
+At Commande, type H L P. Here is the command list. They are all three letters, and this program wants capitals.
+
+There are five drawing cells. C C L selects one. E R A empties it. I clear all five before I start. Old links can turn up even when the node count says zero.
+
+E D T opens the editor. That count at the top is for cell zero. N asks for a new node. A node is just a point the timbers can run through.
+
+X runs along the rack, Y across it, and Z goes up. In centimetres, the first foot is minus one eighty, minus seventy, and zero.
+
+Same X and Y for the next two. First thirty-five up where the deck meets the post. Then two hundred up to the eave.
+
+The ridge goes halfway across. Leave X at minus one eighty, put Y at zero, and raise Z to two hundred fifty-five.
+
+Over we go to plus seventy on Y. X stays put. Two hundred at the far eave, thirty-five at the deck, and zero at the foot.
+
+Seven points, still crowded together. Escape gets me out of the editor. S H L shows the end, looking straight down the length of the rack.
+
+Back in the editor, Delete redraws and resets the point pair. Space steps to node two. V joins the previous node to this one, then steps ahead for you.
+
+Keep pressing V. Up to the eave, over the ridge, and down the far leg. I stop at the seventh point. This end has six links.
+
+I only have to lay that end out once. C O P takes the source cell first. That is zero. Send the copy to cell one.
+
+The X move is three hundred sixty. Put zero for Y and zero for Z. At Confirmer, press the letter O for oui, for yes.
+
+P O V sets where the eye is. Set the distance to one thousand fifty, then the two angles to sixty and sixty-nine. Five hundred sixty is the eye-to-screen distance.
+
+Clear with E F F, then S P O draws all the cells in perspective. There are the two ends. The space between them is the length of the stack.
+
+Now cell two for the three long roof timbers. Redraws would all look alike if I left them green, so I use I N K three for yellow.
+
+The first rail goes eave to eave. Minus one eighty at this end, plus one eighty at the other. Both are seventy forward and two hundred up.
+
+The ridge is at the same ends, but on the middle line and two hundred fifty-five up. I put in the right end first this time.
+
+Last is the back eave. Y is plus seventy on both points. Z is back to two hundred.
+
+Draw this cell in perspective, then come back to link it. Delete, Space, V. That is the first rail. An extra Space skips the join to the ridge.
+
+V again for the ridge. Space to skip the next join, then V for the far eave. Now the two end frames carry three straight rails.
+
+The firewood wants air underneath too. Cell three gets the deck. I use I N K one for red. All four corners sit thirty-five centimetres up.
+
+Go right around the corners. From the left front, cross to the right, go back to the far post, then come left along the back. The long sides share the posts. All four corners get thirty-five for Z.
+
+Clear and look down on it with S H T. In the editor I can now step right around the rectangle with V. The fourth link closes it.
+
+S H three shows front, end, and top for the cell I am in. The deck is a line in both upright views. From above you can see the full rectangle.
+
+Back to S P O for the whole rack. The yellow ridge is over the middle. Those red rails are far enough up to get a broom under the wood.
+
+To keep it, open S Y S. Return three times gets to Dessin, the drawing name. B colon puts the file on the data disk. I call it Woodrack.
+
+S A V writes all the cells to that one file. Give the disk a moment to finish.
+
+I started the computer again. Set the same disk name in S Y S. Three Returns to Dessin, then B colon Woodrack.
+
+L O D reads it back. Once the prompt returns, select cell zero so the program takes up the loaded cell count.
+
+Use the same eye position again. One thousand fifty for distance, sixty and sixty-nine for the angles, then five hundred sixty. S P O draws the whole rack. The colors came back with it.
+
+Two matching ends, a roof that sheds rain, and enough room for the bottom row to dry. That will do for the cuts.

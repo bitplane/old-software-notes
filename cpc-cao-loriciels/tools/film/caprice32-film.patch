@@ -1,0 +1,78 @@
+diff --git a/src/cap32.cpp b/src/cap32.cpp
+index bd57d45..e27a308 100644
+--- a/src/cap32.cpp
++++ b/src/cap32.cpp
+@@ -2769,6 +2769,52 @@ std::map<SDL_Scancode, std::string> scancode_names = {
+     {SDL_NUM_SCANCODES, "SDL_NUM_SCANCODES"},
+ };
+ 
++// patch: play a step list and save every changed picture, counted in emulated frames (50 a second)
++#include <fstream>
++#include <functional>
++#include <deque>
++static void film_frame() {
++  static const char* dir = getenv("FILM"); if (!dir) return;
++  static std::ifstream in(std::string(dir) + "/steps.txt");
++  static std::ofstream log(std::string(dir) + "/events.log");
++  static std::deque<std::function<int()>> q;
++  static std::vector<byte> last; static int frame = 0, wait = 0; frame++;
++  size_t n = static_cast<size_t>(back_surface->pitch) * back_surface->h; SDL_LockSurface(back_surface);
++  if (last.size() != n || memcmp(last.data(), back_surface->pixels, n)) {
++    last.resize(n); memcpy(last.data(), back_surface->pixels, n); SDL_UnlockSurface(back_surface);
++    char f[32]; snprintf(f, 32, "/f/%06d.png", frame); SDL_SavePNG(back_surface, std::string(dir) + f);
++  } else SDL_UnlockSurface(back_surface);
++  if (wait > 0) { wait--; return; }
++  if (!q.empty()) { auto a = q.front(); q.pop_front(); wait = a(); return; }
++  std::string l; if (!std::getline(in, l)) { log << frame << "\tEND\n"; log.close(); cleanExit(0, false); }
++  log << frame << "\t" << l << "\n"; log.flush();
++  std::string op = l.substr(0, l.find(' ')), arg = l.size() > op.size() ? l.substr(op.size() + 1) : "";
++  auto press = [&](CPC_KEYS k, int hold, int gap) {
++    auto sc = CPC.InputMapper->CPCscancodeFromCPCkey(k);
++    q.push_back([=]{ applyKeypress(sc, keyboard_matrix, true); return hold; });
++    q.push_back([=]{ applyKeypress(sc, keyboard_matrix, false); return gap; });
++  };
++  auto chr = [](char c) -> CPC_KEYS {
++    if (c >= 'A' && c <= 'Z') return static_cast<CPC_KEYS>(CPC_A + (c - 'A'));
++    if (c >= 'a' && c <= 'z') return static_cast<CPC_KEYS>(CPC_a + (c - 'a'));
++    if (c >= '0' && c <= '9') return static_cast<CPC_KEYS>(CPC_0 + (c - '0'));
++    if (c == '"') return CPC_DBLQUOTE;
++    if (c == ':') return CPC_COLON;
++    if (c == '|') return CPC_PIPE; if (c == '+') return CPC_PLUS; if (c == '-') return CPC_MINUS; return CPC_SPACE; };
++  static int cue = 0;
++  if (op == "M") cue = frame;
++  else if (op == "A") { int e = static_cast<int>(atof(arg.c_str()) * 50) - (frame - cue); wait = e > 0 ? e : 0; }
++  else if (op == "W") wait = static_cast<int>(atof(arg.c_str()) * 50);
++  else if (op == "T") for (char c : arg) press(chr(c), 5, 6);
++  else if (op == "K" || op == "Q") {
++    CPC_KEYS k = arg == "ret" ? CPC_RETURN : arg == "up" ? CPC_CUR_UP : arg == "down" ? CPC_CUR_DOWN : arg == "left" ? CPC_CUR_LEFT
++      : arg == "right" ? CPC_CUR_RIGHT : arg == "space" ? CPC_SPACE
++      : arg == "esc" ? CPC_ESC : arg == "del" ? CPC_DEL : chr(arg[0]);
++    if (op == "K") press(k, 5, 4); else press(k, 4, 2);
++  } else if (op == "S") SDL_SavePNG(back_surface, std::string(dir) + "/snap/" + arg + ".png");
++  else if (op == "DISK") { CPC.driveA.file = std::string(dir) + "/" + arg; int e = file_load(CPC.driveA); log << "load " << e << "\n"; }
++}
++
+ int cap32_main (int argc, char **argv)
+ {
+    int iExitCondition;
+@@ -3253,6 +3299,12 @@ int cap32_main (int argc, char **argv)
+          }
+       }
+ 
++      // patch: write a changed disk back to its .dsk file once the drive motor has stopped
++      if (!FDC.motor && driveAltered()) {
++         if (driveA.altered) { dsk_save(CPC.driveA.file, &driveA); driveA.altered = false; fprintf(stderr, "saved A: %s\n", CPC.driveA.file.c_str()); }
++         if (driveB.altered) { dsk_save(CPC.driveB.file, &driveB); driveB.altered = false; fprintf(stderr, "saved B: %s\n", CPC.driveB.file.c_str()); }
++      }
++
+       if (!CPC.paused) { // run the emulation, as long as the user doesn't pause it
+          dwTicks = SDL_GetTicks();
+          if (dwTicks >= dwTicksTargetFPS) { // update FPS counter?
+@@ -3316,6 +3368,7 @@ int cap32_main (int argc, char **argv)
+          }
+ 
+          if (iExitCondition == EC_FRAME_COMPLETE) { // emulation finished rendering a complete frame?
++            film_frame();
+             dwFrameCountOverall++;
+             dwFrameCount++;
+             if (SDL_GetTicks() < osd_timing) {
