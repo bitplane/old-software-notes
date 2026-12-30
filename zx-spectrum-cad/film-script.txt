@@ -1,0 +1,40 @@
+# id|view|line
+s01|hero|That there is a dog house. Twenty five inches wide, thirty deep, and a doorway where the dog can walk right in without foldin' up.
+s02|hero|I drew it in Spectrum Cad, for the Sinclair Z X Spectrum, from nineteen eighty four. Pro-fee-soft put it out, and a G. Loysh wrote it.
+s03|hero|A yella dog turned up in October and has been sleepin' under the porch. She ain't leavin'. So before it freezes, she gets a house.
+s04|full|It comes up with a sample box on the board. Caps shift and zero wipes it off, and it does not ask are you sure.
+s05|col|There's no mouse to it. Over on the right is where your cursor is: across, back, and up.
+s06|col|Eight, seven and six move it across, up, and back. Hold caps shift and they go the other way. Five steps a jump.
+s07|draw|I'm callin' a step a quarter inch. First I walk the cursor over to the front left corner of the floor.
+s08|draw|The P key puts a point. Walk to the next corner and the line trails along behind. P again, and it stays put.
+s09|draw|Now straight up for the front wall. Fifteen inches.
+s10|draw|Up and over to the ridge, down the other side, and home. That's your gable end.
+s11|draw|O lifts the pencil.
+s12|draw|Now the floor. Thirty inches back, to the far corner.
+s13|draw|Up the back end it's the same outfit as the front. Wall, ridge, wall, and across the sill.
+s13b|draw|One more board on the floor, and it has all four sides.
+s14|draw|Three more lines tie front to back. That's both eaves, and then the ridge. It's a fair walk from corner to corner, but when the cursor lands on a point that's there already, P takes hold of that very point. That pays off directly.
+s15|draw|Now the door. Ten inches wide, pointed on top, so she don't catch her ears.
+s16|draw|Three gets you perspective, same as you'd see it standin' there. One goes back to the flat slant.
+s17|draw|And here's the trouble. I went and measured that dog. She stands a sight taller than she looks layin' down.
+s18|draw|That door is twelve and a half inches. She'd have to crawl. I want five inches more on the walls, the roof, and the door.
+s19|draw|I don't rub out a thing. K walks through the points one at a time. J marks the ones I want. Any other key passes one by.
+s20|draw|Everything up top gets marked. Eaves, ridge, and the head of the door. The floor stays right where it is.
+s21|draw|H, and now the marked points go wherever the cursor goes. Up one. Two. Three. Four.
+s22|draw|Twenty steps, five inches, and every line came right along with its points. H again to turn it loose.
+s23|draw|Then two runners underneath, so her floor don't set in the wet. Scraps of lumber will do for those.
+s24|draw|Four is the front view. No depth to it, just how wide and how high. That's the one to check a door by.
+s25|draw|L puts up a crosshair. I steer it to the peak of the door and press P, and the cursor jumps to that point. Then L, and L again, puts the crosshair away.
+s26|col|Height says ninety. Take off twenty for where the floor is. Seventy steps, seventeen and a half inches. She'll walk in.
+s27|draw|W swings the whole house a quarter turn. Now that's the long side. Three more and she's back where she started.
+s28|draw|Two is isometric, if you like your corners even.
+s29|draw|B turns on free turning. N cranks the angle around, eleven degrees a tap, and then you ask for your view.
+s30|draw|Keep crankin' and you can walk clean around it. B again, and it's done.
+s31|draw|Three for perspective. X and C slide the vanishing point around, same as if you stepped to one side and hunkered down.
+s32|full|Now to save it. Caps shift and Z gets you the file line. S for save, and a name.
+s33|full|It asks tape or Microdrive. A little k for tape. Make it a capital and it drops you back without a word, and saves nothin'.
+s34|full|Press a key and let the recorder run. A whole dog house, in about two hundred bytes.
+s35|full|To be sure of it, I shut the machine off and load the program fresh. There's that sample box again.
+s36|full|Caps shift and Z, L for load, the name, k for tape, and start her rollin'.
+s37|draw|C takes me back to the drawing. There she is, every line, right where I left her.
+s38|hero|Walls twenty inches, ridge at thirty, runners under. Come Saturday, I'll saw up the lumber. Whether she sleeps in it is between her and the porch.
