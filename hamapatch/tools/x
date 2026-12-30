@@ -1,0 +1,20 @@
+#!/bin/bash
+# x "c X Y" "r X Y" "d X Y" "m X Y" "drag X1 Y1 X2 Y2" "k key" "t text" "w secs" "s name"
+# continues the paused program first and pauses it at the end
+. $(dirname $0)/env.sh; mkdir -p $W/shots; cont
+trap 'sleep 0.5; pause' EXIT
+for a in "$@"; do set -- $a; op=$1; shift
+ case $op in
+  c) xdotool mousemove $1 $2; sleep 0.2; xdotool mousedown 1; sleep 0.1; xdotool mouseup 1;;
+  r) xdotool mousemove $1 $2; sleep 0.2; xdotool mousedown 3; sleep 0.1; xdotool mouseup 3;;
+  d) xdotool mousemove $1 $2 click --repeat 2 --delay 120 1;;
+  m) xdotool mousemove $1 $2;;
+  down) xdotool mousemove $1 $2; sleep 0.2; xdotool mousedown ${3:-1};;
+  up) xdotool mousemove $1 $2; sleep 0.2; xdotool mouseup ${3:-1};;
+  drag) b=${5:-1}; xdotool mousemove $1 $2; sleep 0.3; xdotool mousedown $b; sleep 0.3; xdotool mousemove $((($1+$3)/2)) $((($2+$4)/2)); sleep 0.3; xdotool mousemove $3 $4; sleep 0.3; xdotool mouseup $b;;
+  k) xdotool key $*;;
+  t) xdotool type --delay 60 -- "${a#t }";;
+  w) sleep $1;;
+  s) import -window root $W/shots/$1.png;;
+ esac; sleep 0.3
+done

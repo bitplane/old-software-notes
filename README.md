@@ -250,6 +250,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [MacDraft 1.2b (Macintosh, 1987)](macdraft-1/) | no, layout known | yes | yes | a parade covered wagon | made, not uploaded |
 | [Design Your Own Home: Architecture 2.5 (Apple IIGS, 1989)](design-your-own-home-architecture/) | no, layout known | yes | yes | a room for a hired man | made, not uploaded |
 | [AutoSketch 2.0 (Acorn Archimedes, 1989)](autosketch-acorn/) | no, layout known | yes | yes | a compass rose | made, not uploaded |
+| [hamaPatch 2.9 (Windows, 2002)](hamapatch/) | no, layout known | yes | yes | not yet | not yet |
 
 ## What is in a folder
 
