@@ -1,0 +1,52 @@
+01 | That there is my boat landing, the way it looks from out on the lake, with two marks set up behind it.
+01+ | I drew it in a German program called Three D Tsighshen, on an Atari S T, from nineteen eighty six. Louis Vincent wrote it, over in France.
+01++ | There's a ledge of rock off that landing, and I row home late. When one mark stands square over the other, I'm in good water.
+01+++ | What I don't know is how far off I can get before I can see it. So I'll draw it, and go look.
+02 | Four windows. Top left is the shore from overhead. The two on the right take it from the sides. Bottom left is what you'd see standing there.
+02+ | There's no units to it. I call one count half a foot.
+03 | First, the near mark. In the top window, the left button sets how far across, and the right button how far toward the water.
+03+ | Over here the left button sets the height. Then the plus key puts down a point.
+04 | Each new point gets tied to the last one. Up the post, out to a corner, up to the peak, down the other side, and home.
+04+ | That's a board with its point up. The star key ends the line.
+05 | The far mark stands way back and up high, and its board hangs point down. So the two tips come to meet.
+05+ | I made that one bigger, so it won't look puny from way out there.
+06 | Two points for the shoreline.
+07 | Now the dock. Five points round the outline, ending where I began.
+07+ | Then the H key. It asks how many points, five, and how high, eight. It stands the whole outline up on legs.
+08 | Boathouse, same trick. Lay out the floor, and raise it twenty two.
+08+ | Walls and corner posts, all in one go.
+09 | The roof I put on by hand. Two gable ends, and a ridge beam between them.
+09+ | Every point takes three numbers. Across, toward the water, and up.
+09++ | If I set one wrong, the minus key takes it back.
+10 | And the ledge. There's no special way to draw a rock. Jab around, and keep it jagged.
+10+ | It sits fourteen feet left of the line I want to row.
+10++ | A rowboat is five feet across, so fourteen ain't as much as it sounds.
+11 | Save it before anything happens to it. I press S, to save, and call it row home.
+11+ | It goes out as plain numbers, one point to a line. I like that.
+12 | Now out on the lake. In the options, V one gives the whole screen to the view.
+12+ | From where the program starts me off, my landing's mostly under the floor.
+13 | The numbers at the bottom say where I am and which way I look. First I turn my head till I face the shore.
+14 | Then I move. Capital X takes me one way, small x the other. Same with Y and Z. A hundred counts at a jump.
+15 | Closer in, I take it ten at a time, till I'm sitting where the boat would be.
+15+ | Nice and easy.
+16 | P H is the lens. One notch wider, and I've got the whole landing.
+16+ | Five feet off the water, a hundred feet out, and the two boards meet tip to tip. That's home.
+17 | Now let her drift five feet to the left.
+17+ | Look there. The top board has slid off to the left of the bottom one. It ain't much, but you can see it.
+18 | Fifteen feet off, there's no mistaking it. That's about where the rock starts.
+19 | Now clear over the other way. The top board's off to the right.
+19+ | So the top one leans to whatever side I've strayed. I pull toward the bottom one.
+20 | Back in line. I'll keep this seat. S P saves the spot I'm looking from.
+20+ | The name of this one is going to be, boat.
+21 | Now row in. The boards climb into one another, but they stay one over the other.
+21+ | Up and down don't matter. Sideways is what counts.
+22 | Let's go round and see it from up the shore. Turning's back to thirty degrees a click, and I take long steps again.
+22b | From here there's no trick to it. The one mark stands well behind the other, and close to twice as tall.
+23 | L P puts me back in the boat.
+23+ | Same seat, same marks, still in line.
+24 | Last, I go up in the air. I climb, tip my head till I'm looking straight down, and come in over the top.
+24+ | Capital Z climbs. The two key tips me forward, thirty degrees a time.
+24b | From up here both marks sit in one row, the ledge off to the left of it, and the dock to the right.
+25 | Back down in the boat.
+25+ | At five feet off I can see it, and the rock's at fourteen. That's room enough to pull an oar.
+25++ | I'll set the posts Saturday.

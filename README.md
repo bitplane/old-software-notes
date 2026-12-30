@@ -228,7 +228,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [TigerCad 1.004 (Windows, 2003)](tigercad/) | no, layout known | yes | yes | a canning funnel shelf | [YouTube](https://youtu.be/oRbTUoxDZaY) |
 | [Design Your Own Home: Interiors (Apple IIGS, 1989)](design-your-own-home-interiors/) | no, layout known | yes | yes | a parlor for a grand piano | [YouTube](https://youtu.be/Kwhx_ZEHl7o) |
 | [Design Your Own Home: Landscape (Apple IIGS, 1990)](design-your-own-home-landscape/) | no, layout known | yes | yes | where to plant an oak | [YouTube](https://youtu.be/lsYIj6H7OmM) |
-| [3D-Zeichnen (Atari ST, 1986)](3d-zeichnen-atari/) | no, layout known | yes | yes | not yet | not yet |
+| [3D-Zeichnen (Atari ST, 1986)](3d-zeichnen-atari/) | no, layout known | yes | yes | two marks to row home by | made, not uploaded |
 | [Active Dimensions 3 v2.2 (Windows, 2000)](active-dimensions-3/) | no, layout known | yes | yes | a darning mushroom | [YouTube](https://youtu.be/wRPZPcYU43A) |
 | [AI-CAD 1.13 (PC-98 DOS, 1995)](ai-cad/) | no, layout known | yes | yes | an old mill ring | [YouTube](https://youtu.be/WPqykDoY0tM) |
 | [ArchiCAD 5.0 demo, Polish (Windows, 1997)](archicad-5-demo/) | no, layout known | no | yes | a covered bridge for a hay wagon | made, not uploaded |
