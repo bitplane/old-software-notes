@@ -1,0 +1,5 @@
+v.run(25); v.focus(); v.tick(3)
+v.click(296,70); v.run(6)
+v.click(112,63); v.press(3,3); v.run(14)
+v.tick(40); v.click(107,63); v.press(); v.tick(30); v.run(3)
+v.type('raccoon'); v.tick(10); v.key('\r'); v.run(10); v.tick(20); v.shot('new',scale=1)

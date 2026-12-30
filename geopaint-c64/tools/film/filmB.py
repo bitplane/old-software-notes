@@ -1,0 +1,11 @@
+say('09a'); ALL(); tool('text',30); textbox((150,38),(261,74)); menu('fonts',80); v.shot('m1',scale=1); item(140,34,200); v.shot('m2',scale=1); item(217,34,200); v.click(132,190,gap=40); shot('s09a')
+say('09b'); TXT(); key_type('FOR OPENING\rFEED BINS'); v.tick(30); shot('s09b')
+say('09c'); tool('text',20); textbox((150,78),(231,125)); v.click(132,181,gap=20); key_type('REWARD:\rONE EAR\rOF CORN'); v.tick(30); shot('s09c')
+say('09d'); tool('text',20); textbox((150,127),(228,141)); v.click(252,190,gap=20); key_type(' LATCH UP'); v.tick(30); shot('s09d')
+say('10a'); ALL(); pat(17); tool('fell',30); TXT(); two((234,82),(254,128),30); pat(1); tool('line',30); two((243,138),(231,102),45); two((245,138),(259,102),45); shot('s10a')
+say('10b'); ALL(); tool('rect',30); WIN(); two((1,0),(262,143),40); shot('s10b')
+say('11a'); ALL(); tool('pencil',20); menu('file',50); shot('s11a'); item(60,34,250); shot('s11b')
+say('12a'); v.move(30,190); WIN(); hold(4.5); shot('s12a')
+if not FAST:
+    v.rec.close(); v.rec=None; json.dump(dict(frames=v.frames,ev=EV),open(W+'/rec/film.json','w'))
+print('done',now())

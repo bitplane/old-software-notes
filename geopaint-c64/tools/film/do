@@ -1,0 +1,5 @@
+#!/bin/bash
+# do NAME [SECONDS]  <<< python : run in the live session, print what it prints (on the host)
+C=$(cd "$(dirname "$0")/.." && pwd)/cmd; cat >$C/$1.part; rm -f $C/$1.out; mv $C/$1.part $C/$1.py
+for i in $(seq $(( ${2:-90} * 5 ))); do [ -f $C/$1.out ] && break; sleep .2; done
+cat $C/$1.out 2>/dev/null || echo "still running"

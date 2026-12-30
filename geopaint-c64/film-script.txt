@@ -1,0 +1,52 @@
+00a|Here's a handbill. A wanted poster, for a raccoon that has learned to lift the lid off my feed bin.
+00b|This is geo Paint, for the Commodore sixty-four, from nineteen eighty-eight. Berkeley Soft Works made it, to run under their system called GEOS.
+01a|Third night running, I've swept cracked corn off the barn floor. I want the neighbors latching their bins too. So he goes up on the board at the feed store.
+01b|Blank sheet. Tools down the left side, patterns underneath, menus along the top. One joystick does the pointing.
+02a|Colour is under options. I want the one word red.
+02b|Color tool, and a red off the paint row.
+03a|Then the text tool. Click one corner of a box, click the other.
+03b|Fonts come off the disk. University, twenty-four point. That's the biggest one it has.
+x01|Whatever's picked in that menu is what the next letter comes out in.
+03c|It says wanted. No use being shy about it.
+04a|Back to plain black. Now the face. A raccoon is near enough the same on both sides, so I only mean to draw half of him.
+04b|The line tool. Click where it starts, click where it ends. Ear, cheek, a couple of tufts, and down to the chin.
+x02|Move off, and the line stretches along behind. The panel underneath counts how far.
+x03|Nothing here has to be exact. He won't stand still to be measured.
+04c|The inside of the ear gets its own little triangle.
+04d|And a line for the brow, so he's got something to scheme with.
+05a|Now what everybody knows him by. The mask. Seven short lines around the eye.
+x04|Each one starts where the last one stopped, so the paint can't get out.
+05b|Patterns are in the box under the tools. I'll take solid black, and pour it in with the fill tool. It works like a bucket.
+06a|His eye is two ovals. A white one with the filled ellipse, and a black one inside it.
+x05|An oval goes corner to corner, same as a box.
+06b|A dot of white, so he looks like he's thinking about something. He is.
+06c|A dotted pattern for the inside of the ear, two whiskers, and some fur off the spray can.
+x06|The spray can starts with one click and stops with the next.
+x07|It scatters dots as long as it's on, which suits a coat like his.
+07a|There's half a raccoon. Here's where geo Paint earns its keep.
+07b|I put a box around him, and choose copy. That saves what's inside to the disk, as a photo scrap.
+x08|Copy is up under edit.
+07c|Then a box the same size, right beside him, and paste.
+x09|That scrap stays on the disk until the next one takes its place.
+07d|Now it asks how to fit it. Centered in the region will do.
+07e|And mirror x, which flips whatever's in the box, left for right.
+07f|There he is, looking straight at you.
+08a|Things that sit on the middle get done now. A black stripe down the forehead, and more fur.
+x10|The filled ellipse again, long and narrow.
+08b|A nose, in one piece, and a mouth with no good intentions.
+x11|Three short lines will do for a mouth.
+x18|And that's all of him.
+09a|Now the charges. Same text tool, but California, twelve point, and bold.
+x12|The big type is still picked, and it's no good for a list of charges.
+x13|Twelve point fits. Bold is a tick in the panel underneath.
+09b|For opening feed bins.
+09c|The reward goes in plain. One ear of corn. I am not made of money.
+x14|Each gets a box of its own, since a style covers the whole box.
+09d|And the advice, in reverse letters. Latch up.
+x15|White on black. That one they'll read.
+10a|I did promise the corn. An oval with a brick pattern in it, and two husk leaves.
+x16|That brick pattern was meant for walls. It does fine for kernels.
+x17|Lines come out in whatever pattern is loaded, so it's back to solid black for the husk.
+10b|Then a border, all the way round. One rectangle, two clicks.
+11a|Under file, update writes it to the disk. Do that often. It only remembers one step of undo.
+12a|That's the poster. I don't expect he'll read it.
