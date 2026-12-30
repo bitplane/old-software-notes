@@ -126,121 +126,121 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [DeedPlot 0.53 (DOS, 1995)](deedplot/) | no, layout known | yes | yes | the fence of a mill yard | [YouTube](https://youtu.be/_H-oe-j_E8Q) |
 | [QuikGrid 3.1 and 5.4 (Windows, 1996 and 2009)](quikgrid/) | no, layout known | yes | yes | a clay pit with two hollows | [YouTube](https://youtu.be/Cu8xkSo-8qU) |
 | [Valentina 0.3.3 (Linux, 2015)](valentina/) | no, layout known | yes | yes | a cover for a sleeve board | [YouTube](https://youtu.be/dCDoN4l6dYI) |
-| [Quilt-Pro 1.0 (Windows 3.1, 1994)](quilt-pro/) | no, layout known | yes | yes | a pinwheel lap quilt | made, not uploaded |
-| [CADTERNS 5.0 (Windows, 2006)](cadterns/) | no, layout known | no | yes | a recital skirt for an organist | made, not uploaded |
-| [PCQuilt for Windows 1.0 demo (Windows 3.1, 1997)](pc-quilt/) | no, layout known | no | yes | a wall quilt with nine apples | made, not uploaded |
-| [Wild Things! 1.0 (Windows, 2003)](wild-things/) | no, layout known | yes | yes | a clothesline apron with a bellows pocket | made, not uploaded |
-| [Garment Designer 2.1.2 demo (Windows, 2006)](garment-designer/) | no, layout known | measurements only | yes | a pullover for a seed store | made, not uploaded |
-| [PatternMaster Boutique 2.2 demo (Windows, 2002)](patternmaster-boutique/) | no, layout known | design sheet DXF only | yes | a hooded rain cape | made, not uploaded |
-| [Personal Patterns 4 Deluxe demo (Windows, 1999)](personal-patterns/) | no, layout known | yes | yes | a potter's work blouse | made, not uploaded |
-| [VersaCAD Design 5.3 (DOS, 1988)](versacad/) | no, layout known | yes | yes | a face board for an old shop clock | made, not uploaded |
-| [Dress Shop 4 Lite (Windows, 2001)](dress-shop-4/) | no, layout known | measurements only | yes | a market-stall vest | made, not uploaded |
-| [My Pattern Designer 1.05 demo (Windows, 2006)](my-pattern-designer/) | no, layout known | measurements only | yes | a work-trouser fitting pattern | made, not uploaded |
-| [BeckerCAD ST US-1.29 and 1.2 (Atari ST, 1989)](beckercad-st/) | no, layout known | yes | yes | a butter print | made, not uploaded |
-| [LandScape 1.0 (Amiga, 1991)](landscape-amiga/) | no, layout known | yes | yes | a front yard | made, not uploaded |
-| [Campus Draft and ZZ-Draft 1.0 (Atari ST, 1988)](campus-draft-atari/) | no, layout known | yes | yes | a head gate hand wheel | made, not uploaded |
-| [Professional Power CADD 6.5 (DOS, 1992)](power-cadd/) | no, layout known | yes | yes | a hand wheel for an irrigation headgate | made, not uploaded |
-| [Drafix 1.00 (Atari ST, 1988)](drafix-atari/) | no, layout known | yes | yes | a chain guard for a delivery bicycle | made, not uploaded |
-| [Key CAD Complete 6.0 (DOS, 1993)](keycad/) | no, layout known | yes | yes | a sundial plate | made, not uploaded |
-| [TerrainMap 2.0 (Windows 95, 1996)](terrainmap/) | no, layout known | yes | yes | a stock tank site on a knoll | made, not uploaded |
-| [FloorPlan Plus for Windows 2.0 (Windows 3.1, 1995)](floorplan-plus/) | no, layout known | yes | yes | a seed packing room | made, not uploaded |
+| [Quilt-Pro 1.0 (Windows 3.1, 1994)](quilt-pro/) | no, layout known | yes | yes | a pinwheel lap quilt | [YouTube](https://youtu.be/G0dsXNnV9A4) |
+| [CADTERNS 5.0 (Windows, 2006)](cadterns/) | no, layout known | no | yes | a recital skirt for an organist | [YouTube](https://youtu.be/xSk4BXISQjk) |
+| [PCQuilt for Windows 1.0 demo (Windows 3.1, 1997)](pc-quilt/) | no, layout known | no | yes | a wall quilt with nine apples | [YouTube](https://youtu.be/CunadqPTWTs) |
+| [Wild Things! 1.0 (Windows, 2003)](wild-things/) | no, layout known | yes | yes | a clothesline apron with a bellows pocket | [YouTube](https://youtu.be/1v2yV8_HHHs) |
+| [Garment Designer 2.1.2 demo (Windows, 2006)](garment-designer/) | no, layout known | measurements only | yes | a pullover for a seed store | [YouTube](https://youtu.be/R2mPJ_7P6FQ) |
+| [PatternMaster Boutique 2.2 demo (Windows, 2002)](patternmaster-boutique/) | no, layout known | design sheet DXF only | yes | a hooded rain cape | [YouTube](https://youtu.be/DkRaruMQ2uM) |
+| [Personal Patterns 4 Deluxe demo (Windows, 1999)](personal-patterns/) | no, layout known | yes | yes | a potter's work blouse | [YouTube](https://youtu.be/bqVYsm2z4y4) |
+| [VersaCAD Design 5.3 (DOS, 1988)](versacad/) | no, layout known | yes | yes | a face board for an old shop clock | [YouTube](https://youtu.be/dfVsVktoopc) |
+| [Dress Shop 4 Lite (Windows, 2001)](dress-shop-4/) | no, layout known | measurements only | yes | a market-stall vest | [YouTube](https://youtu.be/qkjWH6YOMeU) |
+| [My Pattern Designer 1.05 demo (Windows, 2006)](my-pattern-designer/) | no, layout known | measurements only | yes | a work-trouser fitting pattern | [YouTube](https://youtu.be/790FGJxKJbc) |
+| [BeckerCAD ST US-1.29 and 1.2 (Atari ST, 1989)](beckercad-st/) | no, layout known | yes | yes | a butter print | [YouTube](https://youtu.be/2RXwYY3KIHI) |
+| [LandScape 1.0 (Amiga, 1991)](landscape-amiga/) | no, layout known | yes | yes | a front yard | [YouTube](https://youtu.be/BclGhEaOj0w) |
+| [Campus Draft and ZZ-Draft 1.0 (Atari ST, 1988)](campus-draft-atari/) | no, layout known | yes | yes | a head gate hand wheel | [YouTube](https://youtu.be/3TcLZ8g6ku4) |
+| [Professional Power CADD 6.5 (DOS, 1992)](power-cadd/) | no, layout known | yes | yes | a hand wheel for an irrigation headgate | [YouTube](https://youtu.be/e8MRYUYtOQk) |
+| [Drafix 1.00 (Atari ST, 1988)](drafix-atari/) | no, layout known | yes | yes | a chain guard for a delivery bicycle | [YouTube](https://youtu.be/d8RnEPWeYrs) |
+| [Key CAD Complete 6.0 (DOS, 1993)](keycad/) | no, layout known | yes | yes | a sundial plate | [YouTube](https://youtu.be/5WxAqhi_GxQ) |
+| [TerrainMap 2.0 (Windows 95, 1996)](terrainmap/) | no, layout known | yes | yes | a stock tank site on a knoll | [YouTube](https://youtu.be/Cbe8cyqOkgM) |
+| [FloorPlan Plus for Windows 2.0 (Windows 3.1, 1995)](floorplan-plus/) | no, layout known | yes | yes | a seed packing room | [YouTube](https://youtu.be/ltiieOdtalY) |
 | [3D Landscape 1.0 (Windows 3.1, 1994)](landscape-3d-btw/) | no, layout known | yes | yes | a shade tree for the supper table | made, not uploaded |
-| [Technobox CAD4 bhv Edition 4.1 (Windows 3.1, 1996)](technobox-cad4-win/) | no, layout known | yes | yes | a bell crank | made, not uploaded |
-| [MicroCAD 2.0 (DOS, 1992)](micro-cad/) | no, layout known | yes | yes | a rack for stove wood | made, not uploaded |
-| [EPANET 2.00.12 (Windows, 2008)](epanet-2/) | no, layout known | yes | yes | which water pipe to dig up | made, not uploaded |
-| [MiniDraft 1.10 (Atari ST, 1992)](minidraft-atari/) | no, layout known | yes | yes | a brick smokehouse front | made, not uploaded |
-| [SolveSpace 2.0 (Windows, 2013)](solvespace-2/) | no, layout known | yes | yes | a grindstone axle block | made, not uploaded |
-| [Easymodel 2.1 (Windows 95, 2000)](easymodel/) | no, layout known | yes | yes | a ring stacking toy | made, not uploaded |
-| [Fast Plans 6.1 (Windows, 2000)](fast-plans/) | no, layout known | yes | yes | a bunkhouse for sheep shearers | made, not uploaded |
-| [FelixCAD 3.1b (Windows 95, 1997)](felixcad-31b/) | no, layout known | yes | yes | a water wheel | made, not uploaded |
-| [Free_Dee (Atari ST, 1989)](free-dee-atari/) | no, layout known | yes | yes | a winding stair for a choir loft | made, not uploaded |
-| [Sétra Piste 5 (Windows, 2004)](setra-piste/) | no, layout known | yes | yes | a blind hilltop cut off a farm road | made, not uploaded |
-| [Malz++Kassner CAD 4.5 Economy (Windows, 1997)](malz-kassner-cad-45/) | no, layout known | yes | yes | a branding iron for apple crates | made, not uploaded |
+| [Technobox CAD4 bhv Edition 4.1 (Windows 3.1, 1996)](technobox-cad4-win/) | no, layout known | yes | yes | a bell crank | [YouTube](https://youtu.be/wnuXq5DlXSs) |
+| [MicroCAD 2.0 (DOS, 1992)](micro-cad/) | no, layout known | yes | yes | a rack for stove wood | [YouTube](https://youtu.be/ALeB7EV9_BI) |
+| [EPANET 2.00.12 (Windows, 2008)](epanet-2/) | no, layout known | yes | yes | which water pipe to dig up | [YouTube](https://youtu.be/z13M36YOmKA) |
+| [MiniDraft 1.10 (Atari ST, 1992)](minidraft-atari/) | no, layout known | yes | yes | a brick smokehouse front | [YouTube](https://youtu.be/tVHOCoH9RTU) |
+| [SolveSpace 2.0 (Windows, 2013)](solvespace-2/) | no, layout known | yes | yes | a grindstone axle block | [YouTube](https://youtu.be/5ha8DVeEZxo) |
+| [Easymodel 2.1 (Windows 95, 2000)](easymodel/) | no, layout known | yes | yes | a ring stacking toy | [YouTube](https://youtu.be/B9t4HXKaBdk) |
+| [Fast Plans 6.1 (Windows, 2000)](fast-plans/) | no, layout known | yes | yes | a bunkhouse for sheep shearers | [YouTube](https://youtu.be/feBHD5Kt68Y) |
+| [FelixCAD 3.1b (Windows 95, 1997)](felixcad-31b/) | no, layout known | yes | yes | a water wheel | [YouTube](https://youtu.be/vTCTQL1Jiv4) |
+| [Free_Dee (Atari ST, 1989)](free-dee-atari/) | no, layout known | yes | yes | a winding stair for a choir loft | [YouTube](https://youtu.be/HfGtz-zzwpw) |
+| [Sétra Piste 5 (Windows, 2004)](setra-piste/) | no, layout known | yes | yes | a blind hilltop cut off a farm road | [YouTube](https://youtu.be/0frcDKs0r1U) |
+| [Malz++Kassner CAD 4.5 Economy (Windows, 1997)](malz-kassner-cad-45/) | no, layout known | yes | yes | a branding iron for apple crates | [YouTube](https://youtu.be/raW9QM3P7DI) |
 | [MultiCAD 1.30 (Atari ST, 1995)](multicad-atari/) | no, layout known | yes | yes | a feed-store checkerboard | made, not uploaded |
-| [T-CAD-Y (Atari ST, 1990)](t-cad-y-atari/) | no, layout known | yes | yes | a brick orchard wall with an arched door | made, not uploaded |
-| [Cyber Studio CAD-3D 2.02 (Atari ST, 1987)](cyber-studio-atari/) | no, layout known | yes | yes | a three-legged milking stool | made, not uploaded |
-| [First CADD 1.0 (Atari ST, 1985)](first-cadd-atari/) | no, layout known | yes | yes | a porch rail | made, not uploaded |
-| [QCad 1.4.7 (Linux, 2001)](qcad-1/) | no, layout known | yes | yes | a pair of ice tongs | made, not uploaded |
-| [TurboDraw (DOS, 1990)](turbodraw/) | no, layout known | yes | yes | a hand sled side | made, not uploaded |
-| [ARCADE 1.2 (Atari ST, 1992)](arcade-atari/) | no, layout known | yes | yes | a shop wiring plan | made, not uploaded |
-| [Home Design 3D 2.0 (Windows 3.1, 1995)](home-design-3d/) | no, layout known | no | yes | a bicycle repair shed | made, not uploaded |
-| [Master CAD 1.00 (Atari ST, 1987)](master-cad/) | no, layout known | yes | yes | a ferry landing shelter | made, not uploaded |
-| [VU-3D (ZX Spectrum, 1982)](zx-vu-3d/) | no, layout known | yes | yes | a porch dinner bell | made, not uploaded |
-| [GeoCAD 1.0 (Atari ST, 1995)](geocad-atari/) | no, layout known | yes | yes | a map of the north of Ireland | made, not uploaded |
-| [RoadEng 3.138 (Windows 3.1, 2002)](roadeng-early/) | no, layout known | yes | yes | a culvert under a haul road | made, not uploaded |
-| [Spectrum C.A.D. (ZX Spectrum, 1984)](zx-spectrum-cad/) | no, layout known | yes | yes | a dog house | made, not uploaded |
-| [Campus CAD 1.2a (Atari ST, about 1987)](campus-cad-12es/) | no, layout known | yes | yes | a guitar top | made, not uploaded |
+| [T-CAD-Y (Atari ST, 1990)](t-cad-y-atari/) | no, layout known | yes | yes | a brick orchard wall with an arched door | [YouTube](https://youtu.be/MuRZb3FgsV8) |
+| [Cyber Studio CAD-3D 2.02 (Atari ST, 1987)](cyber-studio-atari/) | no, layout known | yes | yes | a three-legged milking stool | [YouTube](https://youtu.be/cFfheUNaIVo) |
+| [First CADD 1.0 (Atari ST, 1985)](first-cadd-atari/) | no, layout known | yes | yes | a porch rail | [YouTube](https://youtu.be/Xk8_iCO_CkY) |
+| [QCad 1.4.7 (Linux, 2001)](qcad-1/) | no, layout known | yes | yes | a pair of ice tongs | [YouTube](https://youtu.be/zeMN2jSPQy8) |
+| [TurboDraw (DOS, 1990)](turbodraw/) | no, layout known | yes | yes | a hand sled side | [YouTube](https://youtu.be/1vijqAEjnTg) |
+| [ARCADE 1.2 (Atari ST, 1992)](arcade-atari/) | no, layout known | yes | yes | a shop wiring plan | [YouTube](https://youtu.be/WUtwMtxlCmM) |
+| [Home Design 3D 2.0 (Windows 3.1, 1995)](home-design-3d/) | no, layout known | no | yes | a bicycle repair shed | [YouTube](https://youtu.be/kDZ46FX_F7I) |
+| [Master CAD 1.00 (Atari ST, 1987)](master-cad/) | no, layout known | yes | yes | a ferry landing shelter | [YouTube](https://youtu.be/PBkhLtAL9qI) |
+| [VU-3D (ZX Spectrum, 1982)](zx-vu-3d/) | no, layout known | yes | yes | a porch dinner bell | [YouTube](https://youtu.be/zDIdUSKSZuA) |
+| [GeoCAD 1.0 (Atari ST, 1995)](geocad-atari/) | no, layout known | yes | yes | a map of the north of Ireland | [YouTube](https://youtu.be/VskH8_IRapI) |
+| [RoadEng 3.138 (Windows 3.1, 2002)](roadeng-early/) | no, layout known | yes | yes | a culvert under a haul road | [YouTube](https://youtu.be/Ybb_LMH3Y6A) |
+| [Spectrum C.A.D. (ZX Spectrum, 1984)](zx-spectrum-cad/) | no, layout known | yes | yes | a dog house | [YouTube](https://youtu.be/iXzYhsSw44g) |
+| [Campus CAD 1.2a (Atari ST, about 1987)](campus-cad-12es/) | no, layout known | yes | yes | a guitar top | [YouTube](https://youtu.be/l-5c9IH0MTA) |
 | [3D-Dreh (Amstrad CPC, 1986)](cpc-3d-dreh/) | no, layout known | yes | yes | not yet | not yet |
 | [3D Mini-Painter (Amstrad CPC, 1989)](cpc-3d-mini-painter/) | no, layout known | yes | yes | not yet | not yet |
-| [Model Universe (Amstrad CPC, 1986)](cpc-model-universe/) | no, layout known | yes | yes | a bandstand | made, not uploaded |
+| [Model Universe (Amstrad CPC, 1986)](cpc-model-universe/) | no, layout known | yes | yes | a bandstand | [YouTube](https://youtu.be/Z8chuf-5hs4) |
 | [Tau Meta Tau Physica (Python, 2015)](tmtp/) | no, layout known | yes | yes | not yet | not yet |
-| [CAD 3D by DIMensionNEW (Amstrad CPC, 1986)](cpc-cad-3d/) | no, layout known | yes | yes | a chapel steeple | made, not uploaded |
+| [CAD 3D by DIMensionNEW (Amstrad CPC, 1986)](cpc-cad-3d/) | no, layout known | yes | yes | a chapel steeple | [YouTube](https://youtu.be/cootFMaUyJ4) |
 | [Volumes (Amstrad CPC 464, 1986)](cpc-volumes/) | no, layout known | yes | yes | not yet | not yet |
-| [Hi-Eddi Plus (Commodore 64, 1985)](hi-eddi-plus/) | no, layout known | yes | yes | a garden windmill | made, not uploaded |
-| [PageRender3D 1.0 (Amiga, 1989)](pagerender-3d/) | no, layout known | yes | yes | a concrete flower urn | made, not uploaded |
-| [AGeo-CAD 0.78b (Amiga, 2000)](ageo-cad/) | no, layout known | yes | yes | a knob for a wind charger | made, not uploaded |
-| [CAD GEM (Commodore 64, 1985)](cad-gem-c64/) | no, layout known | yes | yes | a tool tote for fence mending | made, not uploaded |
-| [3D Studio by Cobra Soft (Amstrad CPC, 1987)](cpc-cobra-3d-studio/) | no, layout known | yes | yes | a two-step plant stand | made, not uploaded |
-| [Flexidraw 5.5 (Commodore 64, 1987)](flexidraw-c64/) | no, layout known | yes | yes | a blueberry sign | made, not uploaded |
-| [ZPCAD 1.00 (Atari ST, 1990)](zpcad-atari/) | no, layout known | yes | yes | a milk-pail yoke | made, not uploaded |
-| [The CAD System 3.0D (Commodore 64, 1984)](cad-system-c64/) | no, layout known | yes | yes | a barn light switched from two doors | made, not uploaded |
-| [Elite Software Drawing Board 6.01 (Windows, 2011)](elite-drawing-board/) | no, layout known | yes | yes | a deer camp duct plan | made, not uploaded |
+| [Hi-Eddi Plus (Commodore 64, 1985)](hi-eddi-plus/) | no, layout known | yes | yes | a garden windmill | [YouTube](https://youtu.be/sP5XrWcpBWo) |
+| [PageRender3D 1.0 (Amiga, 1989)](pagerender-3d/) | no, layout known | yes | yes | a concrete flower urn | [YouTube](https://youtu.be/upxJvNvE5YE) |
+| [AGeo-CAD 0.78b (Amiga, 2000)](ageo-cad/) | no, layout known | yes | yes | a knob for a wind charger | [YouTube](https://youtu.be/_PgCzorsvKo) |
+| [CAD GEM (Commodore 64, 1985)](cad-gem-c64/) | no, layout known | yes | yes | a tool tote for fence mending | [YouTube](https://youtu.be/PjgSqolLYyk) |
+| [3D Studio by Cobra Soft (Amstrad CPC, 1987)](cpc-cobra-3d-studio/) | no, layout known | yes | yes | a two-step plant stand | [YouTube](https://youtu.be/KpHG_vpgrKU) |
+| [Flexidraw 5.5 (Commodore 64, 1987)](flexidraw-c64/) | no, layout known | yes | yes | a blueberry sign | [YouTube](https://youtu.be/9UXVbfnHUz4) |
+| [ZPCAD 1.00 (Atari ST, 1990)](zpcad-atari/) | no, layout known | yes | yes | a milk-pail yoke | [YouTube](https://youtu.be/frlETo4erTI) |
+| [The CAD System 3.0D (Commodore 64, 1984)](cad-system-c64/) | no, layout known | yes | yes | a barn light switched from two doors | [YouTube](https://youtu.be/jWBin06OFBA) |
+| [Elite Software Drawing Board 6.01 (Windows, 2011)](elite-drawing-board/) | no, layout known | yes | yes | a deer camp duct plan | [YouTube](https://youtu.be/7pVYV8mzqeU) |
 | [Pythagoras 10.21 demo (Windows, 2004)](pythagoras-cad/) | no, layout known | no | yes | not yet | not yet |
-| [AllyCAD 3.6 Freeware (Windows, 2008)](allycad/) | no, layout known | yes | yes | a school bus loop | made, not uploaded |
-| [Vectoria 3D 1.2 (Amstrad CPC 6128, 1987)](cpc-vectoria-3d/) | no, layout known | yes | yes | a birdbath for a potter | made, not uploaded |
-| [Inquire Design 2.05 (Windows, 1999)](inquire-design/) | no, layout known | yes | yes | a gatepost knob | made, not uploaded |
-| [Real 3D 1.3 demo (Amiga, 1990)](real-3d/) | no, layout known | no | yes | a wooden toy engine | made, not uploaded |
-| [A9CAD 2.2.1 (Windows, 2005)](a9cad/) | no, layout known | yes | yes | a bell rope guide plate | made, not uploaded |
-| [AMX 3D Zicon 1.1 (Amstrad CPC, 1986)](cpc-amx-3d-zicon/) | no, layout known | yes | yes | a rooftop Christmas barn | made, not uploaded |
-| [Cyber Sculpt 1.0 (Atari ST, 1988)](cyber-sculpt-atari/) | no, layout known | yes | yes | a teal decoy | made, not uploaded |
-| [geoPaint 2.0 (Commodore 64, 1988)](geopaint-c64/) | no, layout known | yes | yes | a wanted poster for a raccoon | made, not uploaded |
-| [3D Graphics Drawing Board (Commodore 64, 1985)](3d-graphics-drawing-board-c64/) | no, layout known | yes | yes | a roofed yard well | made, not uploaded |
-| [ARKEY CAD 1.30 demo (Atari ST, 1987)](arkey-atari/) | no, layout known | yes | yes | a three-step mounting block | made, not uploaded |
-| [CAD 64 by Orpheus (Commodore 64, 1985)](cad-64-orpheus/) | no, layout known | yes | yes | a wedding cake | made, not uploaded |
-| [CAD-M (Commodore 64, 1989)](cad-m-c64/) | no, layout known | yes | yes | a water tank on legs | made, not uploaded |
+| [AllyCAD 3.6 Freeware (Windows, 2008)](allycad/) | no, layout known | yes | yes | a school bus loop | [YouTube](https://youtu.be/wwsrkT6UluU) |
+| [Vectoria 3D 1.2 (Amstrad CPC 6128, 1987)](cpc-vectoria-3d/) | no, layout known | yes | yes | a birdbath for a potter | [YouTube](https://youtu.be/qMlqejvaXns) |
+| [Inquire Design 2.05 (Windows, 1999)](inquire-design/) | no, layout known | yes | yes | a gatepost knob | [YouTube](https://youtu.be/4E3dA93cHPs) |
+| [Real 3D 1.3 demo (Amiga, 1990)](real-3d/) | no, layout known | no | yes | a wooden toy engine | [YouTube](https://youtu.be/JFux131pXfs) |
+| [A9CAD 2.2.1 (Windows, 2005)](a9cad/) | no, layout known | yes | yes | a bell rope guide plate | [YouTube](https://youtu.be/w0FYAwuII8s) |
+| [AMX 3D Zicon 1.1 (Amstrad CPC, 1986)](cpc-amx-3d-zicon/) | no, layout known | yes | yes | a rooftop Christmas barn | [YouTube](https://youtu.be/02fLrrjA84E) |
+| [Cyber Sculpt 1.0 (Atari ST, 1988)](cyber-sculpt-atari/) | no, layout known | yes | yes | a teal decoy | [YouTube](https://youtu.be/Pwd0X7CV7VA) |
+| [geoPaint 2.0 (Commodore 64, 1988)](geopaint-c64/) | no, layout known | yes | yes | a wanted poster for a raccoon | [YouTube](https://youtu.be/zz6crEnTOzs) |
+| [3D Graphics Drawing Board (Commodore 64, 1985)](3d-graphics-drawing-board-c64/) | no, layout known | yes | yes | a roofed yard well | [YouTube](https://youtu.be/rRUQ2U9TUpE) |
+| [ARKEY CAD 1.30 demo (Atari ST, 1987)](arkey-atari/) | no, layout known | yes | yes | a three-step mounting block | [YouTube](https://youtu.be/wtEilvh5CJo) |
+| [CAD 64 by Orpheus (Commodore 64, 1985)](cad-64-orpheus/) | no, layout known | yes | yes | a wedding cake | [YouTube](https://youtu.be/w8S0a-mg4Ks) |
+| [CAD-M (Commodore 64, 1989)](cad-m-c64/) | no, layout known | yes | yes | a water tank on legs | [YouTube](https://youtu.be/78gudwnDNbA) |
 | [DR Draw 1.0.1 (Amstrad CPC 6128, 1985)](cpc-dr-draw/) | no, layout known | yes | yes | not yet | not yet |
 | [DynaCADD 2.04 (Atari ST, 1993)](dynacadd-atari/) | no, layout known | yes | yes | not yet | not yet |
-| [ESCAD A.63 (Atari ST, 1994)](escad-atari/) | no, layout known | yes | yes | a flat key for a pump house | made, not uploaded |
-| [GFA-DRAFT plus 1.5E (Atari ST, 1987)](gfa-draft-plus-15e/) | no, layout known | yes | yes | a wheelbarrow | made, not uploaded |
+| [ESCAD A.63 (Atari ST, 1994)](escad-atari/) | no, layout known | yes | yes | a flat key for a pump house | [YouTube](https://youtu.be/PRAgdPq0jJ0) |
+| [GFA-DRAFT plus 1.5E (Atari ST, 1987)](gfa-draft-plus-15e/) | no, layout known | yes | yes | a wheelbarrow | [YouTube](https://youtu.be/p_Rjgxcd7NA) |
 | [Malz++Kassner CAD 5 (Windows, 2001)](malz-kassner-cad-5/) | no, layout known | no | yes | not yet | not yet |
 | [myHouse 9 demo (Windows, 2008)](myhouse/) | no, layout known | no | yes | not yet | not yet |
 | [ProCAD+ 1.08 evaluation copy (RISC OS)](procad-plus/) | no, layout known | no | yes | not yet | not yet |
-| [Richpeace Garment CAD 8.0 (Windows, 2017)](richpeace-garment-cad/) | no, layout known | yes | yes | a canvas tool roll | made, not uploaded |
-| [Sierra LandDesigner 3D 7.0 (Windows, 2000)](sierra-landdesigner/) | no, layout known | yes | yes | a nursery yard | made, not uploaded |
-| [Technobox Drafter light 2.0 (Atari ST, 1990)](technobox-drafter-atari/) | no, layout known | yes | yes | a meat chopper plate | made, not uploaded |
-| [CoCreate OneSpace Drafting (ME10) 11.00 (Windows, 2002)](cocreate-drafting/) | no, layout known | yes | yes | a school bell clapper | made, not uploaded |
-| [Imagine 4.0 (Amiga, 1995)](imagine-amiga/) | no, layout known | yes | yes | a pie-contest trophy | made, not uploaded |
-| [MiniCAD 7 demo (Windows, 1997)](minicad/) | no, layout known | no | yes | a school bus shelter | made, not uploaded |
-| [Trimble Terramodel 10.60 (Windows, 2008)](terramodel/) | no, layout known | yes | yes | a gravel stockpile | made, not uploaded |
-| [C.A.O. by Loriciels (Amstrad CPC, 1986)](cpc-cao-loriciels/) | no, layout known | yes | yes | a covered firewood rack | made, not uploaded |
-| [Giga-CAD 1.0 (Commodore 64, 1986)](giga-cad/) | no, layout known | yes | yes | a rain-gauge funnel | made, not uploaded |
-| [GIGA-CAD Plus (Commodore 64, 1986)](giga-cad-plus/) | no, layout known | yes | yes | a water stand for an old dog | made, not uploaded |
-| [INPUT-CAD V4 (Commodore 64, 1986)](input-cad-c64/) | no, layout known | yes | yes | a coffee line from house to barn | made, not uploaded |
+| [Richpeace Garment CAD 8.0 (Windows, 2017)](richpeace-garment-cad/) | no, layout known | yes | yes | a canvas tool roll | [YouTube](https://youtu.be/YRqFE9Aa7fU) |
+| [Sierra LandDesigner 3D 7.0 (Windows, 2000)](sierra-landdesigner/) | no, layout known | yes | yes | a nursery yard | [YouTube](https://youtu.be/GDJhCcw0s-Q) |
+| [Technobox Drafter light 2.0 (Atari ST, 1990)](technobox-drafter-atari/) | no, layout known | yes | yes | a meat chopper plate | [YouTube](https://youtu.be/oAyLftnkKdg) |
+| [CoCreate OneSpace Drafting (ME10) 11.00 (Windows, 2002)](cocreate-drafting/) | no, layout known | yes | yes | a school bell clapper | [YouTube](https://youtu.be/THedYDqEh9Q) |
+| [Imagine 4.0 (Amiga, 1995)](imagine-amiga/) | no, layout known | yes | yes | a pie-contest trophy | [YouTube](https://youtu.be/PEqngKi9T38) |
+| [MiniCAD 7 demo (Windows, 1997)](minicad/) | no, layout known | no | yes | a school bus shelter | [YouTube](https://youtu.be/21stt6N_fxM) |
+| [Trimble Terramodel 10.60 (Windows, 2008)](terramodel/) | no, layout known | yes | yes | a gravel stockpile | [YouTube](https://youtu.be/YqhNl0lU4b4) |
+| [C.A.O. by Loriciels (Amstrad CPC, 1986)](cpc-cao-loriciels/) | no, layout known | yes | yes | a covered firewood rack | [YouTube](https://youtu.be/LYzmtU84ots) |
+| [Giga-CAD 1.0 (Commodore 64, 1986)](giga-cad/) | no, layout known | yes | yes | a rain-gauge funnel | [YouTube](https://youtu.be/glrmtEqBr3U) |
+| [GIGA-CAD Plus (Commodore 64, 1986)](giga-cad-plus/) | no, layout known | yes | yes | a water stand for an old dog | [YouTube](https://youtu.be/h5veHHZed-E) |
+| [INPUT-CAD V4 (Commodore 64, 1986)](input-cad-c64/) | no, layout known | yes | yes | a coffee line from house to barn | [YouTube](https://youtu.be/j62tr91a3MA) |
 | [tbxCAD 2.23 demo (Atari ST, 1993)](tbxcad-atari/) | no, layout known | no | yes | a blanket chest key | made, not uploaded |
 | [CAD System C+4 (Commodore Plus/4, year unknown)](cad-system-plus4/) | no, layout known | yes | yes | not yet | not yet |
-| [Knitwear Designer (BBC Micro, 1987)](knitwear-designer-bbc/) | no, layout known | yes | yes | a raglan work sweater | made, not uploaded |
-| [LayOut 4.0 (DOS, 1993)](layout-dos/) | no, layout known | yes | yes | a farm shop plan and inventory | made, not uploaded |
-| [Draw4D-Pro 1.0 (Amiga, 1991)](draw4d-pro/) | no, layout known | yes | yes | a toy train engine | made, not uploaded |
+| [Knitwear Designer (BBC Micro, 1987)](knitwear-designer-bbc/) | no, layout known | yes | yes | a raglan work sweater | [YouTube](https://youtu.be/wYaI2kAQ80o) |
+| [LayOut 4.0 (DOS, 1993)](layout-dos/) | no, layout known | yes | yes | a farm shop plan and inventory | [YouTube](https://youtu.be/qeUZEzKBDf8) |
+| [Draw4D-Pro 1.0 (Amiga, 1991)](draw4d-pro/) | no, layout known | yes | yes | a toy train engine | [YouTube](https://youtu.be/hDO8zuYdZBo) |
 | [GFA-Draft 2.0, French version (Atari ST, 1986)](gfa-draft-20-fr/) | no, layout known | yes | yes | not yet | not yet |
-| [Home Plan 3.1 (DOS, 1997)](home-plan-dos/) | no, layout known | yes | yes | a new house for an old river scow | made, not uploaded |
-| [Anim8or 0.9 (Windows, 2005)](anim8or/) | no, layout known | yes | yes | a mailbox flag | made, not uploaded |
-| [Cad Master 1.9 (TI-99/4A, year unknown)](cad-master-ti99/) | no, layout known | yes | yes | a ride-on engine drawn around old wheels | made, not uploaded |
-| [TigerCad 1.004 (Windows, 2003)](tigercad/) | no, layout known | yes | yes | a canning funnel shelf | made, not uploaded |
-| [Design Your Own Home: Interiors (Apple IIGS, 1989)](design-your-own-home-interiors/) | no, layout known | yes | yes | a parlor for a grand piano | made, not uploaded |
-| [Design Your Own Home: Landscape (Apple IIGS, 1990)](design-your-own-home-landscape/) | no, layout known | yes | yes | where to plant an oak | made, not uploaded |
+| [Home Plan 3.1 (DOS, 1997)](home-plan-dos/) | no, layout known | yes | yes | a new house for an old river scow | [YouTube](https://youtu.be/tZpPrT0dkaE) |
+| [Anim8or 0.9 (Windows, 2005)](anim8or/) | no, layout known | yes | yes | a mailbox flag | [YouTube](https://youtu.be/C4i84p1bWtw) |
+| [Cad Master 1.9 (TI-99/4A, year unknown)](cad-master-ti99/) | no, layout known | yes | yes | a ride-on engine drawn around old wheels | [YouTube](https://youtu.be/bCLJU4jujSQ) |
+| [TigerCad 1.004 (Windows, 2003)](tigercad/) | no, layout known | yes | yes | a canning funnel shelf | [YouTube](https://youtu.be/oRbTUoxDZaY) |
+| [Design Your Own Home: Interiors (Apple IIGS, 1989)](design-your-own-home-interiors/) | no, layout known | yes | yes | a parlor for a grand piano | [YouTube](https://youtu.be/Kwhx_ZEHl7o) |
+| [Design Your Own Home: Landscape (Apple IIGS, 1990)](design-your-own-home-landscape/) | no, layout known | yes | yes | where to plant an oak | [YouTube](https://youtu.be/lsYIj6H7OmM) |
 | [3D-Zeichnen (Atari ST, 1986)](3d-zeichnen-atari/) | no, layout known | yes | yes | not yet | not yet |
-| [Active Dimensions 3 v2.2 (Windows, 2000)](active-dimensions-3/) | no, layout known | yes | yes | a darning mushroom | made, not uploaded |
-| [AI-CAD 1.13 (PC-98 DOS, 1995)](ai-cad/) | no, layout known | yes | yes | an old mill ring | made, not uploaded |
+| [Active Dimensions 3 v2.2 (Windows, 2000)](active-dimensions-3/) | no, layout known | yes | yes | a darning mushroom | [YouTube](https://youtu.be/wRPZPcYU43A) |
+| [AI-CAD 1.13 (PC-98 DOS, 1995)](ai-cad/) | no, layout known | yes | yes | an old mill ring | [YouTube](https://youtu.be/WPqykDoY0tM) |
 | [ArchiCAD 5.0 demo, Polish (Windows, 1997)](archicad-5-demo/) | no, layout known | no | yes | not yet | not yet |
-| [ArchiCAD 6.0 R2 demo (Windows, 1998)](archicad-6-demo/) | no, layout known | no | yes | a honey house | made, not uploaded |
-| [Athena II 1.80 (Atari ST, 1987)](athena-ii/) | no, layout known | yes | yes | a trout weather vane | made, not uploaded |
+| [ArchiCAD 6.0 R2 demo (Windows, 1998)](archicad-6-demo/) | no, layout known | no | yes | a honey house | [YouTube](https://youtu.be/ldXQEAFz848) |
+| [Athena II 1.80 (Atari ST, 1987)](athena-ii/) | no, layout known | yes | yes | a trout weather vane | [YouTube](https://youtu.be/-5rnuYYp9-A) |
 | [BobCAD-CAM 16 demo (Windows 3.1, 1997)](bobcad/) | no, layout known | no | yes | not yet | not yet |
 | [CADja 1.2 demo (Atari ST, 1989)](cadja-atari/) | no, layout known | no | yes | not yet | not yet |
-| [CAD project 1.3 demo (Atari ST, 1987)](cad-professional-atari/) | no, layout known | yes | yes | a ferry landing marker | made, not uploaded |
+| [CAD project 1.3 demo (Atari ST, 1987)](cad-professional-atari/) | no, layout known | yes | yes | a ferry landing marker | [YouTube](https://youtu.be/dMOMII_FPAM) |
 | [DynaCADD 2.04 demo (Amiga, 1992)](dynacadd-amiga-demo/) | no, layout known | no | yes | not yet | not yet |
-| [Madori Windows 1.42 (Windows 3.1, 1997)](madori/) | no, layout known | yes | yes | a little one-floor house | made, not uploaded |
+| [Madori Windows 1.42 (Windows 3.1, 1997)](madori/) | no, layout known | yes | yes | a little one-floor house | [YouTube](https://youtu.be/tQVLnXcWNJg) |
 | [TechSoft Perspectives demo (RISC OS, 1993)](perspectives-acorn/) | no, layout known | no | yes | not yet | not yet |
-| [Perspektive 1.1 (Atari ST, about 1990)](perspektive-pd-atari/) | no, layout known | yes | yes | a barn that doesn't hide the henhouse | made, not uploaded |
+| [Perspektive 1.1 (Atari ST, about 1990)](perspektive-pd-atari/) | no, layout known | yes | yes | a barn that doesn't hide the henhouse | [YouTube](https://youtu.be/elNIC-aJpMI) |
 | [RiscCAD Professional 8f demo (RISC OS, 2005)](risccad-demo/) | no, layout known | no | yes | not yet | not yet |
 | [VariCAD 5.1 demo (Windows, 1997)](varicad-1997-demo/) | no, layout known | no | yes | not yet | not yet |
 | [VariCAD 6.0 demo (Windows, 1998)](varicad-1998-demo/) | no, layout known | no | yes | not yet | not yet |
