@@ -1,0 +1,38 @@
+intro1	That there's a snowshoe. A thousand millimetres of it, which is just over thirty nine inches. Here's how it got drawn.
+intro2	This is VersaCAD two point one, for the Macintosh, from nineteen eighty nine. It's the German edition, so the menus talk German, and I'll tell you what matters.
+why	A porcupine got into the shed and ate my left snowshoe, for the salt in it. The right one's fine. So I draw the good one, for the man who bends ash.
+view	First the sheet. I type how far left, right and down it goes, so the whole shoe fits.
+colour	New lines come out in whatever colour's set. One oh one is a fair ash brown, and I'll have it a bit heavier.
+line	Line tool. Double click it, and take continuous line.
+abs	Now the input box. Tail end first, as plain X and Y. The middle of the shoe is at three hundred.
+polar	Next leg is polar. Three degrees up, and two hundred and twenty along. The angle goes first.
+rel	Back to absolute for the shoulder, then relative, three hundred and sixty straight ahead.
+toe	Out to the toe, and down to the middle. That's half a snowshoe, and it's all corners.
+fillet	Now round off the corners. Double click, and give it a radius of two hundred and fifty, near enough ten inches.
+fillet2	Click one line, then the other. The corner turns into a bend, and the ends trim themselves.
+toe2	The toe's a tighter turn. Make it eighty.
+chamfer	Chamfer. Twenty five, about an inch, off the tail corner, so it won't catch brush.
+bars	Two crossbars, only half of each, typed in as pairs of points.
+mirror1	Now the part I like. I ask for a mirror with a copy, then pick everything, which makes one group of it.
+mirror2	Run that line down till the box says three hundred, and click. There's your other half.
+lacing	Lacing. Change to a straw colour, and type a box just inside the bars and the frame.
+hatch1	Hatching comes off its own palette. Pick up the box, say done, set the limits, and hatch, forty apart.
+hatch2	Same again, the other way across. And it's laced.
+dim	Dimensions in blue. The figures start out a quarter of a millimetre high, which you'd never find. Make them thirty.
+dim2	Tail, toe, how far down, and where the number sits. One thousand.
+dim3	Same across the widest part. Three hundred, a hair under a foot, in square plotter figures.
+title	A name on it, in German to match. Snowshoe.
+save	Save it, under snowshoe.
+quit	Now quit, and start her up fresh.
+open	Open the drawing.
+end1	There it is, lacing and all. The man who makes frames gets this on Friday.
+end2	The porcupine gets nothing.
+toeb	Not one of those was aimed by eye.
+barsb	Heel bar at five hundred and five thirty. Toe bar at seven sixty and seven ninety.
+barsc	All four run a hundred and fifty up from the middle.
+lacingb	Two corners, and that's the box.
+hatch1b	Forty millimetres between lines is an inch and a half or so, about the mesh on the good one.
+dimb	Whole millimetres will do. No bent wood holds to four decimal places.
+titleb	Letters forty high, and forty wide.
+titlec	Then the word. It comes out in plotter lettering, all straight strokes.
+titled	And it wants a place to put it. Two hundred and eighty across, five hundred and twenty up.
