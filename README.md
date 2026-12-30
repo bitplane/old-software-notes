@@ -182,7 +182,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [CAD GEM (Commodore 64, 1985)](cad-gem-c64/) | no, layout known | yes | yes | not yet | not yet |
 | [3D Studio by Cobra Soft (Amstrad CPC, 1987)](cpc-cobra-3d-studio/) | no, layout known | yes | yes | not yet | not yet |
 | [Flexidraw 5.5 (Commodore 64, 1987)](flexidraw-c64/) | no, layout known | yes | yes | not yet | not yet |
-| [ZPCAD 1.00 (Atari ST, 1990)](zpcad-atari/) | no, layout known | yes | yes | not yet | not yet |
+| [ZPCAD 1.00 (Atari ST, 1990)](zpcad-atari/) | no, layout known | yes | yes | a milk-pail yoke | made, not uploaded |
 | [The CAD System 3.0D (Commodore 64, 1984)](cad-system-c64/) | no, layout known | yes | yes | not yet | not yet |
 | [Elite Software Drawing Board 6.01 (Windows, 2011)](elite-drawing-board/) | no, layout known | yes | yes | not yet | not yet |
 | [Pythagoras 10.21 demo (Windows, 2004)](pythagoras-cad/) | no, layout known | no | yes | not yet | not yet |
