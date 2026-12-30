@@ -252,6 +252,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [AutoSketch 2.0 (Acorn Archimedes, 1989)](autosketch-acorn/) | no, layout known | yes | yes | a compass rose | made, not uploaded |
 | [hamaPatch 2.9 (Windows, 2002)](hamapatch/) | no, layout known | yes | yes | a gold mortar and pestle sign | made, not uploaded |
 | [CADPAK-64 version 5 (Commodore 64, 1985)](cadpak-64/) | no, layout known | yes | yes | new braces for a wheel hoe | made, not uploaded |
+| [Home Designer 2.4 (Commodore 128, 1987)](home-designer-c128/) | no, layout known | yes | yes | not yet | not yet |
 
 ## What is in a folder
 
