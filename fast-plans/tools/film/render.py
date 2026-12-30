@@ -62,7 +62,10 @@ def view_at(t):
 def big(name): return Image.open(f"{TAKE}/{name}").convert("RGB").resize((3840, 2160), Image.NEAREST)
 @lru_cache(maxsize=4)
 def base(name, x, y, w):
-    return big(name).resize((1920, 1080), Image.BILINEAR, box=(x * 4, y * 4, (x + w) * 4, (y + w * 9 / 16) * 4))
+    im = big(name); W, H = im.size                       # rounding must not push the view over the edge
+    bw = min(w * 4, W, H * 16 / 9); bh = min(bw * 9 / 16, H)
+    bx = min(max(x * 4, 0), W - bw); by = min(max(y * 4, 0), H - bh)
+    return im.resize((1920, 1080), Image.BILINEAR, box=(bx, by, min(bx + bw, W), min(by + bh, H)))
 @lru_cache(maxsize=64)
 def pointer(name, s):
     im = Image.open(f"{TAKE}/{name}").convert("RGBA")

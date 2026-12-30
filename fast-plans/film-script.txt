@@ -1,4 +1,4 @@
-01	Apples start comin' off the trees in September, and I've got four pickers comin' to get 'em down. Last year they slept in the barn. They weren't shy about mentionin' it.
+01	The shearers come through in April, four of them, to take the wool off my flock. Last year they slept in the wool shed. They weren't shy about mentionin' it.
 02	This is Fast Plans six point one, for Windows, from two thousand. It draws house plans. This here's the free demonstration copy.
 03	I start a new drawing. It warns me the demonstration's got limits on walls, windows and rooms. There's plenty in there for one bunkhouse.
 04	I call it bunkhouse. I'll draw the outside walls first, and I want feet and inches, same as the lumber yard.
@@ -11,11 +11,11 @@
 11	Now the part I like. I don't draw the inside walls. I make rooms as loose blocks, and shove 'em around till they suit me. Walls between 'em are four inches.
 12	First block is a bunk room. Nine foot wide, fifteen deep, in the bedroom color.
 13	It lands down in the corner. I take hold of it, off to one side of the writing, and haul it up into the house. Let go, and it snugs up to the walls on its own.
-14	The other bunk room is the same size. Two pickers to a room. It goes to the far end.
+14	The other bunk room is the same size. Two shearers to a room. It goes to the far end.
 15	The washroom goes between 'em. Eight foot four by six, in the wet color.
 16	Up against the back wall. Eight four is exactly what's left, so it drops in like a drawer.
 17	When I'm satisfied, I press Finish. The blocks turn into real walls, with the sizes written in every room.
-18	Doors next. Hinged, thirty six inches. A man totin' a bushel basket shouldn't have to turn sideways.
+18	Doors next. Hinged, thirty six inches. A man totin' a sack of wool shouldn't have to turn sideways.
 19	It wants to know which way the door swings. The yard door opens in. I point between the two lines of the wall, and hit Enter.
 20	Each bunk room gets a door up toward the front, swingin' into the room, out of the walkin' space.
 21	And one on the washroom. I'd hang that one first.
@@ -27,9 +27,9 @@
 27	Another one for this room, on the front wall.
 28	And two across the way, pillows against the inside wall. Same trip each time. Libraries, Furniture, single bed, and click it down.
 29	Washroom. Plumbing, this time. Shower in the far corner.
-30	A toilet over on the left. And a basin under it, so they can wash the apple juice off their hands before they sit down to supper.
+30	A toilet over on the left. And a basin under it, so they can wash the wool grease off their hands before they sit down to supper.
 31	Last, a table in the middle room. It comes with the chairs already around it.
-32	Four beds, a table and a shower, and the doors still swing. There's a little over two foot past the end of a bed. That's tight, but they're here to pick, not dance.
+32	Four beds, a table and a shower, and the doors still swing. There's a little over two foot past the end of a bed. That's tight, but they're here to shear, not dance.
 33	It'll tell me the floor area any time I ask. Four hundred forty eight, measured outside the walls.
 34	Under Display Mode there's solid walls. The program says that's for advertisin'. Well, I've got to sell this to the bank.
-35	There she is. Two bunk rooms, a washroom, and a place to eat. It's been savin' itself the whole while, so all that's left is to order lumber, and give the cat her barn back.
+35	There she is. Two bunk rooms, a washroom, and a place to eat. It's been savin' itself the whole while, so all that's left is to order lumber, and give the cat her wool shed back.
