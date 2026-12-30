@@ -1,0 +1,44 @@
+01	This is AutoSketch two, from Autodesk, on the Acorn Archimedes, from nineteen eighty nine.
+02	We write the weather down every morning. Wind from over by the barn, is no use to anybody.
+03	So I'm going to paint a compass rose on the concrete pad where the corn crib stood. I'll draw it first.
+a1	First, the helps. Coordinates, grid and snap, all out of the Assist menu.
+a2	Snap every half a unit. One unit, on this drawing, is one foot.
+b1	The outside ring. I can point, or I can type. Center, at six, four and a half.
+b2	Then, arr, for relative. Four to the right, none up. That makes her eight feet across.
+b3	Same center again, three point four over, for the inside ring.
+c1	Now a color. Blue, for the four main winds.
+c2	North is a long point, and half of it gets filled. Fill Region. Start in the middle.
+c3	Then P, for so far, at so many degrees. Three point four, straight up.
+c4	Click the shoulder, and back to the middle. It floods in solid.
+c5	The other half stays open. A polygon, same way, on the right. Its tip, I type.
+d1	Red, for the in-between winds.
+d2	A shorter point, off to the northeast. Its corners fall between the snaps, so I type them.
+d3	And its open half.
+e1	There's a quarter of a star. That's all I mean to draw.
+e2	Group. Put a window around the four pieces. The rings run outside it, so they stay out.
+e3	They go dotted. Four things have become one.
+f1	Now Ring Array. Pick the group, then pick the middle.
+f2	Four copies, all the way around, is what it starts out with. That suits me.
+f3	Accept. And there's your compass rose.
+g1	Back to black. For letters, I'll load a better face than the plain one. Roman complex.
+g2	Make it the active one, and set the height, point four two.
+g3	Now Text. A spot, a letter, and Return. North.
+g4	East.
+g5	South.
+g6	And west.
+h1	Little ticks halfway between, for when the wind can't make up its mind.
+h2	Snap off first, or it'll drag my pick clean off the line.
+h3	Ring Array again, but this time I want eight.
+h4	One short line, typed, from ring to ring.
+h5	Pick it. Type the middle, and say yes to it. Eight ticks, and none of them on a letter.
+i1	Units next. One decimal place, and feet written after it.
+i2	Attach on. Now a click near the top of the circle takes hold of the very top.
+i3	Same at the bottom, and set the dimension off to the side. Eight feet, even.
+j1	Measure has a thing called Bearing. From the middle, to the north point.
+j2	North reads ninety, and a hair. It counts from the east, backwards. Keep that out of the weather book.
+k1	Now save it under a name. I'll call it rose.
+k2	Then New, and the screen is bare.
+k3	Open. Tick the little box beside the name.
+k4	There she is, back off the disk. Points, rings, letters and all.
+z1	Now to chalk the middle on the pad, line the top of her up with true north, and paint.
+z2	Come morning, we'll know which way it blew.
