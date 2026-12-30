@@ -1,0 +1,40 @@
+01-intro	I had a letter from the insurance man. He wants to know what's in my shop, what it'd cost to replace, and where it all stands. So I'm going to draw him the place.
+02-list	This is Lay Out four point oh, for DOS, from nineteen ninety three. It draws a room as rectangles, and it keeps a list of what's in them. I've got a blank plan waiting, so I'll take number one, and its one sheet.
+03-title	Everything here goes by letters. T for titles, then T again for the title of the plan. Typing lands right on top of the old words, so I hold down the delete key till the leftovers are gone. Then S, for the name of the sheet.
+04-columns	Every thing in the shop can carry six notes. I only want two, so I squeeze columns three through six down to one space apiece. That'll keep the list narrow later on.
+05-columns2	Column one is the year I got it. Column two is what a new one would cost, and I make that a number column. The program spells number with two U's. I've done worse.
+06-size	Now the building. F for framework. The shop is twenty foot by fifteen. It wants whole numbers, so I work in inches. H, two hundred and forty across. V, a hundred and eighty deep.
+07-point	Don't type a decimal point at these prompts. It'll take it, and hand you back something else entirely.
+08-doors	Doors go on a wall. D, door one, B for the bottom wall, thirty inches in from the left, thirty six wide. That's the walk door. Door two is on the right wall, thirty six down, ninety six wide, for the mower and whatever else comes home broke.
+09-windows	Windows are done the same way. Two across the top wall, four foot apiece, and a short one on the left.
+10-draw	Enter gets me back out, and D draws it. Double lines for walls, a gap for each door, a dashed line for each window, and a tick every foot.
+11-bench	Each piece in the shop is a block, and each block gets a letter. The bench I'll type in. C for contents, then A. N for the name. S for size, ninety six by thirty. P for position, six inches in, and flush with the top wall.
+12-notes	Then the two notes. One, bought in seventy nine. Two, two hundred and forty dollars to replace. Enter closes the block.
+13-mouse	Typing is fine for one. For the rest I'd sooner point. Back out, D to draw, M for mouse, and the letter. I run the arrow to the corner and click the left button. Then down and across, and the right button sets the size.
+14-numbers	That's the tool chest. The numbers down the side follow the arrow, so I can stop right on the inch. Enter keeps it.
+15-drill	C is the drill press, over in the far corner under the window.
+16-saw	D, the table saw. It sits out in the middle, lined up with the big door, so I can run a long board clean out through it.
+17-comp	E is the air compressor, hard against the left wall where I can't trip over it.
+18-welder	F is the welder, down in this corner, clear of the big door.
+19-screen	Sparks and sawdust don't get along. So G is a tin screen, four inches thick and four foot long. To the program it's just one more block.
+20-stove	H is the stove. I for the lumber rack, along the bottom wall, past the walk door.
+21-anvil	J is the anvil, and it sits cattywampus, because that's how it sits. The middle button turns it. Thirty degrees, forty five, sixty, and around again. Them's all the angles there are.
+22-label	One more. A block with a place and no size is only a label. K goes just inside the big door, one click and no size.
+23-names	Now they need names. Escape, back to the menu, and then C, for contents. B is the tool chest. Eighty six, and nine hundred dollars.
+24-drill	Drill press, eighty one, four hundred and twenty five.
+25-saw	The table saw is from nineteen eighty four. Six hundred and fifty.
+26-comp	Compressor, nineteen ninety, five seventy five.
+27-welder	The arc welder is a nineteen seventy seven. Four hundred and eighty, if they still made them that heavy.
+28-screen	The screen gets a name that starts with a star. That draws the box, and leaves it off the insurance list.
+29-stove	Wood stove, seventy two, three fifty.
+30-rack	Lumber rack, ninety one, a hundred and eighty.
+31-anvil	The anvil was my granddad's. I'll put down eighteen ninety five, and three hundred dollars. You try and buy one.
+32-keep	And the label. K, N, keep clear.
+33-look	D again, and there's my shop. On the screen every block shows its letter. On paper it prints the names.
+34-walk	Walk door's open floor, the lumber is along the wall, and nothing sits in front of the big door but the letter K, which is there to tell me not to.
+35-grid	T swaps the ticks for a grid, a line every foot. Handy for checking. The bench runs eight squares. T again for nothing at all, and once more to get my ticks back.
+36-csv	Now the list. Out to the menu and press M. It writes the whole inventory out as a comma file, that a bookkeeping program can read.
+37-exit	This program has no Save command. It saves on the way out. So I press Escape, and then the letter Y, for yes.
+38-type	Here's what the insurance man gets. Every block with a name, the year I got it, and the price of a new one. That makes nine things. By my figuring it comes to forty one hundred dollars, and he's welcome to check me.
+39-reopen	One last thing. I start it up again, and there's Farm Shop on the list. One for the plan, one for the sheet, D to draw. All still there.
+40-end	That's Lay Out. Rectangles are all that it draws, but a shop is mostly rectangles.
