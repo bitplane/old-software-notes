@@ -1,0 +1,3 @@
+#!/bin/bash
+# go CMD... : hand.py inside the box, with a time limit
+D=$(cd "$(dirname "$0")" && pwd); exec ~/oldcad-data/tools/box timeout ${T:-600} python3 "$D/hand.py" "$@"

@@ -1,0 +1,4 @@
+#!/bin/bash
+# sheet COLS NAME... : tiles shots into run/m.png
+W=$(cd "$(dirname "$0")/.." && pwd); c=$1; shift; f=(); for n in "$@"; do f+=("$W/shots/$n.png"); done
+montage -label %t "${f[@]}" -tile ${c}x -geometry +4+4 -background '#f99' $W/run/m.png

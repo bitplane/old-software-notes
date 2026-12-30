@@ -1,0 +1,38 @@
+01a | The key to the pump house snapped off in the lock. I got both halves out, and I measured them.
+01b | It's a flat key, so a shop with a wire machine can cut me a new one out of plate. They'll want a drawing with every corner on it.
+02a | This is ESS-cad, for the Atari S T, from nineteen ninety-four. It's a German program, so I'll tell you what the words mean. That button says Alles klar. All right, then.
+02b | Click on the paper and it leaves a little cross. Up top, X and Y tell you where that cross is, in millimeters. The right button takes it away again.
+02c | A semicolon opens this box, where you enter a command. Axis on puts a star at zero, so I can see it.
+02d | I want that star over on the left. One click on it, one click where it ought to be, and then Move Screen.
+03a | That's how it goes in here. You click the place first, and then you say what you want there. I want a circle.
+03b | Now it wants the diameter. The ring you hold it by is twenty-five across.
+03c | The hole is fifteen. The K key asks the same question. That leaves five millimeters of steel all the way around.
+04a | The shank is seven wide, and it runs into the ring. So the ring has to open up on that side.
+04b | I click on the ring three and a half above the middle, and the six key breaks it there. Then three and a half below.
+04c | Now the bit in between can go. Delete the picked one, meaning the one I clicked. It's in two pieces, so I do it twice.
+05a | Now for the outline. I start where the ring leaves off. If you click close to an end, it jumps right onto it.
+05b | Along the bottom to fifty. Then down to seventeen. That's the part that throws the bolt.
+05c | Six across, and up eight. That's the slot. There's a ridge inside the lock, and the slot lets the key turn past it.
+05d | Four across the slot, down again, six more, and back up to the shank.
+05e | Four for the tip, up seven, and straight home to the ring.
+05f | So far that's only a broken trail. I ask for line. There. Eleven lines in one go.
+06a | The shop will measure from the middle of the ring. So I click the middle, then the corner, then the place for the number.
+06b | Next comes dimensioning, the sideways kind. Fifty millimeters.
+06c | It says this copy isn't registered, and I have to wait five seconds. Even the clock has gone soft.
+06d | The other corners go the same way. Fifty-six for one side of the slot, and sixty for the other.
+06e | Sixty-six for the far edge, and seventy for the tip. That's how long it is from the middle of the ring.
+06f | The other kind is for heights. Seventeen down to the bottom. It's got a minus because it's below the middle.
+06g | And three and a half above and below. That's the shank.
+07a | A drawing ought to say what it is. First, the size of the letters. I'll have four millimeters.
+07b | A click where the words begin. Text is just text. It's the key, for the pump house.
+07c | And the steel is three millimeters thick. They can't see that from here.
+08a | Now I save it. I'll call it Key.
+09a | Now the part this program was written for. It can tell a wire machine where to go. I click the edges in the order the wire will run.
+09b | Along the shank, down, across, round the slot, back up, and out to the tip.
+09c | Then home along the top, and around the ring.
+09d | I type dat, a slash, and a name. That makes the file for the machine.
+09e | First it asks how the wire comes in. The shop can see to that, so no. Next it asks which way it goes round the ring. Against the clock. Then yes, and yes, and the file's done.
+10a | Now I load it again. I like to see that it comes back.
+10b | It cut the title off. Zoom Out, and there's all of it again.
+10c | One last thing. I click inside the steel, and type fill. That's the piece they'll hand me.
+11a | I'm having two of them cut. One goes on a nail in the kitchen.
