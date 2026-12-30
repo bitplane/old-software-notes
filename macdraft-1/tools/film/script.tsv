@@ -1,0 +1,33 @@
+intro1	This is a covered wagon, seen from the side, drawn to scale, with the sizes on it.
+intro2	The program is Mack Draft, version one point two, for the Macintosh, from nineteen eighty seven. A drafting program, by Innovative Data Design.
+intro3	Our town holds Founders' Day in June, and the committee wants a covered wagon in the parade. Nobody's got one. I've got a hay wagon. The sewing circle says they'll stitch a top for it, if I bring them a picture with the sizes.
+scale	First thing, the scale, before a single line goes down. The scale is under Layout. Choose, Set Scale. Half an inch to the foot. Now I talk in feet, and it does the figuring.
+showsize	And Show Size, under View, so it tells me how big a thing is while I drag it.
+box	The wagon box is ten foot long and two foot deep. I take the rectangle, and pull till it says so.
+boards	It's built of planks, so I fill it with level lines. Two clicks on bare paper lets go of it.
+wheels	Wheels get a white fill, so they hide what's behind them. A circle here is pulled straight across. Rear wheel, three and a half foot. Front wheel, three, and I'll set it a mite high.
+align	A wagon ought to sit on all its wheels. Click one, shift click the other. In the Arrange menu, pick Align Objects, then Bottoms. Down she comes.
+spokes	Spokes. One across, one up and down, and two on the slant. Same again up front. Then a black hub for each.
+canvas	Now the top. I rough it out with the polygon. Pull the first side, click the corners round, and click twice to close it.
+smooth	Cloth don't hang in straight lines. In the Edit menu there's, Re-shape. Pick Smooth, and it runs a curve inside my corners.
+back	Send that to the back, and the wagon box stands in front, the way it ought to.
+bows	The cloth rides on bows. I draw one. Command D makes a copy, and I drag that copy two foot over. After that, every Command D steps the same distance again.
+tongue	A heavier line for the tongue, and the ground.
+xx	Now what the sewing circle cares about. At the bottom of the Line menu there's one with two X's in it. A line drawn with that one measures itself.
+dimbox	Along the box. Ten foot.
+dimtop	The top, end to end. Eleven foot.
+dimbow	From one bow to the next, two foot.
+dimhigh	And ground to the top of her. Eight foot six. Good to know before she goes under anything.
+title	A name across the bottom, in eighteen point.
+save	Now save it, in the program's own format. I call it parade wagon.
+quit	Then I quit the program altogether.
+restart	Start it up fresh, with a clean sheet.
+open	Open, and there's parade wagon.
+tour1	Every size is where I left it. Eleven foot of top, five bows two foot apart. The ladies can figure their cloth, and I can go bend some bows.
+spokes2	A drafting program don't know a wheel from a pie plate. You tell it, one line at a time.
+spokes3	The tool stays picked, so one spoke follows right after the last.
+canvas2	Rough is fine. It's the curve I'm after.
+tongue2	The weights are in the Line menu. What you pick stays picked, so I set it back to thin after.
+dimbox2	I never typed a number.
+title2	Two clicks on bare paper, and nothing's left picked.
+open2	I'll pull the window out where I can see all of it.
