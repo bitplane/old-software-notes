@@ -1,0 +1,3 @@
+#!/bin/bash
+# go SCRIPT.py [TAKE]: run a hand script in the box, with a time limit
+cd "${OLDCAD:?set OLDCAD to the workshop root}"; TAKE=${2:-t} tools/box env OLDCAD="$OLDCAD" TAKE=${2:-t} timeout ${T:-115} python3 $(dirname $(readlink -f $0))/$1 "${@:3}"

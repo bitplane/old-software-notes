@@ -1,0 +1,38 @@
+01a | This wheelbarrow has a good wheel and a good box. The handles are rotted clean through, and the legs aren't much better.
+01b | So I'm drawing it from the side, standing the way it ought to stand. What's hatched is new wood. What's plain can stay.
+01c | This is G F A Draft Plus, version one point five, for the Atari S T, from nineteen eighty-seven.
+02a | It wants a file name before it'll do anything. I give it one that isn't there yet. Barrow, a dot, and three zeros. That gets me a clean sheet.
+02b | Under Preset, Image, I set the scale. One to twelve, and then inches. An inch on the paper is a foot in the yard.
+02c | Down at the bottom it says where I am, in real inches. I don't have to divide anything.
+03a | First the ground. I click on the left, nine inches up. Straight across, and click again.
+03b | Now I hold the right button down for about a second. That lets go of the line. A quick tap won't do it.
+04a | The wheel I'd sooner type. Options, Commands.
+04b | C I is a circle. Twenty-one across, seventeen up, and a radius of eight. That's a sixteen inch wheel, standing on the ground.
+04c | Same center again for the inside of the rim, and for the hub. A semicolon goes in between.
+05a | Now one spoke. Go to the middle and turn left forty-five. Pen up, forward to the hub. Pen down, out to the rim. Pen up, and back home.
+05b | The Undo key brings that whole line back. I press Return, it turns another forty-five, and there's the next spoke.
+05c | Undo, Return. Undo, Return. That's eight spokes, and I typed one.
+06a | Here's the new handle. It runs from the axle back to where my hands go. Fifty-two inches along, and twelve up.
+06b | It's two and a half inches deep. I bring it right back to where it started. It has to close up, or it won't hatch.
+06c | You can see the wheel through the wood. On paper I'd have had to rub that out. I'm leaving it.
+07a | The box sits on top of the handles. The front board leans out over the wheel, so the load comes out when you tip it. That's all old wood.
+07b | Now the leg. It hangs from the bottom of the handle, and it kicks back a little, so it won't fold up under a load.
+08a | I don't want a square corner in my palm. Options, Round Corners. One inch.
+08b | I click the top edge, then the end. Then the end again, and the bottom edge. That'll feel better.
+09a | Now to mark the new wood. Preset, Hatching. I only want lines one way, so that's Single.
+09b | Then Options, Hatch. I click on the edge of the handle, and it goes looking for the whole outline.
+09c | There it is, all dotted, and it asks if that's the one. It is. I click the edge once more, and in it goes.
+09d | The same again for the leg. Now nobody takes a saw to the good parts.
+10a | I need three sizes on here. A few short lines first, so there's something to measure between. Straight up and down from the ends, the axle and the leg. And I want figures big enough to read.
+10b | Options, Dimension. I click the ground, then the line at the grips, then the spot for the number.
+10c | Twenty-one inches. I didn't type that. It measured it. That's about where my hands hang with my arms straight.
+10d | Down here, from the axle back to the leg. That's thirty-four.
+10e | And the whole barrow, front of the wheel to the end of the grips. Fifty-nine. It has to go through the shed door, and it does.
+11a | It ought to have a name on it. Preset, Character Set, and I'll take the seven millimeter letters.
+11b | I put the cross where the words start, and I type. There's no box to fill in. It goes straight on the paper.
+11c | Smaller letters for the rest. Hatched is new. One inch to the foot.
+12a | File, Save Image. It makes two files, the drawing and its settings. Keep them together.
+12b | I like to see it come back before I trust it. Read Image, and I pick it from the list.
+12c | There it is, hatching and all.
+13a | I'll cut two of everything that's hatched, and clamp each pair together so they come out alike.
+13b | The wheel's got another twenty years in it. That's more than I can say for the fellow pushing.
