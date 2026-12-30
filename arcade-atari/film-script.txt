@@ -1,0 +1,36 @@
+01a | This is my shop. It has one outlet, by the house door. So every tool runs off an extension cord that lies across the floor, right past the table saw.
+01b | Last week I caught a boot on it with a board in my hands. I'm putting outlets where the work is, and whoever pulls the wire is going to want a drawing.
+02a | This is Arcade, for the Atari S T, from nineteen ninety two. It came on a German disk, and every word in it is German. I'll tell you what they mean as we get to them.
+02b | It opens with a dead sheet and all the tools crossed out. You have to give it a layer first.
+03a | Down here, B one to B six. B is for [[bˈɪltˌeɪbənə,]] a picture level. Think of six sheets of glass, one on top of the other. Click once to see it. Click again to draw on it. The building goes on this one.
+03b | The arrow key brings the paper closer. Half a centimeter is going to be one foot of shop.
+04a | Now this box with a question mark. That's how things get drawn. [[fˈɪlən]] means fill it in, and that's on. I'll fill with brick.
+04b | The rectangle wants two corners. Top right, it tells me the size. Eleven centimeters across. That's twenty two feet, and that's the back wall.
+04c | The same again for the front. Then the ends, and I leave three feet open in each one. House door on the left. Yard door on the right.
+05a | Nobody bricks up a door, so [[fˈɪlən]] goes off.
+05b | The quarter circle is the swing of the door. One click where it stands open, one where it shuts. Then a straight line for the door itself. The right button says I'm done.
+05c | The other door is the same thing looking the other way. I pull a box around this one, and Insert makes a copy.
+05d | Then up to the objects menu, and down to the line that mirrors it. Now it swings the other way.
+05e | The right button picks it up. I hang it on the brick, and the right button lets go.
+06a | The bench runs along the back wall, ten feet of it. The saw stands out in the middle, right where you'd walk into it.
+06b | Letters are too small to read as they come. This window sets how tall. I'll go up to three millimeters.
+06c | The big A is for lettering, in German too. Type it, press Return, and set it down.
+07a | That's the building. Now a clean sheet of glass on top. B two, and B two again. Anything I do from here on won't touch the walls.
+07b | G gets a file. I tell it S one. S is for symbols. The file is called [[hˈaʊs,]] and that's just what it sounds like.
+07c | This is why I like the thing. Somebody already drew all the parts. [[lˈɑːmpə]] is a lamp. [[ˈaʊsʃˌɑːltɚ]] is a plain on and off switch. And [[ʃtˈɛkdˌoʊzə]] is an outlet, single, double or triple.
+08a | Lamp first. It lands up in the corner. I pick it up and hang it between the bench and the saw.
+08b | Next the switch. It stays by the house door, on the side where the door opens. That part never gave me any trouble.
+08c | A double outlet goes on the wall by the yard door. They're drawn facing all four ways, so I take the one that faces that wall.
+08d | The black dot is [[ɐn ˈɑːptsvaɪɡdˌoʊzə.]] That's a junction box. One goes on each side of the lamp, where the wires meet.
+09a | Now the wire. A little heavier, so nobody takes it for a wall. Box to lamp, and lamp to box.
+09b | Then down and over to the switch on the house side, and over to the new outlet on the yard side.
+09c | The little stroke with a three on it means three wires in one cable. Hot, neutral and ground. I mark a run, Insert makes another mark, and nobody has to wonder.
+10a | Now what I came for. Two double outlets over the bench. Their wire comes off the first box, ahead of the switch, so the drill doesn't quit when somebody shuts off the light.
+10b | [[ˈaɪnʃpˌaɪzʊŋ]] is where the power comes in. That goes on the first box, and that's the wiring.
+11a | Now here's what the glass is good for. Minus, then B one, and the building is gone. That's just the wiring. You could count the parts off it at the store.
+11b | Click B one, and the walls come back.
+12a | It needs a name on it, so nobody has to guess what it is. Five millimeters high, since it's the title.
+13a | J saves a layer. Click B one, and give it a name. Walls. Then the same for B two. Wires.
+13b | S saves the drawing. Now be careful here. The drawing file is only a list of names. If you don't save the layers too, all you've got is the list.
+14a | So I check. The Z key gets a drawing back. Shop. And there it is, walls and wires.
+15a | Three double outlets, two over the bench and one by the yard door. Not one cord has to cross that floor. Now I can watch the saw instead of my feet.
