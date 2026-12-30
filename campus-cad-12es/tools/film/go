@@ -1,0 +1,3 @@
+#!/bin/bash
+# tools/go CMD... - run camp.py in the box, with a time limit
+exec ~/oldcad-data/tools/box timeout 600 python3 -B $(dirname "$(readlink -f "$0")")/camp.py "$@"

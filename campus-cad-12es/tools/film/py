@@ -1,0 +1,4 @@
+#!/bin/bash
+# tools/py SCRIPT [ARGS] - run one of these scripts in the box, with a time limit
+s=$1; shift
+exec ~/oldcad-data/tools/box env LIMIT=${LIMIT:-560} timeout ${LIMIT:-560} python3 -B $(dirname "$(readlink -f "$0")")/$s.py "$@"

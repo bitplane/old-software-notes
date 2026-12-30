@@ -1,0 +1,8 @@
+#!/usr/bin/env python3
+# mm OUT NAME... : join screenshots two across
+import sys
+from PIL import Image
+W=__file__.rsplit('/',2)[0]+'/shots/'
+n=sys.argv[2:];c=Image.new('L',(1290,410*((len(n)+1)//2)),128)
+for i,x in enumerate(n): c.paste(Image.open(W+x+'.png').convert('L'),(650*(i%2),410*(i//2)))
+c.save(W+sys.argv[1]+'.png')

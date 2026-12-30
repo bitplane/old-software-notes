@@ -1,0 +1,48 @@
+01 | This is my uncle's guitar, on paper. The real one's had a hard life, and the top has finally caved in.
+02 | I'm making it a new top. The last fella to work on it glued the bridge on by eye, and it never played in tune again.
+03 | This is Campus CAD one point two A, for the Atari S T. The Spanish release, from nineteen eighty nine.
+04 | Spanish guitar, Spanish program. I figure they'll get along. Nuevo. That's new.
+05 | Name of the drawing. Guitarra.
+06 | Paper size, A two. Horz is the paper lying down. Scale, one to one. I want it as big as the guitar, so I can trace it on the wood.
+07 | First thing is a grid. It asks in German how far apart. The outfit that made this was in Germany, and the translating quit about halfway.
+08 | Ten millimeters. Now the pointer jumps from dot to dot, and I don't need a steady hand.
+09 | This one sets the zero. Click where the tail of the guitar goes, and up top it counts from there.
+10 | Linea is line. I'll take dash and dot, for the center line.
+11 | Line tool. Punto inicio, that's the starting point. From left of the tail, straight out past the neck.
+12 | Back to a solid line. Lapiz is pencil, and number three will do.
+13 | Now this one. Arcs, in a chain. Three points make a curve, and every two after that hang another one on the end.
+14 | I laid a ruler across the old top and wrote down where the edge was. Start at the tail. Up the side.
+15 | Around the wide part. In at the waist.
+16 | Out again at the shoulder, and down to the neck.
+17 | That's half a guitar. I'm not drawing the other half.
+18 | The tools for that are in this drawer. It wants to know where to put them. Abajo. Down below.
+19 | Reflejo. Reflection. Box in the half I've got.
+20 | Then show it the mirror, and that's my center line.
+21 | There. Both sides match, which is more than you could say for the old one.
+22 | The neck is just for show, so that gets short dashes. One box, sixty across.
+23 | Sound hole. That's a circle, on the center line, three hundred up from the tail. Radius, forty five.
+24 | Concentricas. Same center, one more ring, five millimeters out.
+24b | The outside ring I'll swing with the arc tool. Same center, sixty two out, and clear around.
+25 | Now the pretty part, so I'll get in close. Pull a window around the hole.
+26 | A little dot of bone goes between those rings. Arc tool again. Three fifty six across, zero up, and four out for the radius.
+27 | Girarlo. That's turn it. Box the dot, and give it the middle of the hole.
+28 | Thirty five more, ten degrees apart.
+29 | There's an evening with a compass I get to keep.
+30 | Back out to the whole sheet. Now the bridge, and this is the part that matters.
+31 | The neck meets the body at the twelfth fret, and that's halfway down the string. It's three hundred and ten from the nut to there.
+32 | So it's three hundred and ten more to the saddle. You don't eyeball that. You measure it.
+33 | Rectangle for the bridge, thirty by a hundred and sixty.
+34 | Rayado is hatching, so I can see it's a separate piece of wood. Distanc is how far apart. Five.
+35 | Copiarlo, and box in the bridge. Then the one in German, ausführen. That means get on with it.
+36 | The saddle gets pencil six, so it plots fat. A hundred and thirty from the tail.
+37 | Medidas are measurements. That's another drawer, and it goes down below too.
+37b | Then I tell it point to point. It wants an angle. Flat will do.
+38 | Click the saddle. Click the neck. Pull the number down where I can read it.
+39 | Its figures are small. Window in on it. Three hundred and ten. That's the whole reason for this drawing.
+40 | And the body, tail to neck.
+40b | Same motions as before. One point, then the other, then where I want the figure.
+40c | Window in on that one too. Four hundred and forty.
+41 | Texto. Fourteen millimeters high, so I can't say I didn't see it.
+42 | Ficha, grabar como. That's save as. You type the whole name, dot C A D and all. It won't do that for you.
+43 | Dots off. And there's the top of a guitar, full size.
+44 | I'll paste it on the spruce tonight and saw it out tomorrow. If it still won't play in tune, that's the fella holding it.

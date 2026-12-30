@@ -169,7 +169,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [GeoCAD 1.0 (Atari ST, 1995)](geocad-atari/) | no, layout known | yes | yes | not yet | not yet |
 | [RoadEng 3.138 (Windows 3.1, 2002)](roadeng-early/) | no, layout known | yes | yes | not yet | not yet |
 | [Spectrum C.A.D. (ZX Spectrum, 1984)](zx-spectrum-cad/) | no, layout known | yes | yes | not yet | not yet |
-| [Campus CAD 1.2a (Atari ST, about 1987)](campus-cad-12es/) | no, layout known | yes | yes | not yet | not yet |
+| [Campus CAD 1.2a (Atari ST, about 1987)](campus-cad-12es/) | no, layout known | yes | yes | a guitar top | made, not uploaded |
 | [3D-Dreh (Amstrad CPC, 1986)](cpc-3d-dreh/) | no, layout known | yes | yes | not yet | not yet |
 | [3D Mini-Painter (Amstrad CPC, 1989)](cpc-3d-mini-painter/) | no, layout known | yes | yes | not yet | not yet |
 | [Model Universe (Amstrad CPC, 1986)](cpc-model-universe/) | no, layout known | yes | yes | not yet | not yet |

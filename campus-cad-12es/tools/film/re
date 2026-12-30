@@ -1,0 +1,2 @@
+#!/bin/bash
+~/oldcad-data/tools/box timeout 60 bash $(dirname "$(readlink -f "$0")")/session.sh start; sleep ${1:-14}
