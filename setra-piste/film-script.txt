@@ -1,0 +1,53 @@
+a01|That's a farm road going over a hill, seen from the driver's seat, the way it's going to be once I've cut the top off.
+a02|Right now there's a knob up there so sharp you can't see who's coming. Two hay wagons near about met head on.
+a03|So the top comes off, and the dirt goes in the dip behind it.
+a04|This is Setra Peest. Version five, for Windows, from two thousand four. The French highway people made it to lay out roads.
+a05|So the menus are French. I'll tell you what they mean as we go.
+b01|First the ground. New file, and I want the one for the map underneath.
+b02|I had the hill shot with a level. Five hundred eighty points. File, read, and there they come.
+b03|The colors go by how high they are.
+b04|Under calculate, triangulate. That ties every shot to its neighbors.
+b05|Then the con-tour lines. One every half a meter.
+b06|I turn the triangles off, and there is my hill. The knob, and the dip right behind it.
+c01|Now a new file for the road, seen from above.
+c02|I put the map under it, so I can see where I'm going.
+c03|You don't draw in this one. You type. P, O, I, is a point. Three of them.
+c04|D, R, O, is a straight line. One coming in, one going out.
+c05|The bend gets a radius of two hundred and fifty meters.
+c06|Next one is a link. It joins the two straights, and eases you into the curve and out again, the way a road should.
+c07|Then axe strings it all together. That's the center line. Four hundred and fifty four meters of it.
+c08|Last, the road gets chopped into slices, one every fifteen meters. Thirty six of them.
+d01|Every slice needs to know what the ground does under it. So I bring the same shots in as a point file. File, import.
+d02|Then open the project, calculate, terrain, and under tools, interpolate. It walks down the road and reads the ground off those points.
+e01|Now a new file for the road seen from the side.
+e02|I open the project, and there's the ground. There's the hump, and there's the dip. The heights are drawn ten times too tall, or you'd never see them.
+e03|Same sort of typing. But now a point is how far along, and how high. Start, top, and far end.
+e04|Two grades, and a long easy curve over the top, five thousand meters.
+e05|String them together. That red is the new road. A grade, a curve, and a grade.
+e06|Now calculate, volumes. It wants to know the road. Half a meter deep, five meters each side, and banks two foot up in three.
+e07|Fill, ninety five hundred cubic meters. Digging, sixty six hundred.
+e08|I am two thousand nine hundred short. I would be hauling dirt in. So I drop the middle point eighty centimeters, and dig deeper.
+e09|Everything follows along. Ask it again.
+e10|Fill, eighty one hundred. Dig, eighty three hundred. What comes out of the hill goes in the hole, near enough.
+e11|Tab hands those levels to the slices.
+f01|Next it wants to know what a road looks like if you slice it. New file, typical sections.
+f02|I'll call it T one.
+f03|You only draw half. Three and a half meters of pavement, a meter and a half of shoulder, falling away.
+f04|Where I cut into the hill, the bank climbs two feet for every three.
+f05|Where I'm filling, it goes down the same.
+f06|And fifty centimeters of stone underneath.
+g01|Back to the project. In the bend the road has to be banked. They've got tables for that.
+g02|I take the one for a two lane road.
+g03|Nearly seven percent in the curve. Now work it out for every slice.
+g04|Now the project itself. One line. From station zero, use T one, to the end.
+g05|It builds all thirty six. It grumbles that it trimmed the banks. I gave it more bank than it needed.
+g06|There's the first slice. Hardly any work at all. Red is the new road, green is the old ground.
+g07|Now page on down the road, and we're into the hill.
+g08|Five meters down, right here. That's better than sixteen foot.
+g09|And out past the top we're building it back up.
+h01|Last thing, and it's why I went to the trouble. Calculate, perspectives. Eyes a meter twenty off the road, one look every fifteen meters.
+h02|It tells me how far you can see from every spot. The worst one is a hundred and nineteen meters.
+h03|And you can ride it. This is the driver's seat.
+h04|Coming up into the cut, banks on both sides, and a hundred and twenty five meters clear.
+h05|Over the top, and it opens right up.
+z01|Next come the stakes, and then somebody with a scraper. Nobody is going to miss that old hump.

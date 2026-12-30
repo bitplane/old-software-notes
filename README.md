@@ -154,7 +154,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [Fast Plans 6.1 (Windows, 2000)](fast-plans/) | no, layout known | yes | yes | a bunkhouse for sheep shearers | made, not uploaded |
 | [FelixCAD 3.1b (Windows 95, 1997)](felixcad-31b/) | no, layout known | yes | yes | not yet | not yet |
 | [Free_Dee (Atari ST, 1989)](free-dee-atari/) | no, layout known | yes | yes | a winding stair for a choir loft | made, not uploaded |
-| [Sétra Piste 5 (Windows, 2004)](setra-piste/) | no, layout known | yes | yes | not yet | not yet |
+| [Sétra Piste 5 (Windows, 2004)](setra-piste/) | no, layout known | yes | yes | a blind hilltop cut off a farm road | made, not uploaded |
 | [Malz++Kassner CAD 4.5 Economy (Windows, 1997)](malz-kassner-cad-45/) | no, layout known | yes | yes | not yet | not yet |
 | [MultiCAD 1.30 (Atari ST, 1995)](multicad-atari/) | no, layout known | yes | yes | not yet | not yet |
 | [T-CAD-Y (Atari ST, 1990)](t-cad-y-atari/) | no, layout known | yes | yes | not yet | not yet |
