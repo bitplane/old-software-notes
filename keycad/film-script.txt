@@ -1,0 +1,38 @@
+hook	The plate on our yard sundial cracked clean through. A tinsmith can cut me a new one, if I hand him a drawing.
+intro	This is Key Cadd Complete, version six, for DOS, from nineteen ninety three.
+new	New drawing. It comes up measuring in feet. I haven't got that much copper, so I click the arrow around till it says inches.
+full	One inch on the screen's sheet is one inch of metal. He can lay the print right on it.
+black	I can't see fine lines on gray. Option, Colors, Screen, and I paint the back of it black.
+layer	Every layer has its own color. The edge of the plate goes on seven, which is white.
+circle	Draw, Circle, Place. I type where the middle goes, then R three and a quarter. Six and a half inches of copper.
+offset	The hour numbers need a ring to stand in. Edit, Offset, fifty five hundredths. Pick the edge, then point inside.
+theory	Now the part that makes it keep time. The hour lines aren't evenly spread. It depends how far north you sit, and we're at forty degrees.
+calc	There's a calculator on the panel. Sine of forty, times the tangent of fifteen. Fifteen degrees is one hour of sun.
+calc2	Then the arc tangent of that. Nine and three quarter degrees off noon. That's eleven o'clock. I worked out the rest the same way.
+yellow	Hour lines go in yellow. All of them start from one spot, a little below the middle.
+lines	Draw, Line. I type the spot, then B, how far to the ring, and the angle. Ninety is straight up, so eleven lands a bit past it.
+lines2	Ten. Nine. Eight. Seven. And six o'clock lies dead flat. Those distances I figured on paper, so each one stops right on the circle.
+mirror	That's the morning, and I'm not typing the afternoon. W for window, around the spot where they meet.
+mirror2	Edit, Mirror. The mirror line goes straight up the middle. Choose Mirror. Choosing Flip would lose me the morning.
+noon	One more straight up, for noon. I held it back so it wouldn't get copied on top of itself.
+font	A sundial wants Roman numbers, and this thing has a Roman letter to go with them. File, Transfer, Import, second font.
+setup	In the text setup I choose it, and set it to centered, so a number sits square on the spot I point at.
+nums	Now around the ring, with the layer changed to sky blue. Six in the morning, seven, eight.
+nums2	Nine, ten, eleven. Twelve at the top.
+nums3	And down the other side, one, two, three, four, five, six.
+motto	A sundial ought to say something. Mine says, I count only sunny hours. So do I.
+lib	The disk came with drawers full of ready made symbols. I bring in the one marked Miscellaneous.
+star	Library, Use. The stars are on the third page. That one will do for a sun.
+scale	They drew these for feet. I shrink it to a twentieth, or it'd be bigger than the sheet.
+gnomon	The shadow comes off a separate piece, standing on the noon line. Complex, Polyline, so it's all one part.
+gnomon2	Two point four inches along the bottom, straight up, and back to where I started.
+hatch	I hatch it, so nobody takes it for a hole to cut out. Modify, Hatch. Choose the pattern first, then the part.
+angle	The slope is what counts. It has to match our forty degrees. I flip the direction button, so it measures the short way.
+angle2	Auto, Angle. The corner, a point along the bottom, a point up the slope. Forty degrees.
+dims	Auto, Dimension. The bottom of the shadow piece. And the whole plate, six and a half.
+label	Then I letter it, so he knows what he's looking at.
+marks	Those little crosses are just where the program takes hold of things. Under View, I pick Redraw, and the screen comes clean.
+save	Then File, and Save. I am naming it Dial.
+reload	New throws a drawing out without asking, which is why I saved first. Then Load, and there she is.
+zoom	The four squares button, two corners, and I can read the numbers up close. All puts it back.
+outro	Set that noon line to true north, not where the compass says, and it'll keep time good enough for anybody not catching a train.
