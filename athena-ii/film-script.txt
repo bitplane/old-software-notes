@@ -1,0 +1,41 @@
+01a | The big wind took the fish off the top of the bait shed. We found the pole. Nobody found the fish.
+01b | So I'm drawing a new one. Ten inches, nose to tail, to be cut out of sheet copper.
+01c | A weather vane has one rule. There has to be more of it behind the pole than in front. Get that wrong, and it points the wrong way with great confidence.
+02a | This is Athena Two, for the Atari S T, from nineteen eighty seven.
+02b | There's no menu bar. There's eight pictures down the left, and eight down the right. Press one, and up comes a board full of buttons.
+02c | The left side mostly makes things. The right side mostly changes them, and it's got the disk.
+03a | The grid comes first. Size. I want a dot every half inch, both ways.
+03b | Snap on, so the pointer lands on the dots and not beside them. Display on, so I can see them too.
+03c | The question mark has the settings. I want to read where I am, in inches from the middle of the sheet.
+04a | Now a line. The styles are down the right side of the board. Dash and dot will do for the middle of the fish.
+04b | From the nose back to the pole is four inches.
+04c | From the pole back to the tail is six. That's the rule taken care of.
+05a | Next is his back. That's one long curve, and for that there's a B spline.
+05b | I click five points, and so far all I've got is a bent wire.
+05c | Right button, and it goes smooth. It touches the first point and the last. The ones in between just pull on it.
+05d | He's thin, though. So I move a control point. I take the high one, and pull it up half an inch.
+05e | There. That one's been eating.
+06a | The tail goes the same way. One curve up to the tip.
+06b | And one back in to the middle line. That makes the fork.
+07a | I'm not drawing the belly. I drew half a fish, and the machine owes me the other half.
+07b | Mirror copy. The bent wires come back, so I pick each one by a joint. The back, and two for the tail. Right button when that's all.
+07c | Then two points along the middle line. Repaint, and there's the rest of him.
+08a | He needs two fins, one on top and one below. They're little splines too. In copper, they get soldered on.
+08b | The eye is a circle, through two points. That one's a hole, so the sky shows through.
+08c | The gill is an arc through three points.
+08d | And a mouth. That's one line, and it turns down. He's a trout. He's not pleased about anything.
+09a | Now, this program's got thirty six fill patterns. Bricks, checkers, wire. And right here, fish scales. Somebody at Iliad Software went fishing.
+09b | I click my way around the body, dot by dot, and then the right button.
+09c | On the screen that takes no time. In copper, it's an evening with a hammer.
+10a | Now the two sizes that matter. Pick the line, then show it where the number goes. Four inches.
+10b | And six. The man with the snips can read that from across the bench.
+11a | The pole is one fat line, straight down from the belly.
+11b | One more across it, for the arm. That part stays put. The fish does the turning.
+11c | The arm wants letters, half an inch high. A W on this end.
+11d | And an E on that one. He'll look west when the wind comes from the west. That's all the weather I need.
+12a | Save it. I type the whole name, A I I and all. This program won't add that for you.
+12b | And I don't take a disk's word for it. So I erase everything. Yes, all of it.
+12c | Now load it back. Same name.
+12d | Yes, I'm sure. Repaint. And there he is.
+13a | Four inches ahead of the pole, six behind, and his nose to the wind.
+13b | The copper goes to the bench this afternoon. If this one blows off too, I'm hanging up a sock.
