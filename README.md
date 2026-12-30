@@ -144,7 +144,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [Key CAD Complete 6.0 (DOS, 1993)](keycad/) | no, layout known | yes | yes | a sundial plate | made, not uploaded |
 | [TerrainMap 2.0 (Windows 95, 1996)](terrainmap/) | no, layout known | yes | yes | a stock tank site on a knoll | made, not uploaded |
 | [FloorPlan Plus for Windows 2.0 (Windows 3.1, 1995)](floorplan-plus/) | no, layout known | yes | yes | a seed packing room | made, not uploaded |
-| [3D Landscape 1.0 (Windows 3.1, 1994)](landscape-3d-btw/) | no, layout known | yes | yes | not yet | not yet |
+| [3D Landscape 1.0 (Windows 3.1, 1994)](landscape-3d-btw/) | no, layout known | yes | yes | a shade tree for the supper table | made, not uploaded |
 | [Technobox CAD4 bhv Edition 4.1 (Windows 3.1, 1996)](technobox-cad4-win/) | no, layout known | yes | yes | a bell crank | made, not uploaded |
 | [MicroCAD 2.0 (DOS, 1992)](micro-cad/) | no, layout known | yes | yes | a rack for stove wood | made, not uploaded |
 | [EPANET 2.00.12 (Windows, 2008)](epanet-2/) | no, layout known | yes | yes | which water pipe to dig up | made, not uploaded |

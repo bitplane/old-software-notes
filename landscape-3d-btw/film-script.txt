@@ -1,0 +1,34 @@
+hook	We eat supper outside at six, and in July that spot is a griddle. I want a shade tree. But first I want to see its shadow hit the table.
+intro	This is Three D Landscape, from Books That Work, for Windows three point one, from nineteen ninety four.
+size	To begin, the size of the yard. Options, Landscape Size. Sixty feet deep. Eighty feet wide. And yes, make the grid match.
+lawn	Plants page, Lawn, and I drag it corner to corner. Everything else goes on top of it.
+house	House page. I drag the house out, about twenty six feet each way. The top of the sheet is north.
+door	A door and a window go on the west side. They won't stick anyplace but a wall.
+patio	The patio's on the Project page. I drag it out from that wall.
+table	The table and chairs are over under Other. They call it Furniture.
+sun	Now here's what graph paper won't do for you. Shadow Caster.
+date	The fifteenth of July. Six in the evening. Latitude thirty eight is near enough for us.
+bare	Look there. The house throws all its shade off east, where nobody sits. The table's out in the glare.
+pick	So, a tree. Plant Selector, and Find By Attributes, because I don't care about its name yet.
+attr	Type, tree. Usage, shade tree. Search.
+result	Every one comes with its size, soil, water and cold zones. I'll take the golden rain tree. Yellow flowers in summer, and it'll stand a dry spell.
+plant	That time of day the sun's in the west, a shade north. So that's the side it goes on.
+again	Shadow Caster again. Same day, same hour.
+hit	There it is. Right across the table. That's the spot.
+day	Over a Day walks the sun from morning to night, so you can see who gets the shade and when.
+day2	In the morning, every shadow falls off to the west. By noon there's hardly any.
+day3	And come supper, the tree's swung it clear around onto the table.
+young	But that's a grown tree. What the nursery will sell me is about four years old. So I open it up, say four, and Set Size From Age.
+small	Under six feet. A chicken couldn't get out of the sun under that.
+growth	Growth Over Time. Add twelve years, and update.
+grown	So that's the wait. It's only a look ahead, and Exit puts it back.
+back	For the picture I want the big one back. So, Set Size To Default.
+shrubs	Some shrubs under the south wall. Click a picture twice and it stays in my hand, and every click plants one.
+fence	A picket fence across the back. One drag, end to end.
+walk	And a walk off the patio, down to the road side.
+money	The Materials Estimator prices the whole job. Concrete, gravel, pickets, posts, right down to the nails.
+money2	The fence is what costs, near fourteen hundred dollars. And that's in nineteen ninety four money.
+view	Now Three D View. The arrows walk me around the place.
+view2	Come around to the south, and there's the walkway, the table, and the tree standing just west of them.
+save	Save it, and call it supper.
+end	Plant it this fall, and in twelve summers or so we'll eat in the shade. Till then, I'll wear a hat.
