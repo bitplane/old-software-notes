@@ -1,0 +1,25 @@
+intro|This is A Geo Cad, for the Amiga, from the year two thousand. That there is the lay of my land, stood up where you can see it.
+why|We've got no power line out here, and I've come by a wind charger. It wants the highest spot on the place, and wire back to the house ain't free.
+map|So here's how I got that picture. An empty map, four hundred meters across, three hundred down. The numbers start in the top left corner.
+settings|Settings, then Project, before I start. My hill won't get near two hundred, so Max Height comes down to sixty. That spreads the colors out. And I'll put down what it's for.
+addpoint|I walked the ground with a level and a long tape, and wrote down fifteen spots. So. Tools menu. Add, a Point.
+house|Click where the spot is. A window asks how high. Click the number box, clear it with Amiga, and X, type it in, hit Return, and shut the window. That's the house. Twenty meters.
+draw|The tool stays on, so I go right to the next one. Down in the draw it's only twelve. Up the other side, thirty six. Don't click the map for sport, or you'll own a point you didn't want.
+knob|And here's the knob. Fifty eight. That's my likely spot. A couple more close around it, so the program knows it's a real hill.
+north|Now the ground along the north side. It's the same every time. Click, type the height, Return, shut it.
+north_2|If I fat finger one, the Undo button takes off the last point I put down.
+south|Then the south side, falling off to the creek, clear down to eight.
+south_2|Fifteen spots ain't a lot for thirty acres. The more you give it, the less it has to make up.
+markers|A number don't say what it is. Add a Marker puts a cross where you click, and numbers it. I set a couple by the house, and a couple by the knob.
+save|Save before anything else. This thing never got past a beta, and its own maker says so. Project, Save. Give it a name, and Okay.
+interp|Now the work. Operations, Interpolation. For every little square it takes the five nearest spots, and the closer ones count for more.
+interp_2|On a plain Amiga that takes a spell. I went and fed the hens.
+chart|Theme Chart. I click the arrow down, so the lines come closer together. Then Okay.
+chart_2|Every dotted line stays the same height, all the way around. Where they crowd up, the ground is steep.
+colour|Same thing in color. Black is low, bright green is high. That dark patch is the draw, and the knob lights right up. Nothin' else on the place comes close.
+iso|Three D Preview, Isometric. Same ground, stood up where you can look at it sideways. Green is low ground, brown is the rise, and that white cap is the knob.
+area|Now the wire. Edit, Select area, and drag a box from the house clear over to the knob.
+profile|Operations, Topo Profile. I stretch it up and out, then Okay. There's the ground the wire has to cross. Out from the house, down through the draw, and up.
+sums|It rounds the top off some, so for heights I go by my own level. Two hundred and sixty meters across, and the climb adds a few more. Call it two hundred and seventy.
+sums_2|I'll buy three hundred, and good pipe for where it lies low in the draw. Water stands there.
+end|That'll do. The charger goes on the knob. Now all I got to do is dig.
