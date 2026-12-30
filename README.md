@@ -143,7 +143,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [Drafix 1.00 (Atari ST, 1988)](drafix-atari/) | no, layout known | yes | yes | not yet | not yet |
 | [Key CAD Complete 6.0 (DOS, 1993)](keycad/) | no, layout known | yes | yes | not yet | not yet |
 | [TerrainMap 2.0 (Windows 95, 1996)](terrainmap/) | no, layout known | yes | yes | a stock tank site on a knoll | made, not uploaded |
-| [FloorPlan Plus for Windows 2.0 (Windows 3.1, 1995)](floorplan-plus/) | no, layout known | yes | yes | not yet | not yet |
+| [FloorPlan Plus for Windows 2.0 (Windows 3.1, 1995)](floorplan-plus/) | no, layout known | yes | yes | a seed packing room | made, not uploaded |
 | [3D Landscape 1.0 (Windows 3.1, 1994)](landscape-3d-btw/) | no, layout known | yes | yes | not yet | not yet |
 | [Technobox CAD4 bhv Edition 4.1 (Windows 3.1, 1996)](technobox-cad4-win/) | no, layout known | yes | yes | not yet | not yet |
 | [MicroCAD 2.0 (DOS, 1992)](micro-cad/) | no, layout known | yes | yes | a rack for stove wood | made, not uploaded |
