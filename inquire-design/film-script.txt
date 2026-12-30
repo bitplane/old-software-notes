@@ -1,0 +1,71 @@
+Every line he says, in order. The first two are the cold open (tools/coldopen.py), the rest is in tools/take.py.
+
+The ice storm dropped a limb on my front gate, and broke the knob clean off of one post. The other post still has its knob, and it looks lopsided.
+
+I aim to turn a new one. Before I cut any wood, I want to see it whole, and know what size block each piece comes out of.
+
+This is Inquire Design, version two point oh five, for Windows, from nineteen ninety nine. It gives you plain solid shapes, and you stretch them and stack them together.
+
+It figures in meters till you tell it different. So the first stop is Preferences, and I set the unit to inches.
+
+This button brings in a ready-made shape.
+
+There's cones, cubes, cylinders, and a good many more. I'll start with a round ball, for the little button on the very top.
+
+It comes in thirty nine inches across, as big as a wash tub. I'll look at it square from the front.
+
+This button trades the viewing hand for the picking arrow. I click the ball, and it lights up red.
+
+Now Scale. Whatever I type is the new size, in inches. One point two, all three ways.
+
+The green arrow takes it.
+
+Now it's a marble. So I take the hand back and pull in close, till I've got room for sixteen inches of work.
+
+Every new shape lands in that same spot in the middle. So the small parts go first, and get moved out of the way. The big ball goes in last.
+
+Then Move. Five point three inches up.
+
+Properties is on the Edit menu. I give the piece a name and a color. Button, and yellow.
+
+The point under it is a cone. It comes in laying on its side, and off to the right of middle. I'll take care of both.
+
+Rotate, ninety degrees around the Z, and it stands up on end.
+
+Scale it, move it up under the button, and make it green.
+
+The neck is a cylinder, short and stout. Three inches across and not quite two high. Stand it up the same way, and set it down below the middle.
+
+A good knob wants a bead around its neck. There's a shape for that down at the bottom of the list. They call it a taurus.
+
+It comes in standing up like a wheel. Rotate, ninety degrees around the X, and it lays down flat.
+
+Scale it to go around the neck, move it down, and make it yellow.
+
+Under that goes a flat cap to shed the rain. That's a cube mashed down to a board, seven and a quarter inches square, and an inch and a half thick.
+
+Then the top of the old post, so I can see the knob sitting where it belongs. Another cube, five and a half square.
+
+Now the big ball can come in, and it doesn't cover up anything I still have to pick.
+
+Five and a half across, six high, and five and a half through. There she is.
+
+Here's the part I came for. I pick a piece, and down in the corner it tells me the size of the box it fits in.
+
+Five and a half, six, and five and a half. That's six inches sawed off the end of a six-by-six post, with nothing to trim.
+
+The cap is seven and a quarter square, by one and a half. That's a two-by-eight, right on the nose.
+
+And the point is not quite two and a half across. That comes out of the end of a four-by-four.
+
+I'd better save it. Project, then Save As, and a name.
+
+Saving shuffles the colors around a bit, here on the screen. No harm in it. They come right again when I change the view.
+
+Now for a look at the corner of it. Isometric, off of the Viewing menu.
+
+Button, point, ball, bead, neck, and cap. That's a picture I can carry out to the shop, and I know what wood to pull off of the rack.
+
+With the viewing hand I can tip it any way I like, and see it from all around.
+
+That little button I'll whittle out of something hard. It's always the first thing to get broke.
