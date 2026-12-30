@@ -1,0 +1,9 @@
+load turned.vsf
+menu 5 2
+fire
+fire
+tap right
+fire
+fire
+idle 65
+shot printer-802

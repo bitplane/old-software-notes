@@ -1,0 +1,16 @@
+# Start the 1541 program disk and cut past the loading screen.
+idle 4
+type LOAD"*",8
+ret
+idle 90
+type RUN
+ret
+idle 75
+scene title
+shot title
+still 6.9
+end
+idle 20
+patch
+tap right
+tap left

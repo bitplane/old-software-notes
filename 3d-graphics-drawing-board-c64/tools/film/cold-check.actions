@@ -1,0 +1,76 @@
+# Start a fresh emulator process with printer and plotter disconnected.
+idle 4
+type LOAD"*",8
+ret
+idle 90
+type RUN
+ret
+idle 95
+patch
+tap right
+tap left
+
+# Reopen the level model, then the turned one.
+menu 4 2
+fire
+fire
+w 1.2
+type WELL LEVEL
+ret
+idle 45
+shot level-cold-menu
+tap up+right
+ready
+w 0.6
+shot well-level-cold
+tap right
+menu 4 2
+fire
+fire
+w 1.2
+type YARD WELL
+ret
+idle 45
+shot yard-cold-menu
+tap up+right
+ready
+w 0.6
+shot yard-well-cold
+tap right
+
+# Clear the model, then reopen just the roof.
+menu 5 4
+fire
+fire
+ready
+menu 4 2
+fire
+tap right
+fire
+w 1.2
+type WELL ROOF
+ret
+idle 45
+shot roof-cold-menu
+tap up+right
+ready
+w 0.6
+shot well-roof-cold
+tap right
+
+# Load the view without any editable lines on the board.
+menu 5 4
+fire
+fire
+ready
+menu 4 5
+fire
+w 1.2
+type WELL VIEW
+ret
+idle 65
+shot picture-cold-menu
+tap up+right
+ready
+w 0.6
+shot well-view-cold

@@ -1,0 +1,61 @@
+scene prism-menu
+menu 1 3
+fire
+tap up 3
+shot eight-icon
+fire
+tool 1
+end
+scene curb-base
+goto 0 -53 0
+fire
+goto 32 -53 0
+fire
+end
+scene curb-top
+goto 0 -29 0
+fire
+ready
+shot curb
+end
+scene fix-curb
+tool 6
+ready
+shot curb-fixed
+tap right
+menu 1 1
+fire
+tool 1
+end
+scene post-feet
+goto -47 -53 -4
+fire
+end
+scene post-head
+goto -39 34 4
+fire
+ready
+tool 6
+ready
+shot post-one
+end
+scene copy-post
+tap right
+menu 3 1
+fire 0.8
+shot copy-choice
+fire
+ready
+shot copy-tool
+fire
+ready amber
+shot copy-cursor
+end
+scene post-spacing
+shift 86 0 0
+fire
+ready
+tool 6
+ready
+shot post-two
+end

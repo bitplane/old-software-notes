@@ -1,0 +1,42 @@
+# Restore the turned well from the take, with devices 4 and 6 connected.
+load turned.vsf
+menu 4 1
+fire
+tap right
+fire 1.0
+tap left 2
+shot roof-selection
+fire
+w 1.3
+type WELL ROOF
+ret
+idle 45
+shot roof-save
+menu 4 4
+fire
+w 1.3
+type WELL VIEW
+ret
+idle 65
+shot picture-save
+menu 4 3
+fire
+w 1.3
+type WELL
+ret
+idle 65
+shot koala-save
+menu 5 2
+fire
+fire
+fire
+fire
+idle 65
+shot printer
+menu 5 2
+fire
+tap right
+fire
+fire
+idle 65
+shot plotter

@@ -1,0 +1,28 @@
+title	This is Three D Graphics Drawing Board, for the Commodore sixty-four, from nineteen eighty-five.
+purpose	I need a roof over the yard well. The bucket has to come up between the posts, and the crank needs room out past them.
+prism-menu	The joystick runs this board. I move the white square to the upright cylinder. Fire lights up the number. I set it to eight, then take the pencil.
+curb-base	I put the center of the well fifty-three marks below zero. Fire sets the center. I go thirty-two marks to the right for the radius, and press again.
+curb-top	The pencil comes back to the center. I go up to minus twenty-nine and press fire. There is the stone curb, seen straight from the front.
+fix-curb	I take the exclamation mark to close that piece. Now the curb can stay put while I draw the timber. I go back to the board and pick the box.
+post-feet	The small numbers under the board are the pencil's position. Sideways is X, up and down is Y. A diagonal moves in Z, in or out of the screen.
+post-head	I mark the foot, then go up to the other corner. The two corners give me a square timber, eight marks each way. I close that piece too.
+copy-post	On the main board the cluster of cubes copies a piece. The post is the one I want. I take the copy, then fire on the four diamonds to move it.
+post-spacing	I take it eighty-six marks across. That leaves seventy-eight between the inside faces. There is room for the curb and a little daylight on either side.
+line-menu	The roof gets a line drawing. The bent stroke at the top is the line tool. Back at the pencil I can keep adding corners with fire.
+eaves-front	I start at one corner of the eaves and run right along the front. Then I push the stick on the diagonal for the short end. Watch Z change under the board.
+eaves-back	I come back along the far eave and close the rectangle. A second press of fire with the pencil still on the last point ends the line.
+left-gable	At this end I start at the eave, go up and in to the middle, then back down to the far side. There are the two rafters seen end on.
+right-gable	The other end is the same height and the same depth. I can read those numbers here even while both ends look like one on the screen.
+ridge	The ridge joins the two high points. I keep the height at sixty-eight and the depth at zero. Only X changes as I go across.
+left-tie	I put a tie between the feet of the rafters. The depth runs from minus thirty-two to plus thirty-two, all at eave height.
+right-tie	The same tie goes across the other end. I press fire twice at the end of each piece so it won't follow me to the next one.
+beam	A beam under the ridge joins the middles of the two ties. That gives the posts something solid to bear against. I fix the roof as one piece.
+axle	The shaft runs from one post through the other. A short turn down and out beyond the right post gives the handle someplace to go.
+rope	I drop a line from the middle of the shaft. That is where the rope comes down. A little eight-sided prism will stand for the bucket.
+bucket	The wide prism was the stone curb. This one is only eight marks from its center to the edge. I set its bottom, its radius and its top the same way.
+level-save	I'll save this while the posts are upright. The arrow into the disk saves coordinates. I choose all, and call this file Well Level.
+turn	I pick the curved arrow on the second row. I keep five degrees per push. First I turn the well sideways. Then I tip it just enough to see into the curb.
+turned	The ridge, both posts and the back of the curb stand apart now. The bucket hangs between the posts, and the handle is outside the timber.
+view-save	Turning the drawing changes its coordinates. I give the turned copy its own name, Yard Well. The upright one is still on the disk.
+reopen	I clear the board and go to the arrow coming out of the disk. I take all and fetch Yard Well. The points and lines come back with it.
+finish	There it is again. I can see where the rope drops and which side gets the handle. That's enough to lay the two timbers out on the ground.
