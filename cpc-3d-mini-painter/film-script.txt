@@ -1,0 +1,47 @@
+Our preacher runs long. The committee took a vote, and now I'm to get a big sand glass made for the pulpit. The glass blower wants to see the shape first.
+
+This is Three D Mini Painter, by Volker Nordhoff, for the Amstrad C P C, from nineteen eighty-eight. It came printed in a magazine, and you typed it in yourself. To start it you type run, then a quote mark, then three d paint.
+
+It talks German. Top line says make a body, meaning a solid thing. Under that, load one, save one, save a picture of the screen, and change the screen mode. You press the number.
+
+One. Now it wants the shape, looking down on it. Three corners, four, and on up to round. Round is handsome, but it takes all afternoon. Eight corners will do, and that's number six.
+
+Here's the notion. You don't draw the whole glass. You draw one side of it, and the machine carries that round a post. The post stands just left of this box. Cursor keys move that little speck, and the space bar puts down a point.
+
+There's no ruler and no numbers, so you go by eye. I'm starting with the bottom board. Way out here.
+
+Up a little, and a hair farther out. That bevel is a trick. This thing only draws a ring where the outline turns.
+
+Then straight back in, to where the glass sits on the board.
+
+Now up the round side of the bottom half. Out and up. Widest right about here.
+
+Then she draws in. In, and in, and in some more.
+
+That's the neck, where the sand runs through. Don't pinch it plum shut, or the sermon never ends.
+
+Above the neck it's the same thing upside down, so out she goes.
+
+Widest again, and start back in.
+
+Top of the glass. Out to the edge of the top board, and up one bevel. Seventeen points, and the count's right there on the left.
+
+No rubber and no undo, so look it over. Then press the Copy key.
+
+First the bottom ring. Then it climbs, eight edges at a time, and drops in a ring every place I turned the outline. It's in no great hurry, being BASIC, but you can watch it think. I've had hired men that was slower.
+
+There she is. Anybody would know that for a sand glass. Both halves the same, a neck between, and a board top and bottom.
+
+When it says copy up in the corner, press Copy again, and you're back at the menu.
+
+Three saves it. I'll call it sand glass, leaving off the last s, because eight letters is all you get.
+
+Four saves the screen itself, as a picture, under the same name. Handy for showing round.
+
+To be sure it took, I'll quit, which is Escape twice, and start the program fresh.
+
+Two loads. There's mine in the list, along with the bottle and the teddy bear that came with it.
+
+All it saved was the points, so it draws the whole thing over from those.
+
+Glass blower gets his picture, and the preacher gets twenty minutes. By the sand.
