@@ -1,0 +1,30 @@
+01|This here is First CADD, from Generic Software, for the Atari S T, from nineteen eighty five. And that there is my porch rail.
+02|The old one's rotted through. I want seven new flat balusters, sawed out of one by six, and no grandbaby's head gettin' between 'em.
+03|Up top it tells me where my cross is. Down at the bottom it says what it wants. And over on the right side is the menu.
+04|First the sheet. L I means limits, not line. It asks the height first, so forty, and then the width, sixty inches. Z L shows me all of it.
+05|G S sets the grid at half an inch, and S G makes my cross snap to it. Now I can trust the mouse. It shows me where I am up top, in inches.
+06|Commands are two letters, or you pick 'em off the side with the right button. Draw. Rectangle.
+07|Two corners makes a post. Three and a half wide and thirty six tall. Then the other post, over yonder. R E again, and two more corners.
+08|Bottom rail sits three inches off the floor. Top rail goes up at thirty two. Same thing, two corners apiece. They run post to post, so I click right on the inside edges, and the grid holds me to it.
+09|Now one baluster. When it ain't askin' for anything, a left click puts the pen down, and it draws from click to click. That's the foot. Right button lifts it.
+10|The shape is the part I care about. Curve. I set down the points, and it runs a smooth line through every one of 'em. P U says I'm done. In for the neck, out for the belly, in again for the waist, and back out at the top.
+11|Square off the top, same as the foot, so there's somethin' to nail to.
+12|Other side, same points, turned around. There ain't a mirror button, so I count inches. The middle's at twelve, so whatever went two and a half to the left goes two and a half to the right.
+13|A two inch auger hole in the belly. Circle. Middle first, then the edge.
+14|And a diamond up top. Regular polygon, four sides. That's a few minutes with a coping saw.
+15|Now here's what this program is good at. Back to the root, components, create. I draw a window around that one baluster, and it turns into a part.
+16|I'll call it splat. And I'll pick it up by the middle of its foot.
+17|Place. It wants the name, then the spot. Six inches over. And there's the second one, holes and all.
+18|Then the same again, five more times. C P, the name, and the spot. It's a little typin', but every one lands right on its six inch center, and I never have to draw that curve again. My daddy traced his off an old one with a carpenter's pencil. Took him all Saturday, and no two of 'em matched.
+19|Seven of 'em on six inch centers, and I only drew one.
+20|Now the worry. Z W to get up close, on the skinny part. Two corners of a window, and it fills the screen.
+21|Measure, distance. From one baluster across to the next. Three inches.
+22|The rule is that a four inch ball mustn't pass. So I'll draw me a four inch ball and try it.
+23|It runs into wood on both sides. It ain't goin' through, and neither is a little head.
+24|L L takes off the last thing drawn, and Z L backs me out.
+25|Letters an inch and a half tall. Then a note up top, so I know what this is come next spring. Seven splats on six inch centers. It builds every letter out of little lines, so I don't rush it.
+26|And another along the bottom, with the sizes to saw by. Twenty six long, five wide, and three inches at the waist.
+27|C V saves the splat all by itself. Next rail that rots, I just load it.
+28|S D saves the drawing. S A writes it out again as plain text, where a fella can read it.
+29|D M puts the menu away. There she is. Two posts, two rails, and seven balusters.
+30|I'll trace one on a board and saw the rest to match. Porch ought to be fit to lean on by Sunday.
