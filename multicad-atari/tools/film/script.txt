@@ -1,0 +1,37 @@
+i1|This here's the new checkerboard for the feed store. The old one got set down on a hot stove.
+i2|I drew it in Multi CAD, one point thirty, on the Atari S T, from nineteen ninety five.
+i3|Jim Taylor wrote it. Here's how it goes, from a clean sheet.
+s1|First, the paper. In the Tools menu is Set Up Drawing. I take the size called A, two, and lay it on its side.
+a1|Alt and W shows me the whole thing.
+f1|Next, the frame. In the attributes box I pick a slanted stripe. That'll pass for wood trim.
+f2|The pencil opens up the shapes, and I take the box. Fourteen inches square, and I type right where it goes.
+f3|Then a white box, twelve inches, in the middle. It covers up what's under it.
+q1|Now the dark squares. A gray fill, an inch and a half apiece.
+q2|I ain't drawin' thirty two of 'em. I ask for four across and four up, three inches apart.
+q3|Sixteen at a lick. Same again, moved over one and up one.
+q4|And there's a dark square at each player's left hand. Get that wrong, and some fella will tell you about it.
+g1|I want the checkers to land true. In Units I make the grid a quarter inch,
+g2|then the magnet turns snap on. Says so, up top.
+c1|Now a checker. I make just one, off to the side. A white round, and a smaller one inside it for the ridge.
+c2|To pick it up, F one, and drag a box around it, a square's worth. F three copies it.
+c3|F four is paste. I take the Mouse button, and click the top left corner of a square.
+c4|Same as settin' up the real board. Three rows, on the dark ones.
+c5|Right button says I'm done.
+d1|The other side needs a black one. There's a shortcut key for the fills, so I skip the trip to the menu.
+d2|A solid round, a white one on it, and a solid one on that. That leaves a white ridge.
+d3|Box it and copy it, same as before.
+d4|This side I paste by the numbers. Four across, two rows, then the row between.
+t1|A board at a feed store wants a name. The text box has its own letterin', in any size I please.
+t2|Same box again for the second word. I leave the Serial space empty, or it tags junk on the end.
+t3|And under that, the size of the squares, for whoever does the paintin'.
+m1|Last, some measurements. In Dim setup I turn Measure on, or all I get is arrows with no numbers.
+m2|Click one corner, click the other, then click where I want the line.
+m3|Fourteen inches over all. Twelve of play. And inch and a half squares.
+sv1|Save as, and I call it checkers. This free copy quits at five thousand bytes, and I'm a bit past half.
+sv2|I clear it off, load it back, and there she is.
+e1|Now all that's left is paint. Red and black, and they can quit playin' on the burnt one.
+c1x|The big round is an inch across, so there's room to spare in an inch and a half square.
+d2x|Every one of 'em is just a fill and a circle, typed in by its middle.
+t1x|Vector letters, nine tenths of an inch high, and I tell it where to start.
+m2x|Same three clicks for the next one.
+sv2x|It takes a spell, while it puts every last piece where it was.
