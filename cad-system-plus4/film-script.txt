@@ -1,0 +1,40 @@
+a1|That's a picnic table. I had it drawn before I cut the first board.|.5
+a2|This is CAD System C plus four, for the Commodore Plus four. It talks Hungarian. It don't say what year it was made, but the machine came out in nineteen eighty four.|.5
+a3|The old table threw my uncle. He sat down by himself on one side, and up it came after him, beans and all.|.6
+a4|So this one I'm going to look at from the end, before I build it.|.6
+b1|Here's the menu. Nowhere on it can you put in a point. You quit the program, and write your points right into it.|.4
+b2|Last one down. That's quit.|.6
+c1|Every corner is three numbers. How far along the table. How far back from where I stand. And how far up off the ground. All inches.|.5
+c2|First corner of the top. Nothing along, fourteen back, twenty nine up.|.3
+c3|Seventy two along, same back, same height. Two more like that, and the top's done.|.4
+c4|Two seats, seventeen inches up. One runs from nothing to ten back, the other from forty eight to fifty eight.|.4
+c5|Now one end. A foot, three back and on the ground. Two places up under the top. The other foot. Then both tips of the board the seats rest on.|.3
+c6|The other end is the same, only sixty along instead of twelve.|.3
+c7|Then the two cracks between the top boards. Nine nine nine says that's all the corners.|.5
+d1|The program numbers the corners in the order I typed them. Now I say which ones to join. One, two, three, four, and back to one. A zero lifts the pencil.|.3
+d2|Same for the seats, then the legs, and the cracks.|.4
+d3|Thirteen to eighteen is the near end. Nineteen on up is the far one.|.3
+e1|Run it. It wants to know where I'm standing, and what I'm looking at. Three numbers apiece, same as a corner.|.4
+e1b|I stand off to the right, well out front, and higher than the table.|.4
+e2|Now it reads in the points.|.3
+e2c|Then the edges, and draw.|.3
+p1|The word down at the bottom means patience.|.4
+p2|It swings every corner around to face me, then shrinks the far ones. You could figure that by hand. I wouldn't care to.|.4
+e3|And there she sits. A top, two seats, and legs that splay.|2.6
+s1|I'll save that. It keeps the corners and the joins on the disk, with a name on them.|.5
+s2|I'll call it picnic. That drive takes its time.|.4
+f1|Now I walk around to the end of it. I stand a long way off, and no higher than the middle of the table.|.5
+f1b|From that far off, one end stands square behind the other, and the slant goes out of it.|.4
+f1c|I moved, so it has to work every corner over. It don't care what side you come at a thing from.|.4
+f2|Look at the feet. They come out past the middle of the seat. A man can sit there all day.|2.2
+g1|The old one's legs went straight down. So I quit again and walk the feet in under the top. That three becomes a twenty, and the far one thirty eight.|.3
+g1b|The other end gets the same.|.3
+g2|Run it, and stand in the same spot.|.3
+g2b|Running it again forgets where I was, so I type that again.|.3
+g2c|Same table, same end. Nothing changed but the feet.|.4
+g2d|If I'm right about that old table, it'll show here. I'd bet the potato salad on it.|.4
+g3|There's your trouble. The whole seat hangs out past the foot. Sit on that alone, and over she goes.|2.5
+h1|I didn't save that one. I load the good table back, and stand where I stood the first time.|.4
+h1b|Loading don't bring back the place I stood, either.|.4
+h1c|Three numbers for me, three for the table, and it figures the rest.|.4
+h2|Six foot long, and the feet well out. Uncle can sit where he pleases.|4.0
