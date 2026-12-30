@@ -1,0 +1,37 @@
+01a | There was a ferry at the foot of this road before there was a bridge. Nothing's left to show for it. So we're putting up a marker.
+01b | A stone on a brick pier, with an iron plate that a person in a wheelchair can read. I'll draw it before I mix any mortar.
+01c | This is CAD project, release one point three, for the Atari S T, from nineteen eighty-eight. It's German, and it hasn't got a menu. Every tool is a button around the edge.
+01d | I press Return, and the first thing it wants to know about is the paper.
+02a | The paper can stand up, or lie on its side. I want it sideways.
+02b | Then the unit of measure. It's set for millimeters, but it'll take inches, which is neighborly of it.
+02c | The last line is the scale. One to twelve. An inch on the paper is a foot out by the road.
+03a | It won't let you draw until there's a file to draw in. C is the drive. I'll call it Ferry.
+03b | This button means open. It says I'm starting a new file by that name. I am.
+03c | In the bottom row there's a button for the normal view. That puts me up close, at the top left corner of the sheet.
+04a | Brick first. Right click on the pattern button, and there's a whole sample book. Wood, stone, gravel, and two sizes of brick. I'll take the big one.
+04b | The rectangle is the button that looks like a diamond. The left mouse button drags one out by hand. The right one asks for numbers.
+04c | The first two numbers are where it starts. Eighteen inches across, and twenty down. It counts down from the top of the sheet, same as a plumb line.
+04d | The next two are the opposite corner. Thirty-four across, and sixty down. That's a pier sixteen inches wide and forty high.
+04e | In real brick that's fifteen courses, with the mortar. And I didn't have to draw a one of them.
+04f | I want to see it from the front, too. The pier is square, so it's the same numbers over again, forty-four inches farther along.
+05a | Next is a concrete cap to keep the rain out. I let go of the pier, and go back to the sample book. Speckles look like concrete to me.
+05b | It's two inches thick, and it hangs over the brick an inch on each side. That way the rain drips off the edge and stays out of the mortar.
+05c | And the same for the front. Typing takes longer than pulling it out by hand, but what you type comes out the size you asked for.
+07a | Now the stone itself. I let go again, and pick the plain white square, first one in the book.
+07b | From the side it's four inches thick and fourteen high, and it sits on the middle of the cap.
+07c | One line, dragged by hand, shows where the round top begins.
+08a | From the front it's a foot wide. The bottom half is one more rectangle, typed the same way.
+08b | The top is half a circle. Right click on the circle button, and it asks for the center, and then how far it is across.
+08c | Then the angles where it starts and stops. From zero to a hundred and eighty gives me the upper half and leaves the rest.
+09a | The plate is iron, painted black, so I go back to the book for the black square.
+09b | I'll drag the plate out by eye, about ten inches by five. From the side it's just an edge.
+09c | Two bolts hold it on, and from the side you can see their heads.
+10a | Then some dirt to stand it on. I let go, and go back to the sample book once more. There's a pattern in there that'll pass for earth, and one long box of it does for both views.
+10b | Here's the number that matters. A body in a wheelchair has their eyes about four feet off the ground, so the plate wants to be right about there. I turn on the arrowheads, and draw a line from the ground up to the middle of the plate.
+10c | The text button is on the right. Click where the words go, and type.
+10d | Forty-six inches. A body sitting down can look straight at that, and a body standing only has to nod.
+10e | I'll put a name on it, and the scale, so nobody builds it off the paper, the size of a salt shaker.
+11a | All that lettering wiped the rest off the glass, but it's still there. The button with the brush draws the whole screen fresh.
+11b | Save is over on the left. It asks if I really want to. Yah, I do.
+12a | So there it is, from the side and from the front. The bricklayer gets the size of the pier, and the stone cutter gets the stone.
+12b | The river still comes up every spring. It can try its luck with fifteen courses of brick.
