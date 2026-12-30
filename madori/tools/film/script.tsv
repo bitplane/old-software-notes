@@ -1,0 +1,53 @@
+hook	Ma's knees are done with the stairs. So we're putting up a little house out back for her, all on one floor.
+intro	This is Madori Windows, for Japanese Windows three point one, from nineteen ninety seven. Madori means how a house is laid out.
+purpose	Before anybody pours a footing, she wants to see where the rooms go. That's just what this is for.
+menus	It's all in Japanese. Along the top: File, Edit, Place a part, Settings, Help, and Quit.
+toolbar	Under that, new, open, save, copy, cut, undo and print. The green one on the end brings out the parts. I'll wear that one out.
+catalog	Here's the catalog. Entrance, Japanese room, Western room, hallway. Stairs, windows and doors, storage, toilet, kitchen, bath.
+washitsu	A Japanese room has straw mats on the floor, and they size it by the mat. Ma gets six mats.
+rotate	These arrows turn it around. Hers goes the long way across.
+label	The box at the bottom is the label. It's got the room's name in it. I'll type my own over that.
+decide	This button says, that's the one. Now the room rides on the pointer by its top left corner.
+place	Click, and it's down. The box in the corner counts six mats. That's about a hundred and five square feet.
+hall1	Next, the hallway. Two lengths of it, end to end, along the north side of her room.
+hall2	The pieces settle onto a grid of their own, so they butt up square without any fussing.
+toilet	Toilet. I'll set it down at this end, for now.
+movepick	No. That's a long walk at two in the morning. One click picks it back up.
+moveset	And there it goes, right across the hall from her room.
+bath	Bath and washroom come as one piece, with the tub and the basin already in it.
+kitchen	A three mat kitchen, sink and stove drawn in. That's all the cook she needs.
+closet	Storage. A closet goes in the corner, for quilts and the winter coats.
+sitting	A little Western room, four and a half mats, wood floor, for a den. A chair and some company.
+entry	Then the entrance. That's the spot inside the front door where you leave your boots.
+shoes	A half closet above it, to put the boots in.
+door	A door is trickier. Click on a room, and you pick the room up. So I move her room aside first, hang the door, and put the room back under it.
+bay	On the east wall, a bay window. She'll want to see who's coming up the road.
+windows	A plain window for the den, and another one for the cook.
+terrace	And a bit of terrace outside her window, to shell beans on.
+photo	It even has snapshots. Here's a Western bedroom, in case Ma gets ideas.
+unphoto	That was just for looking. Pick it up, right click, and it is gone again.
+hide	Under Settings, I can hide the labels and look at the bare plan.
+units	The floor total counts in mats, or in squares of two mats, or in square meters.
+ken	It figures the long side of a mat at one point eight meters. You can change that. I won't.
+show	Labels back on, and I'll leave the count in square meters for the county.
+save	Now save it. It only writes its own kind of file. I'll call this one Ma, and add a note.
+notice	This here is the shareware notice. Two weeks to try it, then a thousand yen. Close.
+new	Just to make sure, I'll clear the table.
+open	Then open it back up. There's my file, and the note shows under it.
+end	Kitchen, bath, a place to sleep and a place to sit, and not one stair. I'll go get Ma.
+hall1_2	Hallway pieces come short, middling and long. I'm taking the long ones.
+hall1_3	The list remembers where I was, so the second one goes quicker.
+toilet_2	There's just the one kind, Western style, which suits her fine.
+bath_2	I typed Tub on it. A short word fits better on a small room.
+kitchen_2	I took the label off this one. Anybody can see it's a kitchen.
+closet_2	This one is as long as a mat. They've got walk-in ones too, if a person owns that much.
+entry_2	It comes already tiled, door and all. The arrows say which way it faces.
+shoes_2	It's a small piece, but she'd miss it if it wasn't there.
+door_2	The help file gives that trick for closets. It works for a door just as well.
+bay_2	The glass sticks out past the wall, so there's room for her plants.
+windows_2	Windows come a mat long, or half that. The arrows turn the glass to suit the wall.
+windows_3	Set just outside a wall, the glass lands right on the line.
+terrace_2	The list calls it a terrace. We don't talk that way.
+photo_2	They're plain picture files. The help says you can swap in your own.
+save_2	The note goes into the file, right along with the plan.
+open_2	Up pops the shareware notice again. Close it, pick the name, and OK.
