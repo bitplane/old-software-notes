@@ -1,0 +1,31 @@
+L01	That there is one tooth of a hay rake, lifting. Straight up out of the hay first, then back and over.
+L02	My old rake swings its teeth up in a plain curve, and they drag the hay along with them. I want them to lift clean and leave the pile where it lies.
+L03	This program is called Watt, from Heron Technologies, for Windows, from the year two thousand. You draw the path you want a point to take, and it hunts up a linkage that'll do it.
+L04	What you're looking at is a four bar linkage. Four stiff pieces, pinned in a ring. The first one is the frame. It never moves, and it holds these two pins.
+L05	This arm is the lever, the one you pull. This long one just follows along, swinging on its own pin.
+L06	And the piece that joins them is called the cup-ler. Our tooth tip is one far corner of it.
+L07	Pull the lever, and watch that corner. Every spot on the cup-ler draws a shape of its own. Finding the right one is the hard part, so let's start from nothing.
+L08	First it tells me the demo ran out in the year two thousand. I answer no, and it goes right on. Same for the two boxes behind it.
+L09	There's the empty sheet. Millimeters, with zero in the middle. I'll fill the screen and shut the graphs, to get more room.
+L10	This button sets points on a path. I hold the shift key, and click them in the order I want the tooth to go.
+L11	Starting on the ground, then straight up, out of the hay.
+L12	Now it leans back as it climbs.
+L13	Over the top, and level out at the back.
+L14	Double click a point and you can type its place to a hair. The whole stroke runs three hundred millimeters high, and about four hundred back.
+L15	Next, the frame. The two fixed pins have to bolt on up high, clear of the hay. So I drag a box where they're allowed to go.
+L16	The button with the schoolboy's cap starts the hunt.
+L17	It tries one linkage after another and saves the ones that come close. The bar at the bottom says how long is left.
+L17b	You could not do this with a pencil. Every guess is four lengths, two pin places and a corner, and each one has to be swung through to see what it draws. I've done it with cardboard strips. It takes all evening, and you lose the tacks.
+L18	It puts the smallest total on top, and small is good. I pick the top one. There's my rake.
+L19	Green is what I asked for. Blue is where the tip really goes. Close, but it wanders some.
+L20	The exclamation mark leans on it some more. Press it, and the program nudges the lengths till blue lies closer to green.
+L21	Now the sizes. Frame pins, one seventy six apart. Lever, two fifty nine. The long arm, five eighty eight. And the cup-ler is two fifty seven, by four seventy three, by three eighty six.
+L22	This demo can't save or print a thing. Ask it, and it says so. So those numbers go on the back of a feed sack, with a pencil.
+L23	It draws graphs, too. This one is how far the tip strays from my line, all along the stroke. The worst of it is about twenty five millimeters. That's an inch. Hay won't care.
+L24	Transmission angle. That's how squarely one piece pushes on the next. At the start it's only five degrees, so it'll be stiff getting going. I'd want a long handle on that lever.
+L25	And this one says how far the lever swings for the whole stroke. About a hundred and forty seven degrees. That's a long pull, but it can be done.
+L26	The clock button sets how the lever moves. Steady speed, speeding up, or a gentle start and stop. I'll leave it steady.
+L27	Under options, you can put a limit on link length, or ask for a better pushing angle, and hunt again. I'd try ten degrees next time, and see what it costs me.
+L28	Here it is once more, on slow. The tip comes up out of the hay, rides back over the top, and ends up level. Mind the back corner. It starts an inch and a half under the tip, and this program don't know about dirt. I'll see to that before I cut any iron.
+L29	Straight up, back, and over. Pull the lever, then push it home, and the tooth goes back the way it came.
+L30	Four pieces and four pins. I'll go hunt up some iron.
