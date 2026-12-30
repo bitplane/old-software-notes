@@ -1,0 +1,57 @@
+01a | The head gate on our irrigation ditch has lost its hand wheel. Frost cracked it, and the pieces went down the ditch.
+01b | A neighbor has a cutting torch and a scrap of half inch plate. Bring me a drawing, he says, and I'll burn you a new one.
+02a | This is Campus Draft, for the Atari S T, from nineteen eighty-eight. It talks German. I don't. But the buttons have pictures on 'em.
+02b | The file menu's called Dah-tie. New drawing is the top line.
+02c | I'll call it head gate. The big sheet is already picked. O K.
+03a | First thing, I move zero. It's the button with the little corner on it.
+03b | A hundred and fifty over, a hundred and forty-eight up. From here on, every number is measured from the middle of the wheel.
+04a | Now the circle button. The center's at zero.
+04b | And a hundred twenty-five out to the edge. That's a wheel two hundred fifty millimeters across. About ten inches, same as the old one.
+05a | There's five windows between the spokes. I only aim to draw one.
+05b | Line button. This is one side of the top spoke, eleven left of center. It starts down at the hub.
+05c | Then how far to go from there. Straight up to the rim.
+06a | The other side of the window is the same line, leaned over. So I'll mirror it.
+06b | A mirror needs a line to stand on. I'll make that one dot and dash, so I don't mistake it for iron.
+06c | From the center, out through the middle of the window. Then back to a solid line.
+06d | Mirror button. Box what you want copied, one corner, then the other.
+06e | Now point at the mirror line. There's the other side, and I didn't figure a thing.
+06f | The dotted one has done its job. The eraser with a line under it takes it off.
+07a | Now to close it up. First I turn on snap, the cross hair button. A click near the end of a line lands square on it.
+07b | Arc button. It runs backwards from the clock. Center at zero, then the top of one side, and the top of the other.
+07c | Same again, down at the hub.
+08a | There's one window. Here's the part I like.
+08b | Rotate button. Box the window.
+08c | Turn it about the center. Four copies, seventy-two degrees apart.
+08d | Well, now. That's a wheel.
+09a | The stem on that gate is square, so it gets a square hole. Ten each way from center.
+09b | Let me get up close and see if it all meets. The zoom button takes two corners.
+09c | Good enough for a torch. The blank page button backs me out.
+10a | Right now it's all just lines. A man with a torch wants to know what's iron and what's air.
+10b | So we hatch it. That's the Schraffur menu. Angle, forty-five.
+10c | Lines six and a half millimeters apart.
+10d | It works from a copy of the outline. Copy, and box the whole wheel.
+10e | Then the line that says, go ahead.
+10f | It fills the iron and leaves the holes be. Five windows and the square one. I never told it which was which.
+10g | The star button draws it over clean.
+11a | Before any numbers, I make the letters bigger. Eight millimeters.
+11b | This one dimensions a whole circle. Pick the rim, then a spot outside it.
+11c | It offers what it measured. Two hundred fifty even. Return takes it.
+11d | That little bow tie is the number. From back here it's too small to draw.
+11e | So zoom in on it. There you are. Two fifty.
+12a | Now the words. The name goes on top, with a line under it.
+12a+ | It takes the letters up on the top line, and sets 'em down where I clicked.
+12b | Half inch plate. That's twelve millimeters, near enough.
+12c | Five spokes, twenty-two wide.
+12c+ | And the hole in the middle, twenty square.
+12d | And what to do about the white parts, in case he gets to wondering.
+12d+ | Then I'll draw the whole thing over and have a look.
+13a | Save it. File menu, and the line that means save as. The name's already there.
+13b | The line under that writes a plot file. I'll take one of those too.
+14a | The drawing program don't print. That's a job for its partner, Campus Output.
+14b | Put the plot file on the first line.
+14c | Then the button that looks like a screen, and tell it which screen driver.
+14d | And press it once more.
+14d+ | It lays it down a piece at a time.
+15a | There's the sheet the way a plotter would draw it. Nothing on it I didn't put there.
+15b | A torch leaves inside corners a little round. That suits me fine. Sharp ones are where cracks get started.
+15c | I'll carry this down the road in the morning, and we'll have water on the beans by planting time.
