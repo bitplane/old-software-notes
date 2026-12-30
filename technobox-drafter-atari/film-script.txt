@@ -1,0 +1,30 @@
+01 | Butchering's Saturday, and the coarse plate in the meat chopper is cracked clean across. The machine shop says bring a drawing. So I'm makin' one.
+02 | This is Technobox Drafter light, two point oh, for the Atari S T, from nineteen ninety. It's German, so I'll tell you what the words say as we go.
+03 | Datei is file. Noy is new. I'll call it Shy-buh, that's a disc. A five paper, laid sideways, drawn full size.
+04 | Now the face of it. Center lines first. Under Lin-ee-uh, which is line, I want strich poonkt.
+05 | Shtreck-uh is a straight line. You can point with the mouse, but I'd ruther type it. Start here, then go eighty to the right. Same again, goin' up.
+06 | Now the rim. This one's an arc, goin' left. Middle, where it starts, where it stops. Plate's seventy across, so thirty five out. I stop it just short, and that leaves a gap for the notch.
+07 | Same tool for the hole in the middle. Ten across. Start and stop at the same spot, and it goes plumb around.
+08 | Dash and dot again, for the two rings the holes ride on. Sixteen out, and twenty seven out.
+09 | Solid line now. Foll-krice, full circle. It asks how far out. Four. There's one eight millimeter hole, at the top.
+10 | Ro-teer-en. Turn it around. I box in that one hole, show it the middle, and ask for five more, sixty degrees apart.
+11 | There's six. I didn't have to figure where a one of 'em went.
+12 | One hole on the outside ring. It remembers the four, so I just say where.
+13 | Eleven more, thirty degrees apart.
+14 | Now that looks like somethin' you'd push pork through.
+15 | Polygon is a chain of lines. Three in, five down, three out. A pin in the chopper sits in that notch, so the plate can't spin.
+16 | Start with how it looks sawed in half, on a slant where the saw misses the little holes. Reckt-eck, rectangle. One piece above the middle hole, one below.
+17 | Shraff-oor is hatching. I set the lines two millimeters apart. Then copy the outlines, inside a box.
+18 | And hatch 'em. That says solid steel to any man in a shop.
+19 | Both faces run on past the hole, so those lines go in last, and a center line.
+20 | Mahss means measure, and here's the tools for it. I click the thing, then click where I want the number. It does the figurin'. Six thick.
+21 | Thirty from the middle hole out to the edge. And an arrow for the middle hole, ten across.
+22 | Eight across. But that only says one hole. Mo-dee means change it, so I change what it says.
+23 | Eighteen of 'em, eight apiece.
+24 | Same arrow for the two rings. Thirty two, and fifty four.
+25 | And the notch. Five wide. It is three deep, and I will tell the man that myself.
+26 | A name on it. Small letters only show as a stroke until you get up close.
+27 | Zish-ern. Save. It asks do I want to write over it, since it made the file when we started. Yah. Yes.
+28 | Plot file makes the one for the printer.
+29 | Let's get up close. First button, box what you want bigger.
+30 | Eighteen holes, and I only drew two of them. Back to the whole sheet. Shop opens at seven, and the hog won't wait.

@@ -1,0 +1,3 @@
+#!/bin/bash
+# go CMD... - run hand.py (or PROG=film.py) in the box; OLDCAD is the workshop root
+exec "${OLDCAD:?}"/tools/box timeout ${TMO:-3000} python3 -B "$(dirname "$(readlink -f "$0")")/${PROG:-hand.py}" "$@"
