@@ -5,7 +5,7 @@ import sys, struct
 
 def xy(lo, hi, ylo):
     "x = 10 bits, y = 10 bits, the top two of each packed in the x high byte"
-    return lo | (hi & 3) << 8, ylo | (hi >> 2 & 3) << 8
+    return lo | (hi >> 2 & 3) << 8, ylo | (hi & 3) << 8
 
 def text(b):   # C64 screen codes
     return ''.join(chr(64 + c) if 1 <= c <= 26 else chr(c) if 32 <= c < 64 else '\\x%02x' % c for c in b)

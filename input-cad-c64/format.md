@@ -18,7 +18,7 @@ Reader: `tools/inputcad.py`. All from files made in the program (patched V4/1, V
 | end | ASCII `FROSCH@@@` (9 bytes) |
 
 **Coordinates** are 10 bits (sheet 1024 x 1024, origin top left, y down): `x lo, hi, y lo`, where `hi`
-bits 0-1 are x bits 8-9, bits 2-3 are y bits 8-9, and the top four bits are attributes.
+bits 0-1 are y bits 8-9, bits 2-3 are x bits 8-9 (proved by lines of `testdata/coffee-line.g`, where only x or only y passes 255), and the top four bits are attributes.
 
 - **Line**, 6 bytes: point 1 (3), point 2 (3). Attributes in point 1's `hi`: bit 4 thick, bits 5-7 line type 0-7.
   A rectangle is four lines.
