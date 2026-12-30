@@ -206,7 +206,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [myHouse 9 demo (Windows, 2008)](myhouse/) | no, layout known | no | yes | not yet | not yet |
 | [ProCAD+ 1.08 evaluation copy (RISC OS)](procad-plus/) | no, layout known | no | yes | not yet | not yet |
 | [Richpeace Garment CAD 8.0 (Windows, 2017)](richpeace-garment-cad/) | no, layout known | yes | yes | a canvas tool roll | made, not uploaded |
-| [Sierra LandDesigner 3D 7.0 (Windows, 2000)](sierra-landdesigner/) | no, layout known | yes | yes | not yet | not yet |
+| [Sierra LandDesigner 3D 7.0 (Windows, 2000)](sierra-landdesigner/) | no, layout known | yes | yes | a nursery yard | made, not uploaded |
 | [Technobox Drafter light 2.0 (Atari ST, 1990)](technobox-drafter-atari/) | no, layout known | yes | yes | a meat chopper plate | made, not uploaded |
 | [CoCreate OneSpace Drafting (ME10) 11.00 (Windows, 2002)](cocreate-drafting/) | no, layout known | yes | yes | not yet | not yet |
 | [Imagine 4.0 (Amiga, 1995)](imagine-amiga/) | no, layout known | yes | yes | not yet | not yet |
