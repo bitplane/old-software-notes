@@ -1,0 +1,47 @@
+# id|line|gap after, seconds
+a1|That there's a privy, front on, moon and all.|.8
+a2|This is Home Designer two point four, for the Commodore one twenty eight, from nineteen eighty seven. James R. Kendall wrote it.|.6
+a3|The county's got our drain field dug up till spring, and my wife's sister is coming Thanksgiving. So we'll want the old kind.|.6
+b1|Drawing in the middle, words down the side, and a pound sign at the bottom. You type at the pound sign.|.5
+b2|One thing to know. It can't rub out. Delete is right there in the list, and it don't do a thing. So I measure twice.|.6
+c1|Type new, for a clean sheet.|.3
+c2|The ground goes in first. Insert line, horizontal, with a length of sixteen. That is sixteen feet.|.3
+c3|I push the button where it starts, then again to show which way it goes.|.5
+d1|Left wall. Same thing, only vertical, and eight foot of it.|.5
+e1|The right wall I don't draw at all. Translate, copy.|.3
+e2|Pick the wall. A semicolon says that's all I'm picking.|.3
+e3|Now from here, to over there. Six foot, near enough.|.4
+e4|Repaint, and there's the other one.|.6
+f1|A plate across the top. A level line stays level, even if my hand don't.|.6
+g1|One side of the roof, from the eave up to the peak. Plain line.|.6
+g2|Now I copy that rafter, and slide the copy up till its low end sits on the peak.|.3
+g3|Repaint. Looks like a lightning rod. Hold on.|.6
+h1|Mirror turns it over. The mirror is a level line through the peak, so two points on that.|.3
+h2|There's a roof. Both sides alike, and I only aimed once.|.8
+i1|Now measure twice. Verify, and point at a line.|.3
+i2|Five and a half foot, on layer one.|1.2
+i3|Put the picture back, and ask about the second rafter.|.3
+i4|Five and a half. Same to the thousandth.|1.0
+j1|For the door I'll point at the words instead. Insert. Then box.|.4
+j2|A box is two corners. Three foot wide, six foot high.|.6
+k1|Two strap hinges. Little boxes.|.5
+l1|And she wants a moon. An arc is three points. It runs against the clock from the first one to the third.|.3
+l2|Top, side, bottom.|.6
+l3|Again with the middle point pulled in.|.5
+l4|Repaint. There's your crescent. Lets in air, and a little light.|1.0
+m1|Status counts it up. Six lines and five circles. It calls a box a circle, and I don't argue.|1.0
+n1|Now to save it. File, and a name. Privy.|.8
+n2|A drawing ain't saved till you've seen it come back. So I shut her off and start over.|.6
+n3|It comes up by itself off the disk. Two, to run it.|.6
+n4|New. Then load, privy.|.6
+n5|There she is. Ground, walls, rafters, door and moon.|1.0
+z1|Eight foot walls, three by six door. I'll cut the lumber in the morning.|3.0
+c3b|The cross goes where the stick sends it, and no faster.|.4
+d1b|Bottom first, then any place above it. The eight foot is already settled.|.4
+g2b|From the low end of the old one, to the peak.|.3
+h1b|Then repaint, and give it time to think.|.4
+j2b|This corner, then that one.|.4
+k1b|One up high, one down low. A door with one hinge is just a flap.|.4
+l3b|Top, side, bottom, like before. Only the side don't stick out so far.|.4
+n4b|If it ain't there now, it never was.|.3
+n1b|Then an empty return. It answers with question marks, and that's all right.|.4
