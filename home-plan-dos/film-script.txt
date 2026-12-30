@@ -1,0 +1,35 @@
+o1|The hull on this old river scow is still sound. The house on her isn't. It has rotted down to the deck, and it's coming off.
+o2|So she needs a new one. And it has to leave a clear walk down both sides, because when the water's low, somebody has to push her along with a pole.
+o3|This is Home Plan three point one, for DOS, from nineteen ninety seven. It was made for houses. I don't see why it should care if one floats.
+n1|First it asks how big. Fifty-three feet by thirty-nine. At that size, one dot on the screen is one inch. The scow is thirty-nine feet long, so she'll fit.
+n2|The page comes up empty. Run the mouse down into the bottom left corner, and there are your buttons.
+h1|The hull first. Down here it shows the kind of line. The space bar changes it. Thin, heavy, dotted. I want heavy.
+h2|There's no button for a plain line. Click where it starts, and click where it stops. The bottom row keeps count for you. Thirty-five feet along the side.
+h3|Sixteen feet across the stern. And thirty-five feet back up the other side.
+h4|The bow is round. That's an arc. Click one end, click the other, and then push the rim out. Four feet.
+c1|Now the house. Take Rectangle. Four feet in from the stern, and two and a half feet in from the side.
+c2|Twenty-seven feet long, and eleven wide. Then the equal sign. That makes it a double wall, four inches thick. Enter, and it's up.
+c3|Walls puts one across the inside. Click one end, click the other. That's a washroom. Press Escape when you've got no more to build.
+d1|A door takes three things. The hinge, the other side of the opening, and an arrow key for which way it swings. It cuts the wall open by itself.
+d2|And one at the front, out to the foredeck. That one's three feet wide, or I'd never get the stove in.
+w1|It hasn't got a window. I looked. So I put a heavy line in the wall, and that's a window.
+w2|The equal sign does the last thing over again. So there's another one, on the other side.
+f1|Figures are the things that go in a house, and they come in real sizes. Pick the bathtub, and it's on your pointer. Click, and it stays there.
+f3|Then a commode. The tab key turns it a quarter turn at a time. And a little sink.
+f4|A full size bed. Turn that too, and shove it up against the washroom.
+f5|A table for four, under the window.
+f6|Now the wood stove. There's a gap between the bed and the table, and it just about fits.
+f7|But this isn't a house on a hill. The tub is on that side. So is the bed. Put the stove there too, and she'll lean. So, Undo.
+f8|It goes on the other side, by the door, and a foot off the wall. That wall's only wood.
+f9|The kitchen goes down there with it. An icebox, a sink under the window, and something to cook on.
+r1|The front deck has to come up anyway. So that's a rectangle, and this time I press F, for framing. It puts in a joist every sixteen inches. Now I can count them.
+m1|Now the sizes. Dimensions. Click one end, click the other, and it does its own measuring. Thirty-nine feet, stern to bow.
+m2|Twenty-seven for the house.
+m3|And this is the one I came for. From the wall to the edge of the deck. Two foot six. And the same on the other side. A person and a pole can get by.
+a1|One more. The Utility Menu will calculate an area. Corner to corner, over the whole house. Two hundred and ninety-seven square feet. Ten sheets of plywood will floor it. It won't save that number, so write it down.
+t1|Put a name on it, so nobody takes it for a chicken house.
+s1|Then the File Menu, and Save Plan. Give it a short name.
+s2|I don't trust a thing till I've seen it come back. So, New Plan, and abandon this one. Now it's gone.
+s3|Load Plan. There's the scow. And there she is.
+v1|It even kept the order I drew it in. That's on the Alter Plan Menu, under View and Purge. The hull. The bow. The house, and the wall inside it. Then the doors, and everything that goes in. That's not a bad order to build it in, either.
+e1|So that's thirty-nine feet of scow, a house that sits level, and a clear walk down both sides. Now I can go and buy the lumber.
