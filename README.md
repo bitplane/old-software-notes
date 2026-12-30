@@ -245,7 +245,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [VariCAD 5.1 demo (Windows, 1997)](varicad-1997-demo/) | no, layout known | no | yes | not yet | not yet |
 | [VariCAD 6.0 demo (Windows, 1998)](varicad-1998-demo/) | no, layout known | no | yes | not yet | not yet |
 | [VariCAD 7.0 demo (Windows, 1999)](varicad-1999-demo/) | no, layout known | no | yes | not yet | not yet |
-| [Vector 1.55 demo (RISC OS, 1999)](vector-riscos/) | no, layout known | no | yes | not yet | not yet |
+| [Vector 1.55 demo (RISC OS, 1999)](vector-riscos/) | no, layout known | no | yes | a sunflower drum head | made, not uploaded |
 | [WATT Mechanism Design Tool 0.71 demo (Windows, 2000)](watt/) | no, layout known | no | yes | not yet | not yet |
 
 ## What is in a folder

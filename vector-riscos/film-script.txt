@@ -1,0 +1,47 @@
+01	There she is. The front of a bass drum, with a sunflower on it.
+02	This is Vector, version one point five five, from four may shun, for the Acorn computers and risk O S, from nineteen ninety nine. Jonathan Marten wrote it.
+03	Four of us play for dances, and we call ourselves the Sunflower Band. The new head on the bass drum came as bare as a dinner plate. I want to see it before I open any paint.
+rim	We start with the hoop. Take the round tool, click one corner of a square, then the opposite one.
+rim+pick	Click on the line to pick it up.
+rim+fill	Control, shift, F, is fill. Red.
+rim+width	And a three point line around it.
+head	Same again, a little smaller, for the skin of the drum.
+head+fill	Cream color for that.
+lug	Next, the lugs that pull the skin tight. There's eight, and I mean to draw just one. A little box at the top.
+lug+tick	Then a short stroke at the dead middle of the drum. It looks like a mistake. It ain't.
+merge	Pick the box. Add the stroke with the right hand button.
+merge+menu	The middle button brings up the menu. Under Special, merge paths. Now the program takes it for one thing, reaching from the middle clear out to the hoop.
+merge+grey	That one gets painted gray.
+lugs	Now, radiate. Turn it about its bottom middle.
+lugs+box	Eight of them, and press Circle, so it works out the angle.
+lugs+ok	There's your eight, all square to the hoop. That little stroke was worth drawing.
+back	Now the petals. The four point curve takes a start, two points that pull on it, and an end. Then two more pulls, and back where you began.
+back+close	The right hand button on the last point finishes it.
+back+colour	Orange, for the row behind.
+backr	Radiate again, turned about the bottom of the petal.
+backr+box	Twenty this time.
+backr+ok	Now that's a flower. I'd have been all evening cutting those out of paper.
+front	A shorter petal for the front, drawn the same way. Start at the middle, pull it wide, bring it to a point, and back down.
+front+colour	Yellow.
+frontr	Fourteen of these. A different count, so they don't line up with the ones behind.
+seeds	Now the middle, where the seeds are. A circle, and this color I mix by the numbers.
+seeds+box	Thirty six red, eighteen green, four blue. Brown.
+seeds+small	Then a little circle on top of it, in orange.
+seeds+on	Smack on top of the brown one.
+seeds+orange	Orange again for this one.
+interp	Pick the little one, then add the big one.
+interp+f8	Press F eight. That's interpolate.
+interp+number	Ask for seven, and it makes the five in between, shading as it goes. Now that looks like seeds.
+words	Lettering. Text tool, click, type, and press Return before you touch anything else, or it's gone.
+words+band	And again, down below.
+font	It comes out in the little system letters. Pick up both words at once.
+font+font	Control, shift, T. Trinity, bold.
+font+size	Thirty six point.
+font+tcol	And red, to match the hoop.
+demo	Now, this copy is a demonstration. Ask it to save, and it says no. It won't print, neither. So I'll be painting that drum by eye, off the screen.
+end1	Which suits me. A drum gets looked at from the back of the hall, and a sunflower carries that far.
+end2	That's Vector, on the Acorn. Now where did I put that yellow paint?
+fill1	The stroke don't take paint, only the box does.
+fill2	One petal is all I mean to draw.
+fill3	Short and fat, like the real ones.
+fill4	Two rows, and I only drew two petals.
