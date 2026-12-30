@@ -1,0 +1,34 @@
+01a | The choir gets up to its loft on a ladder. Every Sunday, in their good shoes. They've asked me for a winding stair.
+01b | Trouble with a winding stair is, it comes around over your own head. Before I saw any planks, I want to know the tall fellow in the bass row can walk up it standing straight.
+01c | This is Free Dee, for the Atari S T, from nineteen eighty-nine.
+02a | It draws in wire, straight lines from one point to the next. You work flat, from above or from the front, and it keeps track of the rest. I'll start from the front.
+02b | That little cross is the pencil. The arrow keys walk it. One jump is four, and I'll call that four inches.
+02c | Under Varia there's Set Variables. The rotation wants to be thirty-six degrees. Ten steps of that bring you once around. The arc gets fifteen, for the circles later on.
+02d | Cursor Position puts the cross there by number. X goes across, Y goes up, and Z goes back. The loft is at one forty. I'm starting a yard over that, where your hand would be on the rail.
+03a | Clear Home starts a point there. Now, I could draw fourteen steps. I'd rather draw one, and have the machine write down every key I press. That's Command List, and Build.
+03b | Insert draws a line to the cross. So it's nine jumps down, and Insert. That's a post to hold up the rail.
+03c | P looks from above. Eight left and three up is the middle of the stair. Insert. Eight right, three more up, Insert. Then six back down to where I came from. That's the tread. It's cut like a slice of pie.
+03d | E is the front again. Up the same post to the rail, and Insert. I haven't lifted the pencil once.
+04a | Here's the part I like. I don't climb. I stay up here at the loft and send the stair down. Y turns it all, thirty-six degrees.
+04b | M picks it up. Two jumps down, M again, and it sits eight inches lower. Two jumps up, and the cross is back where it started, ready for the next one.
+04c | I ends the list, and it wants to know how many more. One's done, so thirteen. Then hands off the keyboard.
+05a | There it goes. Rail, post, tread, turn, and drop. It screws itself down into the church like an auger.
+05b | Every time it looks from above, there's one more slice in the pie. After ten the pie is closed, and the next one goes right over the first. That's the one I'm worried about.
+05c | It's sixty-one keys to a step. Thirteen more of those is close to eight hundred, and I'd have lost count before breakfast.
+05d | Fourteen steps, eight inches apiece, and one more puts you on the loft. Ten feet. I'll save the list. If the next church has a higher loft, I only change the count.
+06a | It needs a post up the middle. From above, put a point four inches off center, then the cross on the center, and O draws the circle.
+06b | From the front, the cross walks all the way up to the rail. Insert. Eight inches over, and back down the other side to the floor.
+06c | The hole in the loft floor is the same trick, only bigger. Forty inches from the center. The stair takes thirty-eight, so there's two to spare all the way around.
+06d | The floor around it I can do by eye. That's Draw with Mouse. Hold Shift for the first corner, so it doesn't drag a line over there. Then click your way around.
+07a | That's down on the church floor. The loft wants the same thing, hole and all. Begin Block marks it, from the circle to the end of the drawing.
+07b | Then Copy Block. Send the cross up to one forty, and press the copy key twice more. There's the loft, ten feet up, with a hole in it.
+08a | Now for the bass singer. I put the cross by the top step, and Find Nearest Point grabs the corner of it. Cursor Position reads it off. A hundred and thirty-two up.
+08b | Twenty jumps straight down is the step right underneath. Find that corner, and read it. Same X, same Z, and fifty-two up.
+08c | That leaves eighty inches. Take off two for the plank, and it's six foot six. He's six foot four. He'll make it, if he carries his hat.
+08d | With eight steps to a turn instead of ten, it'd be sixty-four inches, and he'd find that step with his forehead every Sunday.
+09a | Save it, and put A S C on the end yourself. It won't do that for you. What you get is a plain list of points, one to a line.
+09b | Then turn on Perspective, under View. What's near gets big, what's far gets small, and it quits looking like a diagram.
+09c | I set the rotation down to twelve, and make a list with one key in it. Y. Thirty of those walk you all the way around.
+09d | You can see how the rail runs, and where the last step meets the loft. You want to know that before you cut a hole in a church.
+09e | And P looks straight down the stairwell. That's what the altos will see.
+10a | So it goes through the hole, and it clears the bass. It takes fourteen planks, all cut alike. And the ladder can go back to the apple trees, where it came from.
