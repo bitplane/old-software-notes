@@ -1,0 +1,56 @@
+[opening]
+This is Active Dimensions Three, version two point two, for Windows, from the year two thousand. I'm making a wooden darning mushroom. A sock fits over the head so I can keep the worn patch flat while I sew.
+
+[axis]
+I'm starting in the little Outline program that comes with it. The very left edge of this white sheet is the center line of the turning. I'll draw one side, starting right on that edge at the top of the head.
+
+[crown]
+The first two points out from the center make a broad, shallow crown. I want a little rise in the middle. That's where the hole in the sock will sit.
+
+[rim]
+Here comes the shoulder. I'll take two short steps around the rim. A square edge would leave a crease in the cloth, so I'm giving it a little round-over.
+
+[underside]
+Now back in under the head. This line comes in nearly flat, then drops into the neck. That's where my fingers can tuck in while I hold the cloth tight.
+
+[handle]
+The handle narrows a little toward the heel. I'll knock that bottom corner off with one short line. Then I come right back to the left edge to close the end when it turns.
+
+[profile]
+Under Edit, Deselect All takes those long blue guides away. There's the half profile. I can see the whole shape from crown to heel with twelve points, which is all this demo gives me.
+
+[section]
+I'll save this shape twice. Planar Geometry gives me a flat half section, handy to keep beside the turning. The file name tells me which one that is.
+
+[sweep]
+For the piece itself I want Save As Surface of Revolution. That carries the line all the way around the left edge. I'll call this one Darning Mushroom and give it the same file ending.
+
+[open]
+Now over to the main Active Dimensions window. Control O opens the solid I just saved. It comes in way over to the left, and all I can see at first is its silhouette.
+
+[translate]
+I'll move it into the middle first. Translate is the third little round button below the big control. With that on, I can grab the mushroom right in the drawing and drag it across.
+
+[scale]
+I want it bigger on the screen. That's the second button, Scale. A drag to the right makes the whole thing grow together, so the head and handle keep the same proportions.
+
+[rotate]
+Now the first button, Rotate. I'll pull the head toward me. There you can see the cloth has a broad place to lie, and that shoulder runs all the way around.
+
+[wire]
+I'll go up to Render and pick the orthographic wireframe. That lays the mesh bare. Each point off the axis traced a ring, and the program used twenty-four steps to go all the way around.
+
+[underside_view]
+I'll tip it back the other way to look up under the rim. There is the shoulder turning in toward the stem. The last point on the axis is what lets those edges meet at the bottom.
+
+[shade]
+Back to smooth shading. The menu calls it Goo-rand. I'll turn off the blue selection edges so the surface is easier to read. Now the light carries the shape on its own.
+
+[color]
+The color picker will do for a little warmth. Pick a light tan, then right click the mushroom and choose Apply Current Color. Since it started out all gray, the one choice colors the whole piece.
+
+[light]
+Under Interactions there's Position Light. I can drag the light around until it picks up that low crown and leaves a little shade under the lip. That's a better view of what the cloth has to slide over.
+
+[finish]
+I'll turn it once more to see the head and the handle together. That's the turning I wanted. I've got the original solid and the flat section on disk. The demo keeps this color and pose here on the screen.
