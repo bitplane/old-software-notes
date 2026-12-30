@@ -164,7 +164,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [TurboDraw (DOS, 1990)](turbodraw/) | no, layout known | yes | yes | not yet | not yet |
 | [ARCADE 1.2 (Atari ST, 1992)](arcade-atari/) | no, layout known | yes | yes | a shop wiring plan | made, not uploaded |
 | [Home Design 3D 2.0 (Windows 3.1, 1995)](home-design-3d/) | no, layout known | no | yes | a bicycle repair shed | made, not uploaded |
-| [Master CAD 1.00 (Atari ST, 1987)](master-cad/) | no, layout known | yes | yes | not yet | not yet |
+| [Master CAD 1.00 (Atari ST, 1987)](master-cad/) | no, layout known | yes | yes | a ferry landing shelter | made, not uploaded |
 | [VU-3D (ZX Spectrum, 1982)](zx-vu-3d/) | no, layout known | yes | yes | a porch dinner bell | made, not uploaded |
 | [GeoCAD 1.0 (Atari ST, 1995)](geocad-atari/) | no, layout known | yes | yes | not yet | not yet |
 | [RoadEng 3.138 (Windows 3.1, 2002)](roadeng-early/) | no, layout known | yes | yes | not yet | not yet |

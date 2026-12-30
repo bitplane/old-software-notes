@@ -1,0 +1,3 @@
+# go SCENES.. ; stops at a failure
+cd ~/work/master-cad; timeout ${T:-900} python3 scripts/film.py "$@" 2>&1 | tail -${L:-14}
+l=(); for n in "$@"; do [ "$n" = -r ] || l+=(shots/end_$n.png); done; montage "${l[@]}" -tile 2x -geometry +4+4 shots/s.png

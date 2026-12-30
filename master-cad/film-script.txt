@@ -1,0 +1,36 @@
+a1 | The ferry landing is getting a place to wait out of the weather. Last spring the river came up over it.
+a2 | This is Master CAD, for the Atari S T, from nineteen eighty eight.
+a3 | The water got seventy centimeters deep there. So the floor has to stand higher than that, and I want to see it does before I order lumber.
+b1 | The program works in meters. I'll go in to one to fifty, so the stand about fills the screen.
+b2 | Under Grid I set the step to ten centimeters and turn on Snap. Now the mouse only lands on round numbers.
+b3 | A circle gets eighteen sides here. A carpenter would sooner cut eight. So I set it to eight, for circles and for whatever I spin.
+c1 | Here's how it thinks. Every line you draw is a wall, standing between two heights. You set the heights first.
+c2 | I'm looking from the front now. One height goes on the ground. The other goes at ninety centimeters, for the floor.
+c3 | Cut gives me the sides. High Contain lays a lid on top. I want both.
+c4 | Regular Polygon. Start in the middle and go out four meters. It shows a circle until I click, and then it has eight sides.
+d1 | The posts stand on the floor, and go up to three and a half.
+d2 | I only draw one. Twenty centimeters square, a little in from the corner.
+d3 | Now I select it, and finish with the right button.
+d4 | Then C Rotate N. That makes copies around a center. Forty five degrees each, and seven of them.
+d5 | Eight posts, and I drew one.
+e1 | A rail keeps folks from stepping off backward. Boards, from just off the floor up to waist high.
+e2 | One line, from post to post. I drop the old selection first, or that last post comes along for the ride.
+e3 | Same turn again, but six copies this time. The eighth side stays open. That's for the steps.
+f1 | For the roof I switch from Planes to Spin. I draw half the outline, and it carries it around the middle.
+f2 | Start at the eave, outside the posts so the rain drips clear. Then in along the slope, and a little cap on top.
+f3 | Right button, and there's the roof. Eight sides, same as the floor.
+g1 | From above, the open side looks off toward a corner. I want it facing the road.
+g2 | So I select the whole works and turn it half a side. I can point to that. From here, to here.
+h1 | Two steps, thirty centimeters apiece. The floor itself is the third step.
+h2 | Last comes the flood. A short post beside it, seventy centimeters, as high as the water got.
+h3 | From the front you can read it. The floor stands twenty centimeters over the top of that post.
+i1 | A drawing with nobody in it won't tell you how big it is. So I draw a fellow with a hat on. Flat as a board.
+i2 | From the side, I copy him up onto the floor. He's watching for the boat.
+i3 | And the one on the ground gets company. It's a slow ferry.
+j1 | I'll save that before I go any further.
+k1 | Three D, Open. That's the whole thing in wire.
+k2 | Viewpoint. I stand thirteen meters up the road, behind those folks. My eye is at one sixty, and I look straight ahead.
+k3 | The filled, planes, view hides whatever is behind something else. It starts at the ground and works up. On this machine you can go pour a coffee.
+k4 | That's how it'll look coming down to the river. A dry floor, a roof that sheds, and room enough for a wagon load of people.
+l1 | One more, from off to the side and up a ladder, for the county, who are paying for it.
+l2 | Eight posts, seven rails and one roof. And nobody waits for the ferry with wet feet.
