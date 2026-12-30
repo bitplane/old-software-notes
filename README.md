@@ -177,7 +177,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [CAD 3D by DIMensionNEW (Amstrad CPC, 1986)](cpc-cad-3d/) | no, layout known | yes | yes | a chapel steeple | made, not uploaded |
 | [Volumes (Amstrad CPC 464, 1986)](cpc-volumes/) | no, layout known | yes | yes | not yet | not yet |
 | [Hi-Eddi Plus (Commodore 64, 1985)](hi-eddi-plus/) | no, layout known | yes | yes | a garden windmill | made, not uploaded |
-| [PageRender3D 1.0 (Amiga, 1989)](pagerender-3d/) | no, layout known | yes | yes | not yet | not yet |
+| [PageRender3D 1.0 (Amiga, 1989)](pagerender-3d/) | no, layout known | yes | yes | a concrete flower urn | made, not uploaded |
 | [AGeo-CAD 0.78b (Amiga, 2000)](ageo-cad/) | no, layout known | yes | yes | not yet | not yet |
 | [CAD GEM (Commodore 64, 1985)](cad-gem-c64/) | no, layout known | yes | yes | a tool tote for fence mending | made, not uploaded |
 | [3D Studio by Cobra Soft (Amstrad CPC, 1987)](cpc-cobra-3d-studio/) | no, layout known | yes | yes | a two-step plant stand | made, not uploaded |

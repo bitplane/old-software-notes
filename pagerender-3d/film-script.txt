@@ -1,0 +1,31 @@
+intro|This here is PageRender three D, for the Ameega, from nineteen eighty nine. And that there is a concrete urn I drew in it. I'll show you how.
+want|The old one by my front step got broke, and I aim to cast me a new one, for geraniums. Before I nail together one stick of a form, I want to see it.
+page|It builds things out of little flat faces. That's the page. X runs off to the left, Y to the right, and Z goes up. Buttons down here, and a line you can type at.
+menu|An urn is round, so I don't have to draw the whole thing. Hold down the right button for the menu. Object. Create object. Cylindrical.
+side|Now I draw just one side of it, and the program draws the other side for me while I go. Bottom of the foot first.
+post|The foot is a wide flat slab, so a dog can't tip it over. Then draw in some, and run up the post.
+flare|A little collar at the top of the post, and then flare way out for the bowl. Geraniums like room.
+rim|Up to the lip, across the top of it, and down the inside.
+floor|The floor of it is near about flat. Then back to where I started from.
+sides|Hit the stop button, and it asks how many sides. Twelve. I can build a twelve sided form. I can't build a round one.
+stands|And there she is. A hundred and twenty flat faces, and all I drew was one edge.
+middle|Trouble is, it's hanging out where the page is, and it's leaning. So first I send it to the middle. Move to, nothing, nothing, nothing.
+upright|Then I turn it about Z, and tip it about Y, and she stands up straight.
+full|I drew it small, to fit the page. Stretch it five times ever which way, and that's full size. Fifty seven centimeters across the bowl, and sixty three high. That's about two foot, in American.
+back|Now I'm standing too close. Dist O P P is how far off the page sits from your eye. Make it twenty. There's the whole thing.
+grey|Blue is no color for concrete. Paint it gray. And put something green behind it.
+brush|The brush button gets you three sliders. Red, green, and blue.
+sliders|A good shot of red, some green, and hardly any blue. That there is potting dirt.
+stool|Can't paint dirt where I can't see. So I'll get up on a stool and look down in it. Move the observer.
+pick|Pick facet. Now every face I point at turns brown. They're laid out like slices of pie.
+slices|Twelve sides, so twelve slices. It don't take long, and it's kindly restful. Shows me how much room the roots get. Not a whole lot.
+top|Now I go way up and look straight down on it. Twelve sides, even all the way around. That's the shape I'd lay out on the plywood.
+wire|Back to where I stood. Wire frame shows you the bones of it. Ever one of them faces is a board, or a piece of tin, that somebody has to cut. That somebody is me.
+solid|Fill it back in.
+ray|Now for the fancy part. There's no button for it. You just type, ray.
+tracing|It works the picture out speck by speck, from the top down. On a real Amiga you'd go feed the stock while it thinks. I have hurried it up some.
+tracing2|No outlines and no stripes this time. Just the light on the faces, the way it would land on the real one, out by the step.
+done|Well. That's an urn. The shading falls where it ought to, the dirt's in the bowl, and it don't lean.
+save|Save it, so I don't have to draw it twice. Give it the name of the disk, or it goes to memory, and it's gone when you switch off.
+pic|Save a picture of it too. That one I can show around before I spend a dime.
+end|Now I'm gonna go find out what a sack of cement costs.
