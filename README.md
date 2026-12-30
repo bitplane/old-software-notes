@@ -215,7 +215,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [C.A.O. by Loriciels (Amstrad CPC, 1986)](cpc-cao-loriciels/) | no, layout known | yes | yes | a covered firewood rack | made, not uploaded |
 | [Giga-CAD 1.0 (Commodore 64, 1986)](giga-cad/) | no, layout known | yes | yes | a rain-gauge funnel | made, not uploaded |
 | [GIGA-CAD Plus (Commodore 64, 1986)](giga-cad-plus/) | no, layout known | yes | yes | not yet | not yet |
-| [INPUT-CAD V4 (Commodore 64, 1986)](input-cad-c64/) | no, layout known | yes | yes | not yet | not yet |
+| [INPUT-CAD V4 (Commodore 64, 1986)](input-cad-c64/) | no, layout known | yes | yes | a coffee line from house to barn | made, not uploaded |
 | [tbxCAD 2.23 demo (Atari ST, 1993)](tbxcad-atari/) | no, layout known | no | yes | not yet | not yet |
 | [CAD System C+4 (Commodore Plus/4, year unknown)](cad-system-plus4/) | no, layout known | yes | yes | not yet | not yet |
 | [Knitwear Designer (BBC Micro, 1987)](knitwear-designer-bbc/) | no, layout known | yes | yes | a raglan work sweater | made, not uploaded |

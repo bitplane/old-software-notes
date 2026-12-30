@@ -1,0 +1,34 @@
+00	At lambing time somebody sits up all night in the barn, and the coffee's in the kitchen, across a yard of mud. So I mean to run a line on two wheels from the house to the barn, and send the coffee out in a can.
+01	This is INPUT CAD, for the Commodore sixty-four, from nineteen eighty-seven. I'll load it off the disk.
+02	Before I buy the line, I want to know how much to buy, and whether the can will clear a man's hat. So I'll draw it.
+03	A German magazine sent this program out on disk in four parts, one a month, and you put it together yourself.
+04	It's all German, but you don't need much. The Z key is for drawing.
+05	The sheet is one thousand little dots each way, and that little frame is the part I see on the screen. One screen will do me.
+06	F one is for lines. The cursor keys move a little cross, one dot at a time, and the numbers at the bottom say where it is. The key with the arrow on it makes each tap count for eight. One dot, I'll say, is half a foot.
+07	The wheel on the house comes first. I find the middle of it, the top, and the bottom.
+08	Shift and a number keeps the spot. After that I just press the number, and the cross goes there. One. Two. Three.
+09	K is for circle. It starts out big as a washtub, so I press minus till it's wheel size. Then a little one in the middle, for the pin.
+10	Now an iron arm out from the wall, and a brace under it. Cursor down makes the line thick.
+11	I only draw it once. F seven puts a frame around it, and what's in the frame becomes an object that I can set down anywhere.
+12	The one on the barn has to face the other way. X turns it around, like a mirror would. Then space, and return, and it's put away.
+13	Now the two buildings. First the ground, one thick line clear across.
+14	Then the barn. Up the wall, in a little for the lower roof, and in again to the peak. Each line starts where the last one stopped, so I just walk the cross around. The peak gets number five. Then down the other side the same way.
+15	R is for a rectangle. Two corners, a thin line this time, and there's the door. Put an X on it, and nobody will take it for a chicken coop.
+16	The house is simpler. One wall. For the middle of the roof, I keep this corner as number nine, go across to the other one, and press minus. That's halfway. Four taps up, and there's the peak.
+17	Join them up, bring down the other wall, and it's a house.
+18	The barn wants a window. Five takes me to the peak, and it's seven taps down from there. A circle, and two lines across it, for four panes.
+19	F three brings the wheel back out, already turned around. I walk it to the barn, nudge it one dot so it sits tight on the wall, and set it down.
+20	Now the line. Out along the top, from one wheel to the other. The period key picks a dashed line, so rope don't look like lumber.
+21	And back along the bottom.
+22	Then the can. It's a rectangle, two taps wide and two taps deep.
+23	And a wire handle, hooked over the line.
+24	F five is for words. House. Barn.
+25	And the length goes on the drawing, where I can't lose it. Forty foot.
+26	Here's how I got it. The cross on the house wheel says ninety-six. Over on the barn wheel it says a hundred and seventy-six. That's eighty dots. At half a foot each, it's forty foot.
+27	There and back is eighty foot, and some to go round the wheels and tie the knot. A hundred foot hank will do it.
+28	As for hats, that coffee can is three taps off the ground. Twelve foot. A man would have to stand on a horse.
+29	Lambing is night work, so it gets a moon. A circle doesn't have to go all the way round. I wind the end of it back till only the right half is left.
+30	Then a flatter curve for the inside, moved over twelve, with a radius of twenty. Twelve, sixteen, twenty. That's the same three, four, five you'd square a shed with, so the tips meet.
+31	Stop, twice, goes back to the menu. S, to save. I call it coffee line, and S again puts it on the disk.
+32	To be sure, I'll clear it. Press L, press G, and J for yes. Empty. I load it off the disk, and there it is.
+33	So it's a hundred foot of line and two wheels, and I only have to go to the store once. After that the coffee crosses the yard by itself, and I stay dry.
