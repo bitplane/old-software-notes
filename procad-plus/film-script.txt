@@ -1,0 +1,42 @@
+01	The youngsters play ball in the north lot, and every game ends in a quarrel over where second base is. So I am laying the field out proper, before anybody drives a stake.
+02	This is Pro Cad Plus, version one point oh eight, for Risk O S on the Acorn computer, from twenty fifteen. David Snell wrote it.
+l1	One millimetre on this paper will be one foot on the ground. Home plate goes down at the bottom, in the middle.
+l2	First the two foul lines. I ask the line tool to make two point lines.
+l3	Home is a hundred and forty eight and a half across, and sixteen up. Then I type P, for polar. A hundred and eighty feet, at forty five degrees.
+l4	The other one goes at a hundred and thirty five. That is a square corner, and I never touched a protractor.
+f1	The fence is an arc. Its center is home plate, and then it wants two ends.
+f2	For the ends I turn on the end snap. I only have to click near, and it takes hold of the very end of the line.
+d1	Now the infield. A ball diamond is nothing but a square stood on its corner.
+d2	So I ask for a rectangle by its lower left corner. Sixty wide, sixty high, turned forty five degrees. And that corner goes on home.
+a1	The dirt is another arc, sixty feet around the pitcher, from one foul line over to the other.
+a2	Two short lines back to home will close it up, with the end snap again.
+c1	Now some color. In the area fill box I choose solid, and then I pick a dirt colored pen.
+c2	With the select tool I drag a box around the dirt and the diamond, and fill. A shape inside a shape gets left as a hole.
+c3	Then I put the dirt at the back, so my lines stay on top.
+g1	A green pen for the grass. The fence and the two foul lines make the outline, so I pick all three.
+g2	One key fills it, and one more puts it behind everything.
+m1	The pitcher's mound is a circle, forty six feet from home, with a nine foot radius.
+m2	Home plate wants a circle of dirt too, thirteen feet. Then both of them get filled.
+b1	Bases next, in white. I only draw one, at first base. A little square, turned on its corner, and filled.
+b2	Then multiple copy, around the middle of the diamond. I ask for four, a quarter turn apart. That gives me second, third and home, all at once.
+x1	The batter's box, four feet by eight, so it shows on the page. I draw the left hand one.
+x2	Then I reflect it. Two points down the middle of the field, and there is the right hand one, exactly the same.
+p1	The fence wants posts. I draw one at the end of the line, as a small circle.
+p2	Multiple copy again, around home plate this time. Nine of them, one every eleven and a quarter degrees.
+k1	Now I put the sizes on, in black. I set the dimension to follow its own two points.
+k2	Sixty feet to first. The machine measured that. I did not type it.
+k3	Second base is the one they quarrel over. Eighty five feet from home, straight over the mound.
+k4	Forty six to the pitcher.
+k5	And a hundred and eighty down the foul line to the fence.
+t1	Last, a name for it, in big letters.
+t2	And a note, so nobody takes these sizes for millimetres.
+s1	This is the free evaluation copy, and it will not save. I press the save key, and it tells me so.
+s2	So before I switch off, I will copy these sizes onto the back of a feed sack.
+e1	Sixty to first. Eighty five to second. Forty six to the mound.
+e2	Anybody wants to argue now, they can bring a tape.
+m3	Dirt colored pen again. I pick both circles, and fill them.
+b3	I drag a box around it and press the group key. Now the outline and the paint are one thing.
+x3	That is where the chalk goes. The youngsters will scuff it out directly.
+p3	That puts a post about every thirty five feet around the curve.
+k6	I type the two ends, and then the spot where the number is to sit.
+t3	Good tall letters, so it can be read from the truck.
