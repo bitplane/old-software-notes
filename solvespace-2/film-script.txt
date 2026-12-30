@@ -1,0 +1,38 @@
+c01	Here's the new block that'll carry the shaft of my grindstone. The old ones split, and a bigger stone's coming, so I drew it before cutting any oak.
+c02	This is SolveSpace, version two point oh, for Windows, from twenty thirteen. You sketch a thing rough, tell it what's true about it, and it does the squarin' up.
+c03	Here's how it got made. Drawin' window on the left. On the right, a list of what you've made, one group after the other.
+c04	I work in inches, so I'll say so first. The View menu. Dimensions in inches.
+c05	I'll want room to build upward, so I drag the paper down with the right button.
+c06	Line tool. Now I ain't being careful. Top of one side, down to the bottom, across, and back up. It don't need to be straight yet.
+c07	Escape lets go of the line, and one undo takes off the stray end.
+c08	The top is round. Now the arc tool, from the right corner over to the left one.
+c09	Looks like a loaf somebody sat on. Pick the bottom line and press H. That's level.
+c10	Each side gets a V. That's plumb.
+c11	The round top ought to run into the sides without a corner. Pick the curve and one side, and press the parallel button, which also does tangent. Then the other side.
+c12	And I want it centered. Pick the bottom line and the starting point, then At Midpoint, off the Constrain menu.
+c13	Now watch this. I can grab a corner and haul on it, and it stays level, plumb, round and centered. That's the whole idea of the thing.
+c14	Sizes next. Pick the bottom line, press the distance button, and double click the number. Three inches.
+c15	Then how high the shaft sits. From the center of that curve down to the bottom line. One and a half.
+c16	The round top looks after itself. It's half the width, whatever the width is.
+c17	Outline's done. New Group, Extrude, and the flat thing gets some thickness.
+c18	Hold the middle button and turn it. There's a block.
+c19	How thick it came out is anybody's guess. So pick one of them edges, and give it a size. Inch and a quarter.
+c20	Now the holes. Pick the center point on the front face, then New Group, Sketch in New Workplane. The new sketch lies flat on that face.
+c21	One circle, right on that center point. That's for the shaft.
+c22	Two little ones down low, for the bolts that hold it to the side of the frame. Just about anywhere will do.
+c23	Pick the two bolt centers and press symmetric. Now one's the mirror of the other.
+c24	Pick both circles and press equal. Size one and you've sized both.
+c25	Three eighths for the bolts. Drag the number off where I can read it, double click, and type it in.
+c26	Same for the shaft hole. Three quarters, to suit a three quarter inch rod.
+c27	Two inches between the bolt centers, and they stay even either side of the middle.
+c28	And how high up from the bottom. Half an inch, so they land square on the frame.
+c29	Extrude again. This time I say difference, so it takes wood away, and two-sided, so it goes both ways from the face.
+c30	Turn it and look. Three holes, clean through.
+c31	Now here's why I drew it this way. The new stone is an inch bigger across than the old one. It'll drag in the water trough unless the shaft sits half an inch higher.
+c32	So I go back to the first sketch. Click its little circle, and face it head on.
+c33	Double click that one and a half, and make it two.
+c34	Look there. The top went up, and the outline went with it.
+c35	Back to the last group. The shaft hole rode up with the top, and the bolt holes stayed put, where the frame wants 'em.
+c36	Same block, half an inch taller, and I didn't redraw a single line. Now I'll put the guide marks away, so we can look at her.
+c37	Save it. Go to File, then Save As, and call it axle block.
+c38	Saw a pair out of oak, bolt them on, and that stone can go back to work. That's the end of it.
