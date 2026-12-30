@@ -185,7 +185,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [ZPCAD 1.00 (Atari ST, 1990)](zpcad-atari/) | no, layout known | yes | yes | a milk-pail yoke | [YouTube](https://youtu.be/frlETo4erTI) |
 | [The CAD System 3.0D (Commodore 64, 1984)](cad-system-c64/) | no, layout known | yes | yes | a barn light switched from two doors | [YouTube](https://youtu.be/jWBin06OFBA) |
 | [Elite Software Drawing Board 6.01 (Windows, 2011)](elite-drawing-board/) | no, layout known | yes | yes | a deer camp duct plan | [YouTube](https://youtu.be/7pVYV8mzqeU) |
-| [Pythagoras 10.21 demo (Windows, 2004)](pythagoras-cad/) | no, layout known | no | yes | not yet | not yet |
+| [Pythagoras 10.21 demo (Windows, 2004)](pythagoras-cad/) | no, layout known | no | yes | netting for a washed-out bank | made, not uploaded |
 | [AllyCAD 3.6 Freeware (Windows, 2008)](allycad/) | no, layout known | yes | yes | a school bus loop | [YouTube](https://youtu.be/wwsrkT6UluU) |
 | [Vectoria 3D 1.2 (Amstrad CPC 6128, 1987)](cpc-vectoria-3d/) | no, layout known | yes | yes | a birdbath for a potter | [YouTube](https://youtu.be/qMlqejvaXns) |
 | [Inquire Design 2.05 (Windows, 1999)](inquire-design/) | no, layout known | yes | yes | a gatepost knob | [YouTube](https://youtu.be/4E3dA93cHPs) |
