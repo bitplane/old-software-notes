@@ -1,0 +1,21 @@
+01-intro	This is Flexidraw five point five, for the Commodore sixty-four, from nineteen eighty-seven. The first blueberry bushes have come ripe. I want a sign at the fork so folks know where to turn.
+02-pen	I chose Light Pen at the input screen. On this machine the mouse stands in for the pen. Touch the calibration line once, then look over to the right. That's the whole drawing menu.
+03-point	Touch Draw and it changes to Point. The menu on this page is a little backward. You give it both points before you tell it what to draw.
+04-frame	I'll lay out the edge of the board. Touch one corner and press the Commodore's left arrow key. That's End on this keyboard. The cross stays put. Touch the far corner, then Box.
+05-inner	The words change back after every shape. I'll give it two more corners for the inside rule. That leaves a narrow band I can paint all the way around the board.
+06-circle	The berries start with a center. Touch it, press End, then touch a point one radius away. Keep the two points level. Under Curve, choose Circle.
+07-cluster	Same trick for the next two. I'll set the third one below the other pair. You can see the arrow move while the cross holds the center in place.
+08-fill	For a fill, the arrow goes inside the shape. Touch Fill and pick a pattern. The ink works out from that point and stops at the outline. I'll use the same dots for each berry. Let the pattern finish before you touch the next one.
+09-shaft	The turn is to the right. I'll close up an outline for an arrow, starting with the shaft. Two points and Line, just like the box. At the tip end the shaft steps out to meet the head.
+10-head	Bring a line out to the point, then back to the lower shoulder. The last two lines close it. That join matters. A hole in the outline would let the fill loose on the rest of the sign.
+11-arrow	The arrow gets a dark checker pattern. Folks will be looking at this through a windshield. I want them to see where to turn before they have time to read the whole board.
+12-grid	For lettering, touch Pixel so it says Grid. Now the pen puts the typing cursor in an eight by eight cell. I'll put Pick Your Own on the top line.
+13-type-top	I loaded slash Times into Font One. That's the lower case set. For the top row, type each letter once plain for its left half, then once with Shift for its right half.
+14-type-bottom	Start one row down. Hold the Commodore key and press nine. The same pairs give you the bottoms. Commodore and zero brings back the tops.
+15-save	I've put a blank picture disk in drive eight. Shift and F seven opens the filer. One is Save a Picture File. I'll call this Berries. Let the drive finish and look for zero zero, OK.
+16-colour	Back at the system menu, Add Color opens Pen Palette. It has its own filer. Choose one and load Berries from the picture disk. The drawing starts out in two shades of gray.
+17-pot	The first pot covers the whole picture. Fore is the ink and Back is the paper. I'll make the ink dark and the paper light. Changing a pot changes every square that's already painted with it.
+18-paint	I'll give the second pot blue ink and the same paper. When I touch the berries, it colors one eight by eight square at a time. Keeping the paper the same hides the joins. I'll work across the top pair, then do the one underneath.
+18b-edges	A few black dots are still showing on the left. I can catch those with the tip of the pen.
+19-gp	Shift and F seven again. In this filer, three saves the colors. It writes a little companion file called Berries dot G P. Keep it with the picture. The original drawing is still there underneath.
+20-return	Here it is loaded again off the disk. Light ground, three blue berries, and an arrow big enough to call the turn. That'll do for the fork in the road.
