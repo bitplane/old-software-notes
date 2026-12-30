@@ -1,0 +1,29 @@
+0.8	This is A9CAD, for Windows, from two thousand five.
+6.0	The barn bell has a rope guide through the wall. I want a plate to cover the rough opening around it.
+14.1	I'll leave the bottom open. Then I can slip the plate down over the guide without taking the rope down.
+22.5	The drawing tools are down the left. When I pick one, the command window tells me what it's waiting for.
+32.0	I'll start with the outside arch. Pick Arc, and put its center at zero, zero.
+39.0	Three inches for the radius. That's half the width of the plate.
+45.6	Start at zero degrees, at the right. End at one eighty, at the left.
+54.0	That's the top half of a circle. Zoom Extends brings the whole arc into view.
+64.2	The inside arch gets the same center. This one takes a radius of an inch and a half.
+73.1	Zero to one eighty again. That leaves three inches between the inside edges.
+86.0	Now I'll bring the sides down two inches. Start a Line at the right end of the outside arc.
+95.0	At three, minus two, I'm straight below it. I'll go across to the inside edge, then back up to meet the small arc.
+110.2	Escape ends the line. Each straight piece stays on the drawing.
+119.6	The left leg gets the same three sides. The X numbers change sign. The heights stay the same.
+143.3	That's the cutout. With the ends closed, there's a single rim all the way around.
+152.3	I'll put the first screw hole on the right shoulder. Circle wants a center and a radius.
+162.5	A quarter inch here gives me a half-inch hole. The second one goes down near the foot.
+181.0	I can pick a circle to see its center and radius in Properties.
+194.4	Now I'll pick both holes and use Mirror. Two points with X at zero put the mirror line up the middle of the plate.
+207.0	Keep the source objects. That gives me four holes, with the left pair the same distance from the middle as the right.
+221.0	I want the sizes on a layer of their own. I'll make a new one called Dimensions.
+230.0	The stock dimension letters are small. In the style editor I'll give them a little more height and set the precision to two places.
+250.0	Horizontal Dimension takes two points and then a place for the dimension line. I'll put the full six inches above the arch.
+266.0	The three-inch opening goes below the feet, where it won't cross the part.
+281.8	The vertical dimension runs from the bottom of the foot to the top of the arch. That's five inches overall.
+296.4	For Diameter, I pick the rim of a hole. There's the half inch.
+309.2	A little lettering says what the plate is and what the numbers are in.
+323.0	I'll save this as a D W G. A9CAD can also write the same drawing as a D X F.
+337.0	Six inches across. Three clear in the middle. Four holes to fasten it. That'll do for a plate I can take to the shop.
