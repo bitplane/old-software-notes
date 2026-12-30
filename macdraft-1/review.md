@@ -28,5 +28,5 @@ Set Size Units, Round Corners, polygon by dblclick, freehand, oval.
 6. Edit > Undo after a line-end change brought the dimension back (once).
 
 ## Added on filing
-The first reader looked for bytes that only unlocked drawings at 1 to 1 have, so it found nothing in 6 of the 33 files.
+The first reader looked for bytes that only unlocked drawings at 1 to 1 have, so it found nothing in 7 of the 33 files.
 It now walks the records by their lengths and reads all 33 to the end mark; the sizes agree with testdata/README.md.
