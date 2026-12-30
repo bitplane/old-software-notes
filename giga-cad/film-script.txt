@@ -1,0 +1,24 @@
+01-opening	The old rain gauge needs a funnel. The mouth has to catch the same amount of rain, and the little end has to go into the tube that's already there.
+02-main	This is Giga-CAD, version one, for the Commodore sixty-four, from nineteen eighty-six. The cross is on the joystick. Push it over Erstellen, the first word, and press fire.
+03-disk	The editor lives on the system disk. It's in the drive already, so any key will get it loading.
+04-editor	I've got three views here. Side at the upper left, front beside it, and a view from above down below. I'll use Rotation. One outline will do the work of all those views.
+05-axis	The ruler at the bottom is the axis. Think of the funnel lying on its side. The distance above that ruler is the radius. Start at the little end, sixteen units above the ruler.
+06-outside	Fire sets the first point. Run along the straight part of the spout, then out to the wide end. Leave a short straight lip up there. That gives the rim some thickness.
+07-inside	Come in six units at the rim. The inside radius is sixty, so the mouth measures a hundred and twenty across. Now come back down the inside wall. The outlet has a ten-unit radius, for a twenty-unit bore.
+08-close	Bring the last point back to the first one. That makes the little ring at the end of the spout. The hole is still open. Now the left-arrow key takes me to the rotation settings.
+09-facets	Twelve facets will give this a fairly round shape. You can see those flat faces later. A full turn is three hundred and sixty degrees, so I'll take the number it offers.
+10-rule	That next number is the shading rule. I'll leave it at zero so the facets show. Then give the part a name. I'll call it funnel.
+11-body	There's the side, the front, and the view down into the mouth. The part blinks while I'm working on it. Press left arrow to keep it.
+12-exit	Exit at the far right takes me back to the front view. I drew the spout at the left, so it comes out on top. I'll turn the mouth up.
+13-angle	Choose Form from the main menu. Three turns about the horizontal axis.
+13a-enter-angle	One hundred fifty degrees brings the mouth up and tips it toward me.
+14-save	Now save the solid. Under Disk, B is save object. Type funnel and press Return. The disk menu comes back when the write is through.
+15-wire	Darstellen shows the wire frame. You can count the corners on the rim and see all the lines on the far side. That's handy for checking the shape. It's a tangle when you're trying to see the walls.
+16-mode	Back out and choose Modi. D turns on shading. It switches on hidden lines too, so the program can decide which faces cover the others.
+17-render	Choose Darstellen again. The program loads the renderer off the system disk. It takes a good while to work out the picture.
+17a-progress	It starts at the rim and works its way down. You can see the inside wall coming in, a strip at a time.
+18-shade	Now you can see the lip and the inside of the funnel. The spout keeps its straight sides where it fits the tube. Press S here to save the picture. I'll use the same name.
+19-reload	To get the solid back, use A in the Disk menu and give it the name.
+19a-object	There are the faces and points again, ready to change.
+20-picture	E in that same menu reads the picture. That's the view to keep beside the drawing.
+21-finish	The wide end catches the rain, and the little end sends it straight into the measure.
