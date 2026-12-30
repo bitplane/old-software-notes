@@ -1,0 +1,8 @@
+1.1 click 91 480
+3.8 click 76 190
+6.0 click 57 456
+10.9 click 105 433
+14 keys ret
+16.5 type C:\OUT\BACK.PS
+20.5 keys ret
+24 end

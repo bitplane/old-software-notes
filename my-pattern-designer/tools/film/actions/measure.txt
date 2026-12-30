@@ -1,0 +1,21 @@
+1.4 click 153 11
+2.6 click 181 57
+7.2 click 266 179
+8.1 type 65
+8.7 keys tab
+9.7 type 36
+10.2 keys tab
+11.2 type 30
+11.7 keys tab
+12.8 type 41
+13.3 keys tab
+14.6 type 29
+19.1 keys ret
+24.2 click 215 382
+25.2 keys home shift-end
+26 type Greenhouse Fit
+29.4 click 182 437
+31.8 keys ret
+34.2 click 373 214
+37.5 click 242 438
+40 end

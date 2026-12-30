@@ -1,0 +1,53 @@
+opening
+I need a pair of work trousers for the greenhouse. The trouble is low down, under those benches. I'll try a pair in scrap cloth before I cut the good stuff.
+
+version
+This is My Pattern Designer, version one oh five, for Windows, from two thousand six. I'm running the demo on Windows ninety-eight.
+
+wizard
+Under Size, here's the Measurement Wizard. I'm using the Misses chart. Height first, sixty-five inches. Thirty-six around the bust, thirty at the waist, forty-one around the hips, and twenty-nine from the crotch to the floor.
+
+save
+I press Enter, and the program works out a size for the top and another for the bottom. I'll save the measurements as Greenhouse Fit. I can load that set again and draft the same pieces.
+
+draft
+Back under Size, I pick Fit Test Patterns, then Pants Garment. There's the front and the back. I'll cut both through two layers of cloth, so I get a mirror pair of each.
+
+front
+I'll open the front by itself. Here's the curve that comes under the body. The two blue darts take up a little cloth at the waist. The green arrow runs straight down the grain of the leg.
+
+back
+The back comes around the seat, so it has a different curve and longer darts up here.
+
+bolt
+Under File, I open Fabric Layout and show the current pattern. I've got ninety inches of plain cloth, forty-five inches wide. Folded, that's twenty-two and a half inches across.
+
+first-length
+It reads forty-six and a half inches. Look at the legs hanging off the cloth. The calculator gives me the length of the layout as it sits. I've still got to get both pieces inside the edges.
+
+arrange-front
+I pick the front. It turns red. Two clicks on Rotate give me a quarter turn. I'll bring that piece up inside the cloth.
+
+arrange-back
+I'll back the view out a bit for room. Now I turn the back the same way and slide it end to end with the front. That puts the length of both legs along the grain.
+
+final-length
+I ask for the length again. Eighty-six inches. Both pieces are inside the edges, and I've got four inches to spare.
+
+print
+I'll open Print. At twenty-five percent the front takes two little sheets. For the fitting pair I set it to a hundred percent. The letters and numbers show where each sheet belongs. Three across and five down for each piece.
+
+tile-a
+Here's A one. See the numbered circles along the right edge.
+
+tile-b
+B one has the same numbers on the left. That's where I'll join the sheets.
+
+select
+A left click shows me a page. A right click marks it blue for printing. I need the whole piece, so I use Select All and print the front.
+
+back-print
+Next Pattern Piece takes me to the back. It's still at a hundred percent. I select all the sheets for this piece and print those too.
+
+closing
+That gets me a paper front and back from one set of measurements. I'll baste the trial pair and see where it pulls when I crouch. Then I can come back to that measurement set before the good cloth goes on the table.
