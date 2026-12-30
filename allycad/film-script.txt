@@ -1,0 +1,37 @@
+0:00  Every morning, the school bus has to back out into the road to get itself turned around. That's no way to do it.
+0:08  There's room out front for a loop. But I want to know a full-size bus will go around it, before anybody spreads gravel.
+0:15  This is AllyCAD, three point six, for Windows, from two thousand and eight. It's from South Africa, and it was made for roads and land.
+0:27  First, the settings. That's Settings, Drawing Settings.
+0:31  Out of the box, it counts the way surveyors do down there. Across runs to the left, and up runs down. I'll switch it to Cartesian, so up is up.
+0:41  The sheet is A three. One on the paper is two hundred on the ground. It works in meters, so I will too.
+0:48  Now a grid. Half a meter each way, and I turn it on.
+0:54  Over here I pick the grid snap. Now every click lands on a half-meter mark, and I don't have to type a thing.
+1:01  I'll take the black pen, and chained lines. Down the side of the drive, and out along the edge of the road.
+1:09  The far edge of the road is seven meters over.
+1:13  The island in the middle is twenty meters wide. Down, across, and back up.
+1:20  An arc takes three clicks. One end, the top, and the other end. That's the outside of the loop, sixteen meters from the middle.
+1:28  The inside one is ten. That leaves me a drive six meters wide.
+1:33  A bus can't take a square corner. So it's Modify, Fillet. I ask for eight meters, and click inside the corner.
+1:42  There. The island only needs three.
+1:47  The other side is the same thing backwards. I drag a box around this one, and pick Mirror Image.
+1:55  One click on the middle line, and there's the way out.
+1:59  The island gets grass. The hatch button has a whole page of patterns, and one of them is grass.
+2:05  I'll make it green. Then I pick Auto, and click once inside, close to the edge. It finds its own way around.
+2:14  The school goes across the top. That's just a rectangle, twenty-eight meters by nine.
+2:20  Now the bus. It gets a solid fill, and I know what color it ought to be.
+2:30  Eleven meters long, and two and a half wide. The back axle sits right at the top of the loop. The front end hangs out past it, and that's where the trouble is.
+2:41  Now I'll send it around. I select it, and pick Repeat. Two more of them. Not in a row, but around a point.
+2:49  The point is the middle of the loop. And I want fifty degrees back each time.
+2:54  There it comes, in off the road and up to the school.
+2:58  It looks like it fits. I'd rather know. Down here is a construction circle. From the middle of the loop, out to the front corner of the bus.
+3:10  That dotted line is as far out as the corner ever swings. It clears the edge by about a foot.
+3:17  Same again for the inside. The back end stays about a yard off the grass.
+3:24  A foot isn't much. I wouldn't go any narrower than six meters.
+3:28  Now the sizes, for the fellow with the grader. Horizontal, and Free.
+3:33  First I say where the number goes. Then I click the two edges. Six meters. Enter takes it.
+3:40  And one for the road. That's a vertical one. Seven.
+3:46  The school gets its name on it. I know what it is, but the county might not.
+3:54  I'll save that. Then I'll start the program fresh and open it again, to see that it's all there.
+4:07  It leaves the paint and the grass off till you ask for a redraw. That's the S key.
+4:13  There's the road, and there's the loop. The bus comes in on this side, stops with its door to the school, and goes out on that side.
+4:21  And nobody has to back up.
