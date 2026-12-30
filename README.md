@@ -247,6 +247,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [VariCAD 7.0 demo (Windows, 1999)](varicad-1999-demo/) | no, layout known | no | yes | a clothesline pulley | made, not uploaded |
 | [Vector 1.55 demo (RISC OS, 1999)](vector-riscos/) | no, layout known | no | yes | a sunflower drum head | made, not uploaded |
 | [WATT Mechanism Design Tool 0.71 demo (Windows, 2000)](watt/) | no, layout known | no | yes | a linkage to lift a hay rake tooth | made, not uploaded |
+| [MacDraft 1.2b (Macintosh, 1987)](macdraft-1/) | no, layout known | yes | yes | not yet | not yet |
 
 ## What is in a folder
 
