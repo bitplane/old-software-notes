@@ -1,0 +1,29 @@
+00|This here is what I'm after. A tool tote, so the hammer, the pliers and the staples all walk the fence together.
+01|This is CAD GEM, for the Commodore sixty four, from nineteen eighty five. It don't draw boards. Only points, and lines between 'em.
+02|Press the button, and we'll start.
+06|Middle of the screen is zero. Right is more X, down is more Y, and Z goes off away from you. A number gets three places, so there's no foolin' with fractions.
+07|Bottom board first. Sixteen inches long, so eighty each side of the middle. Five inches down, and forty toward me.
+08|The other eight go the same way. The far corners, then up top, where it flares out an inch all 'round.
+09|Then the last of the rim, and the two ends of the handle. With a minus sign, ninety nine is the biggest number he'll take.
+04|Five words across the top. I push the arrow clear up into CREATE. Stop a hair short and it won't answer.
+05|Call it tote. And I'll give it the numbers off the keyboard.
+11|Ten points, and not a board among 'em yet. Run stop, and now we join 'em up.
+12|Return marks where a line starts. Plus hops to the next point, and Return again pulls the line.
+13|On around the bottom. Minus steps me back a point. Seen from straight on, the back of it hides right behind the front. All he keeps for a line is which two points it runs between.
+14|Then the long top edges. Front one, and back one.
+15|Now an end board. Up from the bottom corner to the rim, on to the handle, and back down the far side. Five sides to it, like the gable end of a hen house.
+16|Same again on the right hand end. No copy button, so I walk it through same as the near one.
+17|And one stick across the top to carry it by. That's fifteen lines.
+18|Only, that handle sits six inches over the sides. With tools heaped in there, my knuckles would drag.
+19|EDIT, then POINTS. G goes to a point. I want number nine. No call to type the whole thing over.
+20|Return picks it up. Now the joystick does the movin', and the numbers up top follow along. Up to seventy five.
+21|Button puts it down. Now it's lopsided, naturally. So, number ten, same thing.
+22|Better. Seven and a half inches, room for a hand.
+23|To get out, run stop, then run the arrow clear to the bottom and press.
+24|Save it now, before I turn it. Turnin' changes the numbers for good. DISK, SAVE, onto my own disk, as tote. He won't write on his own program disk, so keep a spare one handy.
+25|Now VIEW. Same lines, only now he draws 'em with some distance in it.
+26|Press the button for the choices. ROTATE, to the right, thirty five degrees.
+27|Well, there it is. Two end boards comin' to a peak, and the handle between.
+28|Now tip it, ROTATE DOWN, twenty five.
+29|And swing it back to the left, seventy, to see the other end. The far lines show right through, same as a wire basket.
+30|Bottom, two sides, two ends and a stick. You can see clean through it, but I'll put wood on it. I'll take my sizes off the ones I saved, and cut it Saturday.
