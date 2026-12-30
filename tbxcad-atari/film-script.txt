@@ -1,0 +1,50 @@
+01 | That there is a key to a blanket chest. Or it will be, once I've filed one out of brass.
+01+ | I drew it in T B X cadd, on an Atari S T, from nineteen ninety three.
+01++ | The old key went missing in August, with the winter quilts locked inside. It's December now.
+01+++ | I smoked a blank over a candle, fitted it in the lock, and took my sizes off where the soot rubbed.
+03 | Fella by the name of Tony Bee ah sooty wrote it. This here is the demonstration copy.
+04 | One thing up front. This demonstration won't save a drawing, and it can't print one.
+04+ | Ask it to save, and it just shows you its own name.
+04++ | So I'll take my sizes off the screen, with a pencil.
+05 | First I stop the picture sliding whenever the pointer bumps the edge.
+05+ | Then a grid. Show it, and snap to it.
+05++ | The dots are ten apart. I call that a tenth of an inch.
+06 | The key gets a heavy line. Thickness, three.
+07 | The ring you turn it by is two circles. Standard circle, click the middle, type the size.
+07+ | Seventy two point eight. That odd number lands the edge right on a dot, where the stem starts.
+07++ | Then forty, for the hole. Big enough to hang on a nail.
+08 | The rest is one chain of straight lines. Poly line. Click a corner, click the next.
+08+ | Round the collar first, then way out along the stem.
+08++ | Down into the bit. That notch is so no other key will do. Miss it, and mine won't turn either.
+08+++ | Then home along the bottom, and the right button says I'm done.
+09 | It looks ragged where the lines meet. Ree draw cleans it up.
+10 | No key keeps a sharp corner. The tool is called fillit. Pick a line, pick the other, say how round.
+10+ | Watch this one. Top line first, then the end. That goes the long way round.
+11 | Undo takes it back.
+11+ | It swings the curve counter clockwise, from your first line to your second.
+11++ | So take the end first, then the top. There.
+12 | Same thing at every corner. The tip, the bit, and four on the collar.
+12+ | Say the lines in the right order and it trims them for you.
+12++ | Radius ten on the bit, eight on the collar.
+13 | Back to a thin line. Then shading, to show what's brass and what's air.
+13+ | Spacing, eight.
+14 | Enter hatch, by window. One box round the whole key.
+14+ | It's an eight megahertz machine. It thinks about every stroke.
+14++ | But it leaves the hole in the ring alone, and the notch, all by itself.
+14+++ | I never told it which was which.
+14++++ | By hand I'd have ruled every one of those strokes, and smudged half.
+15 | Now the sizes. It offers to pick a figure height. No, leave my picture be.
+15+ | From the collar to the tip. Two hundred seventy. That's two and seven tenths inches.
+15++ | The bit hangs seventy below the stem.
+15+++ | And across the ring, click the circle. One forty five point six. Near an inch and a half.
+16 | The notch has no figure, so I'll measure it. Point to point.
+16+ | Twenty. Two tenths, a shade under a quarter inch.
+17 | It wants a name on it. Height twenty.
+17+ | Blanket chest key. That way I won't file the wrong drawing.
+17++ | A drawing with no name on it is one you end up drawing twice.
+18 | For laying out on the brass I want the bare outline.
+18+ | So tell it not to show the hatching. Nor the sizes.
+18++ | Ask again, and they come back. Nothing got thrown away.
+18+++ | Handy, when you only want the one thing.
+19 | I'll scribe it on quarter inch brass, saw outside the line, and file down to it.
+19+ | Then them quilts come out. Tonight, I hope.
