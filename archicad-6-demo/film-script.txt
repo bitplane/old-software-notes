@@ -1,0 +1,202 @@
+# Each scene has a duration in seconds and a crop (width:height:x:y or full).
+# Times within a scene drive the screen action and place the spoken lines.
+@ opening 18 full
+0.6 say This is Arky Cad six point oh, for Windows, from nineteen ninety-eight.
+4.5 m 938 206
+6.4 say I'm laying out a honey house. A wide door for the extractor, and daylight where we work the comb.
+12.5 say We'll set the outside walls first, then see how much room they leave us inside.
+15.5 c 939 204
+16.8 k ctrl+t
+@ wall-settings 18 640:480:192:68
+0.9 say Control T opens the wall settings. Make the walls two point seven meters high.
+2.5 k Home shift+End
+3.0 t 2.7
+7.3 say The bottom box is the thickness. Give it a quarter meter.
+8.7 c 666 450
+9.6 k Home shift+End
+10.2 t 0.25
+13.1 m 701 522
+15.7 c 701 522
+@ wall-method 12 full
+0.8 say Hold down the third tool button in the Info Box. The rectangle puts up all four walls in one move.
+2.1 md 179 112
+4.0 m 181 105
+5.1 m 241 51
+5.8 mu
+6.8 c 556 685
+9.0 m 310 530
+10.8 c 310 530
+@ footprint 27 680:465:200:253
+0.6 say That first corner is our starting point. With delta on, the coordinates count from there.
+2.4 m 392 460
+7.0 say Press X and enter six meters.
+7.7 k x
+8.7 t 6
+11.9 say Press Y and enter four.
+12.5 k y
+13.7 t 4
+16.5 say Enter finishes the rectangle. Those are the outside measurements.
+17.6 k Return
+22.0 say Each side is a wall already. We can put the openings into them now.
+@ door-tool 6 full
+0.5 say Hold the Window tool and pick Door from the flyout.
+1.0 md 938 227
+2.3 m 940 220
+3.1 m 985 212
+4.0 mu
+5.0 k ctrl+t
+@ door-settings 20 680:510:165:65
+2.0 say The door is twelve hundred millimeters wide. Leave enough to wheel the extractor through.
+3.9 c 359 263
+4.8 k Home shift+End
+5.4 t 1.2
+10.0 say Set the height to two point one meters.
+10.8 c 351 300
+11.6 k Home shift+End
+12.2 t 2.1
+16.5 c 719 521
+@ door-place 12 full
+0.5 say Click on the yard wall for the center of the door. Click again inside to set the swing.
+2.4 m 376 530
+3.8 c 376 530
+6.0 m 395 507
+7.5 c 395 507
+8.9 md 938 227
+9.9 m 940 220
+10.7 m 950 212
+11.5 mu
+@ window-settings 23 688:516:164:60
+0.6 k ctrl+t
+1.6 say Both windows can use the same settings. One point four meters wide and one point one high.
+3.1 c 353 263
+4.0 k Home shift+End
+4.6 t 1.4
+7.3 c 353 300
+8.2 k Home shift+End
+8.8 t 1.1
+12.2 say Keep the sill one meter off the floor. The bench can go under it.
+13.0 c 530 300
+14.1 k Home shift+End
+14.7 t 1.0
+20.6 c 719 521
+@ windows 20 full
+0.5 say Put one in the yard wall. The second click tells the program which side faces out.
+2.8 c 474 530
+5.9 c 474 553
+9.0 say Put the other in the end wall. Same window, same two clicks.
+10.4 c 537 444
+13.1 c 560 444
+17.5 m 938 248
+19.0 c 938 248
+@ floor 18 full
+0.6 say Choose the rectangle method for the slab. Its top sits at floor level.
+1.8 md 181 112
+2.8 m 182 103
+3.6 m 218 95
+4.3 mu
+6.7 say Snap to opposite outside corners, so the slab goes under all four walls.
+7.2 c 310 530
+9.1 m 493 406
+11.2 c 537 379
+15.1 c 937 316
+16.5 k ctrl+t
+@ zone-settings 30 660:495:180:66
+0.8 say A zone reads the shape of the room from the walls. Call this one Honey House.
+2.5 c 371 314
+3.3 k Home shift+End
+4.1 t Honey House
+7.9 c 699 361
+8.8 k Home shift+End
+9.5 t 2.7
+11.3 say Turn on Show Area in the stamp settings so we can read the area right on the plan.
+13.2 c 347 419
+14.2 c 543 419
+16.1 say I only need the name and the area. Turn the other lines and the frame off.
+16.4 c 347 402
+17.3 c 543 402
+18.3 c 347 434
+19.2 c 543 434
+20.1 rep 559 466 5
+22.0 c 347 418
+23.0 c 543 418
+24.1 c 347 451
+25.1 c 543 451
+28.3 c 710 522
+@ zone 17 630:462:111:226
+0.6 say Click inside the walls, then click again to drop the room stamp.
+2.2 c 429 445
+5.0 c 449 435
+7.7 say Nineteen and a quarter square meters, measured to the inside faces. That's the floor we can work on.
+14.5 still honey-house-plan
+@ roof-tool 4 full
+0.7 c 972 248
+2.4 k ctrl+t
+@ roof-settings 13 640:480:192:68
+0.7 say Set the roof base at the top of the walls, two point seven meters above this story.
+2.5 k Home shift+End
+3.2 t 2.7
+8.3 c 697 522
+@ roof-outline 20 full
+0.7 say In the roof methods, choose the first icon on the lower row. That makes a roof with more than one slope.
+1.7 md 178 111
+3.0 m 180 113
+4.0 m 192 94
+4.7 mu
+7.2 say Trace the outside corners, then click the first corner again to close the outline.
+8.9 c 310 530
+10.6 c 537 530
+12.2 c 537 379
+13.8 c 310 379
+16.3 c 310 530
+@ polyroof 16 640:480:192:68
+0.8 say One level gives us a plain hip roof. I'll leave the built-in pitch and give the eaves four tenths of a meter.
+6.0 t 0.4
+11.8 c 606 427
+@ section 20 full
+0.8 say A section shows where the walls meet the roof. Run the cut right through the room.
+2.3 c 939 361
+4.1 c 225 443
+6.0 c 650 443
+7.0 c 650 443
+8.2 c 648 477
+10.0 still honey-house-roof-plan
+11.1 say Open the section from the Window menu.
+11.8 c 337 11
+13.0 m 466 96
+16.3 c 531 95
+@ section-view 10 640:480:0:80
+0.8 say There's the slab under the walls, and the eaves run out past them. The cut goes right through the end window.
+7.2 still honey-house-section
+@ model 23 full
+1.5 say Control three builds the three-dimensional view from the same plan.
+2.3 k ctrl+3
+5.8 k ctrl+apostrophe
+6.8 c 64 98
+8.0 m 760 369
+13.3 say There's the wide door and both windows. You can see the slab edge underneath.
+14.0 m 556 505
+17.2 m 429 663
+19.2 still honey-house-model
+@ demo-limit 9 full
+0.7 say This is the training copy. Save and Save As are grayed out, so keep the plan open for the views.
+1.7 c 15 11
+7.0 k Escape
+@ render-menu 6 full
+0.6 say To see the roof tiles, we'll make a rendered picture.
+2.8 m 523 351
+@ render-size 18 686:514:154:55
+0.7 say Set the image size to nine hundred by five ninety.
+2.0 c 565 378
+3.0 k Home shift+End
+3.8 t 900
+7.3 c 628 378
+8.3 k Home shift+End
+9.0 t 590
+15.1 c 695 513
+@ rendering 9 full
+0.5 say Back under Image, choose PhotoRender Projection.
+1.3 jc 176 11
+3.7 jc 251 241
+@ finished 13 928:688:0:0
+1.0 say There it is. Enough floor to work the extractor, light at the bench, and a little shade at the door.
+8.0 still honey-house-rendered
