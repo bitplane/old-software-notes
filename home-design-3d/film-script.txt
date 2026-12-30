@@ -1,0 +1,29 @@
+intro	This is Home Design Three D, for Windows three point one, from nineteen ninety-five. I need a little shed where I can roll a bicycle in and put it up for repairs.
+grid	Twenty-four feet across and sixteen feet deep will do. Under Options, Grid, I turn on Align. The dots are two feet apart, and the pointer will snap to them.
+back	Here's the wall tool. I hold the mouse down at the back left corner, pull right, and let go. Look down at the status bar while I'm pulling. That's twenty-four feet.
+side_right	From that corner I pull the right wall down sixteen feet. Go clockwise and the eight inches of wall fall outside the line. The floor gets the full sixteen feet.
+side_left	I leave the front for last. This west wall goes from the lower corner back up to the first one. Watch the blue band land on the outside again.
+wall_settings	I want a way in across the front. Under Options, Object Attribute, Wall, there's a setting called Open. I choose that for the next wall. The opening height is eighty-four inches.
+front	Now I pull that front wall from right to left. It looks solid when it first goes down. The opening is there in the wall settings, and I still have to give it some width.
+handles	I take the Pick arrow and click the wall. There are extra handles halfway along an open wall. Two of those meet right at the middle when the gap is shut.
+opening	I pull one middle handle three grid spaces along the wall. That's six feet of daylight. There'll still be a strip of wall over the top when we look in three D.
+slab	Now for the floor. Choose the yellow slab button and click the inside corners in order. I double-click the last corner to close the polygon. The fill tells me the floor took.
+width	The dimension tool works like a wall stroke. Hold at the first end and pull to the other. There's the twenty-four-foot inside width. The program writes the figure for me.
+depth	I put the depth off to the left where it can be read. The ends line up with the back and front inside faces. That gives me sixteen feet.
+gap	One more across the opening. I carry the ends down a couple of feet in the plan so the arrowheads sit clear of the wall. Six feet, just as laid out.
+area	There's a quick check under Options, Measure Area. Pull a box over the room and read the bottom line. Twenty-four by sixteen comes to three hundred eighty-four square feet. Escape gets me out of that tool.
+library	Now I need somewhere to lay out the tools. File, Open Library brings up the furniture that comes with this copy. A plain table from the library will stand in for the workbench.
+table	I hold the mouse right on the table picture and drag it into the plan. It drops at scale. I'll set it near the back, well over to one side of the opening.
+label	I put a short label beside it with the Text tool. All I need down here is enough to tell the worktable from the floor where the bicycle comes in.
+roof	The roof goes on after the things inside. I use the red roof button and drag from the upper right to the lower left. That direction puts the ridge along the twenty-four-foot span.
+roof_check	The red line down the middle is the ridge. There's a two-foot setback from each wall line to the roof outline. That leaves an overhang even after you allow for the wall thickness.
+yard	I'll scroll the plan up a ways to give the eye somewhere to stand. I want to see the whole shed from out in the yard.
+camera	I take Pick, then press Three D. The eye is the camera. Put it out in the yard, hold down, and pull toward the shed to set which way you're looking.
+outside	I'll take a few steps back with the down arrow. Now there's the long eave, the gable at the end, and the strip of wall left above the opening. That's the front of the shed.
+reposition	I'll line up with the opening now. The eye button takes me back to the plan to set another view. This time I stand right in front of the gap and point straight in.
+walk	The up arrow takes a step forward. A step is two feet with this grid. I'll take a few steps through the opening and leave some room between me and the worktable.
+inside	Control and the right arrow turn me toward the table. I'll pull the scroll bar down to lower the eye a bit. That brings the tabletop and the floor into the picture.
+room	That's the worktable off to the side. The center of the room is clear. I can get the bicycle in, set it down, and walk round it.
+return	The Two D button takes me back to the plan. I'll bring the sheet down to show the whole layout again.
+save	This is the evaluation copy. When I hit Save, it tells me I need the full version. I'd keep a picture of the plan before closing the drawing.
+finish	There's the layout. A six-foot opening out front, sixteen feet of room inside, and the worktable out of the way. I can see where things ought to go before I start putting up walls.
