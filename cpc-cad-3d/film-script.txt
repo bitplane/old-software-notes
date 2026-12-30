@@ -1,0 +1,45 @@
+A windstorm took the steeple off the chapel down at the crossroads.
+The carpenter can build another one. But he's got to know how long to cut the corner rafters, and nobody ever measured the old ones.
+This is CAD three D, for the Amstrad C P C, from nineteen eighty-six.
+It comes out of Spain, so it talks Spanish. Two says load the program.
+I press C, for a new drawing. The white square is my paper, with zero in the middle. I'm calling it ten steps to the foot.
+The front of the hall goes first. The arrow keys push that little cross.
+F fixes the first corner. Down here it tells me where I am.
+Up six foot for the wall, and U joins it.
+Up to the ridge.
+And back down the other side.
+E, for end, closes it up.
+Now it wants to know where to put that. T, for treatment.
+Seven questions. Size, three ways to turn it, three ways to shift it. All blank but the last one. That's depth. Seventy.
+N, for a new plane. It hands me the same outline again, and I keep it.
+Same answers, only minus seventy, and it joins the two together. That's a hall fourteen foot long.
+It draws it over on the left as it goes. It's lying on its back over there, but we'll stand it up later.
+O, for another object. This one's the steeple, and one little square will do for the whole of it.
+Across, down, and back. Four foot each way.
+This time I answer ninety at beta. That lays the square down flat, like a floor, and I tuck it up in the roof, toward the front.
+Same square again, better than three and a half foot higher. There's the tower.
+Once more in the same spot, but a quarter bigger, so the eaves hang over.
+And last, the point. A factor of minus one takes away all of it, so the four corners land in one place, six foot up.
+Now that's a steeple.
+A church wants a door, so that's a third object. Bottom corner first.
+Straight up, join, and across. Then A, for an arc.
+It asks how high the arch is. Ten, that's a foot. And it swings it over by itself.
+Down the other side, and end it.
+It won't take a flat thing with only one plane, so I hand it the same one twice.
+New plane, keep it, seventy again. That pins the door flat on the front wall.
+P, for projection. That's straight on, from the road.
+P again, and now the function keys turn it, ten degrees a press.
+Well. There she stands.
+I'll save that before anything happens to it. S, and a name. Chapel.
+It wants a date, a time and a password too. Those'll do.
+Now for what the carpenter's after. D, for distance.
+That little cube marks a corner. O hops over to the steeple, and the full stop key climbs from one plane to the next, right up to the point.
+Z holds that end.
+Then around to a corner of the eaves, and Z again.
+Sixty-nine and some. My steps are tenths of a foot, so call it a hair under seven foot.
+You can't get that off a flat drawing with a ruler. That rafter leans two ways at once.
+Cota lays out front, side, and top, all on one sheet.
+C again, and it ties them together with dotted lines.
+Back to the projection, and I'll turn it the same as before.
+T, for text, and I'll write it right on the picture, so nobody has to remember.
+Four rafters, seven foot apiece, and he can trim to fit. Last I saw of the old weathercock, it was headed east.

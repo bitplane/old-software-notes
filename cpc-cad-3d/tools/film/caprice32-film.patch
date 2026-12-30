@@ -1,0 +1,90 @@
+--- a/src/cap32.cpp
++++ b/src/cap32.cpp
+@@ -2769,6 +2769,66 @@
+     {SDL_NUM_SCANCODES, "SDL_NUM_SCANCODES"},
+ };
+ 
++// patch: play a step list and save every changed picture, counted in emulated frames (50 a second)
++#include <fstream>
++#include <functional>
++#include <deque>
++static void film_frame() {
++  static const char* dir = getenv("FILM"); if (!dir) return;
++  static std::ifstream in(std::string(dir) + "/steps.txt");
++  static std::ofstream log(std::string(dir) + "/events.log");
++  static std::deque<std::function<int()>> q;
++  static std::vector<byte> last; static int frame = 0, wait = 0; frame++;
++  size_t n = static_cast<size_t>(back_surface->pitch) * back_surface->h; SDL_LockSurface(back_surface);
++  if (last.size() != n || memcmp(last.data(), back_surface->pixels, n)) {
++    last.resize(n); memcpy(last.data(), back_surface->pixels, n); SDL_UnlockSurface(back_surface);
++    char f[32]; snprintf(f, 32, "/f/%06d.png", frame); SDL_SavePNG(back_surface, std::string(dir) + f);
++  } else SDL_UnlockSurface(back_surface);
++  if (wait > 0) { wait--; return; }
++  if (!q.empty()) { auto a = q.front(); q.pop_front(); wait = a(); return; }
++  std::string l; if (!std::getline(in, l)) { log << frame << "\tEND\n"; log.close(); cleanExit(0, false); }
++  log << frame << "\t" << l << "\n"; log.flush();
++  std::string op = l.substr(0, l.find(' ')), arg = l.size() > op.size() ? l.substr(op.size() + 1) : "";
++  auto press = [&](CPC_KEYS k, int hold, int gap) {
++    auto sc = CPC.InputMapper->CPCscancodeFromCPCkey(k);
++    q.push_back([=]{ applyKeypress(sc, keyboard_matrix, true); return hold; });
++    q.push_back([=]{ applyKeypress(sc, keyboard_matrix, false); return gap; });
++  };
++  auto chr = [](char c) -> CPC_KEYS {
++    if (c >= 'a' && c <= 'z') return static_cast<CPC_KEYS>(CPC_a + (c - 'a'));
++    if (c >= '0' && c <= '9') return static_cast<CPC_KEYS>(CPC_0 + (c - '0'));
++    if (c == '|') return CPC_PIPE; if (c == '+') return CPC_PLUS; if (c == '-') return CPC_MINUS; if (c == '.') return CPC_PERIOD; if (c == ',') return CPC_COMMA; if (c == '"') return CPC_DBLQUOTE; if (c == '/') return CPC_SLASH; return CPC_SPACE; };
++  auto key = [&](const std::string& a) -> CPC_KEYS { return a == "ret" ? CPC_RETURN : a == "up" ? CPC_CUR_UP : a == "down" ? CPC_CUR_DOWN : a == "left" ? CPC_CUR_LEFT
++      : a == "right" ? CPC_CUR_RIGHT : a == "copy" ? CPC_COPY : a == "tab" ? CPC_TAB : a.size() == 2 && a[0] == 'f' ? static_cast<CPC_KEYS>(CPC_F0 + (a[1] - '0')) : a == "space" ? CPC_SPACE : chr(a[0]); };
++  static int cue = 0;
++  if (op == "M") cue = frame;
++  else if (op == "A") { int e = static_cast<int>(atof(arg.c_str()) * 50) - (frame - cue); wait = e > 0 ? e : 0; }
++  else if (op == "W") wait = static_cast<int>(atof(arg.c_str()) * 50);
++  else if (op == "T") for (char c : arg) press(chr(c), 5, 6);
++  else if (op == "Y") for (char c : arg) press(chr(c), 6, 9);
++  else if (op == "H") { size_t p = arg.find(' '); press(key(arg.substr(0, p)), atoi(arg.c_str() + p), 4); }   // hold a key for so many frames
++  else if (op == "G") {   // steer the cross to X Y with the arrow keys, reading its place from the firmware's graphics cursor (&B697, 6128)
++    static int tx, ty, ax, held, n, calm, px, py; sscanf(arg.c_str(), "%d %d %d", &tx, &ty, &ax); held = 0; n = 0; calm = 0; px = py = 9999;
++    static std::function<int()> step; step = [=]() -> int {
++      auto word = [](int a) { return static_cast<int>(static_cast<int16_t>(pbRAM[a] | (pbRAM[a + 1] << 8))); };
++      int x = word(0x72A2) + 5, y = word(0x72A0) - 5; calm = (x == px && y == py) ? calm + 1 : 0; px = x; py = y; n++;
++      int dx = tx - x, dy = ty - y; bool horiz = ax ? dy == 0 : dx != 0; int d = horiz ? dx : dy;
++      auto sc = [&](int k) { return CPC.InputMapper->CPCscancodeFromCPCkey(k == 1 ? CPC_CUR_RIGHT : k == 2 ? CPC_CUR_LEFT : k == 3 ? CPC_CUR_UP : CPC_CUR_DOWN); };
++      if (held) { if (abs(d) > 5 && held == (horiz ? (d > 0 ? 1 : 2) : (d > 0 ? 3 : 4))) { q.push_front(step); return 0; }
++        applyKeypress(sc(held), keyboard_matrix, false); held = 0; calm = 0; q.push_front(step); return 0; }
++      if (calm < 6) { q.push_front(step); return 0; }
++      if ((!dx && !dy) || n > 3000) { log << frame << "\tat " << x << " " << y << " " << n << "\n"; return 3; }
++      held = horiz ? (d > 0 ? 1 : 2) : (d > 0 ? 3 : 4); applyKeypress(sc(held), keyboard_matrix, true); q.push_front(step); return 0; };
++    q.push_back(step);
++  }
++  else if (op == "D") { std::ofstream d(std::string(dir) + "/" + arg, std::ios::binary); d.write(reinterpret_cast<const char*>(pbRAM), 65536); }
++  else if (op == "K" || op == "Q") {
++    CPC_KEYS k = key(arg);
++    if (op == "K") press(k, 5, 4); else press(k, 4, 2);
++  } else if (op == "S") SDL_SavePNG(back_surface, std::string(dir) + "/snap/" + arg + ".png");
++  else if (op == "DISK") { CPC.driveA.file = std::string(dir) + "/" + arg; int e = file_load(CPC.driveA); log << "load " << e << "\n"; }
++}
++
+ int cap32_main (int argc, char **argv)
+ {
+    int iExitCondition;
+@@ -3253,6 +3313,12 @@
+          }
+       }
+ 
++      // patch: write a changed disk back to its .dsk file once the drive motor has stopped
++      if (!FDC.motor && driveAltered()) {
++         if (driveA.altered) { dsk_save(CPC.driveA.file, &driveA); driveA.altered = false; fprintf(stderr, "saved A: %s\n", CPC.driveA.file.c_str()); }
++         if (driveB.altered) { dsk_save(CPC.driveB.file, &driveB); driveB.altered = false; fprintf(stderr, "saved B: %s\n", CPC.driveB.file.c_str()); }
++      }
++
+       if (!CPC.paused) { // run the emulation, as long as the user doesn't pause it
+          dwTicks = SDL_GetTicks();
+          if (dwTicks >= dwTicksTargetFPS) { // update FPS counter?
+@@ -3316,6 +3382,7 @@
+          }
+ 
+          if (iExitCondition == EC_FRAME_COMPLETE) { // emulation finished rendering a complete frame?
++            film_frame();
+             dwFrameCountOverall++;
+             dwFrameCount++;
+             if (SDL_GetTicks() < osd_timing) {

@@ -174,7 +174,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [3D Mini-Painter (Amstrad CPC, 1989)](cpc-3d-mini-painter/) | no, layout known | yes | yes | not yet | not yet |
 | [Model Universe (Amstrad CPC, 1986)](cpc-model-universe/) | no, layout known | yes | yes | not yet | not yet |
 | [Tau Meta Tau Physica (Python, 2015)](tmtp/) | no, layout known | yes | yes | not yet | not yet |
-| [CAD 3D by DIMensionNEW (Amstrad CPC, 1986)](cpc-cad-3d/) | no, layout known | yes | yes | not yet | not yet |
+| [CAD 3D by DIMensionNEW (Amstrad CPC, 1986)](cpc-cad-3d/) | no, layout known | yes | yes | a chapel steeple | made, not uploaded |
 | [Volumes (Amstrad CPC 464, 1986)](cpc-volumes/) | no, layout known | yes | yes | not yet | not yet |
 | [Hi-Eddi Plus (Commodore 64, 1985)](hi-eddi-plus/) | no, layout known | yes | yes | a garden windmill | made, not uploaded |
 | [PageRender3D 1.0 (Amiga, 1989)](pagerender-3d/) | no, layout known | yes | yes | not yet | not yet |
