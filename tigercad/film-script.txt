@@ -1,0 +1,25 @@
+preview	The funnel’s got to sit over the jar, and I need both hands free when I pour. I’ll make a shelf that slips in from the side. The spout goes through that open notch, and the shoulder rests on the wood.
+intro	This is Tiger Cad one point oh oh four, for Windows, from two thousand three. I’ll draw the shelf flat, as if we were looking straight down at it. Every number I enter is in millimeters.
+origin	Here’s the trick to Tiger Cad. That little cross is the origin. The X Y button takes a distance from wherever that cross is now. I’ll go left a hundred and twenty and down fifty-five, and put the origin there.
+bottom	From that corner I need two hundred and forty to the right and nothing up. I enter the point, then press the line button. See the cross go to the far end? That’s where the next line will start.
+right	I go straight up a hundred and forty for the right edge. Then I come back eighty toward the middle. I can keep feeding it points because every line moves the origin right along with me.
+throat_right	The two sides of the notch come down fifty-five from the mouth. There’s the right side. I’ll put the cross back at the left bottom corner to start the other half.
+left	Up a hundred and forty on this side too. Then eighty to the right. That leaves eighty clear between the two sides. My spout measures seventy-six, so it’s got two millimeters to spare on either side.
+throat_left	Down fifty-five again. Now the two ends are level. I’ll use Zoom to Fit so I can see the join when I put the curve in.
+arc_first	The cross is at the left end of the curve. For an eighty-wide notch, the bottom of the half circle is forty right and forty down from here. I set that point first to check the depth.
+arc_last	The right end is eighty to the right of the cross and level with it. I set that point and press Semicircle. It draws the round end from left to right, below the mouth. Both straight sides meet it without a kink.
+hole	The shelf gets four bolt holes. I put the cross forty in from the left and forty below the top. The Circle box takes either radius or diameter. I want a twelve-millimeter hole, so twelve goes in Diameter.
+grip	To lay out the other holes, I’ll use this one as a pattern. Click the rim between the compass points to highlight it. Then set the reference point back at the center before cutting. That point is how the clipboard holds the circle.
+row_top	For Paste Multiple, Row, the origin is where the first hole goes. I set the second point a hundred and sixty to the right, then ask for two. That puts the first hole back and sets its mate across from it.
+row_bottom	I move the origin sixty down and give Row the same spacing. Both rows now came from the same circle. I clear the clipboard so that spare circle quits following the mouse.
+width_set	I’ll put the sizes on the sheet. For the full width, I set the cross at the lower left, pick the bottom edge to give the direction, and set a point at the far end. It’s the distance between the points that gets measured.
+width_place	Linear Dimension puts the number on the clipboard. It’s still waiting for a place to go. I set a point below the edge and paste, so the arrows point back to those same two corners.
+height	The height works the same way. I start at the lower right and pick the upright edge this time. The other point is a hundred and forty up. I paste the dimension out to the right where it clears the shelf.
+opening	Across the mouth of the notch I measure from the left lip to the right. Either short top edge will give me the horizontal direction. I put the eighty above the opening where I’ll see it before I set the saw.
+radius	I pick the round part of the notch and use Radial Dimension. On this one I want the radius. Forty gets me the center of the curve and the distance to swing the compass from there.
+diameter	For the bolt holes I use that same tool, but I choose Diameter. I add the words FOUR HOLES so the one callout applies to all of them. That gives me the drill size without four sets of arrows.
+pitch	I’ll give the bolt spacing too. From the bottom left hole center to its mate is a hundred and sixty. I use the shelf edge for the direction and put the number beneath the holes, where it’s easy to find.
+label	The last thing is a name and the units. Text goes onto the clipboard just like a dimension. Set the point where the lettering should start, paste it down, and clear the clipboard when you’re through.
+native	I’ll save the Tiger Cad drawing so I can come back and change it. That file keeps the words and the measurements with the drawing. The outline and the holes are worth keeping in a second form, too.
+export	Save as D X F makes that second copy. It carries the straight edges and the curves. The lettering and dimensions stay in the Tiger Cad file, so that’s the one I’ll have beside me when I mark the wood.
+finish	There it is. Two hundred and forty wide, with twelve-millimeter holes and a throat wide enough to slip past the spout. I can lay that out on a board and leave the funnel right where it is.

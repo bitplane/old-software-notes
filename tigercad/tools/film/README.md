@@ -1,0 +1,7 @@
+# Making the TigerCad film again
+
+Run `narrate.py WORK` from the workshop with its Python and narrator. It puts the cue WAVs and `durations.json` in WORK. Use `tools/box` for the display and TigerCad. Inside the box, `session.sh display`, `install`, `app` and `ready` set up the independent Wine prefix and bring the program to its drawing window. The default hidden display is :1540. The installer, the copy of MFC42.DLL, and every Wine command run through `tools/sandbox`.
+
+Copy `durations.json` to the job folder inside the box. From there run `draw.py --record` through `tools/box`. It makes a new drawing, records the live window and XFixes cursor with `capture.py`, and places `screen.mkv`, `take.json`, `stills/finish.png`, and the two drawings under `prefix/drive_c/draw/` in the job folder. A rehearsal uses `draw.py --basename rehearsal` without `--record`. Place `screen.mkv`, `take.json`, and `finish.png` directly in the host WORK folder and run `cut.py WORK OUTPUT.mp4`. This cuts around the file dialogs, makes the close-ups, and mixes the narration.
+
+To check the saved drawing, run `session.sh stop-app`, `app`, `ready`, and `reopen` inside the box. The last command saves `reopened.png` in the job folder. Run `verify-drawing.py PATH/funnel-shelf PATH/funnel-shelf-dxf.png` against the retrieved native file and DXF. The two files must agree on the complete outline and hole pattern. The optional last argument renders a picture from the reopened DXF using Matplotlib. Finish with `session.sh stop-app` and `stop-display` in the box.
