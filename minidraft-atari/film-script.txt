@@ -1,0 +1,37 @@
+01 | The front wall of my smokehouse has been leanin' since the thaw. Mason wants a picture with sizes before he'll talk money.
+02 | So this is MiniDraft, for the Atari S T, from nineteen ninety two. A little drafting program, out of England.
+03 | Pictures down the side. House, gears, wires. Then line, circle, box, and so on. You poke what you want.
+04 | First, sizes. One dot is going to be one inch. Units. I'll look at it twice size, with a grid mark every six inches.
+05 | Turn on the grid. And snap, so the pointer can't land between marks.
+06 | Now move the zero. Set origin, and click where the left corner goes. X and Y up top count from there, in inches.
+07 | Wall's eight foot wide and seven foot to the eaves. Poke the box. Ninety six, by eighty four.
+08 | Space, and it hangs on the pointer by the lower left corner. Set it on the zero.
+09 | And it comes out already bricked. That's the fill it starts with. I didn't ask, but I'll take it.
+10 | Gable next. Polygon. One corner at the eave, up to ten foot over the middle, and down to the other eave.
+11 | Right button closes it up, and bricks that too.
+12 | Roof wants a heavier line. Attributes. Set the width to five.
+13 | Polyline. Eave, ridge, other eave. Right button, and that's a roof.
+13b | And some ground under it, same heavy line, so it ain't floating off someplace.
+14 | Back to a thin line. Now the door, and I don't have to draw it. Poke the little house.
+15 | Doors, windows, bath tubs. I'll take the thirty by seventy two, with a window in it.
+16 | Snap off first. Dead center is between marks. F four brings the door out, and there she is.
+17 | A door like that hangs on strap hinges. Take the magnifying glass and drag a box around the spot.
+18 | Fill goes to solid black. Then a polygon, long and tapered, the way a smith would draw it out.
+19 | No need to draw the other one. Mark it. F one, drag around it. F three copies, F four pastes.
+20 | Too high. Undo takes it right back off. Down there is where it goes.
+21 | Back to the last view, which heals that bare patch. A smokehouse has to breathe, so set the fill to white.
+22 | Regular polygon. Six sides, eight inch radius. It goes in the paste buffer, and I put it up in the gable.
+23 | Two draft holes down low, eight by six. One box, two clicks.
+24 | And smoke, out of the ellipse tool, so nobody takes it for the privy.
+25 | Snap back on. A size line is just a line with an arrow on each end. Across, up the wall, and up to the ridge.
+26 | Now words. Arrows off first. It has two kinds of lettering, and I want the vector kind, in single strokes.
+27 | Eight foot, across the bottom.
+28 | Turn it ninety degrees for the up and down ones. Seven foot to the eaves.
+28b | And ten foot to the ridge, stood up the same way.
+29 | Name goes up top, in the filled letters.
+29b | And the word front, right under it.
+30 | Wall and gable come to sixty eight square feet. Less the door, fifty three. Seven brick to the foot, so call it four hundred.
+31 | Save it, before the cat walks on the keys. File, save as, smoke.
+32 | The eye shows the whole sheet. That's my smokehouse, sitting in a lot of paper.
+33 | It'll print on a nine pin or a twenty four pin. That's for after dinner.
+34 | Mason gets that in the morning. Wall comes down Saturday, if it doesn't beat me to it.
