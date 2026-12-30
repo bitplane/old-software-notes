@@ -1,0 +1,31 @@
+01a|That there is a wedding cake, three layers, and not one of them has been baked.
+01b|This is Cad sixty four, by Orpheus, for the Commodore sixty four, from nineteen eighty five.
+01c|My neighbor's girl gets married Saturday, and I'm the one hauling the cake, nine miles of washboard gravel. It needs a crate, so I need its width and height ahead of time.
+02a|It all goes by joystick. Push the button, the hand goes to the icons, and the stick moves it.
+02b|First a spot to work from. That dot in a circle sets a point.
+02c|Then the ring down below, for a figure with many sides. It starts at three. Cake's round, so I'll give it twelve.
+03a|There's the bottom layer, seen from on top. It's a mite small. These arrows pointing out make it wider, a push at a time.
+04a|Now for height. This one, add slice, lays the same outline over again, farther up. The zee number tells how far up.
+04b|I'm counting eight to the inch. So twenty four makes a three inch layer.
+05a|The next slice stays at twenty four. Same height, only narrower. That makes the ledge.
+05b|Arrows pointing in, six pushes.
+06a|Up to forty eight for the middle layer.
+06b|Another ledge there, six pushes narrower again.
+06c|And the top layer goes to seventy two. That's nine inches of cake.
+07a|The eye takes me to the view, and the eye in there draws it. This machine has to think on it.
+07b|Well, look at that. Stacked up proper.
+07c|I can see clean through it, though. The H takes out what you couldn't see from here. Then the eye again.
+08a|It sits a mite small. The magnifying glass fixes that. Stick up, watch the number climb, and then the eye again.
+08b|There. That's a cake you could sell.
+09a|Six slices is the whole job. The bottom comes to eight inches and a bit across, and it stands nine high.
+09b|So the crate gets ten inches square inside, and eleven tall, with a towel stuffed round.
+10a|Now I'll keep it. The back arrow goes to the main menu, and the cassette is for saving.
+10b|It starts out on tape. Two pushes on the floppy makes it save to disk. Then the plain cube, for the figure.
+10c|I'll call it bake. This program leaves some keys on the keyboard dead. The letter cee is one, so cake is out.
+10d|A saved file hangs open till the drive gets used again, so I load it right back.
+11a|Back out to the view, one more eye, and there she is, off the disk.
+11c|Somebody else has to bake it. I'll go find some boards.
+11b|A loaded figure comes up see through and small again, so I give it the H and the glass once more.
+04c|Each new slice starts out at the height of the one before, so I only push up from there.
+05c|Every slice keeps the same twelve corners, which is how it knows what to join to what.
+09c|And I only ever drew the one outline. The rest is that same ring, pushed up and pulled in.
