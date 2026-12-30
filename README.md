@@ -195,7 +195,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [Cyber Sculpt 1.0 (Atari ST, 1988)](cyber-sculpt-atari/) | no, layout known | yes | yes | a teal decoy | made, not uploaded |
 | [geoPaint 2.0 (Commodore 64, 1988)](geopaint-c64/) | no, layout known | yes | yes | not yet | not yet |
 | [3D Graphics Drawing Board (Commodore 64, 1985)](3d-graphics-drawing-board-c64/) | no, layout known | yes | yes | not yet | not yet |
-| [ARKEY CAD 1.30 demo (Atari ST, 1987)](arkey-atari/) | no, layout known | yes | yes | not yet | not yet |
+| [ARKEY CAD 1.30 demo (Atari ST, 1987)](arkey-atari/) | no, layout known | yes | yes | a three-step mounting block | made, not uploaded |
 | [CAD 64 by Orpheus (Commodore 64, 1985)](cad-64-orpheus/) | no, layout known | yes | yes | not yet | not yet |
 | [CAD-M (Commodore 64, 1989)](cad-m-c64/) | no, layout known | yes | yes | a water tank on legs | made, not uploaded |
 | [DR Draw 1.0.1 (Amstrad CPC 6128, 1985)](cpc-dr-draw/) | no, layout known | yes | yes | not yet | not yet |
