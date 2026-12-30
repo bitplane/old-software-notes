@@ -1,0 +1,32 @@
+open|This goes up on the inside of the shed door. Four beds, four crops, and which goes where next spring.
+intro|This is D R Draw, from Digital Research, on the Amstrad C P C. This version's dated nineteen eighty-five. It's for charts and plans, made out of pieces you can pick up and change.
+why|Last year I set potatoes right back where potatoes had been. The bugs were waitin' on me.
+create|Create. It wants a name before anything else. Rota, for rotation. Then it lays out a field of dots, and what I pick lands on one.
+peas_q|I want a wheel, cut in four. Add, then Arc. Center first, then where it starts, then where it stops. Open or filled? Filled, so I get a slice of pie.
+peas_q_style|Change, then Style. There's fourteen ways to fill it. Slanted lines for the first bed, and green off the color strip.
+corn_q|Second slice. Same center, next quarter around. An arc here always runs against the clock, so I mind which end I pick first.
+corn_q_style|Upright lines on this one, left white. Cornstalks, if you squint. A change goes to whatever's got the dotted box around it.
+squash_q|Third quarter. Each slice is its own piece, so I can dress 'em separate. What I do to one don't bother the rest.
+squash_q_style|Solid red, you can read that from the door. This screen gives you red, green and white, and that's about the crayon box.
+roots_q|And the last one closes up the wheel. This old machine draws it in its own good time.
+roots_q_style|These are little dots, like somethin' planted that ain't come up yet. Six of them fills are dots, thin to thick.
+peas|Now the names. Add, Text, pick where it starts, and type. It comes out mighty small.
+peas_style|So, Change and Style again. Words get a different list. I take Complex, the one with little feet on the letters.
+peas_scale|Then Scale. I pick two corners of a box, then Done, and the word grows to fit inside. It keeps its shape. Green, to match its slice.
+corn|It remembers that lettering, so the next one comes out the same size with no more fuss. Corn.
+corn_col|Make it white, like its lines. New things take whatever color I used last.
+squash|Squash goes down below, next to its own slice.
+squash_col|Red for squash, off the same strip.
+roots|And roots. That's where the potatoes live.
+roots_col|White, for the dots. That's all four beds spoke for.
+line|Every name wants a rule under it, so I can pencil in the year. I draw just the one, end to end.
+copy|Then Copy. Pick a spot on it, then every place you want another. Three picks, three lines. That beats drawing them one at a time.
+title|Then a heading across the top, so nobody takes it for a dart board.
+arrow_r|Now which way it turns. Add, Arc again, only this time I answer Open. That's just the curve.
+head_r|A three cornered Poly on the end. It closes itself and fills in.
+arrow_l|Another curve on the other side, goin' up. The cursor keys push the cross around, Shift makes it creep, and the space bar picks. This one I start at the top.
+head_l|And a head on that one. Follow 'em around. The bed with peas this year gets corn next, then squash, then roots.
+gridoff|You see, the peas put back what corn takes out, which is why corn follows 'em. Now I'll shut the dots off.
+save|Back to the main menu, and Save. It offers me the name I gave it.
+output|Then Output, to screen one, draws the saved picture over from the disk, with no menus and no dots in the way.
+end|There she is. Tack it up by the seed sacks, and come spring the potatoes move one bed along. Let the bugs go lookin' for 'em.
