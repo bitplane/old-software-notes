@@ -1,0 +1,42 @@
+Pots of herbs in one row by the kitchen door, and the back ones don't get no sun. So I'm having a stand built, two steps, to lift the back row up.
+This here is Three D Studio, from Cobra Soft, for the Amstrad C P C, from nineteen eighty-seven. You start it from BASIC with run, quote, three d.
+It's a French program, so the menus talk French. I'll tell you what they say. That top line says make a new object.
+It asks how big a thing you've got in mind. Twenty sides, forty edges, thirty corners is more than plenty.
+Now, there ain't any pencil in this thing. You give it corners by the numbers, then tell it which corners make a side. Over to Points, and pick coordinates.
+I'll draw one side of it first, like you're standing alongside. Point A. That's the bottom corner under the low step. Nothing, nothing, nothing.
+It goes two foot deep along the floor. So b is twenty-four inches over.
+Eighteen inches high at the back. That's c.
+The top step is a foot deep, so d is at twelve.
+Drop nine inches to the low step. That one is E.
+And out to the front edge, f.
+That's one side. I don't aim to type the other one. This'll make a point that's a copy of another, moved over. Translation, they call it.
+Move it twenty inches my way, and none the other ways. That's the width of the stand.
+Then it's just, g is a copy of a. h is a copy of b.
+And right on down to l. That's twelve corners, and I only had to figure six of them.
+Now the sides. Back out, over to Faces, and make a face.
+You spell it out, going round the corners. a, b, c, d, e, f. It puts the edges in for you.
+The other side, same way, g through l.
+Then the bottom, the back, and the top step.
+The riser under it, the low step, and the front. Keep going round in order, or you get edges you never asked for.
+Eight sides, eighteen edges, twelve corners. It keeps the tally up top.
+Before I look at it, I save it. Back out to the big menu, pick save, and I'll call it stand.
+Always save first. Drawing it centered moves your numbers around.
+Now then, a perspective drawing. It's already set to leave out the lines you couldn't see. Tell it go, and watch.
+It works out what's in front of what, one line at a time.
+Well, look at that. Two steps.
+Type a point's letter and it shows you where that corner is. There's j, the near corner of the top step.
+Once more, with the hidden edges dotted. That way the man building it knows what's back there.
+There's the inside of it, in dots. The back and the bottom, all there.
+Now true perspective, the way your eye sees it, with the far end drawn smaller. That one's for showing folks.
+Seen mostly from the side, this one.
+Now what he'll build from. The flat views, all three, with the hidden lines dotted.
+One view after the other, all to the same size, so he can lay a rule on them.
+Upper right is the side with the steps. Down under it, you're looking straight down. Upper left is from the end. Two foot deep, eighteen high, twenty wide.
+Here's what I didn't expect out of a machine this small. Animation. It'll walk the stand around for you.
+Turn it about the upright axis, all the way around, in eighteen pictures.
+It remembered I like true perspective. So, go.
+It figures every picture ahead of time, and it ain't quick. You could go feed the chickens.
+One thing to know. While it's figuring, it chews up its own program disk. So work from a copy. The turning stand goes on a data disk.
+Then a good copy goes back in, and yes, I want to see it.
+And there she goes. Round and round. It's got a back to it, and both sides match. I never drew a one of those pictures.
+Two nine inch steps, a foot deep apiece, twenty inches wide. I'll hand him the flat views and let him go cut boards.

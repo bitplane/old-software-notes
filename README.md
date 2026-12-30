@@ -180,7 +180,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [PageRender3D 1.0 (Amiga, 1989)](pagerender-3d/) | no, layout known | yes | yes | not yet | not yet |
 | [AGeo-CAD 0.78b (Amiga, 2000)](ageo-cad/) | no, layout known | yes | yes | not yet | not yet |
 | [CAD GEM (Commodore 64, 1985)](cad-gem-c64/) | no, layout known | yes | yes | a tool tote for fence mending | made, not uploaded |
-| [3D Studio by Cobra Soft (Amstrad CPC, 1987)](cpc-cobra-3d-studio/) | no, layout known | yes | yes | not yet | not yet |
+| [3D Studio by Cobra Soft (Amstrad CPC, 1987)](cpc-cobra-3d-studio/) | no, layout known | yes | yes | a two-step plant stand | made, not uploaded |
 | [Flexidraw 5.5 (Commodore 64, 1987)](flexidraw-c64/) | no, layout known | yes | yes | a blueberry sign | made, not uploaded |
 | [ZPCAD 1.00 (Atari ST, 1990)](zpcad-atari/) | no, layout known | yes | yes | a milk-pail yoke | made, not uploaded |
 | [The CAD System 3.0D (Commodore 64, 1984)](cad-system-c64/) | no, layout known | yes | yes | a barn light switched from two doors | made, not uploaded |
