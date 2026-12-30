@@ -1,0 +1,41 @@
+Our yard alley has nine pins, whittled by nine different men, and the fat one ain't gone down since June. So all nine get turned new off one shape, and the man with the lathe wants to see it.
+
+This is Volumes, by Hervé Masson, for the Amstrad C P C four sixty-four, from nineteen eighty-six. A French science magazine printed it, and folks typed it in at the kitchen table.
+
+Mine's on tape. Type run and a quote mark, press play and any key, and go sweep the alley. It's about a minute and a half.
+
+Here's the whole drawing board, in French. The post up the middle is what it spins round. You draw just one side of your pin, and she does the rest.
+
+Arrow keys walk that little speck. Hold shift and it takes longer strides. Space drops a point. The numbers at the left say how far out you are, and how high. Down to the floor first, on the post.
+
+Then out a little for the foot, and up, and out.
+
+Now the belly. It's widest right here, then it starts back in. A pin wants its weight down low, or it'll wobble.
+
+In to the neck. That's where a man picks it up, so don't whittle it to a toothpick.
+
+Then the head. Out, up, round it over, and home to the post. Thirteen points, and the count's there on the left.
+
+There ain't any rubber and there ain't any undo, so look it over good. Then press Return.
+
+Now it asks questions. Do I want to pick the angles? I do. Nothing on the first one, minus twenty so we see a little down on it, and then a turn of eight degrees.
+
+Sweep it three hundred and sixty degrees, clear round. Thirteen lines down the sides, which makes twelve flat faces about.
+
+Working on it, it says. Every corner of that pin is being figured, in BASIC.
+
+Scale, one. A little light all over, three. A lamp, twelve strong. And where to hang the lamp: out front, off to the right, and up high.
+
+Now it paints. Far faces first and near ones over the top, one at a time, so whatever's hidden stays hidden. Sixteen shades, from speckled clear up to solid white, and a white line round every face. On the real machine this is a good six minutes. I've shaved it some. Time enough to feed the chickens.
+
+Well, that there is a ninepin. A blind mule would know it.
+
+Before the turner sees it, I want the light from the other side. No to saving, yes to another drawing. Same pin, same angles, and it just asks about the light again. This time the lamp hangs to the left.
+
+Round she goes again. Watch the belly. The bright side has moved over to the left. That's how you tell round from flat, and how you see the neck pinch in.
+
+Now save it. All it can save is the picture, not the pin, so write your numbers down. Record and play on the tape, then yes.
+
+Then I shut her off, start fresh, and call that picture back off the tape. It crawls in by stripes. Eight times down the screen, and then she's all there.
+
+That goes to the man with the lathe. Nine of 'em, all alike, and no more fat one.
