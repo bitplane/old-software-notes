@@ -136,7 +136,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [VersaCAD Design 5.3 (DOS, 1988)](versacad/) | no, layout known | yes | yes | a face board for an old shop clock | made, not uploaded |
 | [Dress Shop 4 Lite (Windows, 2001)](dress-shop-4/) | no, layout known | measurements only | yes | not yet | not yet |
 | [My Pattern Designer 1.05 demo (Windows, 2006)](my-pattern-designer/) | no, layout known | measurements only | yes | a work-trouser fitting pattern | made, not uploaded |
-| [BeckerCAD ST US-1.29 and 1.2 (Atari ST, 1989)](beckercad-st/) | no, layout known | yes | yes | not yet | not yet |
+| [BeckerCAD ST US-1.29 and 1.2 (Atari ST, 1989)](beckercad-st/) | no, layout known | yes | yes | a butter print | made, not uploaded |
 | [LandScape 1.0 (Amiga, 1991)](landscape-amiga/) | no, layout known | yes | yes | not yet | not yet |
 | [Campus Draft and ZZ-Draft 1.0 (Atari ST, 1988)](campus-draft-atari/) | no, layout known | yes | yes | a head gate hand wheel | made, not uploaded |
 | [Professional Power CADD 6.5 (DOS, 1992)](power-cadd/) | no, layout known | yes | yes | a hand wheel for an irrigation headgate | made, not uploaded |
