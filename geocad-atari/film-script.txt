@@ -1,0 +1,30 @@
+01 | This is the top end of Ireland, with one line ruled across it. It settles something my nephew hasn't thought to wonder about.
+02 | I made it in Geo Cad, on the Atari S T. Benedikt Strahtman wrote it, over in Germany, and this one is from nineteen ninety five. It draws maps and globes.
+03 | My sister's boy is going to Ireland, and he aims to stand on the very top of it. He figures the top of Ireland is in Northern Ireland, naturally, and he's fixing to buy his bus ticket that way. I'd better look first.
+04 | The card on the screen says fairness comes first, so pay the man if you keep using it. It all talks German. But a size is a size. I set the sheet at five forty by three ten.
+05 | File, then new map. It hands you a blank sheet, and the whole world to put on it.
+06 | Next I tell it what to draw. It'll do rivers, roads, churches and ruins. I clear the lot, and tick coasts, islands, and national borders.
+06+ | It'll print town names too, but it's liable to heap them all in one corner, so I leave the towns off.
+07 | And nobody needs Australia for this. It starts with every continent ticked. I clear them all, and tick Europe.
+08 | Nothing shows till you punch the little calculator. It is slow work, so it holds off until you say so.
+09 | There's the world. If you wonder where it went, the map data that came with it only covers a piece of Europe. That speck up top is plenty.
+10 | The sizzors cut a piece out. Press at one corner, let go, move to the other, and press again. Then back to the calculator.
+10+ | Give each press a moment. A quick tap, and it never hears you.
+11 | There's the British Isles, with a slab of Germany for company. Now cut once more, close around Ireland.
+11+ | The sheet takes the shape of the box you cut, so a tall country gets a tall sheet. Then it works the coast out fresh.
+12 | Now that's Ireland. The crooked line up top is the national border. Below it and to the left is the Republic. The upper right corner is Northern Ireland.
+13 | Now for the trick. Under Grid, I can say how far apart to rule the lines of latitude. I ask for one every fifty five degrees, twenty minutes. Counting up from the equator, only one of those lands on this sheet. The up and down lines I do not want.
+13+ | Nobody rules a map at fifty five twenty. I picked it because it falls between the two places I'm wondering about.
+14 | And there it is, ruled dead level across the top. One little point of land sticks up over it.
+15 | With the sizzors out, it reads off wherever the pointer is. That point says fifty five degrees, twenty two minutes. That's Mallin Head, in County Donegal, which is in the Republic.
+16 | Here's the north coast of Northern Ireland. Fifty five, thirteen. And Rathlin Island, about as high as Northern Ireland gets, reads fifty five, seventeen.
+17 | While the sizzors are out, I'll cut in close on the whole business.
+17+ | Two presses, same as before. One up and to the left, one down and to the right.
+18 | There's your answer. All of Northern Ireland stays under the line, island and all, and Mallin Head goes right through it. The top of Ireland isn't in Northern Ireland. The South goes farther north than the North does.
+19 | I'll save that before something happens to it. Rub out the name it offers, and call it Nord. That's north. These files are small. They keep your choices, and the coasts get figured fresh every time.
+20 | Since I've got it out, it does globes too. This button sets the middle of the view, and I put it on Mallin Head. Then under the atlas I pick parallel projection, which is the earth seen from way off. Back to full size, which is the whole world, and figure.
+21 | This one takes a spell. It's working through every coast it has all over again, bent round a ball this time.
+22 | There's the whole ball. That dotted ring is my same line, going clear round. Follow it far enough west and you'd fetch up at Ketchikan, Alaska, give or take.
+23 | Now I'll shut that without saving. Load shows the maps on the disk, the ones that came with it, and mine. There's Nord. It comes up blank, till you tell it to figure.
+23+ | The author sent a map of Ireland along, too. But it hasn't got my line on it.
+24 | So the boy wants Donegal. Mallin Head, and a good coat. I'll mail him this tonight.
