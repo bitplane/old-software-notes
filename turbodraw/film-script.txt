@@ -1,0 +1,35 @@
+01	This is TurboDraw, for DOS, from nineteen ninety. A little shareware drawing program out of Richardson, Texas.
+02	Snow's comin', and one side of the old hand sled has split clean through. I need a new one. Two, really, so they match.
+03	The free copy opens with a sales talk, and it sits there on your paper. Config, clear, yes, and it's gone.
+04	Most of it hides under Draw. No words, just little pictures. Shapes, lines, curves, and a mess of fills this free copy won't do.
+05	I'll draw quarter size. One inch on this sheet is four inches of wood.
+06	Plain straight line first. Click one end, click the other. That's the rail that holds the seat. The top edge first, and then the bottom edge, right under it.
+07	Then the shoe that rides the snow, same thickness. Them numbers down in the corner tell me where I'm at.
+08	Right button ends a line. Once more puts the tool away. Don't get trigger happy with it.
+09	The front wants to curl up, so it don't plow. There's a half circle tool. Start at the bottom, end at the top, and it swings round clockwise.
+10	A smaller one inside, and there's your curl. I'll saw the whole side out of one wide plank, so nothin' has to be bent.
+11	Round off the two back ends the same way, with a little half circle apiece. Top, then bottom.
+12	Between rail and shoe go three knees, stubby blocks of oak. I only mean to draw one of 'em. A rectangle is two corners.
+13	Edit, select object, and point at it. It asks if that's the one you meant. That's the one.
+14	Now cut it. It's gone off the sheet, but don't fret.
+15	Paste, and a dotted box rides along with the pointer. One here. One in the middle. One at the back. Three knees, all alike.
+16	The nose needs a hole for the pull rope. Circle. Middle first, then the edge. It marks the center for me, and that's where the bit goes.
+17	Seat boards lay on top. That's a board, drawn as a rectangle, from just past the nose clear back to near the tail.
+18	They'll want screwin' down, and I ain't about to draw a screw. There's a drawer of hardware on the disk. File, load library, and type in M E C H, short for mechanical.
+19	There's bolts, there's nuts, there's washers, and a wood screw. I'll set one down out here in the open.
+20	Trouble is, it's layin' on its side, and a screw goin' in sideways don't hold nothin'. So I select it first.
+20b	Now Edit, rotate Z, and swing the pointer around 'til the point's aimed at the ground.
+21	Same trick as the knees. Cut it,
+21b	then paste, and set 'em down along the seat board. One up front, one in the middle, and one toward the back.
+22	Now for sizes. Dimension tool. One end, the other end, and it measures for itself. Seven and a half. Times four, that's thirty inches of sled.
+23	It'll measure standin' up, too. Two inches, so it's eight from the snow to the top of the rail.
+24	Knee to knee, two more. Eight inches on the wood.
+25	Style sets the letterin'. I'll take the large font for the name, so it can be read clear across the shop. Point where it starts, and then type it in. Control Z when you're done.
+26	Back to regular for the fine print.
+26b	How many to cut, and what size I drew it. Cut two, scale one to four.
+27	Now an arrow, aimed at the hole. Click for the tail, click for the point, and the right button twice.
+27b	And a note on it, so nobody bores that hole in the wrong end of the board.
+28	That's her all done. Now File, Save, and I'll call it sled.
+29	I have lost a drawing or two in my time. So I wipe the sheet clean,
+30	and fetch it back off the disk. There she is, screws and all.
+31	That's TurboDraw. No grid and no snap in this copy, so you mind your numbers. But it cuts, it pastes, and it does its own measurin'. Now I better find that plank.
