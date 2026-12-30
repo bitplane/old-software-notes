@@ -1,0 +1,38 @@
+b01|Three of us haul apples to the same packin' shed, in the very same crates. Come winter, nobody can say which is whose. So I'm havin' a branding iron made.
+b02|This is Maltz and Kassner Cad, version four point five, for Windows, from nineteen ninety seven.
+b03|It talks German. I don't, much. But the pictures help.
+b04|First the paper. Sheet sizes, and I lay it on its side. Then zoom out to the whole page.
+b05|My mark is the Rockin' Seven. The seven has a lot of corners, so I ask for a polygon, any shape I like.
+b06|I type the corners in, across and up, in millimeters. One box, then the other one.
+b07|The top bar is forty wide and eight thick. Then the leg comes down on a slant.
+b08|The right button says that was the last corner, and it closes itself up.
+b09|Now the rocker. That's an area, and you build it a piece at a time. Where it starts comes first.
+b10|A short straight piece, down and out.
+b11|Then an arc through three points. The far end, and then the bottom of the swing.
+b12|The other end piece, and the inside curve comin' back. Then I tell it that's the end.
+b13|An outline won't burn anything. The J key changes how a thing looks. Click the seven, and fill her in black.
+b14|Now fill the rocker the same way. There's what I want to see on a crate.
+b15|The smith will want sizes. Hold Shift, and it grabs the corners for me. Forty across the top.
+b16|And the bar is eight.
+b17|Now here's what catches folks. An iron prints backwards. What the smith makes has to be the mirror of this.
+b18|So I set a dash and dot line down the middle.
+b19|Mirror, about a line. Pick the seven, then hold Control on the line, so I keep the one I had.
+b20|Same with the rocker. Look at that seven. Looks wrong as can be, and that's how you know it's right.
+b21|I will label them, so nobody forges the wrong one. As it burns.
+b22|And the face of the iron.
+b23|Underneath goes the side view. First the face plate, eight millimeters thick.
+b24|Then a long shank, so my knuckles stay out of the stove.
+b25|And the handle on the end of it.
+b26|Two braces hold the face square to the shank.
+b27|Sizes. A hundred and thirty of shank, seventy of handle.
+b28|Nobody wants a square handle. Round off all four corners together. Eight radius.
+b29|Then hatch it, so it reads as wood.
+b30|A name across the top, big enough to read.
+b31|Now save it. Rockin' Seven.
+b32|There she is. It goes to the smith tomorrow, and come spring I will know my own crates.
+x07|Five more corners to go. I worked them out on the back of a feed sack.
+x12|It's slower than a pencil, but my pencil never drew a bend that even.
+x18|That line is no part of the brand. It's only there to flip against.
+x21|I type the words in the box, pick how tall, and set them where they go.
+x22|A label costs nothing. A wrong iron costs the smith a whole afternoon.
+x30|Same box as before, only taller letters.
