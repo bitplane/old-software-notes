@@ -1,0 +1,33 @@
+01	The druggist on the corner had a gold mortar and pestle hung over the door. The wind took it down, and it split clean through.
+02	A wood carver will cut a new one, but wants to see it from all sides before putting a chisel to a good block.
+03	So I built it in Hama Patch two point nine, a free modeller out of Japan, for Windows, from two thousand and two. You draw it in curves, and the program stretches a skin over them.
+04	Four windows. From above, from the front, from the side, and one that sees it in the round. I draw in the front one, so I make it big.
+05	All it wants is half the outline of the bowl. I take the point tool, press on the ground line, and pull.
+06	The tool lets go after every pull, so I pick it up again and start on the last point.
+07	Out under the foot, in at the waist, then round the belly and up to the lip.
+08	Over the top and back down inside, to the middle. Call a square six inches, and she's two foot across.
+09	Left alone it's all soft curves. A carved lip wants an edge, so I box those two points and press Peak. Watch the top of the lip go flat.
+10	Same thing down at the foot. Box the two points and press Peak, so it gets a crisp edge, like a turned base.
+11	Now the whole outline. Select, all. Then this button, Lathe. Lathe takes whatever is picked and spins it around.
+12	There's your bowl. Eight ribs, and rings between them, spun round the green post. That's a lot of bowl for eight little pulls.
+13	Lines don't tell a carver much. Over in the round view, under Show, I turn on surfaces.
+14	Then the preview light, so it's got a sunny side and a shady one. It's only for looking, but it tells you round from flat.
+15	It handed me blue, and blue won't do. Two twenty four, one seventy, forty five. That's gold.
+16	The pestle gets an object of its own. I start with a ready made circle, the one with eight points.
+17	It comes in standing on edge. Model, rotate, ninety on X, and it lies down flat.
+18	Back to the front view, big. I slide it down for head room, and lift the ring up inside the bowl.
+19	Now Extrude. Click, then drag, and it pulls a copy off with walls behind it. Saves drawing every ring by hand.
+20	Squeeze that top ring in with Scale. So the handle starts out slimmer than the grinding end.
+21	Back to Translate, then Extrude again, one long pull, and there's your handle.
+22	A ball for the knob. It comes off the same shelf of shapes, lands in the middle, and up it goes.
+23	Nobody leaves a pestle standing straight. Select all of it, tip it thirty five degrees, and nudge it till it sits.
+24	Barn red, so it shows from across the street. Just click the color and punch in three numbers.
+25	Last, a board for it all to stand on. A new object, and a box out of the shapes. It comes in one square each way.
+26	Five and four tenths squares wide, four and four tenths deep, four tenths thick. Then down two tenths, so it's just under the foot.
+27	And that gets painted green. Pick the color, type three numbers.
+28	Now I fill the screen with the round view. Points off, lines off.
+29	Hold the right button and drag, and you can walk around it. Gold bowl, red pestle, green board. That's what the carver gets. Watch the light slide around the bowl.
+30	Now save it, from the File menu. I'll call it mortar.
+31	Then I shut the whole thing down, and start it cold. If it ain't in the file, it ain't saved.
+32	File, open, mortar. All three pieces come back, colors and all, and the round view just how I left it.
+33	The carver can work from that. Bowl's turned, pestle's leaning right, board's under it. The druggist gets the sign back before the snow's off.
