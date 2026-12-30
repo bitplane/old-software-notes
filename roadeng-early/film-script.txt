@@ -1,0 +1,35 @@
+L01	That's a pipe under a logging road, sliced across the middle. It comes out thirty nine feet and some, and I didn't have to guess at it.
+L02	This is Road Eng, version three, from Softree, in British Columbia. It runs on Windows three point one, and this copy was built in two thousand and two.
+L03	Here's my trouble. The old pipe under our haul road rusted through, and the creek went over the top. Pipe is money, and it comes in twenty foot sticks. I want to know how many before I drive to town.
+L04	First the ground. I walked it with a tape, a compass and a hand level. A new traverse gives me a field book to type it in.
+L05	At the first stake the ground climbs ten percent on the uphill side and drops ten on the downhill side.
+L06	Each shot is a bearing, a distance on the slope, and the grade. It works out the level distance itself.
+L07	Then the two side slopes at the new stake. It stacks the stations going up the page, same as a notebook in the woods.
+L08	Down we go into the draw. Ten percent, then fourteen. Station one sixty nine is the bottom, where the creek runs.
+L09	And up the far side. Nine percent, twelve, eight and four. Typing is the dull part, but everything after hangs on it. About three hundred and fifty feet, stake to stake.
+L10	This column is for creeks. I put in twenty four, for a twenty four inch pipe, same as the old one. And I write Creek beside it, so I know.
+L11	Now save it. Without its hardware key this program won't keep a road design. It will keep a survey, and the survey is what I walked for.
+L12	A quick map. That's the road, and the blue line is the creek going under it. It drew that from the pipe size alone.
+L13	Now over to the road design side. A new design, and I hand it that survey. The pipe size rides along with it.
+L14	There's the draw seen from the side. Ground is black. I'll drag a box around it, to get closer.
+L15	Now the road. First a point at the far end, right on the ground. I click to catch it, and click again to set it down.
+L16	Then one over the creek, up where I want the running surface. The red line is the finished grade.
+L17	The numbers along the bottom are how much fill stands at each stake. Nearly eleven feet at the creek.
+L18	Now slice the road across at the creek and look at it end on.
+L19	That's the pipe in blue. Up top it says slope error. It came set to fill at one foot down for ten out, and that dirt never comes to the ground.
+L20	Dirt will stand at a foot and a half out for each foot down. So that's what I'll tell it.
+L21	Yes, work it all over again. That's better.
+L22	Next, the road is three foot either side of center. A log truck is wider than that by itself.
+L23	Eight feet each side. It redraws the little picture of the road while I'm at it.
+L24	Now it's a road. The fill comes down both sides and the pipe runs clean through the bottom.
+L25	Here's what I came for. Its culvert list already has the creek in it, from my survey.
+L26	Left of center, twenty two point one seven. Right of center, twenty seven point three seven. The downhill side is longer, on account of the ground falling away.
+L27	Add them up. Forty nine and a half feet. That's two sticks and about half of another, and the store won't sell me half.
+L28	So try the road lower. Back to the side view.
+L29	I take hold of the point over the creek, let it down about three feet, and set it.
+L30	Look along the bottom. Seven and a half feet of fill now. The truck goes in at under five percent and comes out at four. That'll do.
+L31	Ask it about the pipe again.
+L32	Seventeen point six three, and twenty one point seven seven. Thirty nine point four feet. Two sticks of twenty, with seven inches to spare.
+L33	Set the drawing scale to a hundred, so we can see her.
+L34	There it is. Pipe on the creek bed, out clean at the toe of the fill on both sides, and sixteen feet of road on top.
+L35	The design won't save, so it goes on the back of a feed sack. Two sticks of twenty four inch, and seven and a half feet of fill over the creek. Then I'll go to town.
