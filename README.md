@@ -217,7 +217,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [GIGA-CAD Plus (Commodore 64, 1986)](giga-cad-plus/) | no, layout known | yes | yes | a water stand for an old dog | [YouTube](https://youtu.be/h5veHHZed-E) |
 | [INPUT-CAD V4 (Commodore 64, 1986)](input-cad-c64/) | no, layout known | yes | yes | a coffee line from house to barn | [YouTube](https://youtu.be/j62tr91a3MA) |
 | [tbxCAD 2.23 demo (Atari ST, 1993)](tbxcad-atari/) | no, layout known | no | yes | a blanket chest key | made, not uploaded |
-| [CAD System C+4 (Commodore Plus/4, year unknown)](cad-system-plus4/) | no, layout known | yes | yes | a picnic table | made, not uploaded |
+| [CAD System C+4 (Commodore Plus/4, 1980s)](cad-system-plus4/) | no, layout known | yes | yes | a picnic table | made, not uploaded |
 | [Knitwear Designer (BBC Micro, 1987)](knitwear-designer-bbc/) | no, layout known | yes | yes | a raglan work sweater | [YouTube](https://youtu.be/wYaI2kAQ80o) |
 | [LayOut 4.0 (DOS, 1993)](layout-dos/) | no, layout known | yes | yes | a farm shop plan and inventory | [YouTube](https://youtu.be/qeUZEzKBDf8) |
 | [Draw4D-Pro 1.0 (Amiga, 1991)](draw4d-pro/) | no, layout known | yes | yes | a toy train engine | [YouTube](https://youtu.be/hDO8zuYdZBo) |
