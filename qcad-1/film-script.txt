@@ -1,0 +1,29 @@
+b01|The pond has froze a foot deep, and the icehouse stands empty. Our ice tongs went down through the hole last winter. So I am drawing a new pair, for the smith.
+b02|This is Q Cad, version one point four point seven, for Linux, from two thousand and one. Andrew Mustun wrote it.
+b02b|It is a flat drawing program and nothing else, which is all a smith wants. Tools run down the left side. Layers go over on the right.
+b03|First, layers. I press the plus, and make one for center lines. Red, dash and dot.
+b04|One for the iron, black and heavy. And one for the ice, in blue. Whichever one is lit, that is where the next line lands.
+b05|A pair of tongs is two bars and a rivet. Both bars are the same, so I only draw one, and I start down its middle. Lines, two points, and I type the numbers in. Up at the hand hold first.
+b05b|Then straight down, through the rivet, and on out. The right button backs you out, a step at a time.
+b06|Next the jaw. An arc through three points. Where the straight run leaves off, then the far side of the bow, then the end of the claw. It draws the only arc that goes through all three.
+b07|Now the iron. The bar is one inch thick. So, parallel tool, half an inch, and I click beside my middle line.
+b07b|Same again around the bend, outside and inside. She follows a curve as easy as a straight.
+b08|The hand hold is a ring. Circle, two and a half inches out. Then another inside it, an inch and a half. A mitten will go through that.
+b09|The claw gets drawn out to a point, so it will bite. Three points, and the line carries on from one to the next. A dull claw will drop ice on your foot.
+b10|Here is the part I like. All that is on the page is one bar. So I take the mirror, pick the whole works,
+b10b|and give it a plumb line, straight down through the rivet. Two points make the line.
+b11|Keep the first one, make one copy. And there is your pair. A man with a pencil would have to draw all that over again, backwards.
+b12|Only, one bar has to lie on top of the other. That wants a close look. I put the rivet in the middle of the glass, and zoom in.
+b12b|Where the bottom bar passes under, I cut its lines out. Click the line, then the two places where the top bar crosses it. Intersection snap finds them.
+b12c|And the other edge the same way. Now anybody can see which one is on top.
+b13|Then a three quarter inch rivet, right through the both of them.
+b14|Back out to the whole sheet. Now something for them to hold. A cake of ice, fourteen inches wide and twelve deep. A rectangle wants two corners.
+b15|Hatch it, so it reads as ice. I pick its sides, then a pattern at forty five degrees.
+b16|Now the sizes get a layer of their own, in green. Between the points, snapping to their ends. I don't type this number. It measures what is there, so if I drew it wrong, it will tell on me.
+b17|Ten inches between the points. And between the hands, center to center, twenty two.
+b18|The outside of the bow is an eight and a half inch radius. A smith is fond of a radius. He can bend to that.
+b19|Then a few words, so nobody has to walk up here and ask me. The name first, nice and big.
+b19b|Over here, the size of the bar, one inch square. Over on this side, the rivet. He would likely guess it right, but I don't care to have him guess.
+b19c|An arrow from the words to the rivet, so there's no mistaking which.
+b20|Now save it, as a D X F file. Plenty of other programs will open that.
+b21|That goes to the smith this afternoon. If this cold snap lasts, we will fill the icehouse on Saturday.
