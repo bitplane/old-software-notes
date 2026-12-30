@@ -1,0 +1,25 @@
+open: My brother's laid up with a broke leg, upstairs, till spring. All he's got is one window. So he's gettin' a bird feeder, and I want to know where to stand the post.
+title: This is Three D Dray, by Frank Mueller, for the Amstrad C P C, from nineteen eighty-six. A German magazine printed it, and you typed it in yourself. Dray means turning, like on a lathe.
+pages: Three pages of German come first. Press a key for each one.
+choose: Then it asks, do the points come from the program, or off the screen? Answer with a little b, for the screen. A big one won't do.
+editor: You draw just one side of the thing, and it turns that round the upright line six times. Arrow keys walk a little red dot. The numbers up top say where it is, and twenty of 'em make an inch.
+floor: Down first, to the floor of the tray, and hit the space bar. Now out five inches, and hit it again.
+lip: Up one inch for a lip, so the bird seed don't blow away.
+box: Back in toward the middle, and up. That's the seed box. Where the red dot goes, it wipes lines off the screen, but don't fret, your points are kept.
+eave: Now the roof. Way out past the tray, to shed the snow.
+peak: Up and back to the middle, for the peak. It sits right on the upright line, so it gets no corners. Then a little knob on top to hang it by, out a little and back in.
+enter: Nine points. There's no undo, so look it over, and press Enter.
+ang0: It wants three angles. The first tips it, the second leans it over, and the third spins it on its own post. Give it nothing, nothing, and nothing.
+draw0: There goes your one side, and the copies of it. The red lines tie them into six sides.
+side: Seen dead from the side. Tray, seed box, and a roof that sticks out a good three inches past the tray all round.
+ang1: Now for it. That window sits nine foot above the feeder. Set the post handy, four foot out, and he looks down mighty steep. Call it sixty-five. And spin it fifteen, so the corners don't hide each other.
+draw1: Wait on it. It's BASIC, and in no hurry. First it goes round with your one side, and then it ties up the corners.
+hid: Well, there. The whole tray sits inside the edge of that roof. My brother would just lay there, looking at shingles.
+ang2: So walk the post out. At eleven foot he'd look down about forty. Same spin.
+draw2: Round she goes again. Same nine points, only seen from lower down. Keep your eye on the bottom.
+show: Now look at that. The front of the tray sticks out below the roof. A bird sitting on that edge, my brother will see him. The post goes eleven foot out.
+ang3: One more, for whoever builds it. Just a little tip, fifteen, and the same spin.
+draw3: Well, there is your bird feeder. Six sides to the roof, six to the tray, and a seed box in between.
+stop: There's no save in it. So stop it, with Escape twice, and ask BASIC for the points.
+data: Wipe the program out with new, and type the points back as data lines: a number, across, and up, for each one. Save just those, with comma A, for plain words. Any day after, load the program, merge that in, and run.
+end: Eleven foot it is. I'd best get that hole dug before the ground freezes.
