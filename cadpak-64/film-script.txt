@@ -1,0 +1,37 @@
+# id|line|seconds of quiet after it
+a1|This is a wheel hoe. Mine was made for a shorter man, and I hoe with it bent over like a question mark.|0.5
+a2|The handles hinge at the axle, so I can swing the grips up eight inches. But then the wooden braces won't reach, and I need to know how long to cut new ones.|0.8
+a3|This is CAD Pack sixty four, for the Commodore sixty four, from nineteen eighty five. No mouse. You tell it what you want from the keyboard, two letters at a time.|0.4
+b1|See, ell, clears the sheet. It asks a color for the line, a color for the paper, and what size. I take the small one.|0.3
+b2|I don't change the width or the height. The units are inches. Then, how many inches does one inch of paper stand for? Sixteen.|0.3
+b3|From here on I type real sizes, and it does the shrinking.|0.4
+c1|The ground goes in first. L, I, is a line. Solid, any angle.|0.3
+c2|The Commodore key says I'll type the spot. A, for absolute. Then how far across, and how far up, from the lower left corner.|0.3
+c3|Same again for the other end. There's the dirt.|0.4
+d1|C, I, is a circle. The middle first, then a point straight out to the right. Twelve inches out makes a two foot wheel.|0.3
+d2|It comes out egg shaped on the screen. That's on purpose. It prints round.|0.3
+d3|Two more points give me the inside of the tire, and the hub.|0.3
+e1|Next is a command called rays, like the sun's rays. Every line starts from one place. That's just what spokes do.|0.3
+x1|I only have to type the far ends.|0
+e2|Next is fill. Solid. I set a point inside the tire, and it spreads the black all around.|0.6
+f1|Now the business end. A beam runs back and down from the axle.|0.3
+y1|It runs low, so the blade gets pulled along behind the wheel, not pushed down into it.|0
+x2|It remembers the last spot I gave it, and shows it up top.|0
+f2|A shank drops off the end of it, and the blade goes in the dirt.|0.6
+y2|The shank holds that blade just under the crust, where the weeds have their roots.|0
+g1|The handle the way it is now, I draw dashed. The grip sits thirty inches off the ground.|0.3
+x3|Same every time. The Commodore key, then the letter A, then how far over and how far up. Slow going, but a line lands right where you say.|0
+g2|And the old brace, from the beam up to the handle. That's dashed as well, since it's coming off.|0.6
+h1|Now the same handle, solid, swung up to thirty eight. It comes out the same length. I'm not buying new handles.|0.3
+y3|One drawing over the other. You can see how far the handle has to come up.|0
+h2|Then the new brace. It meets the handle the same distance up, so the old bolt hole will serve.|0.6
+i1|T, E, is text. Upper and lower case, normal size. I give it the spot for the first letter, and type.|0.3
+i2|Old, thirty. New, thirty eight. And a name at the top, so I'll know what I'm looking at come spring.|0.6
+x4|Each set of words wants its own spot.|0
+j1|Now the brace. From where it bolts to the beam, up to the new handle, is five and a half inches along and twenty inches up.|0.4
+j2|Square both and total them. Take the root. Twenty and three quarters. The old ones are seventeen.|0.4
+j3|I write that on the drawing, where I can't lose it.|0.5
+k1|D, I, is the disk. U, for unit, and nine, which is my own disk. Never save on the program disk.|0.3
+k2|S, for save, and a name. The drive takes its time. It always has.|0.6
+k3|Dashed is how I've been hoeing. Solid is how I mean to.|0.6
+k4|Two sticks, twenty and three quarter inches. I've got an ash limb that'll do.|2.5
