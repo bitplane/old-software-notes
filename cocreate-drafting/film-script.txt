@@ -1,0 +1,39 @@
+01a	The clapper wore through at the eye and dropped off our schoolhouse bell. The smith can forge a new one, but he wants a drawing.
+01b	I don't have the old one to measure. So what I need to know is how long to make it, and where it's going to hit.
+02a	This is CoCreate OneSpace Designer Drafting, for Windows, from two thousand two. If you used it before that, you knew it as M E ten.
+02b	The commands are down the right side. The box along the bottom is for typing, and it takes a number quicker than I can point at one.
+02c	I measured the bell in millimeters. I'll set the window to fit it, and put up a grid of dots, five apart.
+03a	A bell's round, so I only need to draw one side of it, cut down the middle. Under Geometry, Interpolation Spline runs a curve through every point I click.
+03b	Start at the crown and come over the shoulder. Down the waist, and then out to the lip.
+03c	End finishes the curve.
+04a	Now the inside, from the lip back up. It stays close to the outside curve most of the way.
+04b	Down here it doesn't. The metal's a good deal thicker by the lip, and that's where a bell is made to be hit.
+05a	A few straight lines close up the crown and the lip. When I click near the end of a curve, it catches the end exactly.
+06a	The other side's the same, so I'm not going to draw it. Modify, tick Keep, then Mirror, Vertical.
+06b	I click the middle, and that red line is the mirror. Then All takes everything there is.
+06c	Now that's a bell.
+07a	Hatch shows it's been cut through. I click once inside the wall, and it finds the edges by itself.
+08a	The clapper hangs from a strap under the crown. I'll type that in, with a pin across it, eight millimeters thick.
+09a	The clapper gets to be a part of its own. The bell goes faint, and whatever I draw next belongs to the clapper.
+09b	An eye to go around the pin. A ball, forty across. Then a flat rod between them, and a stub at the bottom to tie the rope to.
+10a	I've guessed at a hundred and thirty, from the pin to the middle of the ball. Let's see if that's any good.
+10b	Modify, Rotate, Center. I click the pin and type thirty-three degrees. All takes the whole clapper.
+10c	There it touches. I'll measure the wall where it hits, from the inside to the outside.
+10d	Nine millimeters and a hair. That's about the thinnest place on the whole bell. Hit it there every morning, and one day you'll have a cracked bell.
+10e	The same angle with a minus in front puts it back.
+11a	It has to be longer. Before I change it, I'll put a size on it, from the pin to the middle of the ball.
+11b	A hundred and thirty, like I said.
+12a	Now Stretch. From the middle of the ball, down sixty. Then I draw a box around the ball and the stub.
+12b	The rod gets longer, because it's fastened to the ball. And look at the size. It says a hundred and ninety now, and I never touched it.
+13a	Swing it again. This time I keep the first one and turn a copy, just the rod and the ball. Twenty-seven and a half degrees does it.
+13b	Now it comes down here, in the thick of it. Measure that wall.
+13c	Better than fifteen. That's where I want it.
+14a	I'll move the swung one to a part of its own. Then it won't end up on the smith's drawing.
+15a	Back to the clapper, for the rest of his sizes. The ball's forty.
+15b	The rod's ten wide. And the hole in the eye is twelve, so it hangs loose on the pin.
+15c	And a title, so it doesn't get lost on his bench.
+16a	I'll save the whole drawing first. Then the clapper by itself, just by giving the name of the part.
+16b	Let's clear the screen and see what he gets.
+16c	There's the clapper, and nothing else. He doesn't need the bell to make it.
+17a	And here's the bell again, with everything in its place.
+17b	When it's forged, somebody has to climb up there and hang it. I'll hold the ladder.
