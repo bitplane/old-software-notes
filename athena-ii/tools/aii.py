@@ -10,7 +10,7 @@ def parse(b):
         layer,style,width=struct.unpack_from('>IHH',b,p+2)
         d=struct.unpack_from('>6d',b,p+12); n=72; text=None
         if t in (3,10):                          # fill, B-spline: 72-byte record followed by (x,y) doubles
-            k=struct.unpack_from('>H',b,p+12)[0]+1; n=72+16*k
+            k=struct.unpack_from('>H',b,p+(14 if t==10 else 12))[0]+1; n=72+16*k   # spline: +14, +12 can be larger
             pts=[struct.unpack_from('>2d',b,p+72+16*i) for i in range(k)]
             out.append(dict(type=t,name='fill' if t==3 else 'spline',layer=layer,style=style,width=width,values=d,text=None,off=p,size=n,
                             points=pts,pattern=struct.unpack_from('>H',b,p+18)[0])); p+=n; continue

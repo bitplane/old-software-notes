@@ -12,12 +12,12 @@ A list of entities, the word `0x0063` (99), then 304 bytes of settings. Each ent
 | 6 | 72 | arc | cx, cy, rx, ry, begin, end (degrees, counter-clockwise; 90 reads 89.99999999999999) |
 | 8 | 72 | ellipse | cx, cy, x semi-axis, y semi-axis, 0, 360 |
 | 3 | 72 + 16 x n | fill: n = word at +12, plus 1; word at +18 = pattern 1..36, row by row in the Fill Menu; n corner points (x,y) from +72 | 
-| 10 | 72 + 16 x n | B-spline: n = word at +12, plus 1 (the word at +14 was equal to it); n control points (x,y) from +72 |
+| 10 | 72 + 16 x n | B-spline: n = word at **+14**, plus 1; n control points (x,y) from +72. The word at +12 is usually equal but not always: in TROUT.AII the second fin has 4 points, +14 = 3 and +12 = 4 |
 | 9 | 72 | elliptical arc (from BREAK ITEM on an ellipse) | cx, cy, rx, ry, begin, end (degrees) |
 | 7 | 72 + string + NUL | text (no padding, so later records may start at odd offsets) | see below |
 
 Common header: +0 type, +2 word **layer** = row*16 + column of the cell in the Layer Menu (both A..P from 0; `AA` = 0; a line on
-row C, column B (name `CB` on SCREEN INFORMATION) reads 0x21: PAIR1.AII and LAYER1.AII differ in that byte only), +4 word 0, +6 line style (1 solid, 2 dashed),
+row C, column B (name `CB` on SCREEN INFORMATION) reads 0x21: PAIR1.AII and LAYER1.AII differ in that byte only), +4 word 0, +6 line style (1 solid, 2 dashed, 4 dash-dot),
 +8 word 1 (line width), +10 word, usually 0 (0xFFFE seen on some rectangle lines; meaning unknown).
 
 **Text (type 7):** +14 x, +22 y, +30 height (doubles; 0.25 default), +38 angle (double, 0 in all samples), +46 word string length,
