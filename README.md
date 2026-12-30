@@ -235,7 +235,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [ArchiCAD 6.0 R2 demo (Windows, 1998)](archicad-6-demo/) | no, layout known | no | yes | a honey house | [YouTube](https://youtu.be/ldXQEAFz848) |
 | [Athena II 1.80 (Atari ST, 1987)](athena-ii/) | no, layout known | yes | yes | a trout weather vane | [YouTube](https://youtu.be/-5rnuYYp9-A) |
 | [BobCAD-CAM 16 demo (Windows 3.1, 1997)](bobcad/) | no, layout known | no | yes | a fish-shaped serving board | made, not uploaded |
-| [CADja 1.2 demo (Atari ST, 1989)](cadja-atari/) | no, layout known | no | yes | not yet | not yet |
+| [CADja 1.2 demo (Atari ST, 1989)](cadja-atari/) | no, layout known | no | yes | a hayloft door hinge | made, not uploaded |
 | [CAD project 1.3 demo (Atari ST, 1987)](cad-professional-atari/) | no, layout known | yes | yes | a ferry landing marker | [YouTube](https://youtu.be/dMOMII_FPAM) |
 | [DynaCADD 2.04 demo (Amiga, 1992)](dynacadd-amiga-demo/) | no, layout known | no | yes | not yet | not yet |
 | [Madori Windows 1.42 (Windows 3.1, 1997)](madori/) | no, layout known | yes | yes | a little one-floor house | [YouTube](https://youtu.be/tQVLnXcWNJg) |

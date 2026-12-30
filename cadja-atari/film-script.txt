@@ -1,0 +1,39 @@
+i1 | That there is the strap hinge off a hayloft door. Or it will be, once the smith has beat one out.
+i2 | I drew it in Cad-yah, version one point two, on an Atari S T, from nineteen eighty nine.
+i3 | The old one let go at the eye, and the door's been leaning on a pitchfork since Saturday. Store hinges put their holes in all the wrong places.
+s1 | It's a German program. Right on the front it says who made it, Michael Rauch. It says demonstration version, too.
+s2 | So here's the bad news up front. This demonstration can't save. When I'm done, I copy my sizes onto a feed sack.
+n1 | New sheet. The little one, about like a tablet page, laid sideways.
+m1 | No menu of words to speak of. It's a hundred and sixty little pictures. You learn 'em or you don't eat.
+g1 | First, dots. Every five millimeters. Show 'em, and make the cross jump to 'em.
+g2 | Now I can't miss, not even by a hair.
+c1 | The middle line comes first. Pick the line made of dashes and dots, then rule it level, clean across.
+s3 | And back to a solid line.
+p1 | The eye is where the iron rolls around the pin. Seen from the front, it's just a box. Twenty wide, fifty tall.
+p2 | The pin is the top of a spike that drives into the door post. It sticks up out of the eye, comes down below, and runs back to a point.
+f1 | A smith don't bend iron square. Round off that corner. Eight on the outside.
+f2 | Five on the inside.
+r1 | On the far end goes a round pad. They call that a penny end. Fifty across.
+r2 | Part of that circle is going to be inside the strap, where it has no business. Touch it twice, and that piece is gone.
+l1 | Then the strap. Just the top edge. Fifty tall at the eye, thirty at the neck.
+mi1 | I don't draw the bottom. Put a box around the top edge, point at the center line, and it hands me the other one, turned over.
+h1 | Square holes for carriage bolts, so they can't spin. Tell it four corners.
+h2 | Three of 'em, right where the old bolts are in the door.
+t1 | Next, the same hinge looked at from on top, straight above the first.
+t2 | Two circles, one inside the other. That's the roll, and the pin.
+t3 | Then the thickness of the iron, five millimeters, running out to the tip.
+ha1 | Now shade the part that's rolled. First you show it the outline.
+ha2 | Then say how far apart. Two. Box it again, and it rules every line for me.
+d1 | Sizes. A smith won't guess, and he shouldn't have to. Level measure first.
+d2 | Forty from the pin, then fifty, then fifty five.
+d3 | Then upright. Thirty at the neck, and fifty across the pad.
+tx1 | Last, tell him what it is, so it don't wind up nailed over a door for luck.
+tx2 | And what to make it from.
+z1 | Look it over close. Round bend, square holes, and every corner where I put it.
+e1 | There's your hinge. Now I'll find a pencil and that feed sack, and take it on down to the smith.
+p2x | Every click lands on a dot.
+f2x | Now it looks like it came off an anvil.
+d3x | The arrows and figures, it puts in by itself.
+tx1x | All capitals. He'll read that.
+tx2x | The bar, and the pin. That's the whole order.
+tx2y | Then I put the dots away, so all he sees is iron.
