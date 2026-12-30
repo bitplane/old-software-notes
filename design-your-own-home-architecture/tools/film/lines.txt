@@ -1,0 +1,35 @@
+01|Here's a room for a hired man. Sixteen foot by ten, with a washroom of his own, and a full size bed.
+02|This is Design Your Own Home, Architecture, for the Apple two G S, from nineteen eighty nine.
+03|We've got a man coming in April, and he isn't sleeping in the barn. I can build sixteen by ten onto the end of the machine shed. Is that enough?
+04|It opens on a clean sheet, ruled off in feet, a quarter inch to the foot. I set the grid to six inches, with snap on, so the lines catch. Open apple M shows me lengths as I go.
+05|The wall tool draws both faces at once. I take the fourth line width, so they stand apart.
+06|Back wall, sixteen foot. The end, ten. The front, sixteen again, and close it up.
+07|Washroom goes in the corner. Seven foot across, six deep.
+08|Doors are on the Objects menu. This one shows how much floor it takes to swing.
+09|It lands in the middle of the sheet. I drag it down to the front wall.
+10|One more door for the washroom, swinging in, so it costs the big room nothing.
+11|A window goes in back, where the head of the bed will be.
+12|The end wall needs one too. It comes in laying flat, so I turn it, on the Adjust menu.
+13|The washroom gets a tile floor. I draw it over the whole room, pick it up, and send it to the bottom. Now the walls lie on top.
+14|Bath things are ready drawn. A tub won't go, so it's a shower.
+15|The stool, against the back wall.
+16|And a basin by the other side.
+17|Now the bed. I go back to the thin line, and take blue for the blanket.
+18|Four foot and a half, by six and a half. Then white, for two pillows.
+19|I bring the door up on top of the bed, and look at that. It swings right into the foot of it. He'd bark his shins every morning.
+20|So I move the door over, clear beyond the bed. Now it misses.
+21|Get Info, on the bed. Four foot six, by six foot six. That's a full bed, and no cheating.
+22|A stove in the warm corner, and a table to eat at.
+23|A word or two on it. Black first, or you can't read them.
+24|The dimension tool puts the sizes on. Sixteen foot along the front.
+25|Ten foot up the end. And the washroom, seven foot, by six.
+26|Now I save it. Open apple, and the letter S. I call it, hired man.
+27|Now I'll quit, clear out of the program, and start it again, to be sure it's really there.
+28|Open apple, and the letter O. There is my file. I pick it, and open.
+29|Sixteen by ten does it, with a full bed, a stove and a table. The front door clears the bed. The washroom door brushes the stool, so I'll hang a narrower one there. Now I'll order the lumber.
+
+12b|This old machine takes its time drawing the sheet over. I've waited on worse.
+13b|There. A floor you could sluice out with a bucket.
+22b|That ring on top is a stove lid. You'd know it for a stove.
+23b|And one along the top, so nobody takes it for the harness room.
+27x|Quit asks if I am sure. I am.
