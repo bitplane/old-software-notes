@@ -191,7 +191,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [Inquire Design 2.05 (Windows, 1999)](inquire-design/) | no, layout known | yes | yes | not yet | not yet |
 | [Real 3D 1.3 demo (Amiga, 1990)](real-3d/) | no, layout known | no | yes | a wooden toy engine | made, not uploaded |
 | [A9CAD 2.2.1 (Windows, 2005)](a9cad/) | no, layout known | yes | yes | a bell rope guide plate | made, not uploaded |
-| [AMX 3D Zicon 1.1 (Amstrad CPC, 1986)](cpc-amx-3d-zicon/) | no, layout known | yes | yes | not yet | not yet |
+| [AMX 3D Zicon 1.1 (Amstrad CPC, 1986)](cpc-amx-3d-zicon/) | no, layout known | yes | yes | a rooftop Christmas barn | made, not uploaded |
 | [Cyber Sculpt 1.0 (Atari ST, 1988)](cyber-sculpt-atari/) | no, layout known | yes | yes | a teal decoy | made, not uploaded |
 | [geoPaint 2.0 (Commodore 64, 1988)](geopaint-c64/) | no, layout known | yes | yes | not yet | not yet |
 | [3D Graphics Drawing Board (Commodore 64, 1985)](3d-graphics-drawing-board-c64/) | no, layout known | yes | yes | a roofed yard well | made, not uploaded |

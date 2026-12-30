@@ -1,0 +1,40 @@
+intro	The feed store wants a barn on its roof for Christmas. Not a whole barn. Just the edges of one, in steel rod, strung with light bulbs, so folks can see it from the highway.
+name	This is A M X three D Zicon, for the Amstrad C P C, from nineteen eighty six. It draws in wire, and nothing but wire. Well, so do I.
+tour	You work it with a mouse that has three buttons. Execute, Move, and Cancel. The pictures along the bottom turn a thing, and shift it. The menus are up top.
+sketch	I'll start with the end wall of the barn. Utilities, and Sketch.
+wall	Move sets the pencil down, there at the bottom corner. Then Execute draws a line to wherever you point. Straight up the wall. In for the steep part of the roof. In again, to the peak.
+wall2	Then the same thing down the other side. Along the ground, and home to where I started.
+zval	Cancel says I'm through. Now it wants a Z value, and that's how deep to make it. I call every unit half an inch, so this wall is ninety inches wide. Two hundred gives me a hundred inches of barn.
+extrude	And there's the far end, with a rod from every corner to its mate. I drew seven lines, and it did the rest.
+save	Before I get clever, I save it. The box up in the corner is for the disk. Save one file, and I'll call it barn.
+bin	Then into the trash can. It asks if I'm sure, and Move says yes. It's safe on the disk.
+door	Next is the door. A barn with no door is just a loaf of bread.
+door2	Up, over, and down.
+brace	When I press Move, the pencil jumps and leaves no line. So I can put in the cross braces.
+post	And one short post, way over to the right. That's to hold up the roof of the silo. There isn't any silo yet. I'm thinking ahead.
+flat	No depth on this one. I just press return, and it stays flat. Save that as door, and clear it off.
+load	Now here's the part I like. Load two files. Barn, and door.
+inside	Well, that's no good. The door's standing in the middle of the barn. But each one has a number down here. I press one, and now only the barn listens.
+turn	There's no button to push it back. So I turn it sideways. Two clicks, forty-five degrees apiece.
+slide	Slide it over, fifty and fifty. Then turn it front again.
+front	The door never moved. The barn did. Now the door's out front, where a door belongs.
+pair	Save the two of them together, and they're one thing from here on. I'll call it yard.
+tube	The silo I don't have to draw at all. Utilities, and Tube Maker.
+tube2	Six sides. Two levels, a bottom and a top. Side size, fifty-two. And two hundred tall.
+stand	You're looking down it like a stovepipe. Two clicks on the first arrow stands it up.
+silo	Save silo, and clear it.
+load3	And load two again. The yard, and the silo.
+move	It lands in the middle, same as before. Press two, so only the silo moves. Then over, fifty at a time. One. Two. Three. Right under its post.
+both	Press one, and they're both awake.
+edit	Now it needs a roof. Utilities, and then Edit. Execute adds lines.
+pick	A little square rides along with the pointer. Get a corner inside of it, and press Move. Then the top of the post, and Move again. And there's a rod.
+pick2	Same again for the rest. Six corners, six rods.
+pick3	
+added	Cancel when you're done. Lines added, six. It counts better than I do.
+centre	The cross hair puts the whole works in the middle, so it'll turn about its own center.
+rot	Forty-five degrees is too big a step for looking at it. Status, Rot, and fifteen.
+round	And around she goes. That's what you get for drawing in wire. You can walk clear around the thing before you've cut a single rod.
+round2	
+tip	Tilt it a little, and back off a step or two. There. That's how it'll look from the hill.
+count	Status keeps the count. Fifty-six lines. Five of those are extras, where I pressed twice, so I'll cut fifty-one rods.
+end	I'll save it, and that's my cutting list. That was the easy half. Somebody still has to carry it up a ladder.

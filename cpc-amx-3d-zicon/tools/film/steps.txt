@@ -1,0 +1,959 @@
+W 4
+M intro
+SP 1
+W 1.2
+N run"zicon
+W .6
+K Return
+W 1
+SP 6
+W 18
+SP 1
+AT 11.59
+S 00intro
+M name
+AT 7
+K Space
+SP 30
+W 24
+IDLE
+SP 1
+P 300 230
+W .3
+AT 10.41
+S 01name
+M tour
+AT 4.8
+P 40 34
+W .2
+P 250 34 1.6
+W .2
+P 380 34 .9
+W .3
+P 380 360 .9
+W .1
+P 580 360 1.2
+AT 9.49
+S 02tour
+M sketch
+AT 1.6
+P 380 372
+W .15
+B x
+W 0.7
+P 380 352
+W .5
+FLUSH
+B x 10
+W 0.6
+AT 4.83
+S 03sketch
+M wall
+P 230 100
+W .2
+U
+B m 11
+U
+W 0.35
+AT 6.6
+P 230 180
+W .2
+X
+W 0.35
+AT 9.0
+P 258 222
+W .2
+X
+W 0.35
+AT 11.3
+P 320 250
+W .2
+X
+W 0.35
+AT 11.71
+S 04wall
+M wall2
+P 382 222
+W .2
+X
+W 0.35
+P 410 180
+W .2
+X
+W 0.35
+P 410 100
+W .2
+X
+W 0.35
+AT 4.0
+P 230 100
+W .2
+X
+W 0.35
+AT 5.87
+S 05wall2
+M zval
+AT 0.3
+X z
+W .3
+AT 10.5
+FLUSH
+W .6
+T 200
+W .5
+K Return
+W 0.3
+AT 12.39
+S 06zval
+M extrude
+W .3
+W .3
+SP 12
+IDLE
+SP 1
+W .2
+P 440 210
+AT 7.35
+S 07extrude
+M save
+AT 2.6
+P 70 372
+W .15
+B x
+W 0.9
+P 70 352
+W .5
+FLUSH
+B x 10
+W 0.4
+AT 6.6
+FLUSH
+W .6
+T barn
+W .5
+K Return
+W 0.5
+W .3
+SP 40
+IDLE
+SP 1
+W .2
+AT 8.40
+S 08save
+M bin
+P 616 24
+W .15
+B x
+W 1.2
+FLUSH
+B m
+W 1.5
+IDLE
+AT 6.92
+S 09bin
+M door
+AT 0.6
+P 380 372
+W .15
+B x
+W 0.5
+P 380 352
+W .5
+FLUSH
+B x 10
+W 0.4
+AT 4.90
+S 10door
+M door2
+P 290 100
+W .2
+U
+B m 11
+U
+W 0.35
+P 290 170
+W .2
+X
+W 0.35
+P 350 170
+W .2
+X
+W 0.35
+P 350 100
+W .2
+X
+W 0.35
+AT 2.11
+S 11door2
+M brace
+P 290 100
+W .2
+U
+B m 11
+U
+W 0.35
+P 350 170
+W .2
+X
+W 0.35
+P 290 170
+W .2
+U
+B m 11
+U
+W 0.35
+P 350 100
+W .2
+X
+W 0.35
+AT 6.45
+S 12brace
+M post
+P 470 300
+W .2
+U
+B m 11
+U
+W 0.35
+P 470 332
+W .2
+X
+W 0.35
+AT 8.62
+S 13post
+M flat
+X z
+W .3
+AT 2.6
+FLUSH
+K Return
+W .3
+SP 12
+IDLE
+SP 1
+W .2
+SP 1.8
+P 70 372
+W .15
+B x
+W 0.5
+P 70 352
+W .5
+FLUSH
+B x 10
+W 0.8
+FLUSH
+W .6
+T door
+W .5
+K Return
+W 0.5
+W .3
+SP 40
+IDLE
+SP 1.8
+W .2
+P 616 24
+W .15
+B x
+W 1.2
+FLUSH
+B m
+W 1.5
+IDLE
+SP 1
+AT 7.25
+S 14flat
+M load
+AT 1.4
+SP 1.4
+P 70 372
+W .15
+B x
+W 0.5
+P 70 336
+W .5
+FLUSH
+B x 10
+W 0.8
+FLUSH
+W .6
+T barn
+W .5
+K Return
+W 0.4
+SP 40
+W 7
+SP 1.4
+FLUSH
+W .6
+T door
+W .5
+K Return
+W 0.4
+W .3
+SP 40
+IDLE
+SP 1.4
+W .2
+SP 1
+AT 5.15
+S 15load
+M inside
+AT 1.0
+P 350 130
+AT 6.2
+P 552 24
+W .15
+B x
+W 0.3
+IDLE
+AT 9.57
+S 16inside
+M turn
+AT 2.0
+P 128 24
+W .15
+B x
+W 0.3
+W .3
+SP 12
+IDLE
+SP 1
+W .2
+P 128 24
+W .2
+B x
+W .3
+SP 12
+IDLE
+SP 1
+W .2
+AT 6.81
+S 17turn
+M slide
+P 350 24
+W .15
+B x
+W 0.3
+W .3
+SP 12
+IDLE
+SP 1
+W .2
+P 350 24
+B x
+W .3
+SP 12
+IDLE
+SP 1
+W .2
+P 96 24
+W .15
+B x
+W 0.3
+W .3
+SP 12
+IDLE
+SP 1
+W .2
+P 96 24
+B x
+W .3
+SP 12
+IDLE
+SP 1
+W .2
+AT 4.03
+S 18slide
+M front
+P 420 200
+AT 6.09
+S 19front
+M pair
+SP 1.8
+P 70 372
+W .15
+B x
+W 0.5
+P 70 352
+W .5
+FLUSH
+B x 10
+W 0.8
+FLUSH
+W .6
+T yard
+W .5
+K Return
+W 0.5
+W .3
+SP 40
+IDLE
+SP 1.8
+W .2
+P 616 24
+W .15
+B x
+W 1.2
+FLUSH
+B m
+W 1.5
+IDLE
+SP 1
+AT 5.26
+S 20pair
+M tube
+AT 1.5
+P 380 372
+W .15
+B x
+W 0.7
+P 380 368
+W .5
+FLUSH
+B x 10
+W 0.5
+AT 5.11
+S 21tube
+M tube2
+AT 0.2
+FLUSH
+W .6
+T 6
+W .5
+K Return
+W 0.2
+AT 1.6
+FLUSH
+W .6
+T 2
+W .5
+K Return
+W 0.2
+AT 4.4
+FLUSH
+W .6
+T 52
+W .5
+K Return
+W 0.2
+AT 6.4
+FLUSH
+W .6
+T 200
+W .5
+K Return
+W 0.2
+W .3
+SP 12
+IDLE
+SP 1
+W .2
+AT 6.77
+S 22tube2
+M stand
+P 420 210
+AT 2.6
+P 32 24
+W .15
+B x
+W 0.3
+W .3
+SP 12
+IDLE
+SP 1
+W .2
+P 32 24
+B x
+W .3
+SP 12
+IDLE
+SP 1
+W .2
+AT 5.64
+S 23stand
+M silo
+SP 1.8
+P 70 372
+W .15
+B x
+W 0.5
+P 70 352
+W .5
+FLUSH
+B x 10
+W 0.8
+FLUSH
+W .6
+T silo
+W .5
+K Return
+W 0.5
+W .3
+SP 40
+IDLE
+SP 1.8
+W .2
+P 616 24
+W .15
+B x
+W 1.2
+FLUSH
+B m
+W 1.5
+IDLE
+SP 1
+AT 2.37
+S 24silo
+M load3
+SP 1.6
+P 70 372
+W .15
+B x
+W 0.5
+P 70 336
+W .5
+FLUSH
+B x 10
+W 0.8
+W .33
+FLUSH
+W .13
+FLUSH
+W .1
+FLUSH
+W .6
+T yard
+W .5
+K Return
+W 0.4
+SP 40
+W 18
+SP 1.6
+FLUSH
+W .6
+T silo
+W .5
+K Return
+W 0.4
+W .3
+SP 40
+IDLE
+SP 1.6
+W .2
+SP 1
+AT 3.74
+S 25load3
+M move
+AT 2.2
+P 584 24
+W .15
+B x
+W 0.3
+IDLE
+AT 6.8
+P 350 24
+W .15
+B x
+W 0.2
+W .3
+SP 12
+IDLE
+SP 1
+W .2
+P 350 24
+B x
+W .3
+SP 12
+IDLE
+SP 1
+W .2
+P 350 24
+B x
+W .3
+SP 12
+IDLE
+SP 1
+W .2
+AT 11.45
+S 26move
+M both
+P 552 24
+W .15
+B x 3
+W 0.3
+IDLE
+AT 2.73
+S 27both
+M edit
+AT 1.2
+P 380 372
+W .15
+B x
+W 0.7
+P 380 320
+W .5
+FLUSH
+B x 10
+W 0.6
+AT 4.2
+FLUSH
+B x
+W .4
+IDLE
+AT 5.45
+S 28edit
+M pick
+AT 1.0
+P 520 295
+W .2
+AT 4.4
+P 520 295
+W .2
+B m 5
+W 0.9
+AT 7.4
+P 475 327
+W .2
+B m 5
+W 0.9
+AT 10.31
+S 29pick
+M pick2
+P 430 295
+W .2
+B m 5
+W 0.9
+P 475 327
+W .2
+B m 5
+W 0.9
+SP 1.6
+P 505 299
+W .2
+B m 5
+W 0.6
+P 475 327
+W .2
+B m 5
+W 0.6
+P 448 291
+W .2
+B m 5
+W 0.6
+P 475 327
+W .2
+B m 5
+W 0.6
+SP 1
+AT 4.54
+S 30pick2
+M pick3
+SP 2
+P 491 291
+W .2
+B m 5
+W 0.6
+P 475 327
+W .2
+B m 5
+W 0.6
+P 458 299
+W .2
+B m 5
+W 0.6
+P 475 327
+W .2
+B m 5
+W 0.6
+W 1.6
+SP 1
+FLUSH
+B z 9
+W .5
+S 31pick3
+M added
+W 2.5
+FLUSH
+B m
+W .3
+SP 12
+IDLE
+SP 1
+W .2
+AT 5.39
+S 32added
+M centre
+AT 0.6
+P 456 24
+W .15
+B x
+W 0.6
+AT 2.2
+FLUSH
+B x
+W .4
+W .3
+SP 12
+IDLE
+SP 1
+W .2
+AT 5.45
+S 33centre
+M rot
+AT 2.6
+P 484 372
+W .15
+B x
+W 0.8
+P 484 304
+W .5
+FLUSH
+B x 10
+W 0.4
+FLUSH
+W .6
+T 15
+W .5
+K Return
+W 0.4
+W .3
+SP 12
+IDLE
+SP 1
+W .2
+AT 6.70
+S 34rot
+M round
+P 96 24
+W .15
+B x
+W 0.1
+SP 2
+IDLE
+SP 1
+P 96 24
+B x
+W .1
+SP 2
+IDLE
+SP 1
+P 96 24
+B x
+W .1
+SP 2
+IDLE
+SP 1
+P 96 24
+B x
+W .1
+SP 2
+IDLE
+SP 1
+P 96 24
+B x
+W .1
+SP 2
+IDLE
+SP 1
+P 96 24
+B x
+W .1
+SP 2
+IDLE
+SP 1
+P 96 24
+B x
+W .1
+SP 2
+IDLE
+SP 1
+P 96 24
+B x
+W .1
+SP 2
+IDLE
+SP 1
+AT 7.83
+S 35round
+M round2
+SP 2
+IDLE
+SP 1
+P 96 24
+B x
+W .1
+SP 2
+IDLE
+SP 1
+P 96 24
+B x
+W .1
+SP 2
+IDLE
+SP 1
+P 96 24
+B x
+W .1
+SP 2
+IDLE
+SP 1
+P 96 24
+B x
+W .1
+SP 2
+IDLE
+SP 1
+P 96 24
+B x
+W .1
+SP 2
+IDLE
+SP 1
+P 96 24
+B x
+W .1
+SP 2
+IDLE
+SP 1
+P 96 24
+B x
+W .1
+SP 2
+IDLE
+SP 1
+P 96 24
+B x
+W .1
+SP 2
+IDLE
+SP 1
+P 96 24
+B x
+W .1
+SP 2
+IDLE
+SP 1
+P 96 24
+B x
+W .1
+SP 2
+IDLE
+SP 1
+P 96 24
+B x
+W .1
+SP 2
+IDLE
+SP 1
+P 96 24
+B x
+W .1
+SP 2
+IDLE
+SP 1
+P 96 24
+B x
+W .1
+SP 2
+IDLE
+SP 1
+P 96 24
+B x
+W .1
+SP 2
+IDLE
+SP 1
+P 96 24
+B x
+W .1
+SP 2
+IDLE
+SP 1
+P 96 24
+B x
+W .1
+SP 2
+IDLE
+SP 1
+P 96 24
+B x
+W .1
+SP 2
+IDLE
+SP 1
+P 96 24
+B x
+W .1
+SP 2
+IDLE
+SP 1
+S 36round2
+M tip
+AT 0.3
+P 64 24
+W .15
+B x
+W 0.2
+W .3
+SP 12
+IDLE
+SP 1
+W .2
+P 256 24
+W .15
+B x
+W 0.1
+W .3
+SP 12
+IDLE
+SP 1
+W .2
+P 256 24
+B x 4
+W .3
+SP 12
+IDLE
+SP 1
+W .2
+P 330 60
+AT 6.31
+S 37tip
+M count
+AT 0.2
+P 484 372
+W .15
+B x
+W 5
+P 484 290 .5
+W 1
+AT 9.49
+S 38count
+M end
+P 484 200 .4
+IDLE
+P 70 372
+W .15
+B x
+W 0.5
+P 70 352
+W .5
+FLUSH
+B x 10
+W 0.8
+FLUSH
+W .6
+T roof
+W .5
+K Return
+W 0.5
+W .3
+SP 40
+IDLE
+SP 1
+W .2
+P 600 70
+W 1.5
+AT 7.18
+S 39end
