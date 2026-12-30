@@ -1,0 +1,27 @@
+01	Pigeons have took over the barn loft, and they're messing up the hay.
+02	A wooden owl on the beam ought to move them along. Before I carve one, I want to see her from all sides.
+03	So I'm building her in Meta Sequoia L E two point one, a free modeller by Oh Mizno, for Windows, from two thousand and three.
+04	I only build half of her, and let the mirror do the rest. Under Primitive there's a shelf of ready made shapes. I take the box, open Property, and make it a hundred wide, three hundred tall, and a hundred and forty deep, in three pieces going up. Then I set it just to one side of the middle, and press Create.
+05	Click where it says Pers and the view goes flat. Control F frames the box, and Set View puts me square in front.
+06	The face on the middle line has to come off, or she'd have a wall down her insides. Turn her, pick Delete, and tap it out.
+07	Back to the front. The knife has a setting that cuts straight across a whole row of faces. One drag over the top piece, and there's one more ring, to make a head out of.
+08	Now shape her. I box a corner with the Rekt tool, and pull it with Move. Feet come in.
+09	The belly goes out, the same way. Box it, and drag it.
+10	Pinch in the neck, so she's got a head and a body.
+11	Leave the head good and wide. Owls have plenty of it.
+12	Now the ears. I pull the top outside corner up and out, to a point. Then the middle one comes down a ways, and that leaves a notch between two tufts.
+13	The ears run clear front to back, thick as a plank. So, Scale, by the numbers, and three tenths on depth.
+14	Here's the trick. Object properties. Mirrored, and a spline patch, cut eight ways. There's all of her, and she's rounded off.
+15	Brown first. A new material, and three numbers for the color. Then from the Object menu, stick it on every face that hasn't got one.
+16	A cream color for the breast. Another new material, then the tool marked Mat, which paints whatever face you click. Two clicks, and the mirror does the other side.
+17	Eyes get an object of their own, so the patch on the body leaves 'em alone. It's mirrored too, so one eye makes two. Then a new material, and that one's yellow.
+18	Back to the shelf for a ball. I set it where one eye goes, forty two out and two forty five up, and a bit forward. It comes in as big as her whole head. So it's Scale, by the numbers again. I untick Proportionally, and take it down to about a third across, and a fifth deep.
+19	Pupils next, so a new color first, nearly black. Another ball, set a little further forward than the yellow one, or it would be buried inside. Squash that one down to about a seventh. Both eyes get it at once, on account of the mirror. An owl is mostly stare, and the stare is what'll move a pigeon.
+20	Now orange, for the beak and the feet. One more ball, dead on the middle line, down between the eyes. I want it narrow side to side, taller than it is wide, and standing out far enough to be seen from the floor. It sits on the center line, so its mirror copy lands right on top of it.
+21	For a foot, a box. Out thirty six, down low, and forward so the toes show past her belly. Squash it flat, and leave it longest front to back. The mirror hands me the other foot for nothing.
+22	Now the points come off, the lines come off, and the floor and axes too, so there's nothing left but the bird.
+23	Hold the right button and drag, and you walk around her. Ears, breast, eyes and feet. I'd know that was an owl clear from the barn door.
+24	Save it. I'll name it for the bird.
+25	Then I shut the program clean down, and start it cold. If it ain't in the file, it ain't saved.
+26	File, open, and pick the owl. There she is, both halves, all five colors, and the patch still rounding her off.
+27	That's what I'll carve from. I've seen her front, sides and back. She goes up on the beam before the next cutting comes in, and the pigeons can find somewhere else.

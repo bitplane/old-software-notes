@@ -255,7 +255,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [Home Designer 2.4 (Commodore 128, 1987)](home-designer-c128/) | no, layout known | yes | yes | a privy with a crescent moon | made, not uploaded |
 | [VersaCAD 2.1 (Macintosh, 1989)](versacad-mac/) | no, layout known | yes | yes | a snowshoe | made, not uploaded |
 | [Hi Res Architectural Design (Apple II, 1982)](hi-res-architectural-design/) | no, layout known | yes | yes | a pool table in a back room | made, not uploaded |
-| [Metasequoia LE 2.1a (Windows, 2003)](metasequoia-le/) | no, layout known | yes | yes | not yet | not yet |
+| [Metasequoia LE 2.1a (Windows, 2003)](metasequoia-le/) | no, layout known | yes | yes | a wooden owl | made, not uploaded |
 
 ## What is in a folder
 
