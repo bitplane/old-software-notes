@@ -134,7 +134,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [PatternMaster Boutique 2.2 demo (Windows, 2002)](patternmaster-boutique/) | no, layout known | design sheet DXF only | yes | a hooded rain cape | made, not uploaded |
 | [Personal Patterns 4 Deluxe demo (Windows, 1999)](personal-patterns/) | no, layout known | yes | yes | a potter's work blouse | made, not uploaded |
 | [VersaCAD Design 5.3 (DOS, 1988)](versacad/) | no, layout known | yes | yes | a face board for an old shop clock | made, not uploaded |
-| [Dress Shop 4 Lite (Windows, 2001)](dress-shop-4/) | no, layout known | measurements only | yes | not yet | not yet |
+| [Dress Shop 4 Lite (Windows, 2001)](dress-shop-4/) | no, layout known | measurements only | yes | a market-stall vest | made, not uploaded |
 | [My Pattern Designer 1.05 demo (Windows, 2006)](my-pattern-designer/) | no, layout known | measurements only | yes | a work-trouser fitting pattern | made, not uploaded |
 | [BeckerCAD ST US-1.29 and 1.2 (Atari ST, 1989)](beckercad-st/) | no, layout known | yes | yes | a butter print | made, not uploaded |
 | [LandScape 1.0 (Amiga, 1991)](landscape-amiga/) | no, layout known | yes | yes | a front yard | made, not uploaded |

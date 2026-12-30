@@ -1,0 +1,44 @@
+c00	This here is a vest for working a market stall, with a pocket for a tally book. I'll show you how I drafted it.
+c01	This is Dress Shop Four Lite, for Windows, from two thousand one. It drafts sewing patterns to your own measurements. You don't draw a single line yourself.
+c02	I need it to button over a shirt, and I want to drop the tally book in that pocket with one hand.
+c02b	The program is a set of web pages with a little Java inside, and it runs in Internet Explorer. There's help behind that purple question mark.
+c03	The book is four inches wide and six long. Let's give it a little room to come back out.
+c04	That hand at the bottom takes me to the measuring page.
+c05	I'll start with a size twelve chart. That fills in the whole sheet.
+c05b	There's twenty six boxes on this sheet, from the shoulders clear down to the ankle. Mine are made up figures, so don't you go by them.
+c06	When I click a box, the little figure shows where the tape goes. Here's the bust, measured across the front.
+c07	The chart says twenty and a half. For this vest I want twenty-one.
+c08	I'll name the chart Market Vest, and save it while the heading still says inches.
+c08s	Press Save, and it puts up a note about a cookie file. That's where it keeps them.
+c09	Now I can call those measurements back another day.
+c10	The next hand takes me to the clothes. The vest is under Outerwear. I'll take the unfitted one.
+c10b	They've got skirts, pants, dresses and blouses in here too, every one on its own colored list.
+c11	I'll take a V neck, no darts, a square bottom, and buttons down the front. The collar stays off.
+c12	There's the front opening on the figure. I want to get this vest on without taking off my hat.
+c13	Here are the sewing options. Every box in here is something the pattern will allow for.
+c13b	Hems, collar width, how far the buttons lap over. I'll leave the rest the way they came.
+c14	Bust Ease is where I'll give it another two inches. That's room in the cloth, over the shirt. The number on the measuring sheet stays the same.
+c15	Seam Allowance is over here. I'll leave that at five eighths, for sewing it together.
+c16	Now to Accessories. I want the square one, in the coat pocket list.
+c16c	Pockets, belts, pleats, even a hood. Open this page again and it wipes them all out, so set everything in one visit.
+c17	Six and a half inches high, and five and a half wide.
+c18	That gives the book room at the sides, and lets it sit down in the pocket. I'll leave the top open so I can get at it quick.
+c19	Once those two numbers are in, I can press Done.
+c20	I'll try this dark cloth, and see how the vest looks on the figure.
+c20b	There's a whole stack of calico here to try, and you can bring your own swatches.
+c21	The right hand takes me to the draft. That's the left front.
+c21c	Down here it says how much cloth. Twenty five inches by sixteen, for this front.
+c22	There's the vee I picked, and here's the straight bottom.
+c23	The black line is where I'd cut. The blue line is where I'd sew.
+c24	Let me put up the grid. Every square is an inch, so you can see how much room the piece takes.
+c25	Next Piece brings up the back. It's drafted off the same sheet of numbers.
+c25b	The back takes twenty eight inches by thirteen.
+c26	Then come the facings. Those turn inside at the edges, and leave the neck and armholes clean.
+c27	Here's the coat pocket on its own sheet. I'd pin that on a scrap-cloth vest, and try the book in it before I sew it down. I want to reach it without looking.
+c27b	Eight inches by seven, seams and all, for a pocket six and a half by five and a half.
+c28	Press Full, and you see it laid out on sheets. The little red square says this pocket takes one page.
+c29	Printing the pattern from this Lite edition takes a code number you have to buy. So I'll leave that button be.
+c30	Back on the screen, there's the whole pocket again.
+c30b	This little edition saves just one thing, and that's the body measurements. So I shut the machine down, started it up again, and went to look.
+c30c	There's Market Vest, with twenty one across the front of the bust, right where I left it. The vest choices don't keep, so I wrote those down on paper.
+c31	There's the vest. Cut it out of scrap cloth first, and try the book in the pocket before you cut the good goods.
