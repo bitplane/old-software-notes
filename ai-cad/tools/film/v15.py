@@ -1,0 +1,17 @@
+from rec import *
+a=[]
+def s(): a.append(grab()); sheet('v15', a, 3)
+start('tocalc2'); wait(0.3); press(*M(2), 3.0); wait(0.5); save()
+for c in 'ai3': key(c)
+key('Return', 3.0); wait(1)
+start('check'); wait(0.3); press(*M(3), 2.0); wait(0.5)
+for p in ('P1','P4','P6'): typ(p, settle=1.0)
+wait(1.5); save(); s()
+enter(2.0); press(*F(10), 2.5)
+for c in 'aicad': key(c)
+key('Return', 3.0); wait(1); s()
+start('save'); wait(0.3); press(*M(5), 2.0); wait(0.3); press(*F(5), 2.0); s()
+for i in range(8): key('BackSpace', 0.15)
+for c in 'MILLRING': key(c, 0.15)
+wait(0.8); s(); enter(3.0); wait(1); save(); s()
+start('list'); wait(0.3); press(*M(0), 2.0); wait(0.3); press(*F(7), 2.0); wait(1.5); save(); s()

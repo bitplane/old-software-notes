@@ -1,0 +1,34 @@
+01 | There was a sorghum mill behind this barn. A mule walked round it all day and turned the rollers. We want to set it back up where it stood.
+02 | The mill's gone. All I can find is three stones from the edge of the path. That's enough to find the middle.
+02b | Nobody drew it out when it was new, and there's nobody left who walked round it. So those stones are all the plan there is.
+03 | This is A I CAD, one point one three, for the Japanese P C ninety-eight, from nineteen ninety-five. It's for land surveying. It keeps points and works out new ones.
+04 | It's all in Japanese, so here's what I need. The top one registers points. Next is traverse, for angles and distances. Then calculations. And down here are the files.
+04b | The white one is for laying out roads, and it was never finished. That's all right. I've got no road.
+05 | I start with two corners of the barn, since the barn isn't going anywhere.
+06 | Point one is W, the west corner. I'll call it a hundred north and a hundred east, so nothing comes out negative.
+07 | E is the east corner. The wall's twenty-four meters long. X is north here and Y is east, which is how a surveyor has it.
+07b | There's the barn wall, both ends of it. The program fits the picture by itself, so I never have to go hunting for my work.
+08 | Back to the menu, and into radial traverse. That's one spot for the instrument, and a shot to everything I can see from it.
+09 | I stood at the east corner and looked back along the wall at the west one. That's zero.
+10 | First stone. Thirty-three degrees, eleven minutes to the right. You type it with a point after the degrees. Seventeen meters and nine centimeters.
+11 | Second stone. Third stone.
+12 | It hasn't kept them yet. This button puts them in the list with the corners.
+12b | Now it puts them where they belong. North is up, the barn wall runs along the bottom, and the stones make a lopsided little triangle.
+13 | Now the part I came for. Under calculations there's one that takes three points and gives the circle.
+14 | Stone one, two, three. There's the path.
+14b | Six meters and ten from the middle, so a sweep about twenty feet long.
+14c | Any three points that aren't in a straight line have just one circle through them. Doing that with stakes and string takes an afternoon, and two people who are still on speaking terms.
+15 | It'll throw the middle away unless I name it. M, I, D.
+16 | A coordinate's no good to a man with a shovel. So I drop a square line from the middle to the barn wall.
+17 | Thirteen meters twenty along the wall from the west corner. Then square off it, fourteen thirty-five. That's where we dig.
+17b | I can pull those two off with a tape and a carpenter's square, and be within a finger's width by supper.
+18 | While I'm here I'll lay out eight posts for a rope, so folks stay off the path. This time I stand in the middle and start from the first stone.
+19 | Every forty-five degrees, seven meters twenty out. That's a good meter outside the stones.
+19b | Ninety. A hundred thirty-five. And on around. A name, an angle and a distance for each one. The distance never changes, so all I'm doing is counting by forty-fives. It's going round in a circle, same as the mule did. Only I get to sit down. Then into the list with all eight.
+20 | I don't take its word for it. Any three posts ought to give me the same middle, and the circle ought to run through the other five.
+21 | And it does. Same middle, seven twenty all round.
+21b | If I'd typed one post wrong, the ring would have come out different, and I'd see it here instead of out in the grass with a post hole digger.
+22 | I'll save it. It's a plain text file, points and nothing else.
+22b | And there's the list to take outside.
+22c | Number, name, north, east, and height, which I never bothered with. Fourteen points, out of two corners and three rocks.
+23 | It won't draw you a line you can keep. But it told me where to put the shovel.
