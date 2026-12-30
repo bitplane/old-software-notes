@@ -184,7 +184,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [Flexidraw 5.5 (Commodore 64, 1987)](flexidraw-c64/) | no, layout known | yes | yes | a blueberry sign | made, not uploaded |
 | [ZPCAD 1.00 (Atari ST, 1990)](zpcad-atari/) | no, layout known | yes | yes | a milk-pail yoke | made, not uploaded |
 | [The CAD System 3.0D (Commodore 64, 1984)](cad-system-c64/) | no, layout known | yes | yes | a barn light switched from two doors | made, not uploaded |
-| [Elite Software Drawing Board 6.01 (Windows, 2011)](elite-drawing-board/) | no, layout known | yes | yes | not yet | not yet |
+| [Elite Software Drawing Board 6.01 (Windows, 2011)](elite-drawing-board/) | no, layout known | yes | yes | a deer camp duct plan | made, not uploaded |
 | [Pythagoras 10.21 demo (Windows, 2004)](pythagoras-cad/) | no, layout known | no | yes | not yet | not yet |
 | [AllyCAD 3.6 Freeware (Windows, 2008)](allycad/) | no, layout known | yes | yes | a school bus loop | made, not uploaded |
 | [Vectoria 3D 1.2 (Amstrad CPC 6128, 1987)](cpc-vectoria-3d/) | no, layout known | yes | yes | a birdbath for a potter | made, not uploaded |

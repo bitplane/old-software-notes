@@ -1,0 +1,76 @@
+[open1] There's one stove at this deer camp, and it's at the near end. The man next to it roasts, and the man at the far end sleeps in his coat.
+
+[open2] So we're putting in a furnace, with an air duct down the middle, and an outlet between the beds.
+
+[open3] This is Elite Drawing Board, version six, for Windows, from two thousand eleven. It was made for people who put in furnaces and air ducts.
+
+[new1] Start a new drawing.
+
+[new2] These sheets come with the border on. I want eleven by seventeen, at a quarter inch to the foot.
+
+[new3] That's room for sixty-eight feet by forty-four. I'll zoom in on the part I need.
+
+[wall1] Pick a color first, and whatever you draw next comes out in it. Gray, for the walls.
+
+[wall2] Then Draw, Rectangle, and pull it from corner to corner. It catches on the dots, and the dots are six inches apart. That's forty feet by eighteen.
+
+[wall3] Now go to white, and lay the rooms on top. A small one for the furnace, and a long one for the beds. The gray that still shows is the wall, six inches thick.
+
+[door1] A door is a white piece laid across the wall. One to the outside, one between the rooms, and one at the far end. A house full of sleepers ought to have two ways out.
+
+[door2] Draw a line for the door, and an arc for the way it swings. They both open out, so nobody piles up against them in the dark.
+
+[dim0] The lettering starts out small. I'll set it at ninety, so I can read it without my glasses.
+
+[dim1] Dimension Line writes the length by itself. Pull it along the wall, and there's your forty feet. And eighteen across.
+
+[bed1] Now the beds. They're in the catalog, under Furniture. Right click on Twin Bed, take Copy, and then Paste.
+
+[bed2] Rotate it left, so the pillow goes to the wall.
+
+[bed3] Drag it over to the corner, and look at the width. Twenty and a half inches. I wouldn't put a dog on that.
+
+[bed4] Click on Width and type three foot three. You can type where it goes, too.
+
+[bed5] Copy that one, and paste three more along the wall. I'm leaving room between them, because that's where the heat comes down.
+
+[row1] Draw a box around all four. Copy, and paste the whole row at once.
+
+[row2] Flip it over, and set it against the other wall. That's eight beds, and I only drew one.
+
+[fur1] The furnace is under Heating. It goes in its own room, away from the bedding.
+
+[fur2] And there's room at the end for a table and four chairs, so they can play cards.
+
+[fur3] It comes in flat as an egg. Six foot by six, and it's round again.
+
+[duct1] Now the air ducts. They get a layer all to themselves. In the list, pick out, Supply Ductwork. And a color that stands out.
+
+[duct2] The big air duct runs down the middle, up under the ceiling. It leaves the furnace eighteen inches wide.
+
+[duct3] Past the first four beds, half the air's gone. So the pipe drops to a foot, and that keeps it pushing for the far end.
+
+[duct4] A branch goes off to the wall, eight inches wide.
+
+[duct5] And an outlet on the end of it. That's a square with a cross in it.
+
+[duct6] Box it, and take Group, so it moves as one piece. Copy it, and there's the next one down the line.
+
+[duct7] Same thing for the other side, turned over. Every man's got heat beside his bed, and nobody gets it in the face.
+
+[duct8] What's left goes out at the card table.
+
+[lay1] Here's why I gave them their own layer. Open up Layers, and switch off, Supply Ductwork.
+
+[lay2] That's the sheet for the carpenter. Just walls, doors and beds.
+
+[lay3] Turn it back on, and that's the one for the man with the tin snips. It's all one drawing, so they can't come out different.
+
+[tit1] Now back out to the whole sheet, border and all. It'll print on eleven by seventeen, and go up on the wall.
+
+[sav1] Save it, close it, and open it again, to be sure it's all there.
+
+[end1] Eight beds and five outlets. The tin man can start on Monday.
+
+[end2] And the fellow at the far end can hang up his coat.
+
