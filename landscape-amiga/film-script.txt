@@ -1,0 +1,32 @@
+open	This is the front yard my sister is fixing to get, drawn in Land Scape, for the Amiga, from nineteen ninety one.
+why	She wants her roses moved up along the front walkway, and she can't read a flat plan. So before anybody sticks a spade in, I'm going to stand her out by the road and let her look. Here's how it's done.
+bound_menu	Menus are on the right button. Hold it down, slide to Boundary, and let go.
+scale	First it wants to know how much ground the screen is. I'll say twelve hundred and eighty centimeters across, and it works out the rest.
+corners	Now the corners of the dooryard. The numbers up top count off from the last one. Eleven meters wide, four point four deep, and click back on the first to close it. It looks deeper than that. These pixels stand tall. There's no undo in this one, so look before you click.
+earth	Earth goes down first. All of it, near enough.
+lawn	Then two pieces of lawn. Whatever I leave bare around them is flower bed. A bed is only dirt that ain't covered.
+path	And the walk, straight up the middle from the road to her step. It'll lay the walk over the grass, and the grass over the dirt, whatever order you draw 'em.
+rose_pick	Now plants. Edit, Plant. Flowering. Rose. Red. Then O K.
+rose_red	Every click is one bush. Four red ones up the left of the walk. On paper, all the colors look the same, but it remembers.
+rose_yellow	Then back in for yellow, and four of those up the right.
+hedge	Along the road she wants a low hedge. Small hedge is about seventy five centimeters. I set 'em close, so it don't come out gappy.
+tree	She's fond of shade, so here's a tree in the back corner. It's the medium size one. There's three sizes of leaf tree, and three of fir.
+fir	Two small firs in the other corner.
+flowers	And some mixed flowers under the front window. Multi gives you all the colors mixed.
+save	Save it now. Once it starts on the picture, there's no getting back to the plan. Project, Save, Data. It'll save a picture of the plan too, if you want one.
+draw	Now Draw Garden, and click the spot you want to look at. Middle of the yard.
+eye	To begin with I'm hung straight over it, like a crow. Each push of this arrow lets me down ten degrees. Thirty ought to do. Then Quit, which means go ahead. The other arrows walk you round the yard, and In and Out move you nearer or farther off.
+render	And it draws her the yard. Dirt, then grass, then the walk, then every bush, one at a time.
+reveal	Well, there's her walk, and her hedge, and roses both sides.
+problem	And there's that tree. Five meters of it, hanging clean over the corner. She'd never grow a thing under there. Better to find that out before it's in the ground.
+reopen	Drawing it ends the job. So I start it up again and open what I saved. Project, Open, pick the name, and O K.
+select	Select, and click the foot of the tree. It goes red.
+whatis	What is, to make sure I've got the right one.
+delete	Then Delete. Yes, I'm sure. There's no getting it back.
+small	Small deciduous in its place. Two meters. She can prune that from the ground.
+resave	Save over the old one. It don't ask twice, so mind the name.
+draw2	Draw it again. This time I'll stay higher up, forty degrees, and step around to one side, so the hedge ain't hiding her bushes.
+render2	It grows the leaves fresh every time, so no two pictures come out quite the same.
+reveal2	There. Red on the left, yellow on the right, and daylight in the corner.
+iff	Save that as a picture, and she can have it on a disk.
+end	If she wants them roses swapped, now's the time to say so. That's a sight easier than digging 'em up twice.
