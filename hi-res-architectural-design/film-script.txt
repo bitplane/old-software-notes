@@ -1,0 +1,30 @@
+open|That's a pool table in the back of a barber shop, with a cue laid out behind the ball. Look where the end of that cue has got to.
+title|This is Hi Res Architectural Design, by Don Fudge, for the Apple Two, from nineteen eighty two. It draws floor plans.
+why|My brother in law bought a pool table at a sale. He means to set it in the room behind his barber shop. Before five of us carry slate in there, I aim to know, can a man draw back a cue on all four sides?
+menu|The menu takes one key. There's no mouse. Two game paddles move the cursor, one for across and one for up and down.
+scale|First, A, the screen scale. I tell it the screen is twenty eight feet across. So every foot gets ten dots.
+start|One is draw floor plan. I steer to the corner, and a period puts a dot there.
+wall1|Now the bottom of the screen starts counting off the feet, as I turn. Nineteen across. The less than sign lays a thick wall.
+plus|Thirteen down. The plus sign changes the figures to feet and inches, which is how my tape reads. Then that key again, for the wall.
+wall34|Back across, and up to where I started. The corners close up neat. That's the room, nineteen by thirteen.
+dscale|Its doors come less than a foot wide at this scale, and nobody's that skinny. So back to the menu, B, and make the shapes three times bigger.
+cut|There's no undo. Slash, zero, gives black paint, and painting over is how you rub out. I paint a hole in the wall, then slash, three, for white again.
+door|Letter O is an open door. I set it on the hinge and hit the space bar. Blown up, it comes out a little stitched.
+table|Now the table, eight foot by four. The minus sign draws a thin line from the last point to where the cursor is. Watch the figures at the bottom.
+table2|Round the far end and back along the side. Nothing stretches out to show you the line first, so I go by the figures.
+pockets|Shapes back down to size one, in menu B. M is a solid square, and six of them will do for six pockets.
+pockets2|The figures stand still while a shape is blinking, so I eyeball the rest. Six stamps, and she's a pool table, near enough.
+rack|There's no ready made rack of balls, so that's three thin lines, run corner to corner, with the point toward where the cue ball goes.
+rack2|Then letter I, a little circle, for the cue ball. I've put it close by the near rail, where mine always ends up.
+label|Menu five does lettering. H is for across. Then I type what I want it to say, capital letters being all there is.
+label2|Press a key and the drawing comes back, with the words blinking. The paddles carry them where I like. Any key prints.
+c1|Now what I came for. A semicolon draws a dotted line. I run one five feet out from the rails. A cue is near five feet long, and you have to draw it back. Across the back side, she stays inside the wall.
+c2|Down the right end. The bottom of the screen says fourteen feet down. Still inside.
+c3|Along the near side. Well, now. She goes clean through the wall, and runs along outside.
+c4|Up the left end, inside again, but look what it crosses. That door swings right over the line. Shut it before you shoot.
+stick|To make it plain, a cue. I start just off the ball and pull down till it reads four foot nine and a half. That is a house cue. And the butt of it is in the wall.
+view|Nine shows the whole screen. Three sides, she's fine. On the fourth, the line is better than a foot past the wall.
+save|Six saves the picture. It says not on the program disk. Mine is in the second drive, so I type, in quotes, pool, comma, D two. It's slow writing.
+restart|To be sure it took, I shut the machine off and start over. Same title, same menu.
+load|Seven gets a stored picture. Same name, same drive. Then we wait on the disk.
+end|There it is, walls, door, table and cue. He can hang one short cue on that wall, or he can stick to cutting hair.

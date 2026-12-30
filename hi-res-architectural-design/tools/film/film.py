@@ -1,0 +1,31 @@
+"""Cues: (id, take, head, steps). Words are in script.txt. Screen places are the 280x192 hi-res dots, 10 to the foot."""
+CUES = []
+def cue(i, take, head, steps): CUES.append((i, take, head, [s.strip() for s in steps.split('|') if s.strip()]))
+RET = 'K RET'
+# take 1
+cue('title', 1, 'The program', 'S title | W .5')
+cue('why', 1, 'The question', 'K SPC any key | W .5')
+cue('menu', 1, 'Main menu', 'K 1 design | W 1 | SKIP 1 | W 17 | SKIP 0 | W 8.5 | S menu')
+cue('scale', 1, 'Screen scale', 'W 1.5 | K A screen scale | W 2 | S sc0 | T 28 | K RET | W 2 | S sc1')
+cue('start', 1, 'Start point', 'K 1 draw floor plan | W 2 | P 40 12 2.2 | K . dot | W 1')
+cue('wall1', 1, 'Back wall', 'P 230 12 3.5 | W .5 | K < thick wall | W 1 | S w1')
+cue('plus', 1, 'Feet and inches', 'P 230 142 3 | W 1 | K + feet and inches | W 4 | S plus | K < thick wall | W 1')
+cue('wall34', 1, 'Closing the room', 'P 40 142 3 | K < thick wall | P 40 12 2.5 | K < thick wall | W 1 | S room')
+cue('dscale', 1, 'Shape scale', 'W 2 | K RET menu | W 1.2 | K B shape scale | W 1.5 | T 3 | K RET | W 1.5 | K 1 draw | W 1')
+cue('cut', 1, 'Cutting the doorway', 'K / line colour | W .8 | K 0 black | W .8 | P 40 58 1.5 | K . dot | P 40 86 1.5 | K , thick line | W 1 | K / line colour | K 3 white | W .5')
+cue('door', 1, 'The door', 'K O open door | W 1 | P 40 86 1 | W 1 | K SPC stamp | W 1.5 | S door')
+cue('table', 1, 'The table, 8 by 4', 'P 95 66 2 | K . dot | P 175 66 2.2 | K - thin line | P 175 106 1.5 | K - thin line | C table2 0 | P 95 106 2.2 | K - thin line | P 95 66 1.5 | K - thin line | W 1 | S table')
+cue('pockets', 1, 'Six pockets', 'K RET menu | W 1 | K B shape scale | T 1 | K RET | W .8 | K 1 draw | W 1 | K M big square | P 95 68 .7 .5 | K SPC stamp | K M big square | P 135 68 .7 .5 | K SPC stamp | C pockets2 0 | K M big square | P 175 68 .7 .5 | K SPC stamp | K M big square | P 175 108 .7 .5 | K SPC stamp | K M big square | P 135 108 .7 .5 | K SPC stamp | K M big square | P 95 108 .7 .5 | K SPC stamp | W 1 | S pockets')
+cue('rack', 1, 'Rack and cue ball', 'P 148 86 1.5 | K . dot | P 163 78 | K - line | P 163 94 | K - line | P 148 86 | K - line | C rack2 0 | K I circle | P 112 101 1.5 | K SPC stamp | W 1 | S rack')
+cue('label', 1, 'Lettering', 'K RET menu | W 1 | K 5 labels | W 1 | K H across | W 1 | T BACK ROOM 19\' X 13\' | K RET | C label2 0 | W 1.5 | K SPC show drawing | W .8 | P 68 1 2.5 | W 1.5 | K P print | W 2 | S label | K SPC go on | W 1 | K 1 draw | W 1')
+cue('c1', 1, 'Room for the cue: 5 feet', 'P 45 16 2 | W .5 | K . dot | W 1 | P 225 16 3.5 | W .5 | K ; dotted line | W 1')
+cue('c2', 1, 'Right end', 'P 225 156 3 | W 1 | K ; dotted line | W 1')
+cue('c3', 1, 'Street side', 'P 45 156 3.5 | W 1 | K ; dotted line | W 1.5 | S c3')
+cue('c4', 1, 'Left end', 'P 45 16 3 | K ; dotted line | W 1 | S c4')
+cue('stick', 1, 'The cue, 4.8 feet', 'P 112 104 2.5 | K . dot | W 1 | P 112 152 3 | W 2.5 | K - line | W 1.5 | S stick')
+cue('view', 1, 'View screen', 'K RET menu | W 1 | K 9 view screen | W 3 | S view')
+cue('save', 1, 'Save to disk', 'K SPC back | W 1 | K 6 save picture | W 2 | T "POOL,D2" | W 1 | K RET | W 2 | SKIP 1 | W 18 | SKIP 0 | W 2 | S saved')
+# take 2: the machine switched on again
+cue('restart', 2, 'Switched off and on', 'W 3.5 | K SPC any key | W 2.5 | K 1 design | W 1 | SKIP 1 | W 17 | SKIP 0')
+cue('load', 2, 'Get stored picture', 'K 7 get picture | W 2 | T "POOL,D2" | W 1 | K RET | W 2 | SKIP 1 | W 15 | SKIP 0 | W 1 | S loaded')
+cue('end', 2, 'The barber shop', 'W 1')
