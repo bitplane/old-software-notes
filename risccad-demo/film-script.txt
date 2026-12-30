@@ -1,0 +1,43 @@
+i1	This is nine men's Morriss. Some call it mill. Nine marbles to a side, and three in a row takes one of the other fella's.
+i2	Ours got split for kindling in the cold snap, and there's a lot of winter left.
+i3	So I'm laying out a new one in Risk CAD Professional, on an Acorn computer running Risk O S, from the year two thousand five.
+rect	The board comes first. I press the middle button on the rectangle, and tell it to work from the middle out.
+loose	I don't want the sides tied together, so that comes off.
+place	Here's the middle of the board, and here's a corner.
+fil	A sharp corner finds your knuckles. So I fillet them. Fifteen millimeter radius, and trim the lines.
+fil2	One side, then the other, both near the corner. Then show it where the curve goes.
+fil3	Three more, just the same.
+sq	Now the playing lines. Three squares, one inside the next, thirty millimeters apart.
+sq2	Grid snap is on, so a near miss counts.
+circ	Next, holes for the marbles. I fetch the circle tools and stand them up out of the way.
+rad	The radius stays put, at six. That makes a hole twelve across.
+ends	I only need the top side. End snap does the corners. Click close by, and it lands on the very end.
+mids	Mid line snap does the middles. Anywhere along the line will do. It works out the half.
+pin	Now for the trick. Hold control, and click in the center of the board. That's the pin it all swings on.
+pick	Then I gather up my six holes. Left button for the first, right button to add the rest.
+polar	Transform, polar array. Four of everything, ninety degrees apart.
+boom	Twenty four holes, and I only placed six.
+lines	Four short lines join the middles. Center snap this time. I click the rim, and it takes the center.
+lines2	Right button lets go of the line. Else it follows you around like a hound.
+paint	The middle of the board gets painted. One more square, and this one I do want tied together.
+fill	Area fill only takes a tied group. I pick the mesh, and hatch it.
+thick	These lines get read by lamplight, so make them heavy. One and a half millimeters.
+layer	Sizes and lettering go on their own layer. That one's red.
+dims	Now the dimension tools. The figures come out like fly specks, so I make them seven high, with arrows to match.
+d240	Two hundred and forty millimeters, top to bottom.
+d30	And thirty from one square to the next.
+text	Last, the lettering. Size eight. I type it, then set it down where it goes.
+text2	And a note for whoever bores the holes.
+save	Now, this is the demonstration copy. It won't save, and it won't print.
+save2	So the pine board gets marked out by hand, from these sizes, before anybody switches the machine off.
+e1	There she is. Three squares, twenty four holes, and a painted middle.
+e2	Now somebody find me nine white marbles.
+fil4	Each corner takes three clicks, and the program cuts the lines back by itself.
+polar2	Four copies, counting the one I made. Ninety degrees between.
+lines3	Same again for the bottom, the left side, and the right.
+fill2	This window opens with its head off the top of the screen, so I pull it down where I can see it.
+thick2	Now you can see it clear across the room.
+dims2	I type those in, and press O K.
+text1b	The name goes across the top, the way a store-bought one would have it.
+text3	Marble holes, twelve across. Whoever has the drill can read that.
+x1	Close that window, and the middle is painted.

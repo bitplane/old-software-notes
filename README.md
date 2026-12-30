@@ -241,7 +241,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [Madori Windows 1.42 (Windows 3.1, 1997)](madori/) | no, layout known | yes | yes | a little one-floor house | [YouTube](https://youtu.be/tQVLnXcWNJg) |
 | [TechSoft Perspectives demo (RISC OS, 1993)](perspectives-acorn/) | no, layout known | no | yes | not yet | not yet |
 | [Perspektive 1.1 (Atari ST, about 1990)](perspektive-pd-atari/) | no, layout known | yes | yes | a barn that doesn't hide the henhouse | [YouTube](https://youtu.be/elNIC-aJpMI) |
-| [RiscCAD Professional 8f demo (RISC OS, 2005)](risccad-demo/) | no, layout known | no | yes | not yet | not yet |
+| [RiscCAD Professional 8f demo (RISC OS, 2005)](risccad-demo/) | no, layout known | no | yes | a nine men's morris board | made, not uploaded |
 | [VariCAD 5.1 demo (Windows, 1997)](varicad-1997-demo/) | no, layout known | no | yes | not yet | not yet |
 | [VariCAD 6.0 demo (Windows, 1998)](varicad-1998-demo/) | no, layout known | no | yes | not yet | not yet |
 | [VariCAD 7.0 demo (Windows, 1999)](varicad-1999-demo/) | no, layout known | no | yes | a clothesline pulley | made, not uploaded |
