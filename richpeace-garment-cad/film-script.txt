@@ -1,0 +1,53 @@
+01-intro
+This is Richpeace Garment C. A. D., version eight, for Windows, from twenty seventeen. I've got a few pruning tools that ought to go in one canvas roll. I'm figuring the pieces before I cut the cloth.
+
+02-rectangle
+Here's the design and grading window. I'll start with the back. Pick Rectangle on the left, then give it two corners on the drawing. Those clicks get it onto the page. The numbers in the box give it its size.
+
+03-back
+Forty-eight centimeters across, and thirty-two down. That's the size at the sewing line. There'll be cloth outside that line for the seams.
+
+04-pocket
+The pocket goes right across the back, so its width stays forty-eight. Eighteen down ought to hold the handles and leave enough showing to get hold of them.
+
+05-flap
+One more across the bottom. The flap is forty-eight by seventeen. That brings it three centimeters down over the pocket mouth when it folds. I want that overlap to keep the tools from spilling out.
+
+06-scissors
+Right now these are just lines on the drawing. Scissors makes a pattern piece out of them. Box in the four sides of the back, then right-click. The back turns into a piece, and it gets a place in the list at the right.
+
+07-cut
+I'll box in the pocket and right-click. Same for the flap. Each time, the draft picks up a cutting line and becomes a piece in its own right.
+
+08-names
+Double-click a piece in the list to name it. This one is Back. Apply the name and close the box. Then do the pocket and the flap. The names go over to the cutting layout, and so do those arrows that say which way the grain runs.
+
+09-clean
+I'll turn the draft lines off up here. That leaves the pieces I mean to cut. The dotted outline is the cutting edge. The program has put a centimeter of extra cloth around each piece.
+
+10-hem
+The pocket mouth needs more than that. Pick Add Seam and enter three. Now click the top edge of the pocket. The extra two centimeters give me enough cloth to turn the mouth under twice.
+
+11-notches
+A little notch along the bottom tells me where to start a row of stitching. Pick Notch and hold Shift while clicking the pocket edge. Now I can set the distance in the box.
+
+12-spacing
+Set the middle mark twenty-four centimeters in. With Multi Notch on, clear One Side so the marks straddle the middle. Give it three marks, twelve centimeters apart. Apply that, and there's a mark for each of the three rows of stitching.
+
+13-save
+That's the pattern. Save it in the design program first. The other half of Richpeace will read the piece outlines and the cutting allowances from this file.
+
+14-marker
+This is the marker window. A marker is the plan for putting the pieces down on the cloth. Start a new one and give it the width of the canvas. I've got eighty centimeters to work with.
+
+15-order
+Load the design we just saved. Here's the order sheet. One back, one pocket and one flap, and the number of sets is one. Close both boxes. Now the three pieces are waiting above the green strip.
+
+16-nest
+Under Nesting, pick Start AutoNesting. Richpeace looks for a way to fit the shapes inside the width we gave it. The report tells us it found room for the whole set.
+
+17-read
+There's the back, the pocket, and the flap, all three going with the grain. Along the bottom it says half a meter of cloth. That's half a meter off the roll of eighty-centimeter canvas.
+
+18-done
+Save that layout as a marker. Now I've got the pattern pieces to sew from and the cutting plan for the canvas. I'll cut the tie from the cloth that's left along the edge.
