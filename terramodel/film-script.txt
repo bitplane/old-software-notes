@@ -1,0 +1,65 @@
+0:00  About
+This is Trimble Terramodel ten sixty, for Windows, from two thousand eight. There's a pile of washed gravel left in the yard. Before I order any more, I want to know how much is there.
+
+0:15  Import menu
+The pile sits on a level pad, elevation one hundred feet. I took shots every fifteen feet across a sixty-foot square. We'll bring those shots in under File, Download or Import, then ASCII points.
+
+0:32  Source
+This is a plain text file from the field book. I put in the file name and leave the template on Generic Points. Next shows Terramodel's reading of the file.
+
+0:45  Data order
+That's the point number first, then north, east, elevation, and description. Point one is at one thousand north, one thousand east, and right down at one hundred feet.
+
+0:59  Surface layer
+The point settings put these shots on the Points layer. Keep them together. Terramodel builds a surface from the points on a layer, and layer zero won't do for this job.
+
+1:13  Import
+I'll keep the descriptions as I wrote them. The import brings in twenty-four shots. I wrote the last one down by hand, right at the top of the pile. We'll put it in separately.
+
+1:29  Zoom and layer
+View, All brings the survey onto the screen. These are small marks. The spacing is even and the heights are in the records. Before I add the last shot, I make the Points layer current.
+
+1:46  Point menu
+Under Draw, pick Point, then Point again. The box marked Loc takes north first, then east, then elevation. Terramodel uses that order for typed survey coordinates.
+
+1:59  Crest
+Both coordinates of the crest are one thousand thirty. The height is one hundred eight. I put thirteen in the point number box and call the shot Crest. There's the confirmation down below.
+
+2:20  Pad layer
+I'll put the edge of the pad on its own layer. That gives me a line to recognize in plan and keeps the outline separate from the surface observations. I'll make the line yellow.
+
+2:38  Pad start
+Draw, P-line, Line. I'll start at the southwest corner. North one thousand, east one thousand. The next corner keeps the northing and goes sixty feet east.
+
+2:55  Pad close
+Go north to one thousand sixty, then back west. Close P-line joins that last corner to the start. The pad is sixty feet each way.
+
+3:10  Check area
+Here's a quick check under Reports, Area Perimeter. Click one side of the outline. The answer goes in the message pane at the bottom of the window.
+
+3:26  Area result
+Thirty-six hundred square feet, and two hundred forty feet around. That agrees with a square sixty feet on a side.
+
+3:37  Link settings
+I want to see how the shots are joined. Link Settings lets me show the triangle edges on the Points layer. I'll keep the flat triangles too, since some of the shots are out on the bare pad.
+
+3:54  Stockpile mode
+Now under D T M, pick Earthwork Reports. Change the first choice to Stockpile and check the surface layer. It says Points. That's where all twenty-five shots live.
+
+4:11  Compute
+The program closes the underside with a surface made from the perimeter shots. Those were all at a hundred feet, so the base comes out level. Press Enter to run the report.
+
+4:27  Volume
+The estimate is two hundred sixty-nine point four cubic yards. That is the volume between the measured surface and the base. It's a survey estimate, so read the decimal with that in mind.
+
+4:43  Plan
+Back in plan, each triangle is a flat face. Its corners are the elevations we measured. A tighter grid would catch smaller changes in the pile. This one is enough for the next order.
+
+4:59  Profile entry
+Now for a look through the top. Under D T M, Quick Profile takes two locations. Start on the west edge at north one thousand thirty. Finish on the east edge at the very same northing.
+
+5:18  Profile
+The section starts at one hundred, climbs to one hundred eight, and comes down to one hundred again. The crest is eight feet above the pad. Auto V E F stretches the vertical scale so the rise is easier to see.
+
+5:35  Save
+I'll close the profile and save the project. The shots and the pad outline will be there for the next count. We've got about two hundred sixty-nine yards of gravel left.
