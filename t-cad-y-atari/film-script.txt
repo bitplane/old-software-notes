@@ -1,0 +1,35 @@
+01 | This is the wall I mean to lay up, with a door in it. I drew it in Tee, Cad, Why, by T. S. Rose, on an Atari S T, in the version from nineteen ninety.
+02 | The old orchard door rotted out and took a piece of wall with it, and the goats found it before I did. So here's a clean sheet.
+03 | First the size of the sheet, under Grid. Fifteen foot by ten. It puts a dot down at every foot, and it wipes the sheet, so you do this first.
+04 | Brickwork is on the measuring menu. Click the bottom left corner, stretch to the top right, and click. That's the top three foot of wall.
+05 | Now I tick Fill, and then Blank. With both on, whatever I draw comes out plain white.
+06 | That makes an ellipse a cutting tool. Center, then corner. The pixels on this screen are tall, and the program allows for it, so this comes out round in brick.
+07 | Ticks off again. Two more half rings, one inside the other, for the bricks of the arch.
+07+ | The big one is the size of the cut. The little one is nine inches in from it, and between them is your ring.
+08 | A box, with those ticks on, takes the bottom halves of the circles off. I never wanted them. Ticks off, and then I lay the bottom five foot of wall.
+08+ | The new courses run on from the old ones without a step, which saves me some squinting.
+09 | Fill and Blank once more, and a box for the doorway. Watch the numbers on the right. Four foot wide, five foot to where the arch springs.
+09+ | The piers are whole and the way through is open. When I'm done with a tool I press the right button, and the menus come back.
+10 | An arch stands up because every brick in it is a wedge. So I rule the joints one at a time, every one pointed at the middle.
+10+ | Nine cracks makes ten bricks. A click where the line starts, a click where it stops. Nothing snaps for you, so I take my time.
+11 | The door is six boards, eight inches apiece. I rule the cracks between them up to the curve, and one across the foot.
+11+ | The numbers at the side tell me how far each line runs, in feet and inches.
+12 | Iron wants to be black. Patterns are on the measuring menu too, and they line up down the side. Fill on, and two long strap hinges, and a knob to pull it by.
+12+ | Black is second from the top. Strap hinges that long will hold a door true. A small circle makes the knob, and that fills in too.
+13 | A wall without a cap drinks rain and comes apart in a frost. These little three cornered marks will do for concrete.
+13+ | Then I take the check mark off Fill, or the next thing I draw comes out solid.
+14 | Ground, so it isn't hanging in the air.
+15 | Lettering. Say yes to change the type, then give it a style number, an angle, and a size. Type the words, and they hang on the pointer till you click.
+15+ | It asks one thing at a time, and you press Return after each.
+16 | Twelve foot along the top. And for the height, I ask for an angle of nine hundred, which is tenths of a degree, and the words read up the side.
+16+ | A line, with a short mark across each end. Nothing here measures itself. What I letter is what I counted off the dots.
+16++ | Same again down the left side, eight foot from the ground to the top brick.
+16+++ | The program has no tool for dimension lines, so I make my own out of what it has.
+17 | Now what it'll cost. The counting marks up the drawing, so first I put a spare copy away. Sheet number one. There's five of those.
+18 | Materials, bricks. It asks what kind. Common brick. Single thickness or double. Double. And the price of a hundred. Twenty eight pounds.
+19 | Then I box off what's brick. The piece on the left, the piece on the right, and the piece over the top. I give it the whole patch over the arch. Whatever the arch leaves over will make up for the ones I break.
+20 | Print, and send it to the screen. Nine hundred and eighty four bricks, two hundred and seventy five pounds. I'd have guessed five hundred, and made two trips.
+21 | Right button. Then load sheet one, and my clean drawing is back.
+22 | Save it to the hard disk. Type the ending along with the name, since it won't add one for you.
+22+ | The whole sheet gets written, and the dots go with it.
+23 | Four foot doorway, brick arch, plank door and a cap on top. I'll order a thousand bricks, and have it shut before the pears drop.
