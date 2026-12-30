@@ -1,0 +1,1 @@
+line('|a', 2) line('run"disc', 15) press("y") wait(5) press("1") wait(50) press("k") wait(2) menu(3, 1.5) typ("b:stand") press("Return") wait(8) press("r") wait(8) snap("i0.png") menu(0, 1.5) menu(0, 4) snap("i1.png")

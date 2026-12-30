@@ -1,0 +1,40 @@
+o1|The old bandstand on the green came down in the spring wind. It had eight posts, and if you sat behind one of them, you never did see the fiddler.
+o2|They want a new one, with six. I'll draw it up, then walk around it and find out who gets the post.
+o3|This is Model Universe, for the Amstrad C P C, from nineteen eighty-six. It draws in lines, and it keeps track of all three directions.
+w1|Black lines don't show up well on this green. Under Foreground I go up one, and that's white.
+c1|Now the Design Menu. I'll start with the floor, looking straight down on it.
+c2|Circle wants to know which plane. X Y is flat to the screen.
+c3|I count five units to the foot. Radius sixty, so it's twelve foot from the middle to a corner.
+c4|And it wants the number of straight sides. Six.
+c5|There's the floor, twenty-four foot across.
+e1|Extend pulls the drawing up toward me. I give it ten, and the floor stands two foot off the grass. Yes, join the corners.
+e2|It looks the same from up here. But it's gone from six lines to eighteen.
+e3|Now the posts. Extend again, by fifty this time.
+e4|It takes everything I've got and makes another one, ten foot up. That's eight foot of post, and two foot of trim under the roof that I didn't have to draw.
+r1|The rail is handwork, so that's Design Mode. The arrow's my pencil.
+r2|The cursor keys push it around. Hold shift, and up and down change the height. That's the Z number. Twenty-five is three foot above the floor.
+r3|F eight sets the pencil down. I go to the next corner, and F seven draws the line.
+r4|Five sides get a rail. It hardly shows, because it's right over the edge of the floor. But the line count goes up every time.
+r5|The front stays open.
+p1|That's where the ramp goes. Nobody ever carried a piano up steps and wanted to do it twice.
+p2|It starts at the floor, six foot wide. It runs six foot out, and down to the grass.
+p3|Now the edge of the roof. A circle goes in around the pencil, so I put that in the middle, up at sixty.
+s2|Circle again, with the same six sides. Seventy gives the roof two foot of overhang.
+v1|Viewpoint gives the whole thing a quarter turn. I want number three.
+v2|That stands it up. There's the floor, the rail, the trim, and the ramp in front.
+s1|I use Position to move it down sixty, so there's room up top for the roof.
+t1|Now the rafters. From the end of the eave, up to a peak at six foot, and down the other side.
+t2|The other four run to the corners in front and in back. From here, one pair hides the other.
+f1|A band stand ought to have a flag.
+m1|And I need a fiddler. Two legs, a back, and a pair of arms. Six foot tall, right in the middle of the floor.
+g1|That's seventy-five lines. I'll save it to the other drive before I do anything else.
+d1|Now for what this program does best. Display Menu, and Display Mode.
+d2|Press D, and it turns around its own middle. I'll lift it until I'm looking from a chair on the grass.
+d3|And I'll pull my chair in closer.
+d4|Here's the ramp side. You can see the fiddler fine, right between two posts.
+d5|F six turns it, six degrees at a time.
+d6|Thirty degrees around, and there's your trouble. That post runs right up the middle of the fiddler. All you'd see is elbows.
+d7|Thirty more, and it's clear again. So there's six bad spots, all the way around. The old one had eight.
+d8|You can't get rid of all of them. But you can put the aisles there. Folks walk through an aisle. Nobody has to sit in it.
+d9|One look from up in the oak tree. The benches go square to the sides, and the aisles run out from the corners.
+d10|Then everybody gets to see the fiddler.
