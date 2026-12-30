@@ -1,0 +1,37 @@
+01	There she is. A stacking toy: five rings on a peg, and a knob to finish it off.
+02	This is Easy Model, version two point one, for Windows, from the year two thousand, written by J. Tay-zing.
+03	My neighbor's girl had a baby last month, and I said I'd turn one of these on the lathe. I like to see a thing before I cut wood.
+04	Here's the shop. Front view up top, top view under it, a little survey view that looks on from an angle, and a box of tools.
+05	First the degree. That's the step around a curve. At fifteen, you can see the corners. So I make it ten, and it comes out rounder.
+06	A right click puts down the center, and the next thing I draw sits at that height. So I start low, where the floor is.
+07	The base is a disc. Round button, then over in the top view I click the middle, and go out on the slant for the size.
+08	Slant it. Go straight sideways and you get a disc as flat as a line. Then a little farther, for the thickness.
+09	Next, the peg. That's a tube, drawn in the front view. One corner, then the other, and there it stands.
+10	Wood next. I take the select button and click the base, and it gets an orange box around it.
+11	Edit, material, apply. The program came with some wood pictures. I take this one, and wrap it around.
+12	It's shaded smooth, which turns a sharp edge soft. So I un-smooth it, and get my corners back.
+13	Then check off, and click it again, to let go. Skip that, and the next color you pick goes right on that disc.
+14	Rings. Right click where the first one's middle goes. Pick purple, and take the ring button.
+15	In the top view, on the middle of the peg. Out on the slant for the size of the ring, then a little more for how fat it is.
+16	That's two hundred and forty across and forty thick, if you call one unit a milli-meter. I do.
+17	Blue is next. Right click forty higher, and pull the radius in by twelve.
+18	Green, same as before. Forty up, twelve in.
+19	Yellow. Watch the survey view. The stack is coming along over there, too.
+20	Red goes on top, a hundred and forty four across. The hole still clears the peg by ten, all around.
+21	The knob is a ball. Middle first, then out on the slant.
+22	It gets the same wood as the disc, since that's the part a baby will chew on.
+23	Now I click the P, on top of the front view. That's Phong's shading, the smoothest one the program's got.
+25	Better save it. The file keeps the shapes, and remembers where that wood picture lives.
+26	Now just the front window, so it has some room.
+27	The gray ball turns it. Click the top of the ball, and it tips toward me, ten degrees at a time.
+28	Right click to say where to grow from, then zoom. A hundred and seventy five percent, and the cross lines off.
+29	Each ring is smaller than the one below it, and the knob sits on top like it belongs there. I can turn that.
+30	One disc, one peg, five rings and a ball. I'll go hunt up some maple.
+31	It will hand these shapes to other programs, too, as D X F, V R M L, or a three D Studio file.
+32	But the picture is what I came for. Now I know what to turn, and what order it goes on in.
+f1	It is the same three clicks.
+f2	Middle, then the size, then how fat.
+f3	Just one ring to go after this.
+f4	Same road as before. Click the knob, then up to material, and apply.
+f5	Wrap it around, and let go of it.
+f6	There we go.

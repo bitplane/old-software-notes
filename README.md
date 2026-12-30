@@ -150,7 +150,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [EPANET 2.00.12 (Windows, 2008)](epanet-2/) | no, layout known | yes | yes | which water pipe to dig up | made, not uploaded |
 | [MiniDraft 1.10 (Atari ST, 1992)](minidraft-atari/) | no, layout known | yes | yes | a brick smokehouse front | made, not uploaded |
 | [SolveSpace 2.0 (Windows, 2013)](solvespace-2/) | no, layout known | yes | yes | a grindstone axle block | made, not uploaded |
-| [Easymodel 2.1 (Windows 95, 2000)](easymodel/) | no, layout known | yes | yes | not yet | not yet |
+| [Easymodel 2.1 (Windows 95, 2000)](easymodel/) | no, layout known | yes | yes | a ring stacking toy | made, not uploaded |
 | [Fast Plans 6.1 (Windows, 2000)](fast-plans/) | no, layout known | yes | yes | a bunkhouse for sheep shearers | made, not uploaded |
 | [FelixCAD 3.1b (Windows 95, 1997)](felixcad-31b/) | no, layout known | yes | yes | a water wheel | made, not uploaded |
 | [Free_Dee (Atari ST, 1989)](free-dee-atari/) | no, layout known | yes | yes | a winding stair for a choir loft | made, not uploaded |
