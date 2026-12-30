@@ -1,0 +1,27 @@
+01	The flag broke off my mailbox. That's a small thing, until there's a letter in the box and the carrier drives right on by.
+02	This is Animator, point nine, for Windows, from two thousand five. They spell it with an eight in the middle. It's made for cartoons, but it ought to handle a mailbox.
+03	Here's my trouble. The carrier comes by on the far side. With the flag up, it has to show over the roof. With the flag down, it can't stick out past the end. I'll call one unit an inch.
+04	Start with the post. I take the block tool and drag one out, any old size. Then I double-click it and put in the real numbers. Four by thirty by four. The location is the middle of the block. Fifteen up sets the foot on the ground.
+05	Same again for the shelf on top. Seventeen long, one thick, five and a half deep.
+06	Now the straight part of the box. Nineteen long, five high, six and a half wide.
+07	The roof is a cylinder lying on its side. The way I drag it is the way it points. Six and a half across, and nineteen long. Half of it sits down inside the block, and what's left over is a round roof.
+08	The box can stay gray. The rest is wood. This button opens the materials. I double-click New, and the diffuse patch is the plain color. A hundred and fifty red, a hundred green, fifty-five blue. That's near enough to an old post.
+09	I pick the post, and take the shelf along with the right button. Click the brown ball, then Apply. If you forget to click the ball, nothing happens.
+10	The flag has to move, so it gets an object of its own. I draw it standing up, with the pin at zero. The arm is six inches long, same as the one that broke. It sits three and a half out, so it clears the side of the box.
+11	And a plate at the top, three by two and a half. Red, of course. Same as before. New, two hundred red, twenty green, twenty blue. Then I take all of it, click the red ball, and Apply.
+12	Now the part I came for. Mode, Figure. This is where you build a skeleton. A mailbox hasn't got much of one. I click on the root and put in a bone, thirty-four and a half long. The top of that is where the pin goes.
+13	One more bone on the end of it, six long. That's for the flag.
+14	You hang things on bones. The long one gets the mailbox. The short one gets the flag.
+15	A new bone is stiff as a board. I double-click the short one and free it on Z, from zero to ninety. Those are my two stops. Straight up, and lying flat.
+16	Next comes Mode, then Sequence. I tell it which figure to move, and give it forty-eight frames. That's two seconds.
+17	The key button makes it remember where I put things. At the start, I pull the flag down till it hits the stop. Ninety degrees.
+18	Then I go to the one second mark, and swing it back up. It works out everything in between.
+19	Press Play.
+20	That works. Now I'll go around to the carrier's side. The View menu, and then Back. Well, look at that. The roof hides half the flag. There's an inch and a quarter showing. No wonder.
+21	So the arm gets longer. I go back to the flag, and make the arm nine instead of six. Then the plate goes up three.
+22	I never touched the figure. It uses that same flag, so it's changed already. Now the whole plate stands clear, with an inch and three quarters of daylight under it.
+23	And lying down, nine inches still stops half an inch short of the end. That's the size, then.
+24	I'd like to see it out by the road. The Mode menu, then Scene. I add the figure, and then I add the movement to it. The camera stands a good way off, so I give it a closer spot.
+24b	A little blue for the sky, and that's a fair day.
+25	I'll save it first. Then Render to File makes a picture of every frame. I ask for big ones, with the edges smoothed. It takes a little while.
+26	There's my mailbox. Flag down, there's nothing to pick up. Flag up, and you can see it from either side of the road. Nine inches. I'll go cut the tin.
