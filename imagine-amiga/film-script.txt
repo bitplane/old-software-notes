@@ -1,0 +1,40 @@
+intro|This is the trophy for the pie contest at the county fair. Or it will be. The committee is five people with six opinions, so they're getting a picture before anybody cuts wood.
+intro2|The program is Imagine four point oh, for the Commodore Amiga, from nineteen ninety five. You build a thing, paint it, light it, and it draws you the picture.
+project|First a project, to keep it all together. I call it prize.
+editor|Right Amiga and the number two gets us the Detail Editor. That's the workbench. Top, front, right side, and a view in perspective.
+zoom|Zoom in twice. It's not a big trophy. My ruler is eight units to the inch.
+post_add|Base first. Object, add, primitive, tube. A tube with only four sides is a square block.
+post_params|Radius twenty eight point two eight comes out five inches across each face. Height forty is five inches. Four sections, no stagger, and close both ends.
+post_move|It goes under the zero line, to leave room for what sits on it. Pick it. Transformation, translate, downward by eighty.
+post_paint|In the attributes, I turn Phong off. Phong rounds things over, and a block has corners.
+axis|Now the top. Add an axis at zero, and click on it, so it's the one thing picked.
+lines|Mode, add lines. Every click sets down a point, joined to the one before. I only draw half of it, seen from the side.
+base|Start in the middle. Out two and three quarter inches for the foot, and up three quarters.
+neck|In to the stem, a bit over two inches through. Then a little collar, and in again.
+belly|Now the belly, six inches at the widest. Round it over, and finish with a button on top.
+half|Ten inches, bottom to top.
+spin|Pick groups. Then functions, mold, spin. That swings my line around its axis, same as a lathe would. Twenty four sections instead of twelve.
+spun|There she is, from every side.
+paint|Now paint. Name it prize, and tick color. Red one seventy, green twenty five, blue fifteen. Cherry red, for a pie contest.
+gloss|Some specular, so it shines like a new coat of paint.
+save|Pick all of it, and group it. Hold the right Amiga key, and press G.
+lift|Then lift the lot up eighty, so it stands on the floor, and save it. That's the trophy.
+ground|It needs something to stand on. Clear the bench, and add ground.
+grass|Paint that grass green, for the fairground. Red sixty, green a hundred and thirty, blue thirty five. Then save it by itself.
+stage_open|Out to the Stage Editor, where the lights and the camera live. It asks first, since anything you didn't save stays behind.
+load|Object, load. The trophy goes on layer nought.
+load2|Then the ground, the same way.
+light|Add a light source. Then tick, cast shadows. A thing with no shadow looks like it's floating. Then save the stage.
+action|The Action Editor keeps a list of everybody in the play, and what they're up to.
+camera|First the camera. Back a ways and down low, then tip it to look at my trophy.
+sky|Next comes the weather. A little ambient light, so the shadows don't go black. A pale horizon, and a deeper blue overhead. Nine numbers.
+sun|The light started out at nought, down in the dirt, which is no use to anybody. I move it off to the left, toward me, and up high. Call it mid morning.
+sub|Back to the project. A rendering subproject says what sort of picture to make. I call this one proof.
+trace|Trace, so we get real shadows. Six hundred and forty by four hundred, in full color, and high resolution.
+range|Range, one, one, one. First frame to last, such as they are.
+generate|Generate all. Now it follows the light around, one line at a time.
+waiting|This is where a man goes and feeds the chickens.
+done|Little x under the frame. It's done.
+show|Show.
+outro|There's the prize, standing out on the grass. Red top on a white block, and nobody could mistake it for a bowling pin.
+outro2|Now the committee can argue over a picture. Six inches through, ten tall, on a five inch block. And that was the program called Imagine, on the Amiga.
