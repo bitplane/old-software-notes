@@ -1,0 +1,18 @@
+#!/bin/bash
+# x "c X Y" "d X Y" "m X Y" "k KEY" "t text" "w 2" "s name" "l"
+W=~/work/archicad-5-demo; export DISPLAY=:367
+for a in "$@"; do
+  set -- $a; op=$1; shift
+  case $op in
+    c) xdotool mousemove $1 $2; sleep 0.3; xdotool mousedown 1; sleep 0.12; xdotool mouseup 1; sleep 0.8;;
+    d) xdotool mousemove $1 $2; sleep 0.3; xdotool click --repeat 2 --delay 120 1; sleep 0.8;;
+    md) xdotool mousemove $1 $2; sleep 0.3; xdotool mousedown 1; sleep 0.8;;
+    mu) xdotool mouseup 1; sleep 0.8;;
+    m) xdotool mousemove $1 $2; sleep 0.8;;
+    k) xdotool key --delay 150 "$@"; sleep 0.8;;
+    t) xdotool type --delay 80 -- "${a#t }"; sleep 0.6;;
+    w) sleep $1;;
+    s) import -window root $W/shots/$1.png;;
+    l) for i in $(xdotool search --onlyvisible --name . 2>/dev/null); do echo "$i $(xdotool getwindowname $i) $(xdotool getwindowgeometry $i | tail -2 | tr '\n' ' ')"; done;;
+  esac
+done

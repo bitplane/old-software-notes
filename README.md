@@ -231,7 +231,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [3D-Zeichnen (Atari ST, 1986)](3d-zeichnen-atari/) | no, layout known | yes | yes | not yet | not yet |
 | [Active Dimensions 3 v2.2 (Windows, 2000)](active-dimensions-3/) | no, layout known | yes | yes | a darning mushroom | [YouTube](https://youtu.be/wRPZPcYU43A) |
 | [AI-CAD 1.13 (PC-98 DOS, 1995)](ai-cad/) | no, layout known | yes | yes | an old mill ring | [YouTube](https://youtu.be/WPqykDoY0tM) |
-| [ArchiCAD 5.0 demo, Polish (Windows, 1997)](archicad-5-demo/) | no, layout known | no | yes | not yet | not yet |
+| [ArchiCAD 5.0 demo, Polish (Windows, 1997)](archicad-5-demo/) | no, layout known | no | yes | a covered bridge for a hay wagon | made, not uploaded |
 | [ArchiCAD 6.0 R2 demo (Windows, 1998)](archicad-6-demo/) | no, layout known | no | yes | a honey house | [YouTube](https://youtu.be/ldXQEAFz848) |
 | [Athena II 1.80 (Atari ST, 1987)](athena-ii/) | no, layout known | yes | yes | a trout weather vane | [YouTube](https://youtu.be/-5rnuYYp9-A) |
 | [BobCAD-CAM 16 demo (Windows 3.1, 1997)](bobcad/) | no, layout known | no | yes | not yet | not yet |
