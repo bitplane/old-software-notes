@@ -1,0 +1,34 @@
+open	That water stand is for my old dog. His neck's got stiff, and he can't get down to a pan on the floor any more.
+name	I drew it with Giga CAD Plus, on the Commodore sixty four, from nineteen eighty six.
+why	I mean to cast it in concrete, heavy, so he can't shove it around the porch. Here's how she went together.
+joy	There's no mouse. You steer the little cross with a joystick, and the button picks. Editor first.
+views	Three views up here: side, front and top. Down below are the buttons for turning, moving and stretching.
+surf	The first word up top means surfaces; the program talks German. Dots are ten units apart, and I'm calling each space one inch.
+rot	A dish is round, so I press R. Now I only have to draw one side, and the machine shows me the other.
+dish	Middle of the dish first. Four inches out, then up the inside wall, three inches deep. He's got a long tongue.
+lip	Over the lip, an inch wide, down the outside, and back in underneath to the post.
+stem	Straight down the post, two inches through. Then it flares out to a base six inches across, and closes on the center line.
+ask	Left arrow ends it. How many facets? Twelve will do. All the way around, three hundred sixty degrees.
+edges	Edge lines stay off, and I'll call it dish.
+body	There she is in all three views, blinking till I fix her. A hundred and thirty two faces, out of twelve points.
+slab	She needs a footing. Surfaces again, and a flat rectangle under the base, eight inches wide and one thick.
+deep	It's got no depth yet. The number four key moves it, and minus forty brings it four inches toward me.
+copy	Plus leaves one copy where it is and hands me another. I move that one back eighty, eight inches.
+join	Then the star joins the two, and that's a solid slab. Left arrow fixes it.
+exit	Exit takes me back outside. Seen from dead in front, she's as flat as a skillet.
+turn	Form turns the whole thing. The number two key, thirty degrees, swings her around.
+tip	Key three tips her toward me, so I can look down into the dish.
+zoom	Zoom, best fit, and she fills the screen.
+hidden	Right now it's all wires, the back showing through the front. In the modes menu I turn on hidden lines.
+draw	Display draws the picture. It wants the system disk, so I push the button.
+wait	On the real machine this one takes a good long while. I've cut nearly all of it.
+hid	Now you can tell front from back. The lip reads, the post reads, and the slab sits square under it.
+cut	I want to see inside. Back to the modes, letter I, the cutting plane. Zero runs it through the middle.
+cutwait	Another good long while. She works it out a line at a time.
+cutpic	Sliced down the middle, there's the inside of the dish, good and deep.
+light	Now the cut comes off and the shading stays on. I'll put the light off to the left and up high.
+shwait	And about as long again for the shading.
+shd	There's his water stand. Every face got its own shade, from where the light falls on it.
+save	Before I go, I save her. Disk, save, object, and the name is dog stand.
+pic	Then the picture. One picks the screen, S saves it, and I call it dog shade.
+done	Fifteen inches high and a foot across. That'll suit him fine. Now I can build the form to pour it in.
