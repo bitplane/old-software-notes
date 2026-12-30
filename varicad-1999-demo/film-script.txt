@@ -1,0 +1,47 @@
+i1|This pulley is for a clothesline. The old one cracked, and a load of wet overalls landed in the dirt.
+i2|I'm drawing it in Vari-Cad, for Windows, from nineteen ninety nine, made in Liberec, in the Czech country.
+i3|This copy is a demo. It talks Czech and it will not save, so look while it's here.
+a1|A new drawing. I call it klahdka, which I'm told is pulley. Millimetres, full size.
+a2|Zoom in first. It's a big sheet and a small pulley.
+a3|I don't draw the whole wheel. Just half a slice through it, from the bore out to the rim.
+a4|Wide at the hub, thin in the web, wide again at the rim, with a groove for the line to ride in. It'll be a hundred millimetres across, about four inches.
+a5|While I'm here, one strap to hang it by. Two round ends first.
+a6|Then the sides. Rest the pointer on the end of an arc, press A, and it takes that very point. No gaps.
+a7|A twelve millimetre hole for the pin, and fourteen for the hook.
+b1|Now three D. R P three spins an outline around a line.
+b2|Show it the outline, which side is outside, and two points to turn it on.
+b3|And there's a wheel. I didn't have to carve a thing.
+b4|Four holes in the web, to save weight and let the rain out. Ten millimetres across.
+b5|I set one and leave copies behind as I go.
+c1|Now the bearing. The line comes in and goes back out, so the pin carries both pulls. Say five hundred newtons each. A thousand.
+c2|The program has the sum built in. A ball bearing, a steady load, and a hundred and twenty five million turns, which is more wash than anybody owns.
+c3|The answer is five kilonewtons.
+c4|It also carries a shelf of bearings. Single row, with balls.
+c5|Sixty two oh one. Twelve bore, thirty two outside, ten wide. It goes in the middle.
+d1|Back for the strap. E P three pulls an outline up into a solid. The outline, then its two holes.
+d2|Four millimetres thick.
+d3|Stand it on end, set it beside the wheel, and leave a copy for the other side.
+d4|A bolt for the pin, twelve millimetre, off the same shelf.
+d5|And a nut to keep it there.
+d6|A block up top holds the straps apart, so they can't pinch the wheel.
+e1|Now square on from the side. That's how the smith will want to see it. Wheel, holes, strap and bolt, all lined up.
+e3|A hundred millimetres across the wheel. Seventy five from the pin up to the hook.
+z1|That's the pulley. It will not save, so I'll copy the numbers on a feed sack before I shut it off.
+i1b|The store sells a plastic one, and I've had a plastic one.
+a3b|The other half never gets drawn. The machine spins that for me.
+a4b|The groove is nine millimetres deep and twelve wide at the mouth, so the line has somewhere to sit.
+a5b|Eighteen millimetres round at each end, and seventy five between centres.
+b2b|It asks its questions in the Czech language. I've got so I can guess.
+b3b|Hub, web, rim and groove, all out of that one little outline.
+b5b|From this corner you only see one. The others are down in the hollow. You'll see more of them later.
+c2b|Put in the load, have it add them up, and press for the answer.
+c5b|Balls, rings and all, and I didn't draw one of them.
+d3b|One plate drawn, two plates got.
+d6b|It tells me the head takes an eighteen millimetre wrench. I'll want to know that.
+d10b|Twelve thick, and the same width as the straps.
+e3b|And the line rides down in the groove, where a breeze can't flip it out.
+i4|There are seven pieces to it, and I only have to draw two outlines.
+a7b|The pin goes through the little one, and the hook through the big one.
+c3b|The little bearing I have in mind is good for more than that, so it ought to outlast the line.
+d5b|So two wrenches of one size, and it comes apart again come spring.
+z0|Wheel, bearing, two straps, a block, a bolt and a nut. All it wants now is a line.
