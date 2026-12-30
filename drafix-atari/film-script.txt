@@ -1,0 +1,32 @@
+01a | That bicycle hauls groceries. Whoever rides it goes home with chain grease on one trouser leg, and last week it took a bite out of the cuff.
+01b | It needs a guard over the chain. I'll draw the bicycle first, so the guard comes out to fit it.
+02a | This is Drafix One, for the Atari S T, from nineteen eighty-eight. The commands are the rows of words along the top. You pick one, and it opens another row underneath.
+03a | The bicycle's better than five feet long, and the paper is seventeen inches. So I set the scale. One inch on the paper is five on the bicycle. After that I type real sizes and let it do the arithmetic.
+03b | Lock is how far apart the points are that the pointer can land on. Half an inch will do.
+04a | I start with the back wheel, from the spokes out. In that box at the lower left it says what each button does. Left draws. Right quits. Both together pick up the pen and move it.
+04b | Each line goes clean across the wheel, so four lines make eight spokes.
+05a | That's a little thin for hauling potatoes. Copy, Rotate. Pick the middle, and turn it from nothing to twenty-two and a half degrees. Now there's sixteen.
+06a | It's a twenty-six inch wheel. I give the circle a radius of thirteen, and set it on the middle.
+06b | Offset draws the same circle over again, an inch and a half in. That's the rim. Then a small one for the hub.
+07a | I'm not going to draw a second wheel when I've already got one. Copy, Move, from this hub to where the front one belongs. That's forty-two inches.
+08a | The frame is inch tube. Double draws both sides of the tube at one time.
+08b | I start under the seat. Down to the back hub, ahead to the pedals, up to the seat again, out to the front, and back down to the pedals. That's five tubes, and I never picked up the pen.
+09a | The fork runs from the front hub up to the handlebar. Then a post for the seat, and a crank with a pedal on it.
+09b | The saddle is an ellipse, filled in. The real one's about that hard.
+10a | The basket is a box, fourteen inches by nine. I put it in a group, and that makes it show up heavy.
+10b | Now it can be hatched. There's a list of patterns, for iron and brass and firebrick. Square grid makes a pretty good wire basket.
+11a | Now for the part I came to draw. The guard and the chain go on layer one, apart from the bicycle. You'll see why.
+11b | Zoom wants the middle of the view first. Then I pull the frame out as big as I need.
+12a | The front sprocket is seven inches across, and the back one is three.
+12b | This is the command I like. Tanto draws a line that just touches two circles. Touch the big one on top, and the little one on top, and there's the chain. Same again along the bottom.
+13a | A chain slaps up and down some. I'll give it an inch of room, so I offset both sprockets by one inch.
+13b | Two more of those touching lines, and that's the shape of the guard.
+14a | It's hard to see in all those spokes. So I mask layer nought. The bicycle isn't gone. It's just put out of the way.
+15a | The guard only needs the outside of those two circles. I put an arc on each end. Center first, then the end of one line, and the end of the other. End point grabs the line for me.
+15b | Then I erase the two whole circles, and what's left is one clean edge.
+16a | The fellow with the tin snips needs sizes. I pick one end of the guard and then the other, and say where the line goes. Twenty-five inches over all.
+16b | And up the side, nine inches at the big end.
+17a | I put a name on it, so it doesn't get cut up for a stovepipe.
+18a | Mask, Clear, and the bicycle comes back. The guard sits where it ought to, an inch clear of the chain all the way round.
+18b | I save it before I do anything else. It goes on the disk as Guard.
+19a | It's a flat piece of tin with two round ends. Bend a lip on it, hang it off the frame, and the trousers ought to last till spring.

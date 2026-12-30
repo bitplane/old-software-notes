@@ -140,7 +140,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [LandScape 1.0 (Amiga, 1991)](landscape-amiga/) | no, layout known | yes | yes | not yet | not yet |
 | [Campus Draft and ZZ-Draft 1.0 (Atari ST, 1988)](campus-draft-atari/) | no, layout known | yes | yes | a head gate hand wheel | made, not uploaded |
 | [Professional Power CADD 6.5 (DOS, 1992)](power-cadd/) | no, layout known | yes | yes | a hand wheel for an irrigation headgate | made, not uploaded |
-| [Drafix 1.00 (Atari ST, 1988)](drafix-atari/) | no, layout known | yes | yes | not yet | not yet |
+| [Drafix 1.00 (Atari ST, 1988)](drafix-atari/) | no, layout known | yes | yes | a chain guard for a delivery bicycle | made, not uploaded |
 | [Key CAD Complete 6.0 (DOS, 1993)](keycad/) | no, layout known | yes | yes | not yet | not yet |
 | [TerrainMap 2.0 (Windows 95, 1996)](terrainmap/) | no, layout known | yes | yes | a stock tank site on a knoll | made, not uploaded |
 | [FloorPlan Plus for Windows 2.0 (Windows 3.1, 1995)](floorplan-plus/) | no, layout known | yes | yes | a seed packing room | made, not uploaded |
