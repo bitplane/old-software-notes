@@ -1,0 +1,48 @@
+# A barn light in The CAD System V3.0D (Commodore 64, 1984)
+
+## The job
+job | The barn's got a door at each end and one light in the middle. I want to turn it on at one end and off at the other, so I don't walk back in the dark.
+intro | This is The CAD System, version three, for the Commodore sixty-four, from nineteen eighty-four. It was written for wiring diagrams, and that's what I need.
+drives | It asks which drive my files go on. Return takes drive nine. Then Y, for a clean screen.
+menu | Here's the menu. Every command is one key. The program fetches each one off the disk when I ask for it. That takes about eight seconds, so I've cut the waiting out.
+colors | First the colors. Commodore C. I want a dark blue sheet, like a blueprint, and a yellow cross I can keep an eye on.
+
+## The barn
+outline | Capital L draws lines that hook onto each other. I steer the cross with the joystick and press fire. Bottom of the wall, then up to the eave.
+roof | Two slopes on this roof, a steep one and a shallow one. Up to the ridge, and down the other side the same way.
+close | Down the far wall, and back along the floor to where I started. That's a barn.
+doors | Capital B makes a solid box from two corners. One door at the west end. And one at the east end.
+ground | X is for hatching. It asks which way, and how far apart. Vertical, five dots. Two corners again, and the barn has some ground to stand on.
+
+## The light
+rays | Now the light. Capital R draws lines out from one point. First press is the middle. Every press after that is another ray.
+erase | There's no trim command here. A drawing is only dots. So capital D wipes a round hole in the middle, and leaves the ends of the rays.
+bulb | Capital C, for a circle by its radius. Middle first, then the edge. There's the bulb, sitting in its own shine.
+
+## The switches
+term | Each switch has three terminals. One on the left, where the wire comes in, and two on the right, to choose from. Little solid boxes will do.
+blade | A plain L draws one line. That's the blade, and right now it's up.
+pick | The other switch is the same thing turned around. Capital O gives me a rubber stamp. I put the frame over the switch, and P picks it up.
+mirror | H flips it left for right. O tells it to add its dots to the picture. If I skip that, nothing shows. I carry it over to the east door, and press fire.
+
+## The wires
+hot | R, for wires with a corner in them. It goes across first, then up or down. This one brings the power from the west switch to where the fuse box will be.
+run | From the east switch, up to the rafters, across, and down into the bulb. The other side of the bulb goes straight back to the fuse box.
+fuse | Small b is an open box. That's the fuse box.
+upper | S is a snap line. It comes out dead level even if my hand doesn't. That's the top wire between the switches.
+lower | The bottom wire I want dashed, because it's resting. Capital A asks how long the dash is, and how long the gap. Five and three. Then the two ends.
+
+## Names and a filament
+text | T is for lettering. Every letter is its own little drawing on my disk, and it goes and gets them one at a time. West.
+east | The space bar walks it over to the other side. East.
+title | Then down a line and back to the left. The fuse box gets its name, and the drawing gets a title.
+zoom | One thing's missing. Small o is the magnifying glass. I set the frame on the bulb and press fire. Now every dot is as big as a letter.
+filament | Fire turns a dot on or off. I'll put a filament in, dot by dot. It's slow, but it's the only part that glows.
+back | The left arrow key puts it all back at its proper size.
+
+## Keep it
+save | Commodore W saves the picture. I call it barn light.
+load | I like to know a thing's really saved. So I clear the screen, and Commodore R brings it back.
+check | Follow the wire. Power comes in at the west switch, takes the top wire across, through the east switch, and up to the bulb. It's on.
+flip | Throw either switch, and that end lets go of the top wire. Light's out. Throw the other one, and they meet again on the bottom wire.
+end | I'll tack this up inside the fuse box door, before the wall gets closed in.
