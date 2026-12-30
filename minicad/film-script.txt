@@ -1,0 +1,31 @@
+0	Our school bus stops at the end of the lane, and the wind comes straight down the road with it. So I'm putting up a little shelter for the children to wait in.
+9	This is Mini Cad seven, for Windows, from nineteen ninety seven. It's the demonstration copy. It does everything but save, export and print.
+19	First thing, the scale. Page menu, Scale. A quarter inch to the foot will do for a building.
+26	Then the grid. Control eight. I want the pointer catching on every foot, and a line at every foot, so I can count squares.
+34	Walls take their height from the layer. So under Organize, Layers, I give this one seven feet.
+42	Now the wall tool. The little button up top is where you tell it how thick. Four inches, for studs and boards.
+49	Start at the front corner. Five feet back, eight feet across, and five to the front again. Double click, and it stops.
+57	The front stays open. Nobody wants a door to fight with when the bus is honking.
+62	Now here's the trouble. The wind comes from the west, so that left wall has to stop it. It also stands square between the bench and the bus.
+72	So it needs a window. Control R opens the resources, and the tool kit that came along has drawers full of them.
+79	Down through the folders. Architecture, then doors and windows, then the residential windows.
+85	A plain sash window will do. Two feet wide, three foot ten high. The Import button puts it in my drawing.
+92	Then I find it again in my own drawing, and press the little arrows. That's how you tell it which one you mean.
+100	Press A, and grid snap is off. Point between the two lines of the wall, click, and click again. The wall opens up for it.
+110	A floor next. A rectangle inside the walls, then Model, Floor. Four inches thick, with the top of it at ground level.
+119	And a bench along the back. Another rectangle made into a floor, only this one sits sixteen inches up. That's right for short legs.
+129	For the roof I draw a rectangle a foot bigger all around, and pick Roof from the Model menu.
+137	Seven feet high at the hinge, eight degrees of slope, four inches thick.
+142	It asks for the line to hinge on. That's the back wall. Then it asks which side is high, and I say the front, so the rain runs off behind.
+151	Now for the bus. The road's out past that window, so I push the paper over with the hand.
+158	A plain box will do for a bus. Twenty feet long and eight wide. Control E stands it up, and I give it ten feet.
+166	Before I trust that window, I'll draw a line. From where the little one sits, through the window, and on out.
+173	It runs right into the side of the bus. That's on paper, anyway.
+177	This program can do better than paper. Under View, I pick the three D view. You draw from where your eyes are toward what you're looking at.
+186	It asks how high the eyes are. Three and a half feet, for a small child on that bench. And I ask for a normal perspective.
+194	And there's the inside of my shelter, about the way the child will see it. All in wire, so far.
+201	View, Rendering, Shaded Solid. Now the sides are solid, so you can tell a wall from the sky.
+207	The window runs off the screen, so I pull the picture down to see more of it. There's the bus, right through the glass. That'll do.
+216	Now let's stand back and look at the whole thing. View, Standard Views, Right Isometric. It keeps the shading.
+223	Walls, roof, bench and window, and the bus waiting out in the road. It's all drawn to size, so I can count my lumber from it.
+231	Three walls, one window, and a dry place to wait. Now I'd better go see about the boards.

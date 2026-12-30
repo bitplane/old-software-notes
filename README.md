@@ -210,7 +210,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [Technobox Drafter light 2.0 (Atari ST, 1990)](technobox-drafter-atari/) | no, layout known | yes | yes | a meat chopper plate | made, not uploaded |
 | [CoCreate OneSpace Drafting (ME10) 11.00 (Windows, 2002)](cocreate-drafting/) | no, layout known | yes | yes | a school bell clapper | made, not uploaded |
 | [Imagine 4.0 (Amiga, 1995)](imagine-amiga/) | no, layout known | yes | yes | not yet | not yet |
-| [MiniCAD 7 demo (Windows, 1997)](minicad/) | no, layout known | no | yes | not yet | not yet |
+| [MiniCAD 7 demo (Windows, 1997)](minicad/) | no, layout known | no | yes | a school bus shelter | made, not uploaded |
 | [Trimble Terramodel 10.60 (Windows, 2008)](terramodel/) | no, layout known | yes | yes | a gravel stockpile | made, not uploaded |
 | [C.A.O. by Loriciels (Amstrad CPC, 1986)](cpc-cao-loriciels/) | no, layout known | yes | yes | a covered firewood rack | made, not uploaded |
 | [Giga-CAD 1.0 (Commodore 64, 1986)](giga-cad/) | no, layout known | yes | yes | a rain-gauge funnel | made, not uploaded |
