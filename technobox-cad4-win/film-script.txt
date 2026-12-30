@@ -1,0 +1,33 @@
+intro	This is Technobox Cadd Four, b h v edition, for Windows three point one on the PC, from nineteen ninety six.
+german	It came with a book, and it speaks German. I don't, much. So I'll tell you what things mean as we go.
+reason	The gate under my feed bin is pulled open by a long rod from the barn floor. Where the rod turns from flat to straight up, there's a bell crank, a little iron elbow. Mine has cracked clean through.
+shop	The welding shop will cut me a new one out of half inch plate, if I bring them a drawing with the sizes on it.
+neu	That first menu means file, and the top line in it means new. Down in the corner, the program owns up to its age.
+size	I want inches, and letter paper. You press E for that. They've got their American sizes on backwards.
+units	The sheet is in inches, but it still counts in millimeters. That's in the third menu, with the settings. I pick inch from the list.
+preview	While I'm in here, I'll have it show the real shape while I move, and not just a box.
+pivot	This is the full circle button. The line at the bottom always says what it wants next. One keystroke makes my numbers count from the corner of the sheet.
+pivot2	The pivot goes at three and a half, two and a half. An inch and a quarter around it, and a hole for a three quarter inch bolt.
+rod	The end that takes the long rod is four inches to the right. Three quarter inch around, half inch hole.
+let	Hold Shift and click the right button to let go of a tool. A plain right click only starts it over.
+tangent	Here's the one I like. Tangent to two circles. Point at each circle about where the line should touch, and it finds the exact spot.
+tangent2	Top side, then bottom. That's one whole arm of the crank.
+mark	Both arms are the same, so I won't draw the second one. I'll drag a frame around the first. It only takes what's all the way inside, so the pivot stays put.
+mirror	This button is the mirror. It wants two points to flip across. The pivot, and another one up and over, at forty five degrees.
+arm	And there's the other arm, hole and all.
+fillet	A sharp corner on the inside is where the old one broke. This one rounds it off. Double click it to set the radius. Three quarter inch.
+fillet2	That box left a gap in the drawing, so I press the Home key to redraw. Then point at the two edges, on the parts I mean to keep.
+break_	Now there's circle left over where it ought to be solid iron. The break tool cuts a thing wherever something else meets it. Pick the part that doesn't belong, let go, and press Delete.
+ends	Same thing at both ends. There's the shape.
+hatch	I'll mark everything with Control and Home, press the hatching button, and click inside the iron.
+hatch2	It left the holes open without being told.
+dim	Now the sizes. The button with a ten on it measures a length. From the middle of the pivot to the middle of the rod end, four inches.
+dim2	And the same going up.
+note	A leader note says what goes in a hole. Point at the hole, pull the line out, and type it in.
+note2	The two ends take half inch. The pivot takes three quarter.
+radius	This one measures a radius. Click a curve, and it writes it down. The pivot, the end, and that inside corner.
+title	Last, it ought to say what it is. The button with the big letter on it is for lettering.
+title2	The button beside it puts the next line right under the first one.
+save	Now save as. Bell crank, squeezed to eight letters, which is all you get.
+reopen	I'll close it, and open it back up, to be sure it's all there.
+done	There's my bell crank. Four inches each way, round in the corner, and every hole sized. I'll take that in to the welding shop Friday.
