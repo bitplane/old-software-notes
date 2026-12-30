@@ -1,0 +1,25 @@
+intro|The church raffle needs a prize, and I said I'd make a wooden pull-toy engine. I've got four cans of paint in the shop. Red, black, green and yellow. I'd like to see them on it before I open one.
+program|This is Draw four D Pro, for the Amiga, from nineteen ninety one. You build a thing in the round, paint it, and hang a light over it.
+view|First I want to stand up off one corner of the job. A right click on an icon opens its settings, and that's where the numbers live. Then I'll zoom in once.
+wheel|I'll call a thousand units an inch. Make An Arc draws a whole circle if you leave the angle alone. Radius fourteen hundred. That's a wheel near three inches across.
+place|Then where the middle of it goes. Down is plus on this one, so the wheel sits at plus twenty-four hundred.
+pick|Click right on a corner to pick it up. It goes to dashes. Set Reflectivity is the paint shelf. Plenty of red, and just a little of the other two.
+thick|Extrude gives it some thickness. Right click for how much. Eight hundred, about three quarters of an inch. Left click does it, and a right click in the drawing says yes.
+clone|Nobody ought to draw six wheels. Clone makes a copy and sets it over by whatever you tell it. Forty-two hundred. There's one. And there's another.
+six|Select All, change the offset to go across the engine, and three wheels make six.
+frame|The frame's a rectangle, thirteen inches long and an inch thick. Paint it black, and pull it across between the wheels.
+cab|The cab goes on the back. Same three steps every time. Draw the outline, paint it, pull it. Yellow for this one.
+roof|A red roof that hangs over all around. That's where a kid's going to grab it, so it's half an inch thick.
+window|And a window. That's just a black patch laid on the side.
+boiler|The boiler's a circle facing front. The X button up top turns it that way. Green. And it pulls out forward, seven and a half inches.
+lamp|A little yellow one on the nose, for a headlamp.
+chimney|The chimney stands up, so that's the Z button, and up is minus. The far end comes out at a hundred and sixty percent, so it flares like a stovepipe.
+dome|The dome goes the other way. Half size at the top.
+light|Now it needs a light. Any flat piece will do. I'll hang a square up over my shoulder, pick it, and tell it that it's a lamp.
+fill|Out of the box, it only draws wires. Fill Defaults is where you turn on the light, and the fill.
+show|Now Show Filled, and it goes off and works out which sides the light lands on.
+look|Well, there she is. The side I'm standing on gets the light, and the nose goes darker. That's how you can tell it's round, and not just a row of colored paper.
+save|I'll go back and save that before I touch anything. There's no undo in here. You type the dot four D yourself.
+turn|I want to see the back of it before I cut any wood. Preview Animation will walk you around. One full turn, in twenty-four pictures.
+walk|It does this in wire, so it moves right along. Six wheels on the floor, and nothing sticking out that'll catch a finger.
+end|Black under, green in the middle, yellow on the cab, and red on the wheels and roof. I believe I'll go open the paint.

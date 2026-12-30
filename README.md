@@ -220,7 +220,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [CAD System C+4 (Commodore Plus/4, year unknown)](cad-system-plus4/) | no, layout known | yes | yes | not yet | not yet |
 | [Knitwear Designer (BBC Micro, 1987)](knitwear-designer-bbc/) | no, layout known | yes | yes | a raglan work sweater | made, not uploaded |
 | [LayOut 4.0 (DOS, 1993)](layout-dos/) | no, layout known | yes | yes | not yet | not yet |
-| [Draw4D-Pro 1.0 (Amiga, 1991)](draw4d-pro/) | no, layout known | yes | yes | not yet | not yet |
+| [Draw4D-Pro 1.0 (Amiga, 1991)](draw4d-pro/) | no, layout known | yes | yes | a toy train engine | made, not uploaded |
 | [GFA-Draft 2.0, French version (Atari ST, 1986)](gfa-draft-20-fr/) | no, layout known | yes | yes | not yet | not yet |
 | [Home Plan 3.1 (DOS, 1997)](home-plan-dos/) | no, layout known | yes | yes | a new house for an old river scow | made, not uploaded |
 | [Anim8or 0.9 (Windows, 2005)](anim8or/) | no, layout known | yes | yes | a mailbox flag | made, not uploaded |
