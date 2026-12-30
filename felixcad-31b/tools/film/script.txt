@@ -1,0 +1,45 @@
+b01|The little wheel on our spring run has gone to punk. It runs the butter churn, so it has to be made again, and I want it on paper before I cut any lumber.
+b02|This is Felix Cad, three point one b, for Windows ninety five, from nineteen ninety seven.
+b03|New drawing. I'll call it wheel.
+b04|First thing, I want my tools out where I can see 'em. There's a button up here for palettes.
+b05|One for drawing, one for changing, and one for sizes. Two clicks apiece, and each one comes out as a little box of pictures.
+b06|I drag them over to the side, out of the way of the work.
+b07|She's near five foot across, so I set the view to suit. Everything here is in inches.
+b08|The wheel is ten inches wide. I tell it that thickness now, and whatever I draw gets the depth along with it.
+b09|It's wood, so I'll draw it yellow.
+b10|Circle. I put the middle at zero, zero, and go twenty four inches out. That's the outside of the rim.
+b11|The rim boards are four inches wide. Offset. I pick the circle, then give it a point four inches in.
+b12|Another circle for the hub, ten inches across.
+b13|The axle's white oak, three inches square. A rectangle does that.
+b14|Now one spoke. I run a line from down in the hub clear out past the rim.
+b15|It's too long at both ends. Trim. First I pick what does the cuttin', the hub and the inside of the rim.
+b16|Then I touch the ends I don't want.
+b17|A spoke has two sides. Mirror makes me the other one, and leaves the first where it was.
+b18|Six spokes. This one goes around in a circle. I pick the two lines, show it the middle, and ask for six.
+b19|Now the paddles. One board, an inch and a half thick, standin' six inches proud of the rim.
+b20|I make that board into a part. You draw a part once, and use it over and over. This one's called paddle.
+b21|Twelve of 'em, turned as they go around.
+b22|Now that's a water wheel.
+b23|The floor of the run is thirty one inches below the middle of the axle, and the water stands five inches deep on it.
+b24|I hatch that with level lines, so it reads as water.
+b25|Look here at the bottom. One inch between the board and the floor. Let one soggy stick get under there and she stops.
+b26|So five inches proud instead of six. I draw the shorter board right over the old one.
+b27|And I make a part of it again, under the same name.
+b28|It asks do I mean to redefine it. I do.
+b29|Same base point, pick the new board, and watch all of 'em.
+b30|Sizes next. They'd come out mighty small on a drawing this big, so I set their scale to fourteen.
+b31|Green for the sizes. Tip of the top board to tip of the bottom one. Fifty eight inches.
+b32|The rim is twenty four from the middle.
+b33|And the gap underneath is two inches now. A stick will pass through.
+b34|I put a name on it, so I know what it is when it turns up in a drawer.
+b35|And what there is to saw. Twelve paddles and six spokes.
+b36|Save it.
+b37|Now for that thickness. I ask for a view in three dee, then tip it back and swing it round a little.
+b38|There she stands, ten inches through, and every paddle is a whole plank.
+b39|Back to the flat view, which is the one I'll measure from.
+b40|I'll shut it and open it up again, to be sure it's all there.
+b41|Yes sir. Now I've got to find me some boards.
+b34b|I type it in the box, say how tall the letters are, and show it where to go.
+b35b|I write down the count now, so nobody has to stand in the creek and figure it.
+b35c|Each line of lettering goes in by itself, the same way as the name.
+b24b|That looks wet enough to me.
