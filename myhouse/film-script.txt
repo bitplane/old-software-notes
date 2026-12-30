@@ -1,0 +1,27 @@
+01	The school board has hired a teacher for the fall, and there ain't a room to let within nine miles. So the board is puttin' up a teacherage. That's a little house for the teacher. This is it.
+02	This is my House, version nine, from DesignSoft, for Windows, from two thousand and eight. It's the French trial copy, so the menus talk French. I'll tell you what they mean as we go.
+03	One thing up front. This demo can't save a plan. Shut it, and the house is gone. So I draw it, show the board, and carry off what it'll give me.
+04	New project. Clean grid. I open the design menu, pick wall, then rectangle, and that gets me four walls at once.
+05	I put down one corner. Then I press X, and type the sizes in by hand. Eight hundred centimeters across. Six hundred down. Call it twenty six feet by twenty.
+06	Control and E zooms to fit, and there's the shell.
+07	The board will want sizes wrote on it. Design menu, dimension lines, by hand, across. One corner, the other corner, and pull the line down out of the way.
+08	Same again for the depth. Eight twelve by six twelve, outside to outside, so the thickness of the walls is in it.
+09	A plain wall splits it. Big room on the left for livin' in, kitchen on the right.
+10	Now doors. The door catalog comes up on the side. I take a two panel door, and make it a hundred wide, two hundred and ten high.
+11	I click the wall, slide along to where I want it, and click again. One in the front, and one through to the kitchen.
+12	Windows work the same way. A hundred wide, a hundred and twenty high, and the sill stays ninety off the floor.
+13	Three across the front, one on each end, two in the back. The teacher has homework to mark, and lamp oil costs money.
+14	Now upstairs. No sense doin' all that over again. This little plus button handles the storeys. I add one, ask for a copy of the one I'm on, and say okay.
+15	Upstairs don't want a front door. Somebody would walk out into thin air. I click the upstairs tab, zoom to fit, pick the door, and hit the delete key. Then I hang a window there instead, and give it the same size as the others. Every storey keeps its own drawing, so downstairs don't know a thing about it. That saves me considerable trouble.
+16	Back downstairs for the ceilin', which is the teacher's bedroom floor. Slab, upper, rectangle. It's a long walk through the menus. One corner, and the other.
+17	Next the stairs. The whole flight rides along on the pointer, and I set it against the back wall.
+18	Then I cut a hole in that floor over the stairs, or the teacher climbs up and meets the boards head first.
+19	Roof. There's a whole catalog of 'em, domes and all. We ain't buildin' a capitol, so I page down to a plain one with four slopes.
+20	I raise it six hundred, which is two storeys of three hundred, and put it on the middle of the house.
+21	Now the part that's worth the trouble. This button with the little house on it. Outside view, in three dimensions.
+22	I fill the screen with it, and give it some sky.
+23	The move button lets me shove it up a hair. Then I take hold and drag it around. Door where a door ought to be. Upstairs windows sittin' square over the downstairs ones.
+23b	And back the other way. The board can't save it neither, but they can stand here and walk around it. Most of 'em can't read a floor plan anyhow.
+24	The board will ask what it takes to build, and they'll ask twice. File menu, nomenclature. That's French for a bill of materials.
+25	It writes a spreadsheet. Walls with their lengths, every door and window, and an empty column for the price. That file, it will save. Go figure.
+26	School starts in September. Two floors, fifteen windows, three doors, and a roof over all of it. The teacher can quit sleepin' at the feed store.
