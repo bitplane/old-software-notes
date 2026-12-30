@@ -1,0 +1,1 @@
+cd "$(dirname "$0")/.."; export TO=${TO:-3000}; for s in "$@"; do case $s in s11|s12) export DISK=${DATA:-data.d64};; *) export DISK=a.d64;; esac; bash scripts/run.sh perform.py $s 2>&1 | grep -v '^$'; done

@@ -1,0 +1,40 @@
+01a | The wind took the sails off the little windmill by the garden gate. The mill's still standing. All it needs is four new sails.
+01b | I'd like them longer than the old ones. But there's a door in front, and a sail that hits a door frame won't last the week.
+01c | This is High Eddy Plus, for the Commodore sixty-four, from nineteen eighty-five.
+01d | It's a German program. It asks if I want color, and the menu, and clean sheets. J means yes.
+02a | That's the menu. Everything it does is on this one sheet. Put the crosshair on a square and press the button.
+02b | I want paper like a blueprint. The bottom row of colors is for the whole sheet. Blue.
+02c | The space bar brings the menu back. The row above that is the ink. White.
+03a | Now Line, up at the left. Press at one end, press at the other. That's the ground.
+03b | I'm calling eight dots three inches. So the tower comes out three feet tall, and it leans in as it goes up.
+03c | A line across for the eaves, and five short ones make the cap. The real one isn't any fancier.
+03d | Rec is the rectangle. Two corners for the door. Two more for a window.
+04a | There's no undo in here, so I don't try things out on my good sheet. Sheet three is empty. Copy two onto it, and that's my scrap paper.
+04b | Circle starts in the middle. Press on the shaft, then straight down, for sails five feet across.
+04c | That's the path of the tips, and it cuts right through the door. Five feet is too long.
+04d | Back to sheet two, where nothing's happened. Same middle, four feet across.
+04e | That clears the door by three inches. It'll do for a thing that only goes round.
+05a | A small circle makes the sun. Then Paint fills whatever's closed in. The sun, the door, and the grass.
+05b | Color goes on with a brush, one little square at a time. Yellow for the sun.
+05c | Each square gets one ink and one paper, and that's all it gets. So I keep the parts well apart. Green grass.
+05d | Orange for the door, and red for the cap.
+06a | A tree wants a trunk. The Spray can does the leaves. Hold the button down and keep moving.
+06b | For the fence I'll draw two pickets and the rails between them.
+06c | Move ought to be called copy. Mark two corners around the piece, then press where you want another one. Mark the pair, and two make four.
+07a | Text goes where the crosshair is. I'll write the sizes on, because I won't remember them out in the barn. Control and L gets me back to lines.
+08a | The sails get a sheet of their own. Number four. Two poles first, crossing at the shaft.
+08b | Standing straight up and down, a sail is just a rectangle. Four of those, and Paint makes them solid.
+08c | On sheet five I draw them again, turned thirty degrees. That takes plain lines, four to a sail.
+08x | The corners have to come out square to the pole. I worked those out with a pencil beforehand. The other three go the same way.
+08d | I won't draw them a third time. Copy that onto sheet six, and tell it to mirror the sheet. Now they're turned sixty.
+09a | Here's the good part. Sheet three gets a fresh copy of the mill. Then the row marked Or lays the sails over it, and keeps the ink of both.
+09b | Same again on sheet four, and on five. That's the mill three times, with the sails in three places.
+10a | Now I mark a window around the sails, with Move. Then Seq, for the order. Three, four, five.
+10b | And Walk.
+10c | There she goes. Round and round, and the door stays on its hinges.
+10d | The minus key slows it down, and plus speeds it up again. That's about the wind we get most days.
+11a | Run Stop ends it. I'll put in my own disk and save all three sheets. F is the kind that keeps the colors.
+11b | It takes its time. The disk drive always did.
+11c | Let's see that it's really there. Load, F, and the same name.
+12a | There's the mill, with sails that fit. Four feet across, three inches to spare.
+12b | I've got some cedar in the barn. If the wind stays down, they'll be up by Sunday.
