@@ -1,0 +1,41 @@
+L01	Morning. This is E P eigh net two, for Windows, from two thousand and eight. The Environmental Protection Agency wrote it, to work out what water does in pipes.
+L02	Our water comes down from a spring up the hill. Nights, it runs fine. But when the stock are drinking, the tap at the house goes to a dribble.
+L03	Somebody's going to have to dig. Before they do, I want to know which pipe.
+L04	First I tell it how big the place is. The View menu, then Dimensions. Thirty four hundred feet across, sixteen hundred and forty up and down, in feet.
+L05	Next, Project, Defaults. Turn on Auto Length, so a pipe measures itself off the drawing.
+L06	What we laid is two inch plastic. So every new pipe comes out two inch, roughness one forty.
+L07	Now the spring box. Reservoir button, and set it up top on the left.
+L08	Then the places that use water. Those are junctions. One at the yard gate, then the house, the garden, the barn, and the stock trough.
+L09	Pipes next. Click where it starts, click where it ends. The main line follows the lane, so I click the bends as I go.
+L10	Gate to house. House on to the garden. Gate to the barn, and barn to the trough.
+L11	Double click the spring. It sits at two hundred and fifty feet, and I'll call it what it is.
+L12	The gate is a hundred and forty feet up. Nobody draws water there.
+L13	House, one forty five feet, eight gallons a minute. Garden, one forty three, and only two gallons. Every one gets the same treatment. Double click, height, gallons, name.
+L14	The barn, one thirty five, two gallons. Trough, one twenty eight, and eight. That's what each one draws on an ordinary hour. The names go on so I can find them again.
+L15	Now look at that main. Better than sixteen hundred and fifty feet, and I never typed it.
+L16	The branches aren't all two inch. The house line is inch and a half, the garden line one inch, the trough line inch and a quarter. The barn stays two.
+L17	Now, the cows don't drink steady. So I make a pattern. Eight pieces, three hours each.
+L18	Next to nothing at night. Double at six in the morning, easing off through the day, double again at six in the evening.
+L19	It asks, should everything that pointed at pattern one use cows instead. Yes. So every tap on the place follows it. You can see that under Hydraulics.
+L20	And under Times, run a whole day. Twenty four hours, three hours to each step of the pattern.
+L21	Now the lightning bolt.
+L22	Run was successful. Which only means it got an answer.
+L23	Color the junctions by pressure. Then have it write the names and the numbers right on the map. That's on the Notation page of the options. Fatter dots, and bigger lettering while I'm at it.
+L24	I'll set the colors to break at ten, twenty, thirty and forty pounds, with red for bad.
+L25	Midnight. The house has forty five pounds. Nothing wrong at all.
+L26	Now I walk the clock ahead. Three in the morning. Five. Then seven, when the cows are at it.
+L27	The house is down under nine pounds. The trough has about seven. There's our dribble.
+L28	Pick the house, then Report, and then Graph. That's its pressure, all day long. I'll fix the scale, zero to fifty, so we can compare later.
+L29	Two holes in the day, morning and evening. Same times we've been cussing at it.
+L30	Cheap notion first. The house line is the short one. Make it two inch and see.
+L31	Run it again, and back to seven o'clock.
+L32	The house doubled, to seventeen pounds. Better. Still poor. And the trough didn't move one bit.
+L33	That's because the trouble is upstream. Everything goes through the main. So put the house line back. No sense digging that one.
+L34	Now the main. Three inch, from the spring to the gate.
+L35	Run, and seven o'clock.
+L36	There it is. Same hour, same cows. The house has thirty pounds, and the trough has nearly twenty nine.
+L37	And the whole day. Same graph as before, same scale, zero to fifty. It still sags when they drink, but the bottom of the dip is thirty pounds now.
+L38	Report, Table gives every junction at whatever hour you pick. This one is two in the afternoon.
+L39	Before, on top. After, underneath. One pipe made the difference.
+L40	Now save it. I'll call it water.
+L41	And I'm ordering seventeen hundred feet of three inch.

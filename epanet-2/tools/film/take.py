@@ -1,0 +1,88 @@
+# The whole take, from an empty project (run inside tools/box after start.sh). Lines are the ids in script.tsv.
+import sys, time; sys.path.insert(0, __file__.rsplit('/', 1)[0])
+import drv; from drv import *
+# --- before the camera: tidy the windows (Browser fully on screen)
+drv.REC = False
+drag(950, 86, 912, 86); click(219,37); click(245,51,wait=2); xd('mousemove', 600, 330); time.sleep(2)
+drv.REC = True
+
+E = 245                       # value column of the property editor once it is parked
+def val(y, text):             # click a value in the editor and type over it
+    click(E, y, wait=.6); typ(text); key('Return')
+def rename(name):
+    click(E, 385, wait=.6); key('ctrl+a'); typ(name, per=2); key('Return')
+def close_editor(): click(280, 344, wait=1)
+def run():
+    click(172, 57, wait=3.5); mark('ran'); at_ok()
+def at_ok(): click(510, 325, wait=1.5)
+def set7():                   # the map's time box, seven o'clock
+    click(1001, 247, wait=1.5); click(940, 358, wait=2)
+def close_all(): click(219,37); click(245,66,wait=2)
+def graph():
+    click(170,37); click(185,151,wait=2.5); click(490,442,wait=3)
+def scale():                  # fixed vertical axis, so two graphs compare
+    click(500,330,b=3,wait=3); click(501,131,wait=4); click(440,288); click(478,171); typ('0'); click(478,211); typ('50')
+    click(478,251); typ('10'); click(476,461,wait=3)
+def hours(n):
+    for i in range(n): click(1001, 267, wait=1.0)
+
+line('L01'); zoom(); snap(1)
+mv(520, 330); pause(.5)
+line('L02'); zoom(0, 0, 1024); mv(300, 260); mv(720, 200); mv(820, 440)
+line('L03'); mv(330, 280)
+line('L04'); zoom(0, 0, 640); click(80,37); click(95,51,wait=2)
+zoom(200, 120, 620); dbl(645,232); typ('3400'); at(.55); dbl(645,264); typ('1640'); click(332,337); mark('dims'); click(486,390,wait=2)
+line('L05'); zoom(0, 0, 720); click(122,37); click(150,66,wait=2); zoom(170, 95, 690); click(471,152,wait=1.5)
+click(560,285); click(622,285); click(520,317)
+line('L06'); click(560,307,wait=1.5); typ('2'); key('Return'); at(.6); click(560,329); typ('140'); key('Return'); mark('defaults'); click(420,442,wait=2)
+line('L07'); zoom(0, 0, 800); click(494,57); at(.45); zoom(0, 40, 700); click(140,130)
+line('L08'); zoom(0, 0, 1024); click(474,57); at(.3); click(500,300); click(640,190); click(815,135); click(670,400); click(815,480)
+line('L09'); click(534,57); zoom(60, 70, 640); click(140,130); click(225,240); click(380,320); click(500,300)
+line('L10'); zoom(0, 0, 1024); click(500,300); click(640,190); at(.28); click(640,190); click(815,135)
+at(.55); click(500,300); click(670,400); at(.78); click(670,400); click(815,480); click(332,57)
+line('L11'); zoom(0, 0, 1024); dbl(140,130,wait=2); drag(80,13,180,345); zoom(0, 130, 790); at(.4); val(495,'250'); at(.7); rename('Spring')
+line('L12'); dbl(500,300,wait=2); zoom(80, 213, 580); val(495,'140'); at(.6); rename('Gate')
+line('L13'); zoom(40, 100, 800); dbl(640,190,wait=1.5); val(495,'145'); val(517,'8'); rename('House')
+dbl(815,135,wait=1.5); val(495,'143'); val(517,'2'); rename('Garden')
+line('L14'); zoom(60, 150, 800); dbl(670,400,wait=1.5); val(495,'135'); val(517,'2'); rename('Barn')
+dbl(815,480,wait=1.5); val(495,'128'); val(517,'8'); rename('Trough'); close_editor()
+line('L15'); zoom(0, 0, 1024); dbl(302,280,wait=2); zoom(60, 205, 620); mv(245,495,wait=1); mark('mainlen'); pause(1)
+line('L16'); zoom(40, 100, 800); dbl(570,245,wait=1.5); val(517,'1.5')
+at(.4); dbl(727,162,wait=1.5); val(517,'1')
+at(.68); dbl(742,440,wait=1.5); val(517,'1.25'); close_editor()
+line('L17'); zoom(0, 0, 1024); click(963,141); click(932,251); click(933,321,wait=2.5)
+zoom(160, 92, 700); dbl(332,162); key('ctrl+a'); typ('cows', per=1)
+line('L18'); click(403,223)
+for i, v in enumerate(['.1','.1','2','.8','.6','.8','2','.2']):
+    at([.04,.1,.32,.5,.58,.66,.76,.9][i]); typ(v); key('Right' if i < 7 else 'Return', wait=.5)
+mark('pattern'); pause(.8); click(522,447,wait=2)
+line('L19'); zoom(160, 92, 700); pause(.8); at(.2); click(470,323,wait=2.5); zoom(0, 0, 1024); click(963,141); click(932,290,wait=1.5); dbl(940,161,wait=2.5)
+zoom(80, 190, 560); click(E,495,wait=.8); key('Down'); key('Down'); mark('defpat'); pause(.8); close_editor()
+line('L20'); zoom(0, 0, 1024); dbl(930,203,wait=2)
+zoom(60, 205, 620); click(280,384,wait=.6); click(280,384,wait=.6); at(.45); val(385,'24'); at(.7); val(451,'3'); mark('times'); close_editor()
+line('L21'); zoom(0, 0, 640); click(172,57,wait=3.5)
+line('L22'); zoom(232, 130, 560); pause(1); at_ok()
+line('L23'); zoom(0, 0, 1024); click(971,110,wait=1.5); click(1001,153,wait=1.5); click(935,250,wait=2)
+click(300,87,wait=1); click(256,57,wait=2.5); at(.5); zoom(180, 100, 660); click(550,190); click(550,190); click(550,190)
+click(383,281,wait=1.5); click(501,176); click(501,204); [click(612,363,wait=.4) for i in range(5)]; click(421,430,wait=2)
+line('L24'); zoom(0, 0, 640); click(60,160,b=3,wait=2)
+for y, v in ((110,'10'), (140,'20'), (171,'30'), (201,'40')):
+    dbl(70,y); typ(v)
+click(169,202,wait=1.5); click(292,97,wait=2.5)
+line('L25'); zoom(0, 0, 1024); mv(640,200); at(.3); zoom(330, 120, 560); mv(668,212); mark('midnight')
+line('L26'); zoom(0, 0, 1024); hours(3); at(.45); hours(2); at(.75); hours(2); mark('seven')
+line('L27'); zoom(370, 130, 520); mv(668,215); pause(1.5); at(.5); zoom(500, 280, 500); mv(835,495); mark('seven2')
+line('L28'); zoom(0, 0, 1024); click(640,190,wait=1.5); graph(); zoom(60, 72, 850); at(.55); scale()
+line('L29'); zoom(100, 180, 900); mv(400,470); mark('graph1'); at(.35); mv(420,480); at(.65); mv(840,480); pause(.5)
+line('L30'); zoom(0, 0, 1024); close_all(); dbl(570,245,wait=2); zoom(40, 150, 700); at(.5); val(517,'2'); mark('cheap'); close_editor()
+line('L31'); zoom(0, 0, 640); run(); zoom(0, 0, 1024); set7()
+line('L32'); zoom(370, 130, 520); mv(668,215); pause(1.5); at(.62); zoom(500, 280, 500); mv(835,495); mark('cheapres')
+line('L33'); zoom(0, 0, 1024); mv(300,250); at(.55); dbl(570,245,wait=2); val(517,'1.5'); close_editor()
+line('L34'); zoom(40, 182, 660); dbl(302,280,wait=2); at(.4); val(517,'3'); mark('main3'); close_editor()
+line('L35'); zoom(0, 0, 640); run(); zoom(0, 0, 1024); set7()
+line('L36'); zoom(0, 0, 1024); mv(668,215); at(.4); zoom(370, 130, 520); pause(1); at(.65); zoom(500, 280, 500); mv(835,495); mark('after')
+line('L37'); zoom(0, 0, 1024); close_all(); click(640,190,wait=1.5); graph(); scale(); zoom(100, 180, 900); mv(420,400); mark('graph2'); mv(800,420)
+line('L38'); zoom(0, 0, 1024); close_all(); click(170,37); click(185,168,wait=3); click(628,250,wait=1.5); click(560,363,wait=1); click(422,421,wait=3.5); mark('table')
+line('L39'); pause(.5)
+line('L40'); zoom(0, 0, 1024); close_all(); click(59,57,wait=4); zoom(120, 60, 790); mark('savedlg'); typ('C:\\FARM\\water.net', per=4); key('Return', wait=4); mark('saved'); zoom(0, 0, 1024)
+save_log(OUT + '/part1.json'); print('part1 done')
