@@ -1,0 +1,28 @@
+01-moths	Moths got in my work sweater over the summer. It fit me right, so before it goes in the rag bag I laid it flat on the kitchen table and run a tape over it.
+02-boot	The disc won't start by itself. So at the prompt I type star, E X E C, space, exclamation mark, boot. Then return.
+03-title	This is Knitwear Designer, for the BBC Micro, from nineteen eighty seven. Give it your measurements and it writes out the knitting.
+04-printouts	First, do I want printouts. There's no printer on this one. N.
+05-menu	Five things on the list. The arrow keys walk the bar up and down. I want the raglan, where the sleeves run up to the neck on a slant, same as the old one. Return.
+06-units	Inches or centimetres. My tape's in inches. I.
+07-tension	Next is tension, which you get by knitting a little square and counting. Mine come out five stitches to the inch. Five, return. Then seven rows.
+08-save	Save, Y. That puts the shape on the disc, under the name pattern. It writes right over the last one and don't ask twice.
+09-chest	Chest, forty two. It draws as I go. That line along the bottom is half the knitting, edge to edge.
+10-rib	Rib, three inches. Up it goes.
+11-arm	Sixteen inches to under the arm.
+12-neck	And twenty five to the neck, all measured up from the bottom edge. There's the back, both halves of it.
+13-knit	The grid lines are an inch apart. On the right it's writing the knitting. Cast on a hundred and ten, work twenty two rows of rib. The yellow fills up the piece as far as the words have got, so you don't lose your place.
+14-shift	When the column's full it stops, and it don't tell you why. Press shift and it carries on.
+15-raglan	Here's where the raglan starts. Cast off a few under each arm, then take one off each side every couple of rows, clear to the top.
+16-backend	Thirty nine stitches left at the end. That's the back of the neck. Space bar, and on to the front.
+17-neck	The front's the same shape so far, but it wants a dip for the neck. It says star and question mark, meaning those two keys without shift. The lower one drops the middle a row at a press.
+18-colon	The upper one, colon, brings it back, if you go too far. There. Now on down till it's eighteen rows, about two and a half inches. Return.
+19-front	Same knitting up to the neck. Then it has me cast off twenty nine on the right, which takes in the whole other shoulder. I'd slip those on a holder instead, and knit that side after, backwards.
+20-wrist	Now the sleeve. It only needs one more thing, wrist to shoulder, down the outside of the arm. Twenty nine. Return.
+21-sleeve	It works out the cuff and the top of the sleeve for itself. Cast on forty eight, rib the same as the body, then increase all the way to the arm.
+22-top	After that, the same slant as the body, so the seams match up.
+23-making	Last it tells how to sew it up and pick up the neck. Rib as long as you like, it says. I like mine short.
+24-reopen	Space, and we're round to the front again. No printouts. Now let's see it got saved. Down four, to edit pattern. Return.
+25-read	Return again takes the file named pattern. There's my back, read off the disc.
+26-editkeys	Y to change it. N steps from one corner to the next. The old one was tight under the arms, so I'll walk this corner out two stitches. N, and the one beside it too. It does the other side itself.
+27-rewrite	Return, then N for no more changes, and it writes the knitting over, now with increases up the sides. Mind the rib, though. It says twenty seven rows this time, where it said twenty two before. Go by the first. And it don't put the change back on the disc, so copy this down while it's up.
+28-end	The moths can have the old one. I got wool to buy.
