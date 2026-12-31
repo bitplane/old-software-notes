@@ -46,11 +46,26 @@ def read(path):
             e.update(type='text', at=(x, y), angle_deg=round(math.degrees(angle), 4), height=height, text=string())
         elif kind == 3:
             e['type'] = 'dimension'
-            e['kind'] = struct.unpack_from('<I', d, pos)[0]   # 0 linear, 1 radial, 3 angular
+            what = struct.unpack_from('<I', d, pos)[0]
+            e['kind'] = {0: 'linear', 1: 'radius', 2: 'diameter', 3: 'angle'}.get(what, what)
             pos += 4
             e['label_at'] = tuple(num(2))
             e['added_text'] = string()
-            pos += 144          # leader geometry, not decoded
+            # what it measures: a direction, a line and an arc, each with an element start that lacks the type word
+            direction, = num(1)
+            pos += 32
+            x1, y1, x2, y2 = num(4)
+            pos += 32
+            cx, cy, r, a0, sweep = num(5)
+            if what == 0:
+                e.update(points=((x1, y1), (x2, y2)), direction_deg=round(math.degrees(direction), 4),
+                         value=round(abs((x2 - x1) * math.cos(direction) + (y2 - y1) * math.sin(direction)), 6))
+            elif what in (1, 2):
+                e.update(centre=(cx, cy), value=r * what, from_deg=round(math.degrees(a0), 4),
+                         sweep_deg=round(math.degrees(sweep), 4))
+            else:
+                e.update(centre=(cx, cy), radius=r, from_deg=round(math.degrees(a0), 4),
+                         value=round(math.degrees(sweep), 4))
         else:
             raise ValueError(f'unknown element type {kind} at {start:#x}')
         if pos > len(d):
