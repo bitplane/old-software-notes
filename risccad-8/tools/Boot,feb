@@ -1,0 +1,6 @@
+| start file for the RiscCAD scripts (RISC OS 4.02, no real !Boot)
+Set Wimp$ScrapDir HostFS::HostFS.$.Scrap
+Set Wimp$Scrap HostFS::HostFS.$.Scrap.ScrapFile
+LoadModeFile HostFS::HostFS.$.mdf
+WimpMode X1024 Y768 C256
+Desktop -File HostFS::HostFS.$.DeskF

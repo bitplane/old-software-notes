@@ -258,6 +258,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [Metasequoia LE 2.1a (Windows, 2003)](metasequoia-le/) | no, layout known | yes | yes | a wooden owl | made, not uploaded |
 | [FLASH! CAD (DOS, 1994)](flash-cad/) | no, layout known | yes | yes | a birthday cake | made, not uploaded |
 | [Animasia 3-D (Apple IIGS, 1998)](animasia-3d/) | no, layout known | yes | yes | a clock pendulum | made, not uploaded |
+| [RiscCAD (Acorn RISC OS, 2001)](risccad-8/) | no, layout known | yes | yes | not yet | not yet |
 
 ## What is in a folder
 
