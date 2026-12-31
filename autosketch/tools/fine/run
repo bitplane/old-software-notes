@@ -1,0 +1,4 @@
+#!/bin/bash
+W=~/work/autosketch-data
+cat > $W/sh2/$1.act
+${OLDCAD_DATA:-..}/tools/box timeout ${2:-100} bash -c "bash \~/work/autosketch-data/sh2/do.sh $1" 2>&1 | tail -40

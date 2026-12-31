@@ -1,0 +1,5 @@
+#!/bin/bash
+# host side: run NAME [SECONDS] with the actions on stdin
+W=~/work/autosketch-data
+cat > $W/sh/$1.act
+${OLDCAD_DATA:-..}/tools/box timeout ${2:-100} bash $W/sh/do.sh $1

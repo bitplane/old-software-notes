@@ -11,7 +11,7 @@ python3 read_skf.py testdata/primitives.skf --preview preview.bmp
 python3 read_skf.py testdata/line-long.skf
 ```
 
-The reader inventories top-level sections, exposes the main entity record types and offsets, and reads the model extents, preview, and simple geometry. The preview option writes a BMP as a separate file. It rejects an unknown header, truncated sections and trailing bytes. It does not traverse the additional entity groups, resolve symbol instances, or decode complex entity subtypes.
+The reader inventories top-level sections, exposes the main entity record types and offsets, and reads the model extents, preview, and simple geometry. The preview option writes a BMP as a separate file. It rejects an unknown header, truncated sections and trailing bytes. It reads layers, the first saved view and the entities inside symbol definitions, but does not decode dimensions, fields definitions or drawing variables.
 
 ### Top-level framing
 
@@ -34,17 +34,48 @@ All sizes and numeric values below use little-endian byte order. Offsets are zer
 
 The entity-list payload starts with an observed 16-bit layout value, then the length-prefixed group name `Main`, a 32-bit group field, and a 32-bit entity count. The group field is zero in the fixtures. The count is 0 in the blank file, 1 in the line files, and 5 in the primitives drawing. Each record begins with a length-prefixed type such as `SxDbLine`, then a 32-bit byte count and the body. This count allows unknown class records to be skipped. Geometry in the simple bodies is stored as IEEE double values in inches and radians, even if the drawing displays other units.
 
-The simple record bodies have a layer string at byte 8, then four bytes, a colour name, eight bytes and a pen style name. Geometry starts 41 bytes after the end of the pen style name in the tested simple records. The default black, solid layer-1 bodies in this corpus start geometry at body byte 75.
+Every entity body starts with the same property header. Offsets run on from each other because the strings vary in length. All 80 drawings in `testdata/fine/` decode this way.
 
-| Type | Verified parts of the body |
+| Field | Type | Notes |
+| --- | --- | --- |
+| body 0 | 8 bytes | zero in all files |
+| layer | string | body 8 |
+| colour index | i32 | 0 black, 1 red. -1 is By Layer, and then no name or RGB follows |
+| colour name, RGB | string, 3 bytes + 1 zero | omitted when the index is -1 |
+| width | u32 | 0 thinnest; `thick.skf` has 2 |
+| line style | string | `Solid`, `Short Dash` |
+| style scale | f64 | 1.0 |
+| style index | u32 | 0 solid, 1 short dash |
+
+Count the rest from the byte after the style name (S). S+20 is a u32 pattern mode: 0 none, 1 solid, 2 hatch. Mode 1 adds a colour-name string and 4 bytes of RGB. Mode 2 adds the pattern name string and 44 bytes: f64 entity scale, f64 entity angle in radians, 24 zero bytes, u32 pattern number (Iron 1, Plastic 4). Hatch spacing is not there: it is drawing-wide, an f64 in `Drawing Variables` whose last bytes are at payload offset 691 (0.25 to 0.5 in `hatch-spacing05.skf`). Call the added length X. S+24+X is a u32 count of database fields, S+28+X a u32 class (1 line, 2 polygon and text, 6 insert). Geometry starts at S+41+X when there are no fields. A field starts at S+37+X: name string, 15 bytes (type, width, others), value string; 4 more bytes then precede the geometry. Only one string field was tested.
+
+Strings are a length byte and Windows-1252 bytes. From 255 bytes up, the length is `ff` and a u16 (`text-long.skf`, 303 characters). Geometry is in f64 inches and radians whatever units are displayed.
+
+| Type | Geometry, from its start |
 | --- | --- |
-| `SxDbLine` | Two XYZ triples. The two line specimens differ only in the second endpoint's X value as an entity geometry change. |
-| `SxDbCircle` | Centre XYZ followed by radius. |
-| `SxDbArc` | Centre XYZ, radius, start angle, end angle. The semicircle fixture is centred at (11, 3) with radius 1 and angles 0 to π. |
-| `SxDbText` | XYZ insertion point, then numeric text information. In the simple text fixture the font starts 64 bytes after the insertion-point field begins, followed by the text as a second length-prefixed string. Richer text has other layouts. |
-| `SxDbPoly` | Record framing is confirmed. The rectangle holds four XY vertices and per-segment information. The reader reports its type and payload size. |
+| `SxDbLine` | start XYZ, end XYZ |
+| `SxDbCircle` | centre XYZ, radius |
+| `SxDbArc` | centre XYZ, radius, start angle, end angle. Counterclockwise, the end may exceed 2π: an arc from 270° to 90° is stored as 270° to 450° whichever way it was drawn |
+| `SxDbPoly` | u32 vertex count at +44. The vertices, 3 f64 each, are the last bytes of the body. Rectangles, polygons, polylines, ellipses (36 vertices) and curves all use it |
+| `SxDbText` | point XYZ, character width, height, angle, second angle (all f64), 8 bytes, font string, text string, u32 justification (0 left bottom, 2 right bottom, 4 centre centre). Lines of a multi-line text are separated by CR LF |
+| `SxDbInsert` | point XYZ, scale XYZ, rotation, normal XYZ (all f64), symbol name string, 1 byte. A mirror is a negative X scale |
+| `SxDbMarker` | position XYZ, then more doubles |
+| `SxDbDimLin` | only the points are decoded: a font string at +40, then 71 bytes after its end, then XYZ of the first measured point, the second, and the dimension line's position. One type covers horizontal, vertical, rotated and aligned |
+| `SxDbDimAng` | the same place: both ends of the first line, both ends of the second, then the position |
+| `SxDbDimDia`, `SxDbDimOrd` | not decoded. Radius, diameter and centre marks all use `SxDbDimDia` |
+
+A leader is not one object: it is saved as a marker, a polyline and a text. Draw → Hatch over two rectangles saves an insert of a generated symbol (`Hatch46801`) whose lines are in the definitions.
+
+### Other sections
+
+- `Symbol Definitions` (only when the drawing uses a symbol): a count or version u16, then name string, u32 size and the definition, whose entities have the normal records, relative to the base point. A definition that no insert uses is not saved.
+- `Layer`: u16 `01 00`, then for each layer a name string and 17 bytes. The second of those bytes is the state: 0 current, 1 editable, 2 background, 3 masked.
+- `Scene` (saved views): u16, name string, u32, then the window as 4 f64. `Field`: u16, name string, type byte, u16 width, more bytes.
+- `Drawing Variables`: tagged values. In pairs against `base.skf`, the length unit is the value near payload offset 331 (0 inches, 3 metres), grid spacing 0.25 to 0.5 changes doubles near offsets 187 to 250, and the drawing title is a string near offset 277. A deleted entity is not kept in the file (`line-deleted.skf`).
 
 ## Exchange files
+
+In `testdata/fine/`, the PORt exports keep the geometry but their reopened solid fills show black: the two red and blue squares lose their colours.
 
 - **Drafix CAD (.CAD)** is a separate binary export. The specimen starts `0a 74 00 00 00 0b 03 33 30 30` and contains `DOUBLE`, `SHORT`, `5.01`, and a release date as length-prefixed strings. It is not the SKF record layout. The application can read this export.
 - **Drafix POR** is textual and CRLF-terminated. The fixture contains `header`, a filename on the second line, application metadata, then `line`, `poly`, `arc`, and `note` records, and `eof`. The circle appears as an arc covering 0 to 2π. The fixture's `note` has a separate text line. The released copy keeps only the basename in the second line.

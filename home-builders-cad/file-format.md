@@ -1,5 +1,8 @@
 # Home Builders CAD native projects
 
+Later findings (roofs, labels, free-form surfaces, coverings, column 7) are in [format.md](format.md),
+which corrects this page where they differ.
+
 Home Builders CAD 2.0 by Dale Scott-Morris saves a project as four sibling
 files with the same basename. The files in [testdata](../testdata/README.md)
 are direct 2.0 saves. Each was reopened in a new FS-UAE session. The earlier

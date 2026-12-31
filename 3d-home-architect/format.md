@@ -1,70 +1,96 @@
-# 3D Home Architect 1.1 file formats
+# 3D Home Architect 1.1 files
 
-These observations use the retail 1.1 editor, its Read Me, the controlled [test plans](../testdata/README.md), and checks against the installed sample and tutorial files. The 1994 presentation has no editable drawing format. The [Python reader](read_plan.py) uses the standard library and emits JSON, one floor or backup per call.
+Read by `tools/readplan.py` (`--json` for one JSON object per file). Little-endian. Checked on the
+plans in `../testdata/fine/` against the DXF export of each and against the numbers chosen in the
+program: walls, doors, windows, box objects, texts, dimensions, stairs, lights and outlets all agree.
 
-    python3 notes/read_plan.py testdata/SHELL.PL1
-    python3 notes/read_plan.py testdata/STOREYS.PL0
-    python3 notes/read_plan.py testdata/SHELL.PB1
+## Plan: .PL0 foundation, .PL1 1st floor, .PL2 2nd floor (.PB0/1/2 = copy made on opening)
+One file per floor.
 
-## Files in a project
+| offset | type | meaning |
+|---|---|---|
+| 0x000 | u16 | offset of the record list, 0x02B8 in every file here (size of the header) |
+| 0x002 | u16 | 30 (version?) |
+| 0x004 | u16 | file length in bytes (so a plan is at most 64 KB) |
+| 0x006 | u16 | number of walls (checked on all) |
+| 0x008 | u16 | the same number in every file here |
+| 0x00A | u16 | 0 without a closed room, more with one: meaning not known |
+| 0x1B9 | u8 | colour number of standard walls (3 black in `WT10`, 6 yellow in `WCOLOR`) |
+| in header | | the file's own full path, NUL-terminated, e.g. `C:\3DHOME\W.PL1` |
 
-| Suffix | Purpose |
-| --- | --- |
-| PL0, PL1, PL2, PL3, PL4 | Foundation, first, second, third and fourth floor |
-| PB0–PB4 | Previous native file for the corresponding floor. The supplied PB1 reopened after copying it with a PL1 suffix. |
-| MT0–MT4 | Materials data sidecars by floor. MT1 was generated and its saved price restored on reopen. |
-| DXF | ASCII AutoCAD R10 from DXF Current or DXF All |
-| WMF | Placeable Windows metafile of a selected region of a plan or rendered view |
-| TXT | Tab-separated materials list |
-| PS | Optional printer stream from the Windows PSCRIPT driver |
-| BAK | PROFILE.BAK is the program's shipped recovery copy of PROFILE.PL1. |
+The rest of the header (colours and other settings, with leftover memory in between) is not decoded.
+Two plans with the same content can differ there.
 
-The editor associates floors and material prices by basename and directory. Library files beside the program include LBA/L3A fixtures, LBF/L3F furniture, LBS symbols and older PLB libraries. PLB is a library suffix distinct from the numbered plan floors.
+## Record list (from 0x02B8)
+Each record: **u16 length (including these 4 bytes), u16 type**, payload. The list ends at a length
+of 0. Payloads begin `30 18`. Offsets below are **into the payload** (record offset + 4). Lengths
+and positions are inches as doubles, y up, origin near the middle of the drawing area.
 
-## Native layout
+| type | length | record | fields |
+|---|---|---|---|
+| 9 (first) | 30 | plan settings | not decoded |
+| 4 | 28 | wall end point | 2 x, 10 y (double), 18 u16 index |
+| 6 | 110 | wall | 2 x, 10 y of the start; 18 u16 index of the end point; 20 cos, 28 sin, 36 length (double); 44 s16 direction code; 46 u16 thickness in 1/16"; 96 u8 flags |
+| 9 | 60 | door | 2 centre, measured along the wall from its start; 10 width (double); 26 u16 height; 44, 46, 48 u16 kind and swing (below) |
+| 10 | 54 | window | 2 centre along the wall; 10 width; 26 u16 top above floor; 28 u16 bottom above floor |
+| 11 | 438 | bay or box window | not decoded |
+| 12 | 242 | bow window | not decoded |
+| 13 | 70 | fireplace | 2 centre along the wall; 10 width; 26 u16 height |
+| 14 | 46 | pier or pad | 2 position along the wall; 10 size; 26 u16 80; 40 u16 1 round, 2 square |
+| 15 | 120 | cabinet, fixture, furniture | 2 x, 10 y of the middle of the back; 20 cos, 28 sin of the way it faces; 36 depth (double); 44 s16 code; 46 u16 width; 48 top, 50 bottom in 1/16" |
+| 23 | 105 | room (two per room) | 8 u8 room name number (0xFF none; 0x0A = Family); 13 area (double, sq in, negative on the second); 55 u16 ceiling height in 1/16", 0x7FFE = default |
+| 24 | 96, 110 | dimension | 2 x, 10 y of the first point; 20 cos, 28 sin; 36 length between the reference points |
+| 25 | varies | text, also the room labels | 2 x, 10 y; 22 u16 string length; 24 float character height; string (Windows ANSI, CR LF between lines) is the last thing, then NUL |
+| 26 | varies | text with arrow | the same head; arrow points (floats) between it and the string |
+| 29 | 24 | foundation setup (.PL0) | 2 u16 wall thickness, 4 wall height, 8 footing width, 10 pier diameter, 12 pier depth, 14 max separation |
+| 44 | 80 | stair sizes | doubles at 16, 24, 32, 40: 8.5, 10, 10, 108 (riser, tread, tread, rise: names inferred) |
+| 46 | 122 | stairs | 2 x, 10 y of the foot; 20 cos, 28 sin; 36 run length |
 
-Fields are little-endian. Coordinates and lengths are in inches. X increases rightward and Y upward.
+Openings, fireplace and piers **follow the wall record they belong to**; their distance is along
+that wall. A wall-end record list comes first, then walls.
 
-| File offset | Representation | Evidence |
-| --- | --- | --- |
-| 0 | u16 696 | First record offset, hexadecimal 0x2B8. |
-| 2 | u16 30 | Constant on the validated plans. Its version semantics are unknown. |
-| 4 | u16 byte length | Complete file length in the controlled and installed plans. Files larger than this field can express were not tested. |
-| 6, 8 | u16 wall count and wall slot count | Both match the count on the controlled drawings. Values sometimes differ on bundled plans. The slot interpretation is provisional. |
-| 10–15 | Three u16 values | The last changed from 0 to 2 when adding the first doorway, coinciding with the addition of two room records. Field meanings are unconfirmed. |
-| 0xF6 | NUL-terminated DOS save path | The editor wrote the full guest path here. The test copies clear the pathname bytes in place, preserving the original length and the following bytes. |
+Wall flags (payload byte 96): 0x01 invisible, 0x02 beam (inferred), 0x04 no locate, 0x08 no room
+definition (inferred), 0x40 railing. The program's kinds set several at once: Beams 0x0E, Room
+Definition 0x05, Railings 0x44.
+Direction code (byte 44): 1 = +x, -1 = -x, 2 = +y, -2 = -y, 4 = 45 degrees, 13 = 30 degrees.
 
-Record framing is three u16s for inclusive size, type and flags or status, followed by the payload. Records can have odd sizes and are packed without alignment padding. The initial type 9 record is 30 bytes long and contains settings. A 60-byte type 9 record is a doorway. Fields inside the records sometimes use unaligned integers and IEEE 754 binary64s. A zero size word marks the end of the drawing-record stream. The footer that follows includes the name **symblib** and electrical outlet definitions even on the single-wall plan. The reader reports the location and size of the footer and the framing of unrecognized drawing records.
+Doors: word 46 is the kind: 0 doorway, 1 hinged, 3 sliding, 4 pocket, 5 bifold, 6 garage. Words
+44 and 48 give the swing: hinged opening down 1 and -2, opening up 0 and 2; garage 44 = 1.
 
-Offsets below are relative to the start of the record, including its six-byte header. Binary64 means an eight-byte IEEE floating-point value.
+**Library symbol drawings** are stored inside the list after the first object that uses them: a
+record whose "type" is two ASCII digits (`00`, `02`) with a name such as `001`. Skip by the length.
+Not decoded.
 
-| Type and size | Decoded fields |
-| --- | --- |
-| 4, 28 | Node X/Y at +6/+14, as binary64s. File order matches the one-based node references on the controlled drawings. |
-| 6, 110 or longer | Wall origin at +6/+14, unit direction at +24/+32, and length at +40, as binary64s. The endpoint is origin plus direction times length. Thickness is u16 at +50 divided by 16. End node references at +104/+106 are u16. Additional u16s from +108 up to the final zero word include the intermediate node references for T joints. |
-| 9, 60 | Standard door opening. Binary64 centre distance along the parent wall at +6 and width at +14. Opening top and bottom at +30/+32 in 16-bit inch fields. It follows its wall record in the controlled files. |
-| 10, 54 | Standard window. Same position, width and height fields as the standard doorway. It follows its wall record. This does not establish the layout of specialized bow, box or bay components. |
-| 23, 105 | Room data, with signed area at +17 and a stored point at +27/+35, all binary64. The outside entry has negative area in the test files and can carry the same point as the positive entry. Stored area and point by themselves do not determine a polygon or net usable area. |
-| 25, variable | Text anchor X/Y at +6/+14 as binary64s. Byte count at +26, text at +46, then a NUL. The reader approximates ANSI text as Windows-1252. Room labels such as **LIVING AREA** have their own text records. |
-| 29, 24 | Foundation setup. Seven consecutive u16 fields from +6 contain wall thickness, wall height, a mode word, footing width, pier diameter, pier depth and maximum pier separation. The controlled foundation used footings. |
+A record's distances along a wall are between reference points: exterior dimensions hold the
+centre-line length (122), while the screen and the DXF show the outside-face length (126).
 
-Simple openings are associated with the most recent decoded wall, which agrees with the paired plan and DXF in these tests. Some bundled plans use other record types for walls and related objects. The reader reports their record frames. Material flags, join angles, specialized openings, annotation styles, electrical networks, furniture, dimensions and rendering need further decoding.
+## Electrical list (after the record list, near the end of the file)
+Records of length 34, type 21, one after another:
 
-## Controlled comparisons
+| payload | type | meaning |
+|---|---|---|
+| 0 | u16 | 5 |
+| 2 | u16 | 1 110V outlet, 2 220V outlet, 3 light, 4 switch |
+| 6 | u16 | 1 for items on a wall (side of the wall?) |
+| 8 | float | on a wall: distance along it; light: x |
+| 12 | float | light: y |
+| 16 | u16 | height above floor, inches (12 outlet, 48 switch, 96 light) |
+| 18 | u16 | wall number, counting wall records from 1; 0 for a free item |
 
-- **WALL4** and **WALL6** have the same 123″ centreline from **(-48, 49)** to **(75, 49)**. The editor changed only the thickness word at file offset **0x340** from 64 to 96 and the filename character in the stored path. The cleaned files differ in one byte.
-- **ROOM** extends that centreline into a rectangle with the lower side at Y = -33. The centreline dimensions are 123″ × 82″. **DOORWAY** adds a 36″ by 80″ doorway on the lower wall. Its centre is 67″ along that wall from X = 75 toward X = -48, yielding **(8, -33)**.
-- **SHELL** adds a 36″ by 36″ window to the upper wall, 55″ from the upper left corner. Its centre is X = 7 with sill at 44″ and head at 80″. The DXF wall gap runs from X = -11 to 25. The door gap runs from X = -10 to 26.
-- **STOREYS.PL2** adds a partition at X = 12. The two meeting exterior wall records grow from 110 to 112 bytes and gain intermediate node references. There are six node records and five wall records. **STOREYS.PL0** has derived foundation geometry and a 29/24 settings record for 8″ walls, 24″ height and 18″ footings.
+The curve joining a switch to a light (`ECONN`) is not decoded.
 
-## Exports and sidecars
+## Materials list: .MT1 (and presumably .MT0/.MT2)
+Written when the plan is saved after a list was built. Starts `18 01 1e 00 ff ff ff ff`; item sizes
+and names are readable strings. Not decoded. Keeps entered prices.
 
-**DXF.** The header reports AC1006. The test drawings use LINE entities in ENTITIES. BLOCKS defines built-in symbols, including unused ones. Coordinates are in inches, and the wall faces are separate lines interrupted at openings. The reported EXTMIN/EXTMAX extend beyond the tiny SHELL drawing, so use entity extents to fit it. DXF All prefixes layers with FL0–FL4. Floors share XY space, and separating the layers makes them individually visible.
-
-**WMF.** Both exports start with the Aldus placeable signature D7 CD C6 9A. Their placeable bounds use a (0, 0) origin with 1,000 units per inch. The right bound is 6000. The lower bounds are 4598 for the plan and 4778 for the overview.
-
-**Materials.** MT1 was emitted by saving after building the list and changing the plywood subfloor price to $12.50. Rebuilding the list after opening the plan restored the price. The test sidecar is 1,821 bytes and binary. TXT uses CRLF and tabs, with quoting for embedded inch marks and other punctuation. The six columns in these exports are ID, size, description, count, units and price.
-
-**Printing.** The print stream has Ctrl+D framing and a %!PS-Adobe-3.0 body. The Windows PSCRIPT driver printed Floor 1 at Full Page. The printer title gives the model basename and floor.
-
-The reader recognized the 83 bundled plans and the controlled native set, including a backup. It checks header size, each drawing record extent and the terminator. Full semantic reconstruction and broader version coverage remain open.
+## Exports
+- **DXF** (AC1006): inches, same origin as the plan. Layers `FLn-WALLS`, `-CAB` (cabinets and
+  fixtures), `-FURN`, `-ELEC`, `-OPEN` (doors, windows), `-TEXT`, `-DIMEN` (n = 0, 1, 2). Walls are
+  LINEs for both faces; furniture and fixtures are INSERTs (`Toilet`, `love3654`; the insert point
+  is up to half an inch from the plan's record); lights are a CIRCLE and four LINEs; dimensions
+  are loose LINE and TEXT. The automatic room-total label (`LIVING AREA`) is not exported.
+  "DXF All" holds all floors in memory in one file.
+- **Materials TXT:** tab-separated: ID, size, item, count, unit, price (`$0.0` if none). Quotes
+  doubled, CSV style. No header row, no subtotals.
+- **WMF:** picture of the box dragged, size asked in inches. **Print to file:** the Windows
+  driver's PostScript. Examples of both are in `../testdata/`.

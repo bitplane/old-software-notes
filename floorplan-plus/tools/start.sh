@@ -2,8 +2,8 @@
 # usage: start.sh [2|1992|none]   DOSBox-X + Windows 3.1 on a hidden display; C: = $B/c, D: = $B/cdd
 #   B = work folder (default ~/work/floorplan-plus), DISP = X display number (default 2730),
 #   W = workshop folder holding shared/tools/hidden-display.sh
-B=${B:-$HOME/tmp/oc-try-floorplan-plus}
-W=${W:-$HOME/tmp/oldcad-data}
+B=${B:-~/work/floorplan-plus}
+W=${W:-$(cd "$(dirname "$(readlink -f "$0")")/../../../../.." && pwd)}
 DISP=${DISP:-2730}
 source "$W/shared/tools/hidden-display.sh"
 if ! xdpyinfo -display ":$DISP" >/dev/null 2>&1; then

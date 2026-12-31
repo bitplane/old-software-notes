@@ -31,9 +31,11 @@ if __name__ == '__main__':
     for p in sys.argv[1:]:
         d = read(p); h = heights(d)
         print(p, 'plot', d['site']['BOUNDS'], 'grid', d['view']['GRIDSPACING'], 'shown' if d['view']['GRIDON'] == '1' else 'hidden',
-              'flat' if not h else 'terrain %d heights %g..%g ft' % (len(h), min(h), max(h)))
+              'flat' if not h else 'terrain %d heights %g..%g ft' % (len(h), min(h), max(h)),
+              'lat', d['site'].get('LATITUDE'), 'mask', d['view'].get('PAINTMASK'))
         def show(o, pad):
-            x = ' '.join(k + '=' + o[k] for k in ('HEIGHT', 'PLANTINDEX', 'AGE', 'STRING', 'RADIUS') if o.get(k))
+            flags = ('Existing ' if o.get('EXISTING') == '1' else '') + ('Locked ' if o.get('MOVEABLE') == '0' else '')
+            x = flags + ' '.join(k + '=' + o[k] for k in ('HEIGHT', 'PLANTINDEX', 'AGE', 'STRING', 'RADIUS', 'STARTSWEEP', 'TYPE', 'SIDE', 'LOCATION', 'NOTES') if o.get(k))
             print(pad + '%d %-20s pos %s size %s %s' % (o['index'], o['type'], ' x '.join('%.1f' % v for v in nums(o['POSITION'])),
                   ' x '.join('%g' % round(v, 1) for v in nums(o.get('SIZE', ''))), x))
             for c in o['attached']: show(c, pad + '    ')
