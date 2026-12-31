@@ -1,0 +1,3 @@
+#!/bin/bash
+# V=v1 run COMMAND...: in the box with W (the machine's folder) and SHOP set
+X=$(readlink -f $HOME/tmp); B=$X/oldcad-box/oc-data-micro-cadam; cd $X/oldcad-data; W=$B${V:+/$V}; exec tools/box env W=$W SHOP=$X/oldcad-data PYTHONPATH=$B/tools "$@"

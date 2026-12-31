@@ -1,0 +1,35 @@
+=T | f1:DT; w:START; f1:LN; w:PT-PT; type:0,0; type:1,0; type:1,0; type:0,0.5; type:0,0.5; type:0,0; f1:DT; w:RTN
+=W | f1:LN; w:PT-PT; type:0,0; type:1,0; type:1,0; type:1,0.5; f1:GP; w:TRAP; yn; ind:-0.5,-0.5; ind:2,1.5; w:TRAP IN; w:RTN
+=E | w:EXIT; w:RTN; yn
+DETAIL-UNUSED | @T
+DITTO | @T; w:DITTO; type:1,0.5; w:RTN
+DITTO-TWICE | @T; w:DITTO; type:1,0.5; type:-2,-1; w:RTN
+DITTO-HATCH-135 | @T; w:DITTO; w:HATCH; w:DITTO; type:1,0.5; w:RTN
+DITTO-HATCH-45 | @T; w:DITTO; w:HATCH; yn; w:DITTO; type:1,0.5; w:RTN
+DITTO-FILL | @T; w:DITTO; w:FILL; w:DITTO; type:1,0.5; w:RTN
+DITTO-TURNED | @T; w:DITTO; type:1,0.5; w:RTN; f1:GP; w:TRAP; yn; ind:0,-0.5; ind:3,2; w:TRAP IN; w:RTN; w:TRANSL; yn; yn; w:TURN; type:30; @E
+DITTO-SCALED | @T; w:DITTO; type:1,0.5; w:RTN; f1:GP; w:TRAP; yn; ind:0,-0.5; ind:3,2; w:TRAP IN; w:RTN; w:TRANSL; yn; yn; w:SCL; type:2; @E
+DITTO-NESTED | @T; w:START; w:DITTO; type:1; type:0,0; type:0,1; w:RTN; w:RTN; w:DITTO; type:1,0; see:ne; w:RTN
+DETAILS-TWO | @T; w:DITTO; type:1,0.5; w:RTN; w:START; f1:CR; w:CIRCLE; type:0,0,0.5; f1:DT; w:RTN; w:DITTO; type:-2,0; w:RTN
+GROUP-BASE | f1:LN; w:PT-PT; type:0,0; type:1,0; type:1,0; type:1,0.5
+GROUP-MOVED | @W; w:TRANSL; yn; yn; type:-2,-1; @E
+GROUP-COPIED | @W; w:TRANSL; w:COPY; yn; yn; type:-2,-1; w:NOCOPY; @E
+GROUP-TURNED | @W; w:TRANSL; yn; yn; w:TURN; type:30; @E
+GROUP-SCALED | @W; w:TRANSL; yn; yn; w:SCL; type:2; @E
+GROUP-MIRRORED | @W; w:MIRROR; sel:1,0.25; w:REFLECT; w:RTN; yn
+GROUP-ATTRIBUTE | f1:LN; w:PT-PT; type:0,0; type:1,0; f1:GP; w:ATTRIBUTE; w:ATTRIB; type:1; type:STEEL; sel:0.5,0; yn; see:at; w:RTN; yn
+GROUP-SET | f1:LN; w:PT-PT; type:0,0; type:1,0; type:1,0; type:1,0.5; f1:GP; w:SETS; yn; sel:0.5,0; sel:1,0.25; yn; type:PARTS; see:s2; w:RTN; yn
+VIEW-AUX | f1:LN; w:PT-PT; type:-3,0; type:-2,0; type:-2,0; type:-2,1; f1:AV; w:START; w:ORTHO; sel:-2,0.5; sel:-2,0; ind:1,0; yn; type:SI; yn; f1:CR; w:CIRCLE; type:0.5,0.5,0.25
+VIEW-AUX-SCALE2 | f1:LN; w:PT-PT; type:-3,0; type:-2,0; type:-2,0; type:-2,1; f1:AV; w:START; w:ORTHO; sel:-2,0.5; sel:-2,0; ind:1,0; type:2; type:SI; yn; f1:CR; w:CIRCLE; type:0.5,0.5,0.25
+VIEW-ISO | f1:AV; w:START; w:ISO; yn; yn; see:vi; ind:1,0; yn; type:IS; yn; f1:CR; w:CIRCLE; type:0.5,0.5,0.25
+ORIGIN-MOVED | f1:OR; w:START; type:0; type:1,1; yn; f1:CR; w:CIRCLE; type:1,0,0.25
+ORIGIN-TURNED | f1:OR; w:START; type:30; type:1,1; yn; f1:CR; w:CIRCLE; type:1,0,0.25
+ORIGIN-SCALE2 | f1:OR; w:START; type:0; type:1,1; type:2; f1:CR; w:CIRCLE; type:1,0,0.25
+UNIT-FEET | f1:FL; w:UNITS; b:FEET; w:RTN; f1:CR; w:CIRCLE; type:0,0,0.1
+UNIT-MM | f1:FL; w:UNITS; psel:100,133; see:u; w:RTN; f1:CR; w:CIRCLE; type:0,0,25.4
+UNIT-CM | f1:FL; w:UNITS; psel:100,153; w:RTN; f1:CR; w:CIRCLE; type:0,0,2.54
+UNIT-METER | f1:FL; w:UNITS; b:METER; w:RTN; f1:CR; w:CIRCLE; type:0,0,0.0254
+UNIT-INCH | f1:FL; w:UNITS; b:INCH; w:RTN; f1:CR; w:CIRCLE; type:0,0,1
+FIRST-ANGLE | f1:FL; w:UNITS; b:INCH; b:1ST ANGLE; w:RTN; f1:CR; w:CIRCLE; type:0,0,1; f1:FL; w:UNITS; b:3RD ANGLE; w:RTN
+MANY-LINES | win:1; f1:LN; w:PT-PT; type:-2,-2; type:2,-2; f1:OF; sel:1,-2; ind:1,0; type:0.04,99; f1:LN; w:PT-PT; type:-3,-2; type:-3,2; f1:OF; sel:-3,1; ind:0,1; type:-0.01,99
+MIXED | f1:LN; w:PT-PT; type:-3,-1.5; type:2,-1.5; type:2,-1.5; type:2,1.5; f1:TY; w:STYLE; w:DASH; sel:2,0.5; w:EXIT; f1:CR; w:CIRCLE; type:-1.5,0,0.5; f1:PT; type:-2.5,1; f1:NT; type:0.2,0; ind:-1,1.5; type:MIXED; f1:DM; w:HZ; sel:-3,-1.5; sel:2,-1.5; ind:0,-2; w:RETURN; f1:SY; w:ARW; type:0,0; type:1,1; @T; w:DITTO; type:0.5,-1; w:RTN; f1:SP; w:SPLINE; type:-3,0; type:-2.5,0.5; type:-2,0; w:END

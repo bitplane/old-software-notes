@@ -1,0 +1,169 @@
+EMPTY|nothing drawn; only the point at the origin that every new drawing has|
+POINT|one point (1,1)|EMPTY
+POINT-NEGATIVE|one point (-1.5,-0.75)|POINT
+LINE|line (-2,-1) to (2,1), drawn point to point, the base of most pairs|EMPTY
+LINE-REVERSED|the same line from (2,1) to (-2,-1)|LINE
+LINE-LEVEL|line (-2,1) to (2,1)|LINE
+LINE-UPRIGHT|line (1,-1) to (1,1)|LINE
+LINE-FRACTIONS|line (-1.23456,-0.98765) to (2.71828,1.41421)|LINE
+LINE-HUGE|line (-9000,-8000) to (9000,8000)|LINE
+LINE-TINY|line (0,0) to (0.002,0.001)|LINE
+LINE-LENGTH|/HORIZ/LENGTH/: level line from (-1,1), 1.5 long, to the right|LINE-LEVEL
+LINE-HORIZ-UNLIM|/HORIZ/UNLIM/ at Y 1: level line without ends|LINE-LENGTH
+LINE-VERT-UNLIM|/VERT/UNLIM/ at X 1: upright line without ends|LINE-HORIZ-UNLIM
+LINE-DASH|style DASH|LINE
+LINE-CL|style CL (centre line)|LINE
+LINE-PHAN|style PHAN (phantom)|LINE
+LINE-NC|style NC|LINE
+LINE-BRK|style BRK (break line)|LINE
+LINE-HEAVY|style SOLID, weight H|LINE
+LINE-MEDIUM|style SOLID, weight M|LINE
+LINE-LIGHT|style SOLID, weight L|LINE
+LINE-DASH-HEAVY|style DASH, weight H|LINE-DASH
+LINE-COLOR1|colour 1 (green)|LINE
+LINE-COLOR2|colour 2 (cyan)|LINE
+LINE-COLOR3|colour 3 (red)|LINE
+LINE-COLOR11|colour 11 (R,G,B 33,0,33)|LINE
+LINE-COLOR7|colour 7|LINE
+LINES-CHAIN|two lines in chain mode: (-2,-1) (1,-1) (2,1)|LINE
+LINES-CLOSED|three lines in chain mode: (-2,-1) (1,-1) (2,1) and back|LINES-CHAIN
+MULTILINE|/MLT/ with grid 0.25: (-2,-1) (0,-1) (0,1) (1,1), indicated, so on the grid|LINES-CHAIN
+LINE-HIDDEN|the line put in NO SHOW|LINE
+LINE-ERASED|the line erased; its end points stay|LINE
+LINE-ERASED-PACK|the line erased, then /PACK/|LINE-ERASED
+LINE-SHORTENED|line (-2,0) to (2,0), right end moved to about (1,0) with RL /ENDS/|LINE-BROKEN
+LINE-BROKEN|line (-2,0) to (2,0), broken at about (0.5,0) with RL /BREAK/|LINE-SHORTENED
+CORNER-SHARP|lines (-0.5,-1)-(1,-1) and (-1,-0.5)-(-1,1) brought together, radius 0|
+CORNER-ROUND|lines (-1,-1)-(1,-1) and (-1,-1)-(-1,1), corner radius 0.5|
+CORNER-NOTRIM|the same with /NO TRIM/|CORNER-ROUND
+CORNER-CONCAVE|the same with /CONCAVE/|CORNER-ROUND
+CORNER-PIGTAIL|the same with /PIGTAIL/|CORNER-ROUND
+CHAMFER|the same two lines, chamfer 0.5 at 45 degrees|CORNER-ROUND
+OFFSET-ONE|line (-2,-1) to (2,-1) and an offset copy 0.4 above|
+OFFSET-THREE|the same with three copies, 0.4 apart|OFFSET-ONE
+POINT-GRID|a point grid defined: origin 0,0, spacing 0.5 x 0.5, no limits|EMPTY
+POINT-SPACE|line (-2,0) to (2,0) and 6 points along it, 0.8 apart, both ends included|
+FILE-TEXT|LINE with FL /TEXT/ "HELLO THERE"|LINE
+PLOT-NONE|line (-2,-1)-(2,1), circle (0,0) r 1, note PLOT at about (-1,1.3), size 0.2; no plot data|
+PLOT-DATA|the same with plot data: scale 1, angle 0, about (-2.5,-1.5) to (2.5,1.8)|PLOT-NONE
+PLOT-SCALE-2|plot scale 2|PLOT-DATA
+PLOT-ANGLE-90|plot angle 90|PLOT-DATA
+PLOT-NOTESCALE-2|plot note scale 2|PLOT-DATA
+PLOT-SIZE|plot height 4, width 6|PLOT-DATA
+CIRCLE|circle (0,0) radius 1|
+CIRCLE-OFF|circle (1.5,-0.5) radius 0.75|CIRCLE
+CIRCLE-TINY|circle (0,0) radius 0.001|CIRCLE
+CIRCLE-DASH|style DASH|CIRCLE
+CIRCLES-TWO|circles (0,0) radius 1 and 0.5|CIRCLE
+CIRCLE-HIDDEN|the circle put in NO SHOW|CIRCLE
+CIRCLE-3POINTS|circle through (1,0) (0,1) (-1,0)|CIRCLE
+ELLIPSE|centre (0,0), diameters 3 and 1.5, angle 0|
+ELLIPSE-TURNED|the same at 20 degrees|ELLIPSE
+ELLIPSE-UPRIGHT|the same at 90 degrees|ELLIPSE
+ARC-QUARTER|arc mode: from (1,0) to (0,1), centre indicated at (0,0); 0 to 90 degrees|CIRCLE
+ARC-3POINTS|arc mode: from (1,0) to (0,1) on the circle through (-1,0); 0 to 90 degrees|ARC-REVERSED
+ARC-REVERSED|arc mode: from (-1,0) to (0,1) on the circle through (1,0); 180 to 450 degrees, the long way round|ARC-3POINTS
+ARC-ACROSS-0|arc mode: from (0,-1) to (1,0) on the circle through (0,1); -90 to 0 degrees, a negative start angle|ARC-3POINTS
+SPLINE|through (-3,-1) (-2,1) (-1,-0.5) (0,1)|
+SPLINE-3POINTS|through the first three of these|SPLINE
+SPLINE-SLOPE|SPLINE with slope 90 degrees at the first point|SPLINE
+CONIC|conic (-1,-1) to (1,-1) touching the lines to (0,1), ratio 0.5; the two lines are in the file|
+LINEAR-SPLINE|/LIN SPL/ (-2,-1) (-1,1) (0,-1) (1,1)|SPLINE
+NOTE|ABC 123, size 0.2, angle 0, indicated at about (-2,0): the base of the notes|
+NOTE-SIZE|size 0.4|NOTE
+NOTE-15DEG|angle 15|NOTE
+NOTE-90DEG|angle 90|NOTE
+NOTE-CENTRED|/CTR/|NOTE
+NOTE-RIGHT|/RH/|NOTE
+NOTE-FILLED|/FILL/|NOTE
+NOTE-SLANT|slant 20 degrees|NOTE
+NOTE-WIDE|character width 0.3|NOTE
+NOTE-SPACED|character spacing 0.4|NOTE
+NOTE-NOSCALE|/NO-SCL/|NOTE
+NOTE-SIGNS|the text +-*/=()#%&;:'".,?!<>, at about (-3.5,0)|NOTE
+NOTE-LOWERCASE|the text abc xyz|NOTE
+NOTE-LONG|size 0.1 at about (-3.5,0): THE QUICK BROWN FOX JUMPS OVER THE LAZY DOG 0123456789|NOTE
+NOTES-TWO|FIRST at about (-2,1), SECOND at about (-2,0)|NOTE
+NOTE-RED|colour 3|NOTE
+NOTE-BOXED|with a rectangle symbol round it|NOTE
+NOTE-EDITED|/CHG/EDIT/: ABC typed over with XYZ|NOTE
+SY-ARROW|arrow, head at (-1,0), tail (1,0)|
+SY-ARROW-REV|head at (1,0), tail (-1,0)|SY-ARROW
+SY-ARROW-SLOPE|head at (-1,-1), tail (1,1)|SY-ARROW
+SY-ARROW-TEXT|with the text NOTE A at about (1.5,0)|SY-ARROW
+SY-ARROW-BENT|head (-1,0), tail (0,1), then a click at (1,1), which adds nothing|SY-ARROW
+SY-TRI|triangle symbol at (0,0), angle 0, width 0.5, to the right|
+SY-TRI-90|angle 90, upwards|SY-TRI
+SY-TRI-FILL|/FILL/|SY-TRI
+SY-RECT|rectangle symbol (-1,-0.5) to (1,0.5)|
+SY-RECT-FILL|/FILL/|SY-RECT
+SY-RIVET|rivet symbol at (0,0), angle 30|
+SY-DOT|dot symbol at (0,0), radius 0.25|
+SY-DOT-FILL|/FILL/|SY-DOT
+SY-BALLOON|balloon (-1,0) radius 0.3, text A1|
+SY-BALLOON-LINE|the same, with a leader from about (1,1), arrowhead there|SY-BALLOON
+SY-DELTA|delta symbol at (0,0), text A|
+SY-SECTION|section arrow at the upper end of the line (-1,-1)-(-1,1), to the right|
+SY-SPECIAL|symbol 4 of the program's table SYMTB000 at (0,0), scale 1, angle 0|
+SY-SPECIAL-SCL3|scale 3|SY-SPECIAL
+SY-SPECIAL-ROT45|angle 45|SY-SPECIAL
+SY-SPECIAL-XFLIP|/XFLIP/|SY-SPECIAL
+SY-SPECIAL-HATCH|/HTCH+45/|SY-SPECIAL
+SY-SPECIAL-FILL|/FIL/|SY-SPECIAL
+DIM-HZ|lines (-2,0)-(-2,1) and (2,0)-(2,1); horizontal dimension 4.000 at y -0.8: the base of the dimensions|
+DIM-HZ-2PLACES|two decimal places|DIM-HZ
+DIM-HZ-ONE-EXT|left extension line off|DIM-HZ
+DIM-HZ-OUTSCALE|/OUT-SCL/|DIM-HZ
+DIM-HZ-JUST|figure moved to about x 1|DIM-HZ
+DIM-VERT|lines (0,-1)-(1,-1) and (0,1)-(1,1); vertical dimension 2.000 at about x -1|
+DIM-ALIGNED|line (-1,-1)-(1,1); aligned dimension 2.828|
+DIM-ANGLE|lines (-1,-1)-(1,-1) and (-1,-1)-(1,1); angle 45°0'0"|
+DIM-RADIUS|circle (0,0) radius 1; 1.000 R|
+DIM-DIAMETER|the same circle; 2.000 DIA|DIM-RADIUS
+DIM-CURVE|the same circle; length along the curve 6.283|DIM-RADIUS
+DIM-CHAIN|upright lines at x -2, 0, 1 (y 0 to 1); chain dimensions|
+DIM-BASE|the same lines; base line dimensions, spacing 0.4|DIM-CHAIN
+DIM-TOLERANCED|TOLERANCED, upper 0.05, lower 0.02|DIM-HZ
+DIM-LIMITS|LIMITED, upper 0.05, lower 0.02|DIM-TOLERANCED
+DIM-LABEL|trailing label REF|DIM-HZ
+DIM-SECOND-MM|secondary unit MM|DIM-HZ
+DIM-ISO|ISO standard, arrowhead as set at first|DIM-HZ
+DIM-ISO-NOARROW|arrowhead NONE|DIM-ISO
+DIM-ISO-DOT|arrowhead DOT|DIM-ISO
+DIM-ISO-DOTPLUS|arrowhead DOT+|DIM-ISO
+DIM-ISO-SLASH|arrowhead SLASH+|DIM-ISO
+DIM-ISO-45ARROW|arrowhead 45ARW|DIM-ISO
+DIM-ISO-60ARROW|arrowhead 60ARW|DIM-ISO
+DIM-HIDDEN|dimensions in no show|DIM-HZ
+DETAIL-UNUSED|detail 1, a triangle (0,0) (1,0) (0,0.5), not placed|
+DITTO|placed at (1,0.5)|DETAIL-UNUSED
+DITTO-TWICE|placed at (1,0.5) and (-2,-1)|DITTO
+DITTO-HATCH-135|hatched at 135|DITTO
+DITTO-HATCH-45|hatched at 45|DITTO-HATCH-135
+DITTO-FILL|filled|DITTO
+DITTO-TURNED|the placed detail turned 30 degrees about the origin with GP|DITTO
+DITTO-SCALED|scaled 2 about the origin with GP|DITTO
+DITTO-NESTED|detail 2 holds detail 1 twice, at (0,0) and (0,1); detail 2 placed at (1,0)|DITTO
+DETAILS-TWO|the triangle at (1,0.5); detail 2, a circle radius 0.5, at (-2,0)|DITTO
+GROUP-BASE|lines (0,0)-(1,0) and (1,0)-(1,0.5)|
+GROUP-MOVED|moved by (-2,-1)|GROUP-BASE
+GROUP-COPIED|copied by (-2,-1)|GROUP-MOVED
+GROUP-TURNED|turned 30 degrees about the origin|GROUP-BASE
+GROUP-SCALED|scaled 2 about the origin|GROUP-BASE
+GROUP-MIRRORED|reflected in the upright line|GROUP-BASE
+GROUP-ATTRIBUTE|line (0,0)-(1,0) with attribute 1 STEEL|
+GROUP-SET|both lines in a set PARTS (application USER)|GROUP-BASE
+VIEW-AUX|lines (-3,0)-(-2,0)-(-2,1); second view SI from the upright line, circle (0.5,0.5) radius 0.25 in it|
+VIEW-AUX-SCALE2|the view at scale 2|VIEW-AUX
+VIEW-ISO|an isometric view IS at about (1,0), scale 1.2247, circle (0.5,0.5) radius 0.25 in it|
+ORIGIN-MOVED|second origin at (1,1), angle 0; circle (1,0) radius 0.25 from it|
+ORIGIN-TURNED|angle 30|ORIGIN-MOVED
+ORIGIN-SCALE2|scale 2|ORIGIN-MOVED
+UNIT-INCH|circle (0,0) radius 1|
+UNIT-FEET|unit FEET, circle radius 0.1|UNIT-INCH
+UNIT-MM|unit MM, circle radius 25.4|UNIT-INCH
+UNIT-CM|unit CM, circle radius 2.54|UNIT-INCH
+UNIT-METER|unit METER, circle radius 0.0254|UNIT-INCH
+FIRST-ANGLE|first-angle view convention|UNIT-INCH
+MANY-LINES|line (-2,-2)-(2,-2) with 99 copies 0.04 apart, line (-3,-2)-(-3,2) with offset copies 0.01 apart|
+MIXED|a bit of everything: two lines (one dashed), circle, point, note, dimension, arrow, placed detail, spline|

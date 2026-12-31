@@ -2,8 +2,8 @@
 # setup.sh: unpack the demo and make the two disks. Run once inside tools/box (needs zip, 7z, mtools, qemu).
 # C: is a copy of the workshop's Windows 98 disk, used only for its MS-DOS 7.1. D: is made by mkd.sh.
 set -e
-T=$(dirname "$(readlink -f "$0")"); W=${MCW:-$HOME/work/micro-cadam}; SHOP=${SHOP:-$(readlink -f "$T/../../../../..")}
-B=${W98:-$HOME/work/my-pattern-designer/vm/base.qcow2}; export MTOOLS_SKIP_CHECK=1
+T=$(dirname "$(readlink -f "$0")"); W=${MCW:-~/work/micro-cadam}; SHOP=${SHOP:-$(readlink -f "$T/../../../../..")}
+B=${W98:-~/work/my-pattern-designer/vm/base.qcow2}; export MTOOLS_SKIP_CHECK=1
 mkdir -p $W/unpack $W/join $W/un $W/conf $W/hd $W/shots
 (cd $W/unpack; 7z x -y $SHOP/programs/micro-cadam/original/gepackt.exe >/dev/null)
 n=1; for f in DISK1 DISK2 DISK3; do cp $W/unpack/$f/MCD.ZIP $W/join/mcd.z0$n; n=$((n+1)); done; cp $W/unpack/DISK4/MCD.ZIP $W/join/mcd.zip

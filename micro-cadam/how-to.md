@@ -1,6 +1,6 @@
 # Micro CADAM demo: how to start and drive it (for the next agent)
 
-QEMU 10, no KVM, headless (no X display needed). C: is a raw copy of the Windows 98 disk, used only as MS-DOS 7.1; D: is a 32 MB FAT16 disk with the program. Work folder `$HOME/work/micro-cadam` (inside the box), or set `MCW`.
+QEMU 10, no KVM, headless (no X display needed). C: is a raw copy of the Windows 98 disk, used only as MS-DOS 7.1; D: is a 32 MB FAT16 disk with the program. Work folder `~/work/micro-cadam` (inside the box), or set `MCW`.
 
 ```
 tools/box timeout 500 bash <workshop>/programs/micro-cadam/new/notes/tools/setup.sh     # once
@@ -31,3 +31,11 @@ tools/box python3 -I .../notes/tools/q.py quit                                  
 
 ## Added 31 Dec 2026
 `q.py` also has `f:CODE` (F1 pop-up, then the function square), `w:X` (SELECT the bottom-line word at screen x), `sel:x,y` / `ind:x,y` / `p:x,y` (inches, window 1.0). `mid` (indicate) works. A script that runs over its `timeout` leaves the VM running: send any `q.py shot:x` to pause it again.
+
+## Making many drawings: `tools/fine/` (31 Dec 2026)
+Works without a Windows disk: FreeDOS 1.4 boot floppy with HIMEMX (`DOS=HIGH`; without it "Allocation of DOS memory failed"), and the program on a FAT16 C:.
+- `mc-disks.sh`, `mc-setup.sh`: make the disks. `mc.py ACTION...`: one step at a time; clicks menu words by name and reads the prompt off the screen (`ocr.py`, the VGA font).
+- `prod.sh GROUP LIST.txt`: fresh disk, make and file every drawing in the list, open each again after a restart, export DXF and CML. `extra.sh` adds to or replaces in a group. `post.py GROUP LIST.txt plot`: HPGL.
+- `cmpdxf.py NATIVE DXF`: compares `read_mc.py` with the export.
+- Names: at most 16 characters. Three points make a circle unless arc mode is on (YN in CR). A hatch for a symbol has to be chosen before it is placed.
+- DXF export wants a list file `DXFDATA`; `post.py` writes it.

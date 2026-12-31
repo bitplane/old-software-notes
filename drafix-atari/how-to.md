@@ -8,7 +8,7 @@ From the workshop root, keep this command running in its own terminal or command
 
 ```sh
 notes="$PWD/programs/drafix-atari/new/notes"
-work="$HOME/tmp/oc-try-drafix-atari"
+work="~/work/drafix-atari"
 "$notes/start.sh" "$work" :1560
 ```
 
@@ -46,7 +46,7 @@ The vertical labels in the lower left report what the mouse buttons currently do
 4. Hatari was quit, then launched again as a new process. It opened a blank drawing. `File > Drawing > Load` prompted `Select file name - C:\*.dwg`. Press Enter to list all matching files or erase the existing mask and enter an exact name including `.DWG`. Typing on top of the default input appends characters. The exact name still produces a selection list. Click `START.DWG` in that list. When a drawing is already active, the editor first asks `** VERIFY load drawing. You have an active drawing`.
 5. `START.DWG` loaded with the same two segments, grid and view. The archive-supplied `ATARI.DWG` was also opened during this test. The published drawing below was created from the blank drawing and contains no sample objects.
 
-See [the reopened original drawing](../testdata/START.png), the save verification, the save name prompt, the wildcard list, and the exact-name selection.
+See [the reopened original drawing](../testdata/START.png), [the save verification](screens/file-save.png), [the save name prompt](screens/file-name.png), [the wildcard list](screens/reopen-list.png), and [the exact-name selection](screens/reopen-select.png).
 
 ## Driving notes added in the "finish" stage
 
@@ -57,3 +57,11 @@ See [the reopened original drawing](../testdata/START.png), the save verificatio
 - Pick lists (file, linetype): move with raw coordinates of about screen/2.5 (`drive.py --desktop move`), wait, then left-click. The VDI pointer read (0, 0) there, so a normal `move` failed.
 - When sending digits with `xdotool key`, send one key per digit: `key 90` is read as a keycode, not as "90".
 - Popup pick lists (units, layers, markers, sizes): rows are 8 screen pixels apart from y≈47 (≈44 in the 16-row marker lists, so aim between). `drive.py --desktop move 50 round(y/2.5)`, then left button.
+
+## Notes from the fine drawings
+
+- Click **Coord** once (it then stays the mode, even when the highlight goes); type `x,y`, Return, left button. The pointer is frozen while the prompt is up, so choose menus before. Type minus as `KP_Subtract`: the X `minus` key arrives as `/`.
+- Saving over an existing name asks `Verify update`; left is Update. Typed indrawing symbol names pick up stray bytes.
+- To check which drawing is loaded: File > Drawing > Save, left, read the name in the prompt, right.
+- DFXPORT ends after one file. From the desktop press Ctrl+Z (EmuCON) and run `dfxport.tos` there for each file: `e`, name, output name.
+- Scripts used: `~/work/drafix-atari-data` (`d.py`, `lib.py`, `ro.py`, `ex.py`, `verify.py`, `cmp.py`, `readme.py`).

@@ -33,6 +33,9 @@ if [[ ! -f st/dfx.prg && ! -f st/DFX.PRG ]]; then
 fi
 source "$workshop/shared/tools/hidden-display.sh"
 export LD_LIBRARY_PATH="$runtime/usr/lib/x86_64-linux-gnu${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
+# Keep Hatari's own files (hatari.nvram) in the work folder, not in the real home folder.
+export HOME="$PWD/home" XDG_CONFIG_HOME="$PWD/home/.config" XDG_DATA_HOME="$PWD/home/.local/share" XDG_CACHE_HOME="$PWD/home/.cache"
+mkdir -p "$XDG_CONFIG_HOME" "$XDG_DATA_HOME" "$XDG_CACHE_HOME"
 ulimit -c 0
 touch hatari.cfg
 

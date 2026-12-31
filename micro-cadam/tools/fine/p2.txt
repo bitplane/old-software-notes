@@ -1,0 +1,38 @@
+=N | f1:NT; w:NOTE; w:LH; type:0.2,0
+CIRCLE | f1:CR; w:CIRCLE; x:YN arc; type:0,0,1
+CIRCLE-OFF | f1:CR; type:1.5,-0.5,0.75
+CIRCLE-TINY | f1:CR; type:0,0,0.001
+CIRCLE-DASH | f1:CR; type:0,0,1; f1:TY; w:STYLE; w:DASH; sel:0.7071,0.7071; w:EXIT
+CIRCLES-TWO | f1:CR; type:0,0,1; type:0,0,0.5
+CIRCLE-HIDDEN | f1:CR; type:0,0,1; f1:SH; w:NO SHO; sel:0.7071,0.7071
+ELLIPSE | f1:CR; w:ELLIPSE; type:0,0; type:3; type:1.5; type:0
+ELLIPSE-TURNED | f1:CR; w:ELLIPSE; type:0,0; type:3; type:1.5; type:20
+ELLIPSE-UPRIGHT | f1:CR; w:ELLIPSE; type:0,0; type:3; type:1.5; type:90
+ARC-QUARTER | f1:CR; w:CIRCLE; yn; x:Arc mode; type:1,0; type:0,1; type:1; ind:0,0
+CIRCLE-3POINTS | f1:CR; type:1,0; type:0,1; type:-1,0
+ARC-3POINTS | f1:CR; w:CIRCLE; yn; x:Arc mode; type:1,0; type:0,1; type:-1,0
+ARC-REVERSED | f1:CR; w:CIRCLE; yn; x:Arc mode; type:-1,0; type:0,1; type:1,0
+ARC-ACROSS-0 | f1:CR; w:CIRCLE; yn; x:Arc mode; type:0,-1; type:1,0; type:0,1
+SPLINE | f1:SP; w:SPLINE; type:-3,-1; type:-2,1; type:-1,-0.5; type:0,1; w:END
+SPLINE-3POINTS | f1:SP; type:-3,-1; type:-2,1; type:-1,-0.5; w:END
+SPLINE-SLOPE | f1:SP; type:-3,-1; type:90; see:slope; type:-2,1; type:-1,-0.5; type:0,1; w:END
+CONIC | f1:SP; w:SPLINE; f1:LN; w:PT-PT; type:-1,-1; type:0,1; type:0,1; type:1,-1; f1:SP; w:CONIC; type:-1,-1; sel:-0.5,0; sel:1,-1; sel:0.5,0; type:0.5
+LINEAR-SPLINE | f1:SP; w:LIN SPL; type:-2,-1; type:-1,1; type:0,-1; type:1,1; w:END; w:SPLINE
+NOTE | @N; ind:-2,0; type:ABC 123
+NOTE-SIZE | f1:NT; type:0.4,0; ind:-2,0; type:ABC 123
+NOTE-15DEG | f1:NT; type:0.2,15; ind:-2,0; type:ABC 123
+NOTE-90DEG | f1:NT; type:0.2,90; ind:-2,0; type:ABC 123
+NOTE-CENTRED | f1:NT; type:0.2,0; w:CTR; ind:-2,0; type:ABC 123
+NOTE-RIGHT | f1:NT; type:0.2,0; w:RH; ind:-2,0; type:ABC 123
+NOTE-FILLED | f1:NT; type:0.2,0; w:FILL; ind:-2,0; type:ABC 123; w:FILL; w:LH
+NOTE-SLANT | @N; w:PARMS; w:SLNT; type:20; w:RTN; ind:-2,0; type:ABC 123; w:PARMS; w:STD; w:RTN
+NOTE-WIDE | @N; w:PARMS; w:CWID; type:0.3; w:RTN; ind:-2,0; type:ABC 123; w:PARMS; w:STD; w:RTN
+NOTE-SPACED | @N; w:PARMS; w:HSP; type:0.4; yn; see:hsp; w:RTN; ind:-2,0; type:ABC 123; w:PARMS; w:STD; w:RTN
+NOTE-NOSCALE | @N; w:PARMS; w:NO-SCL; w:RTN; ind:-2,0; type:ABC 123; w:PARMS; w:SCL; w:RTN
+NOTE-SIGNS | @N; ind:-3.5,0; type:+-*/=()#%&{semi}:'".,?!<>
+NOTE-LOWERCASE | @N; ind:-2,0; type:abc xyz
+NOTE-LONG | f1:NT; type:0.1,0; ind:-3.5,0; type:THE QUICK BROWN FOX JUMPS OVER THE LAZY DOG 0123456789
+NOTES-TWO | @N; ind:-2,1; type:FIRST; ind:-2,0; type:SECOND
+NOTE-RED | @N; ind:-2,0; type:ABC 123; f1:TY; w:COLOR; type:3; sel:-2,0; w:RETURN
+NOTE-BOXED | @N; ind:-2,0; type:ABC 123; f1:SY; w:RECT; sel:-2,0; w:RTN
+NOTE-EDITED | @N; ind:-2,0; type:ABC 123; w:CHG; w:EDIT; sel:-2,0; type:XYZ; w:RTN

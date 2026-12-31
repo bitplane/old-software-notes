@@ -1,0 +1,59 @@
+=L | f1:LN; w:PT-PT; type:-2,-1; type:2,1
+=S | f1:TY; w:STYLE
+=C | f1:TY; w:COLOR
+EMPTY |
+POINT | f1:PT; type:1,1
+POINT-NEGATIVE | f1:PT; type:-1.5,-0.75
+LINE | @L
+LINE-REVERSED | f1:LN; w:PT-PT; type:2,1; type:-2,-1
+LINE-LEVEL | f1:LN; w:PT-PT; type:-2,1; type:2,1
+LINE-UPRIGHT | f1:LN; w:PT-PT; type:1,-1; type:1,1
+LINE-FRACTIONS | f1:LN; w:PT-PT; type:-1.23456,-0.98765; type:2.71828,1.41421
+LINE-HUGE | f1:LN; w:PT-PT; type:-9000,-8000; type:9000,8000
+LINE-TINY | f1:LN; w:PT-PT; type:0,0; type:0.002,0.001
+LINE-LENGTH | f1:LN; w:HORIZ; w:LENGTH; type:-1; type:1; type:1.5; ind:1,1
+LINE-HORIZ-UNLIM | f1:LN; w:HORIZ; w:UNLIM; type:1
+LINE-VERT-UNLIM | f1:LN; w:VERT; w:UNLIM; type:1
+LINE-DASH | @L; @S; w:DASH; sel:1,0.5; w:EXIT
+LINE-CL | @L; @S; w:CL; sel:1,0.5; w:EXIT
+LINE-PHAN | @L; @S; w:PHAN; sel:1,0.5; w:EXIT
+LINE-NC | @L; @S; w:NC; sel:1,0.5; w:EXIT
+LINE-BRK | @L; @S; w:BRK; sel:1,0.5; w:EXIT
+LINE-HEAVY | @L; @S; w:SOLID; w:H; sel:1,0.5; w:EXIT
+LINE-MEDIUM | @L; @S; w:SOLID; w:M; sel:1,0.5; w:EXIT
+LINE-LIGHT | @L; @S; w:SOLID; w:L; sel:1,0.5; w:EXIT
+LINE-DASH-HEAVY | @L; @S; w:DASH; w:H; sel:1,0.5; w:EXIT
+LINE-COLOR1 | @L; @C; type:1; sel:1,0.5; w:RETURN
+LINE-COLOR2 | @L; @C; type:2; sel:1,0.5; w:RETURN
+LINE-COLOR3 | @L; @C; type:3; sel:1,0.5; w:RETURN
+LINE-COLOR11 | @L; @C; type:11; sel:1,0.5; w:RETURN
+LINE-COLOR7 | @L; @C; type:7; sel:1,0.5; w:RETURN
+LINES-CHAIN | f1:LN; w:PT-PT; yn; type:-2,-1; type:1,-1; type:2,1
+LINES-CLOSED | f1:LN; w:PT-PT; yn; type:-2,-1; type:1,-1; type:2,1; type:-2,-1
+MULTILINE | f1:LN; w:MLT; yn; ind:-2,-1; ind:0,-1; ind:0,1; ind:1,1; w:EXIT
+LINE-HIDDEN | @L; f1:SH; w:NO SHO; sel:1,0.5
+LINE-ERASED | @L; f1:SH; w:ERASE; sel:1,0.5
+LINE-ERASED-PACK | @L; f1:SH; w:ERASE; sel:1,0.5; w:PACK
+LINE-SHORTENED | f1:LN; w:PT-PT; type:-2,0; type:2,0; f1:RL; w:ENDS; sel:1.5,0; ind:1,0
+LINE-BROKEN | f1:LN; w:PT-PT; type:-2,0; type:2,0; f1:RL; w:BREAK; sel:1.5,0; ind:0.5,0; f1:RL; w:ENDS
+=V | f1:LN; w:PT-PT; type:-1,-1; type:1,-1; type:-1,-1; type:-1,1; f1:CN; w:CORNER; sel:0.5,-1; sel:-1,0.5
+CORNER-SHARP | f1:LN; w:PT-PT; type:-0.5,-1; type:1,-1; type:-1,-0.5; type:-1,1; f1:CN; w:CORNER; sel:0.5,-1; sel:-1,0.5; type:0; ind:0,0
+CORNER-ROUND | @V; type:0.5; ind:0,0
+CORNER-NOTRIM | @V; w:NO TRIM; type:0.5; ind:0,0
+CORNER-CONCAVE | @V; w:CONCAVE; type:0.5; ind:0,0
+CORNER-PIGTAIL | @V; w:PIGTAIL; type:0.5; ind:0,0
+CHAMFER | f1:LN; w:PT-PT; type:-1,-1; type:1,-1; type:-1,-1; type:-1,1; f1:CN; w:CHAMFER; sel:0.5,-1; sel:-1,0.5; type:0.5; type:45; ind:0,0
+OFFSET-ONE | f1:LN; w:PT-PT; type:-2,-1; type:2,-1; f1:OF; sel:1,-1; ind:1,0; type:0.4
+OFFSET-THREE | f1:LN; w:PT-PT; type:-2,-1; type:2,-1; f1:OF; sel:1,-1; ind:1,0; type:0.4,3
+POINT-GRID | f1:PT; w:GRID; w:DEFINE; type:0,0; type:0.5,0.5; yn; w:RTN; w:POINTS
+POINT-SPACE | f1:LN; w:PT-PT; type:-2,0; type:2,0; f1:PT; w:SPACE; sel:1,0; type:5; yn; f1:PT; w:POINTS
+FILE-TEXT | @L; f1:FL; w:TEXT; type:HELLO THERE; yn
+=P | f1:LN; w:PT-PT; type:-2,-1; type:2,1; f1:CR; w:CIRCLE; type:0,0,1; f1:NT; type:0.2,0; ind:-1,1.3; type:PLOT; f1:FL; w:FILE; x:YN same name; key:ret; x:Drawing filed
+=D | f1:FL; w:PLOT; w:PLOT DATA; ind:-2.5,-1.5; ind:2.5,1.8; yn; type:1; yn; x:SCL
+=F | w:FILE; yn; x:replace; yn; x:Drawing filed
+PLOT-NONE | f1:LN; w:PT-PT; type:-2,-1; type:2,1; f1:CR; w:CIRCLE; type:0,0,1; f1:NT; type:0.2,0; ind:-1,1.3; type:PLOT
+PLOT-DATA | @P; @D; dump; @F
+PLOT-SCALE-2 | @P; @D; w:SCL; see:ps; type:2; yn; dump; @F
+PLOT-ANGLE-90 | @P; @D; w:ANGLE; type:90; yn; dump; @F
+PLOT-NOTESCALE-2 | @P; @D; w:NOTE SCL; type:2; yn; dump; @F
+PLOT-SIZE | @P; @D; w:HEIGHT; type:4; yn; w:WIDTH; type:6; yn; dump; @F

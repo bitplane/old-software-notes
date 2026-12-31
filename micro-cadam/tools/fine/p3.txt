@@ -1,0 +1,53 @@
+=B | f1:LN; w:PT-PT; type:-2,0; type:-2,1; type:2,0; type:2,1
+=H | @B; f1:DM; w:HZ; w:PRIM; sel:-2,0.5; sel:2,0.5; ind:0,-0.8
+=I | @B; f1:DM
+=J | w:RTN; w:RTN; w:HORIZ; sel:-2,0.5; sel:2,0.5; ind:0,-0.8; w:RTN
+=K | f1:CR; w:CIRCLE; type:0,0,1; f1:DM
+SY-ARROW | f1:SY; w:ARW; type:-1,0; type:1,0
+SY-ARROW-REV | f1:SY; type:1,0; type:-1,0
+SY-ARROW-SLOPE | f1:SY; type:-1,-1; type:1,1
+SY-ARROW-TEXT | f1:SY; type:-1,0; type:1,0; type:NOTE A; ind:1.5,0
+SY-ARROW-BENT | f1:SY; type:-1,0; type:0,1; ind:1,1
+SY-TRI | f1:SY; w:TRI; w:NORMAL; type:0,0; type:0; ind:1,0; type:0.5; w:RTN
+SY-TRI-90 | f1:SY; w:TRI; type:0,0; type:90; ind:0,1; type:0.5; w:RTN
+SY-TRI-FILL | f1:SY; w:TRI; w:FILL; type:0,0; type:0; ind:1,0; type:0.5; w:NORMAL; w:RTN
+SY-RECT | f1:SY; w:RECT; w:NORMAL; type:-1,-0.5; type:1,0.5; w:RTN
+SY-RECT-FILL | f1:SY; w:RECT; w:FILL; type:-1,-0.5; type:1,0.5; w:NORMAL; w:RTN
+SY-RIVET | f1:SY; w:RIVET; type:0,0; type:30; w:RTN
+SY-DOT | f1:SY; w:DOT; w:NORMAL; type:0,0; type:0.25; w:RTN
+SY-DOT-FILL | f1:SY; w:DOT; w:FILL; type:0,0; type:0.25; w:NORMAL; w:RTN
+SY-BALLOON | f1:SY; w:BLN; type:-1,0; type:0.3; type:A1
+SY-BALLOON-LINE | f1:SY; w:BLN; type:-1,0; type:0.3; ind:1,1; see:bl; type:A1
+SY-DELTA | f1:SY; w:DLTA; type:0,0; type:A
+SY-SECTION | f1:LN; w:PT-PT; type:-1,-1; type:-1,1; f1:SY; w:SECT; sel:-1,0.5; ind:-1,1; ind:0,1; see:sect
+SY-SPECIAL | f1:SY; w:SPECIAL; yn; type:4; type:0,0; w:RTN; w:RTN; w:ARW
+SY-SPECIAL-SCL3 | f1:SY; w:SPECIAL; yn; type:4; type:0,0; w:SCL; type:3; w:RTN; w:RTN; w:ARW
+SY-SPECIAL-ROT45 | f1:SY; w:SPECIAL; yn; type:4; type:0,0; w:ROT; type:45; w:RTN; w:RTN; w:ARW
+SY-SPECIAL-XFLIP | f1:SY; w:SPECIAL; yn; type:4; type:0,0; w:XFLIP; w:RTN; w:RTN; w:ARW
+SY-SPECIAL-HATCH | f1:SY; w:SPECIAL; yn; type:4; w:HTCH+45; type:0,0; w:RTN; w:RTN; w:ARW
+SY-SPECIAL-FILL | f1:SY; w:SPECIAL; yn; type:4; w:FIL; type:0,0; w:RTN; w:RTN; w:ARW
+DIM-HZ | @H; w:RETURN
+DIM-HZ-2PLACES | @H; w:DECPL; type:2; w:RETURN
+DIM-HZ-ONE-EXT | @H; w:EXT-LN; sel:-2,-0.4; w:RETURN
+DIM-HZ-OUTSCALE | @H; w:OUT-SCL; yn; see:os; w:RETURN
+DIM-HZ-JUST | @H; w:JUST; ind:1,-0.8; w:RETURN
+DIM-VERT | f1:LN; w:PT-PT; type:0,-1; type:1,-1; type:0,1; type:1,1; f1:DM; w:VT; sel:0,-1; sel:0,1; ind:-1,0; w:RETURN
+DIM-ALIGNED | f1:LN; w:PT-PT; type:-1,-1; type:1,1; f1:DM; w:PR; sel:0.5,0.5; sel:-1,-1; sel:1,1; ind:-0.7,0.7; w:RETURN
+DIM-ANGLE | f1:LN; w:PT-PT; type:-1,-1; type:1,-1; type:-1,-1; type:1,1; f1:DM; w:AN; sel:0,-1; sel:0.5,0.5; see:an; ind:0.5,-0.4; see:an2; w:RETURN
+DIM-RADIUS | @K; w:RD; sel:0.7071,0.7071; ind:1.5,1; w:RETURN
+DIM-DIAMETER | @K; w:DM; sel:0.7071,0.7071; ind:1.5,1; w:RETURN
+DIM-CURVE | @K; w:CV; sel:0.7071,0.7071; ind:1.5,1; w:RETURN
+DIM-CHAIN | f1:LN; w:PT-PT; type:-2,0; type:-2,1; type:0,0; type:0,1; type:1,0; type:1,1; f1:DM; w:HZ; w:CHAIN; sel:-2,0.5; sel:0,0.5; ind:-1,-0.8; sel:1,0.5; w:PRIM
+DIM-BASE | f1:LN; w:PT-PT; type:-2,0; type:-2,1; type:0,0; type:0,1; type:1,0; type:1,1; f1:DM; w:HZ; w:BASE; type:0.4; sel:-2,0.5; sel:0,0.5; ind:-1,-0.6; sel:1,0.5; w:PRIM
+DIM-TOLERANCED | @B; f1:DM; w:SP; psel:91,223; psel:75,298; type:0.05; psel:75,311; type:0.02; see:tol1; w:RTN; w:HZ; sel:-2,0.5; sel:2,0.5; ind:0,-0.8; w:RETURN
+DIM-LIMITS | @B; f1:DM; w:SP; psel:91,235; psel:75,298; type:0.05; psel:75,311; type:0.02; see:tol2; w:RTN; w:HZ; sel:-2,0.5; sel:2,0.5; ind:0,-0.8; w:RETURN
+DIM-LABEL | @B; f1:DM; w:SP; psel:91,211; psel:80,374; type:REF; see:tol3; w:RTN; w:HZ; sel:-2,0.5; sel:2,0.5; ind:0,-0.8; w:RETURN; w:SP; psel:80,374; type:{sp}; w:RTN
+DIM-SECOND-MM | @B; f1:DM; w:SP; psel:347,123; see:tol4; w:RTN; w:HZ; sel:-2,0.5; sel:2,0.5; ind:0,-0.8; w:RETURN; w:SP; psel:478,147; w:RTN
+DIM-ISO | f1:FL; w:UNITS; b:ISO; w:RTN; @I; w:HORIZ; sel:-2,0.5; sel:2,0.5; ind:0,-0.8; w:RTN
+DIM-ISO-NOARROW | f1:FL; w:UNITS; b:ISO; w:RTN; @I; w:SPEC; w:DIM-LN; w:NONE; see:is; @J
+DIM-ISO-DOT | f1:FL; w:UNITS; b:ISO; w:RTN; @I; w:SPEC; w:DIM-LN; w:DOT; @J
+DIM-ISO-DOTPLUS | f1:FL; w:UNITS; b:ISO; w:RTN; @I; w:SPEC; w:DIM-LN; w:DOT+; @J
+DIM-ISO-SLASH | f1:FL; w:UNITS; b:ISO; w:RTN; @I; w:SPEC; w:DIM-LN; w:SLASH+; @J
+DIM-ISO-45ARROW | f1:FL; w:UNITS; b:ISO; w:RTN; @I; w:SPEC; w:DIM-LN; w:45ARW; @J
+DIM-ISO-60ARROW | f1:FL; w:UNITS; b:ISO; w:RTN; @I; w:SPEC; w:DIM-LN; w:60ARW; @J
+DIM-HIDDEN | f1:FL; w:UNITS; b:STANDARD; w:RTN; @H; w:RETURN; w:N-S
