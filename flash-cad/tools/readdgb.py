@@ -65,15 +65,15 @@ def read(path):
         out["warning"] = "%d definition records, header says %d" % (len(defs), ndefs)
     out["groups"] = []
     for g in placed:
-        _, first, kind, _, x0, y0, x1, y1, x, y, turn = struct.unpack("<4H6hI", g[:24])
+        _, first, _, _, x0, y0, x1, y1, x, y, turn = struct.unpack("<4H6hI", g[:24])
         d = dict(definition(defs, first), box=(x0, y0, x1, y1), position=(x, y))
         d["angle"] = round((turn - 0x20000000) / 0x80000000 * 360, 2)
         if len(g) == 36 and "lines" in d:
             tag, base, high = struct.unpack("<HhH", g[24:30])
-            if kind == 3:
+            if tag == 0x0180:
                 d["view_point"] = {"height": base, "rotation": high}
-            elif tag != 0x5123:
-                d["block"] = {"height": high}
+            elif tag == 0x0580:
+                d["block"] = {"base": base, "height": high}
         out["groups"].append(d)
     return out
 

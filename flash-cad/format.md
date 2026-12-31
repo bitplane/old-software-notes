@@ -29,11 +29,11 @@ Coordinates are whole steps of the resolution, y upwards.
 |---|---|---|
 | 0 | u16 | font number * 256 for text, else 0 |
 | 2 | u16 | the definition record it starts at, counted from 0. A copy points at the same one as the original |
-| 4 | u16 | 0 plain, 1 with 3D or dimension data, 3 a view point |
+| 4 | u16 | 0 in the short form; in the long form 1, 3, 5 and so on, one number for each kind of block, the same for all its copies and for all parts of a dimension |
 | 8 | 4 int16 | xmin, ymin, xmax, ymax in the drawing |
 | 16 | 2 int16 | position |
 | 20 | u32 | rotation: 0x20000000 is none, 0x80000000 more is a full turn (seen: none and 180 degrees) |
-| 24 | 12 bytes | only in the long form. A 3D block has its height in steps at 28 (500 = 31.25 inches). A view point has its height at 26 and its rotation in degrees at 28. The parts of a dimension have `23 51` and spaces |
+| 24 | 12 bytes | only in the long form. A 3D block has `80 05`, then `int16` base and height in steps (500 = 31.25 inches). A view point has `80 01`, then its height and its vertical rotation in degrees. The parts of a dimension have `23 51` and spaces |
 
 ## Definitions
 
