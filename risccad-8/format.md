@@ -76,7 +76,7 @@ Flags: 0001 selected when saved. Text: 0100 italic, 0200 underlined, 0400 boxed,
 
 ### Built-in symbols (type 6)
 0 Dot, 1 Resistor 1, 2 Resistor 2, 3 Shunt, 4 Capacitor 1, 5 Capacitor 2, 6 Diode, 7 Zener, 8 LED, 9 Thyristor, 10 Transistor 1, 11 Transistor 2, 12 FET 1, 13 FET 2, 14 Coil 1, 15 Coil 2, 16 Terminal 1, 17 Terminal 2, 18 Chassis, 19 Earth, 20 N link, 21 Fuse, 22 Voltmeter, 23 Ammeter, 24 Op-amp, 25 Motor, 26 Crystal,
-27 Contact N/O, 28 Contact N/C, 29 Button N/O, 30 Button N/C, 31 Switch N/O, 32 Switch N/C, 33 Relay, 34 Lamp.
+50 Contact N/O, 51 Contact N/C, 52 Button N/O, 53 Button N/C, 54 Switch N/O, 55 Switch N/C, 56 Relay, 57 Lamp.
 Only the number is stored; the shape is in the program.
 
 ### Dimensions
