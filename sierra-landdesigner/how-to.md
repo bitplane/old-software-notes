@@ -4,7 +4,7 @@
 tabs or the bottom object toolbar, so nothing can be drawn (`../try.md`, `try/`). In Windows 98 everything shows.
 
 ## Start, drive, stop
-Work folder `$HOME/work/sierra-landdesigner` (in the box). The ready machine is `WORK/vm/disk.qcow2`, an overlay
+Work folder `~/work/sierra-landdesigner` (in the box). The ready machine is `WORK/vm/disk.qcow2`, an overlay
 on `oc-try-my-pattern-designer/vm/base.qcow2` with the program installed. Disc 1 is `WORK/disc/3DLCUSTCD1.ISO`;
 `WORK/xfer/` (read-only disk D:) holds `win98/` cabinet files and `mouse.reg`.
 
@@ -55,3 +55,8 @@ Save As in the program: type `A:\name` (the name box is already selected). Copy 
   `stop-vm.sh`: `qemu-img convert -O raw vm/disk.qcow2 c.raw; mcopy -i c.raw@@32256 ::name.3dl .`
 - Work folder: run the scripts with `LD_WORK=<real path of the work folder>`; the overlay records the base disk's real path.
 - On a busy machine allow 45-60 s for tab changes and dialogs; pointer moves can be lost (check points while drawing).
+- Ctrl+O does nothing on the Lot Wizard (the screen a new design starts on): click the Design tab first.
+- Save As over an existing name asks to replace it, with **No** as the default: send `y`.
+- Finer test drawings were scripted with `d2/make.py` and `d2/s*.py` in the work folder `oc-data-sierra-landdesigner`
+  (open a base file, check the title bar, do the step, save, copy off the floppy): about 100 s a drawing.
+- Accented text: put a cp1252 text file in `xfer/` before QEMU starts, copy it in Notepad from D:, paste.
