@@ -70,7 +70,7 @@ All distances from 0x50 on are from x,y.
   Both angles 0: a full circle or ellipse. Else an arc from angle 1 to angle 2, anticlockwise, or clockwise with bit 2
   (`arc-ccw` and `arc-cw` differ in this bit only). Do not take the value 2 for "circle".
 * **Text**: the byte at 0x61 is twice the number of characters and the text starts at 0x62 (MacRoman). With its lowest bit set
-  the text is in the **next record** instead: two bytes (the low four bits of the second are 8, a note), then the text; the length is still the byte at 0x61 / 2. Seen: 24 characters inside, 40 in the next record.
+  the text is in the **next record** instead: two bytes (the low five bits of the second are 8, a note), then the text; the length is still the byte at 0x61 / 2. Seen: 24 characters inside, 40 in the next record.
   The insertion point is the lower left corner. The fonts draw ? for äöüß, but the right letters are in the file.
 * **Linear dimension flags**, byte 0x79: bits 2-3 dimension line style, bits 4-5 line 0 normal, 1 broken for the number,
   2 arrows from outside, bits 6-7 kind of end mark. The number is a separate text record after the dimension and does not
