@@ -261,7 +261,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [RiscCAD (Acorn RISC OS, 2001)](risccad-8/) | no, layout known | yes | yes | a toy passenger coach | made, not uploaded |
 | [MiniCAD+ 1.0 (Macintosh, 1988)](minicad-mac-1/) | no, layout known | yes | yes | a mill water wheel | made, not uploaded |
 | [L'Architecte, ARCOS (Atari ST, 1987, in French)](architecte-atari/) | no, layout known | yes | yes | a voting booth | made, not uploaded |
-| [Micro CADAM Cornerstone 1.3C (DOS, 1993)](micro-cadam/) | no, layout known | yes | yes | not yet | not yet |
+| [Micro CADAM Cornerstone 1.3C (DOS, 1993)](micro-cadam/) | no, layout known | yes | yes | a gingerbread man | made, not uploaded |
 
 ## What is in a folder
 
