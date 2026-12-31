@@ -12,3 +12,9 @@ Keys go through the monitor's `keybuf` (none lost): `\x0d` RETURN, `\x11` down, 
 Pictures: monitor `screenshot "file" 2`. Menu item k (1-6) = k times `\x11`, then `\x0d`.
 `gen.py NAME...` writes a script that types bodies from `bodies.py` and saves them; `pics.py` reopens and draws them.
 Keep a box command under 180 s or it is moved to the background.
+
+## One-run driver (used for `testdata/fine/`)
+`tools/fine_go.sh make|open NAME...` (inside the box, `WORKSHOP` set) starts Xvfb and `xplus4`, types or loads the
+drawings of `tools/fine_bodies.py` through `tools/fine_drive.py`, then quits. The driver runs in the sandbox, talks to
+the VICE monitor and reads the text screen at $0C00 to know where the program is. Put the `fine_*` files and
+`read_cadc4.py` in the work folder's `scripts/`. About 12 s a drawing.

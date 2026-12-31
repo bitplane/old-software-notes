@@ -4,7 +4,9 @@
     python3 -I read_cadc4.py FILE.seq|DISK.d64 ...
 
 The file is text, one number per CR-terminated line: N, then N times x, y, z, then M, then M edge entries.
-An edge entry is a point number (from 1); 0 ends a polyline. With M = 0 the program still writes one entry."""
+An edge entry is a point number (from 1); 0 ends a polyline. BASIC runs a FOR loop once even for 1 TO 0, so
+with N = 0 one stray point (x, y, z) follows the count, and with M = 0 one stray entry: both are skipped here.
+The program checks no entry: a number may be beyond N, or not whole (BASIC drops the fraction when it draws)."""
 import sys
 
 
@@ -25,17 +27,19 @@ def parse(data):
 
     n = int(take(1)[0])
     points = [tuple(take(3)) for _ in range(n)]
+    if n == 0:
+        take(3)  # the stray point
     m = int(take(1)[0])
-    edges = [int(v) for v in take(m)]
-    if m == 0 and pos < len(values):
-        take(1)  # BASIC runs a FOR loop once even for 1 TO 0, so one stray entry is written
+    edges = [int(v) if v == int(v) else v for v in take(m)]
+    if m == 0:
+        take(1)  # the stray entry
     if pos != len(values):
         raise ValueError(f'{len(values) - pos} numbers left over')
     # the program draws from entry j to entry j+1 when neither is 0
     polylines, run = [], []
     for e in edges + [0]:
         if e:
-            run.append(e)
+            run.append(int(e))
         else:
             if run:
                 polylines.append(run)
