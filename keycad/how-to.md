@@ -3,7 +3,7 @@
 Scripts in `tools/`. The image is one floppy (`original/KeyCAD35.img`): installing = unzipping KEYCAD.ZIP.
 
 ## Start
-    export WS=<workshop folder>   W=$HOME/tmp/oc-try-keycad
+    export WS=<workshop folder>   W=~/work/keycad
     $WS/programs/keycad/new/notes/tools/start.sh 2736     # Xvfb :2736 + DOSBox-X, PIDs in $W/pids
     N=2736; . $WS/programs/keycad/new/notes/tools/drive.sh
     type_ keycad; key Return
@@ -41,3 +41,10 @@ check with `ps -p` that both are gone.
   P 578,128; GRID 566,158; SNAP 613,158; ISO 566,198; ORTHO 613,198; ATCH 566,238; UNDO 613,238;
   PERP 566,278; DIR 613,278.
 - In a shell loop do not use `k` as the variable: `key` and `esc` overwrite it.
+
+## Making and checking many drawings
+- After File > Load the coordinate box at bottom right shows `[NAME ]` until the pointer moves a point in:
+  a script can OCR it (crop 90x12+552+434 of the 640x480 screen) to check that the right file is open.
+- Under load the program needs 30 s or more to start: wait for the screen to stop being black.
+- Layer, fill, style, text and symbol-scale settings stay after File > New; some are saved in the next file.
+- Array, Scale, Rotate and Mirror dialogs, window select: click W (554,128), pointer back in the drawing.
