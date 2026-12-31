@@ -4,7 +4,7 @@ Scripts are in `tools/` here (copies of `../try/`, without home paths; `prepare.
 
     tools/box bash programs/master-cad/new/notes/tools/prepare.sh     # once, empty work folder: builds st/ (drive C) from the zip
     # then, from a script run with tools/box:
-    cd $HOME/work/master-cad; bash scripts/start.sh             # Hatari 2.6.1, EmuTOS 1.3, ST 4 MB mono; wait 45 s
+    cd ~/work/master-cad; bash scripts/start.sh             # Hatari 2.6.1, EmuTOS 1.3, ST 4 MB mono; wait 45 s
     bash scripts/start.sh OUTPUT.PRG   # the print program;   start.sh desktop   # plain GEM desktop
     bash scripts/restart.sh ; bash scripts/stop.sh                    # stop.sh stops only our Hatari and Xvfb
 
@@ -20,3 +20,13 @@ Helpers (`. scripts/lib.sh`): `c X Y` click, `p X Y` point, `r` right click, `s 
 - Waits: a redraw or save can take several seconds; `drive.py` now waits up to 6 s for the pointer position, and clicks during a redraw are lost.
 - OUTPUT.PRG: hold the button 1.2 s on the icon picture (`xdotool mousedown 1 sleep 1.2 mouseup 1`), not on its caption.
 - Plot output: `plotter.out` in the work folder (serial port). Printer: `printer.out`.
+
+## For scripted test drawings (31 Dec)
+- Typed points: Control-click, click the field (X, Y at about 155,376 / 155,393; DX, DY at 262), Esc, type, OK (350,394).
+  A minus sign needs the keypad key (`KP_Subtract`); `-` arrives as `/`.
+- The name box, the `TEXT:` box and number fields keep their last content: send Escape before typing.
+- Save as over a file asks `Replace existing contents` (OK at 273,234). New (CONTINUE 278,259) and Open on a drawing
+  with something in it warn first; do New before Open. Delete's CONTINUE is at 247,273.
+- A save is finished when the file is `8 + 12*npoints + 20*nelements` bytes long; a big one takes many seconds, and
+  `hatari-option --fast-forward true` through the FIFO shortens the wait.
+- Mode > Planes box toggles CUT / HI-CONTAIN / LOW-CONTAIN; File > New switches back to CUT only, so set them after New.

@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
-# Run inside the box:  tools/box bash $HOME/work/master-cad/scripts/start.sh [PROGRAM|desktop]
+# Run inside the box:  tools/box bash ~/work/master-cad/scripts/start.sh [PROGRAM|desktop]
 # Master CAD on Hatari, EmuTOS 1.3, mono 640x400, work/st as drive C. Display 124.
 set -eu
-W=$HOME/work/master-cad
+W=~/work/master-cad
 ws=${OLDCAD_WS:-$(cat $W/ws.path)}   # the workshop; prepare.sh writes it
 rom=$ws/shared/emutos/original/emutos/x/emutos-1024k-1.3/etos1024k.img
 prog=${1:-DESIGN.PRG}
