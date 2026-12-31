@@ -11,7 +11,7 @@ Type `CAD+`, creator `CADP`. Data fork = the drawing; resource fork 5310 bytes i
 | offset | meaning |
 |---|---|
 | 60 | 4×i16 page rectangle top, left, bottom, right in points, Y down (-360, -288, 360, 288 = one page 8" wide, 10" high; 0, 0, 1440, 1728 for `DrwSize(2,3)`) |
-| 148 | snap switches, a byte each; `Snap(FALSE,FALSE,FALSE)` clears 151 and 152 (the third isn't found) |
+| 148 | Gray Other Layers; after it the snap switches, a byte each; `Snap(FALSE,FALSE,FALSE)` clears 151 and 152 (the third isn't found) |
 | 292, 294 | u16 pages across, pages down |
 | 454 | i32 steps per unit: 4096 in feet and inches, 10000 in the others |
 | 460 | real, units per inch: 1, 25.4 (mm), 2.54 (cm), 0.0254 (m) |
@@ -47,7 +47,7 @@ The system colours: index 0 to 214 = 6×6×6 cube from white down, 255 - 51·(i/
 
 | type | what | after that |
 |---|---|---|
-| 2 | line | u8 at 43: arrowheads 1 start, 2 end, 3 both; 4, 5, 6 the same with the other head |
+| 2 | line | u8 at 42: size of the ends in points; u8 at 43: which ends (1 start, 2 end, 3 both) + 4 x the kind (two arrows, bullet, slash, cross) |
 | 3, 4 | rectangle, oval | |
 | 5, 8 | polygon, freehand | u16 at 42: 1 closed, 0x80 Bezier, 0xC0 cubic spline; u16 at 44 = points; from 46 (y,x) i32. A turned rectangle becomes a closed polygon; Clip Surface and Add Surface make polygons |
 | 6 | arc | u16 start at 44, u16 sweep at 46, whole degrees **clockwise from 12 o'clock**. In the export's sense: start = 90 - start - sweep. Box = the whole oval |
