@@ -94,3 +94,23 @@ After the embedded font table is a 32-bit record count. It counts ordinary objec
 Run `python3 -I notes/tools/read_dc.py testdata/GROUP.DC` from the DeltaCad results folder. For a single-symbol library such as `testdata/LINEBOX.SYM`, it emits the drawing directly as before. For a multi-symbol library it emits a `symbols` array with section, name and drawing for each entry. The reader reports an error if a drawing includes an unsupported entity. It reads native DC and SYM.
 
 The native reader was derived from these 2.4 files. Some bundled drawings use further header and entity variants. Other DeltaCad releases need separate checks.
+
+## Fine drawings (testdata/fine): corrections and additions
+
+These replace the older statements above where they differ. The reader has them all.
+
+**Header.** Offset 5: double drawing scale. 13, 17: int32 initial view X, Y; 21: double view scale (0 = fit all). 29: seventeen doubles: line thickness thin, normal, thick (thin is negative when Actual Thickness is chosen), then dash and gap for phantom, centre, hidden, cutting and stitch, break gap, break width, variable length min and max. 165: int32 arrow length. 173: double arrow length to width ratio. 181: five int32: extension line gap, extra extension, text gap, horizontal leader, short arrow. 201: int32 scale with view scale. 205: current layer ID. 209: layer visibility, one bit per layer (seen with up to three layers). Lengths are x 10,000 where int32.
+
+**Fonts.** 64-byte records: int32 weight at +16 (400 book, 700 bold), name at +32. A text or dimension picks one by a 0-based index at extension +4.
+
+**Line subtype.** Bits 0-1: 0 horizontal, 1 vertical, 2 rising, 3 falling. Bits 2-4: minor/major slope in eighths (capped at 7); bit 5: steeper than 45 degrees. Bit 7 (0x80): arrowhead on the left (or bottom) end; bit 6 (0x40): on the right (or top) end. A line does not keep the pick order otherwise.
+
+**Arcs** (kind 9 and elliptical, kind 11). Geometry is always counterclockwise from stored start to stored end. Subtype 1: entered that way. 2: entered clockwise, so the first pick is the stored end. 0: made by Create Radius.
+
+**Text extension** (44 bytes): +0 length, +4 font index, +8 width (wrap width for Multi Line), +12 line count, +16 insertion, +24 extra character spacing, +28 extra line spacing, +32 angle in tenths of a degree, +36 size in points x 1000, +40 flags (0x10 left, 0x30 centre, 0x50 right, 0x70 full, 0x80 multiline; low bits change with the insertion anchor: top right gave 0x04, middle centre 0x0a). Typed line breaks are LF; the program's own wraps are NUL.
+
+**Dimensions.** Subtype 1 is used by the 3'-2 3/8" format (label holds \\FR(3/8) codes). Weight byte 2 goes with Parallel to Dimension.
+
+**Records.** Erased objects are not kept. Z-order changes move records. A point's pattern byte is not meaningful.
+
+**DXF in 2.4.** Import overflows above about 21,474.8 units.
