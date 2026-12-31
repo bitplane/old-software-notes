@@ -6,7 +6,7 @@ Fields are separated by commas; an empty field is 0. Colours are `r/g/b` in 0..1
 
 ## OBJECT
     |OBJ Line|
-    ,,,,,//,//,,,8704,1,;          attributes: field 6 output colour, 7 screen colour, 8 width mm, 10 (8704) unknown, 11 layer, 12 class
+    ,,,,,//,//,,,8704,1,;          attributes: field 6 fill colour, 7 line colour, 8 width mm, 10 (8704) unknown, 11 layer, 12 class
     ,1,3,1,-84.52,-49.26;          point: ,kind,3,1,x,y   (mm, from the middle of an A4 upright sheet: add 105 and 148.5)
     ,999,,;                        end of points
     |END|
@@ -23,6 +23,6 @@ Dimension (15-dimension.t4g) is not decoded.
 - WMF export: the optional "placeable header" adds 22 bytes.
 
 ## Layers and blocks (finish stage)
-- LAYER section: first line `14,,4;` (number of layers, ?, current layer), then per layer `"name",number,` and two attribute lines (screen, output). Sub-layers are written `Dokumentation\\Texte`.
+- LAYER section: first line `14,,4;` (number of layers, ?, current layer), then per layer `"name",number,` and two attribute lines. Sub-layers are written `Dokumentation\\Texte`.
 - A block instance in OBJECT is `|INS|`: attribute line (`,1,64,...,5,"*",`), `"name",`, `a,b,` , `c,d,` (2x2 matrix, x' = a*x + b*y, y' = c*x + d*y), then `x,y;` of the insertion point, `,999,,;`. There is no |END| per instance. A 90 degree anticlockwise turn is stored as `0,1,` / `-1,0` (so rows may be the transposed form; with a symmetric block check direction with another rotation).
 - Block definitions are in a section `=BLOCK=;` written AFTER `=EXIT=;`: `|BLK|`, a header line with the name, a bounding-box line (1e+300 when unset), then ordinary |OBJ ...| records with coordinates relative to the insertion point.
