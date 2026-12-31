@@ -112,6 +112,13 @@ Changing the drawing's scale afterwards halves or doubles the page boxes but lea
 Type PICT, creator MDFT: a 512-byte header, which MacDraft does not clear, then a version 1 QuickDraw picture, 72 to the inch, with the
 drawing area's place on the screen as its zero: 35 to the right, the page's top edge at 0. Polygons and turned shapes become regions.
 
+## When writing a file
+
+MacDraft hangs unless both of these are right:
+
+- The file ends with a 32-bit length of 120 and then that many bytes.
+- A dimension's line has 1 in the word at 28.
+
 ## Not known
 
 The rest of the start; the curve that Smooth draws, exactly; the zero words before the changed fills; where text at 48 to 50 has a 2.
