@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Reader for Design Your Own Home: Landscape drawings (ProDOS type $C5, aux $C006).
-usage: land.py [-v] FILE...   prints palette, page size, the object number and age of plants and yard items,
-and the QuickDraw II picture opcodes. -v adds pen, pattern and clip opcodes. Opcode table taken from the
+usage: land.py [-v] FILE...   prints palette, page size, header fields and every object record.
+-v adds the QuickDraw II picture opcodes of the stored picture. Opcode table taken from the
 sister program's reader (dyoh.py); short lines are stored dv,dh. See format.md for what is not understood."""
 import sys, struct, re
 NAMES_OBJ = 'Window|Picture Window|Door|Porch|Fence section|Storage Shed|Fountain|Apple|European Beech|Birch|Flowering Crabapple|Pink Dogwood|Summer Stars Dogwood|Ginkgo, Autumn Gold|Hawthorn|American Holly|Honey Locust|Japanese Maple|Red Maple|Pin Oak|Eastern Red Bud|Weeping Willow|Ash, male|Catalpa|Atlas Cedar|White Fir|Hemlock|American Linden|Magnolia|Date Palm|Austrian Pine|Plane|Norway Spruce|Sweet Gum|Tulip Tree|English Walnut|Arrowwood|Barberry|Cotoneaster|Forsythia|Honeysuckle|Common Juniper|Rose Of Sharon|Spirea|American Yew|Arborvitae, Oriental|Sawara Cypress|Japanese Holly|Common Lilac|Crape Myrtle|Rhododendron|Pussy Willow|Yew, Irish'.split('|')
@@ -45,11 +45,56 @@ def opcodes(d, p, end):
             yield start, 'end (next record)', d[start:start+16].hex(); return
         yield start, NAMES.get(op, 'ClipRgn' if op == 1 else '$%04X' % op), arg
 
-def items(d):
-    for m in re.finditer(rb'\x80\x03\x40.\x00{13}', d, re.S):
-        p = m.start() + 17
-        code, zero, age = struct.unpack('<3H', d[p:p+6])
-        if code and not zero and code < 200: yield p, code, age
+HEAD = re.compile(rb'(?=(..[\x00-\x1f\xe0\xe1]\x00)(..[\x00-\x1f\xe0\xe1]\x00)([\x01-\x20]\x00)(..\xe0\x00))', re.S)
+TYPES = {1: 'line', 2: 'double line', 3: 'rectangle', 4: 'rounded rectangle', 5: 'oval', 6: 'arc', 7: 'polygon', 11: 'text'}
+VIEWS = {0: 'plan', 1: 'back', 2: 'front', 3: 'right end', 4: 'left end', 5: 'finishing tools'}
+
+def records(d):
+    """object records, front-most first: next(4) prev(4) type(2) handle(4) 0(4) v1 h1 v2 h2, fill(32), pen(32), fields"""
+    last = -100
+    for m in HEAD.finditer(d):
+        p = m.start()
+        if p < 0x150 or p < last + 40 or p + 26 > len(d): continue
+        box = struct.unpack('<4h', d[p+18:p+26])
+        if any(v < -700 or v > 1500 for v in box): continue
+        last = p
+        r = d[p:p+196]
+        o = {'at': p, 'type': struct.unpack('<H', r[8:10])[0], 'box': box, 'fill': r[26:58], 'pen': r[58:90]}
+        if len(r) >= 140:
+            o['pw'], o['ph'] = struct.unpack('<HH', r[94:98])
+            o['group'] = struct.unpack('<H', r[98:100])[0]
+            o['start'], o['sweep'] = struct.unpack('<hh', r[102:106])
+            o['filled'], o['lock'] = r[106], r[108]
+            if r[116] == 0x80 and r[118] == 0x40:
+                o['item'], o['age'] = struct.unpack('<H', r[133:135])[0], struct.unpack('<H', r[137:139])[0]
+        if o['type'] == 11 and p + 146 < len(d):
+            o['font'] = struct.unpack('<H', d[p+141:p+143])[0]
+            o['style'], o['size'] = d[p+143], d[p+144]
+            o['text'] = d[p+146:p+146+d[p+145]].decode('mac_roman')
+        yield o
+
+def is_wall(o): return o['type'] == 1 and o['fill'] == b'\xff' * 32
+
+def item_name(n):
+    if n // 2 >= len(NAMES_OBJ): return '?'
+    return NAMES_OBJ[n//2] + (', side view' if n % 2 else '')
+
+def describe(o):
+    s = '%-17s v1,h1,v2,h2 = %s' % (TYPES.get(o['type'], 'type %d' % o['type']), o['box'])
+    if is_wall(o): return 'house wall        v1,h1,v2,h2 = %s' % (o['box'],)
+    if o.get('item', 0xFFFF) < 2 * len(NAMES_OBJ) and o['type'] in (1, 3, 5, 7) and o.get('age', 0) <= 200 and (o['item'] or o.get('age')):
+        s += '  item %d %s, age %d' % (o['item'], item_name(o['item']), o['age'])
+    s += '  fill %s  pen %s %dx%d' % (pat(o['fill']), pat(o['pen']), o.get('pw', 0), o.get('ph', 0))
+    if o.get('filled'): s += '  filled'
+    if o.get('lock'): s += '  locked'
+    if o.get('group'): s += '  group %d' % o['group']
+    if o['type'] == 6: s += '  start %d sweep %d' % (o['start'], o['sweep'])
+    if 'text' in o: s += '  font $%04X style %d size %d %r' % (o['font'], o['style'], o['size'], o['text'])
+    return s
+
+def header(d):
+    w = lambda a: struct.unpack('<H', d[a:a+2])[0]
+    return {'scale': '1/16' if w(8) else '1/32', 'view': w(0xA8), 'height_in': w(0xAA), 'slope': w(0x13C), 'right_high': w(0x13E)}
 
 def main():
     verbose = '-v' in sys.argv
@@ -58,11 +103,12 @@ def main():
         print('==', path.split('/')[-1], len(d), 'bytes')
         print('  palette $0RGB:', ' '.join('%03X' % struct.unpack('<H', d[i:i+2])[0] for i in range(0x1E, 0x3E, 2)))
         h, w = struct.unpack('<HH', d[0x4A:0x4E]); print('  page %d x %d pixels (width x height)' % (w, h))
-        for p, code, age in items(d):
-            n = NAMES_OBJ[code//2] + ('' if code % 2 == 0 else ', side view') if code//2 < len(NAMES_OBJ) else '?'
-            print('  item at $%03X: number %d (%s) age %d' % (p, code, n, age))
+        hd = header(d)
+        print('  scale %s" = 1\'  view %s  house height %d in  slope %d deg%s' % (hd['scale'], VIEWS.get(hd['view'], hd['view']), hd['height_in'], hd['slope'], ', right side high' if hd['right_high'] else ''))
+        for o in records(d):
+            print('  $%03X %s' % (o['at'], describe(o)))
         at = 0
-        while True:
+        while verbose:
             at = d.find(MARK, at)
             if at < 0: break
             print('  picture at $%03X' % at)

@@ -1,6 +1,6 @@
 # usage: start.sh [FLOP4] ; boots GS/OS (run/boot.2mg) with the second drive, opens the program. Leaves MAME paused.
-W=$HOME/work/dyoh-land; export W
-S=~/oldcad-data/tools/sandbox
+W=~/work/dyoh-land; export W
+S=${SHOP:?set SHOP to the workshop folder}/tools/sandbox
 bash $W/scripts/stop.sh
 if [ ! -S /tmp/.X11-unix/X256 ]; then
   setsid Xvfb :256 -screen 0 1024x768x24 -nolisten tcp >$W/cfg/xvfb.log 2>&1 &
