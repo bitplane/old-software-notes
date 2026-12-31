@@ -1,0 +1,31 @@
+01|That there is our kitchen clock, the way it's going to be. I hope.
+02|This is Animasia three D, for the Apple two G S, from nineteen ninety eight. It draws things in the round, and then it moves them.
+03|Our clock lost its bob. I mean to turn a new one out of maple, good and fat. Question is, will a fat one swing without knocking the sides of the case?
+04|New world. Black, with a floor laid in it. I take the polygon tool.
+05|Now I draw half a pendulum. Out for the rod, straight down, swell out for the bob, and back to the middle. Return closes it.
+06|Then I hold Option and pick the top corner, and with Shift the bottom one. Those two are the axle.
+07|Now the lathe. One click, and it spins that half shape clean around. Rod and bob, all in one piece.
+08|I'll have it yellow, about like maple.
+09|It needs something to hang from. A little box for a pinn, and Extrude gives it some thickness. Green.
+10|Next the case. It's two hundred and twenty across on the inside, in the program's own measure. I trace it corner by corner, same as the bob.
+11|Extrude that too, and paint it red.
+12|Here's the handy part. The link tool. I pull a line from the pendulum up to the pinn, and now the pendulum belongs to the pinn. Whatever the pinn does, it does.
+13|So I pick the pinn, take the turning tool, hold Control, and drag. Twenty degrees over to the left. That's more than it ever swings.
+14|Now I set the program's clock ahead to one second, and swing the pin clean across, twenty degrees to the right.
+15|Two seconds, and back to the left, where it started.
+16|Those are key moments. You tell it where a thing is at a certain time, and it works out all the places in between.
+17|The time line shows them. Three marks on the pinn, and the pendulum just goes along. While I'm here, I'll ask for ten pictures a second.
+18|Display as solids, and it fills in with color and light.
+19|Now, animate to disk. Solid pictures. Twenty one of them, for two seconds of swinging.
+20|It goes on my own floppy.
+21|Then it draws every picture, one at a time. This machine takes a good long while over it, and I've cut most of that out.
+22|Done. Sixty K on the floppy. Play.
+23|There she goes. Watch each end of the swing. Out she comes, over the red of the inside wall, and stops short of the front edge. Both sides the same. Not much to spare, but she don't knock.
+24|A real one slows down at the ends, and this one goes steady. For room, that's all the same.
+25|Now I save the drawing itself, and call it Clock.
+26|Then I quit. If it ain't there when I come back, it wasn't saved.
+27|Start the program up again.
+28|Open, my floppy, Clock. There's the case, the pinn and the pendulum, right where I left them.
+29|The moving picture is a file of its own. Open that, press Play, and it swings.
+30|Fat bob it is. I'll cut the maple in the morning.
+31|Now I shut that, and have a proper look.
