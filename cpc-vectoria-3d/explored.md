@@ -15,3 +15,7 @@
 - [t] affic: G.ecr, scene (rows nouve place effac objet impri, box; place put a copy at the pointer). [o] 4vues, nouve, effac, objet.
 - [t] impri: asks (o/n), answered n. [o] <- -> in the main menu.
 - [t] disk: charg, sauve (no confirmation), quit (o/n, returns to A>).
+## Added while filming (29 Dec)
+- [t] revol all the way round: 12 steps, 360 degrees (72 presses). obser: verti 45 to 65 (60 and 75 also tried), paral undoes persp. affic: 4vues brings the four views back.
+- [t] zoom twice by 1.2, then G.ecr. In `scene`, `place` moved the one object; lines drawn over each other cancel out there, so a narrow stem loses its lines.
+- [t] Several shapes (revol, ellip, recta + eleva) in one object: saved and loaded again as BIRDBATH, 111 points, 174 edges.

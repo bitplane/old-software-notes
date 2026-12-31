@@ -1,6 +1,6 @@
 # Running and driving Vectoria 3D here
 
-- Emulator: Caprice32 kit as in ~/tmp/sonnet-batch/cpc.md, CPC 6128. Work folder ~/work/cpc-vectoria-3d, display 100.
+- Emulator: Caprice32 kit as in the workshop CPC notes, CPC 6128. Work folder ~/work/cpc-vectoria-3d, display 100.
 - The program is a CP/M .COM on a data-format disk, so it needs a CP/M Plus system disk (cpm.dsk here). That disk is not among the
   originals: it was copied from ~/work/cpc-dr-draw/w2/dl/CP-M_Plus.dsk, fetched by the DR Draw job.
 - b.dsk = copy of the original DSK (unmodified image, protection track included). It passes the program's disk check in drive A, also after
@@ -16,3 +16,9 @@
 - Quicker than vec.py: notes/tools/drv.py "KEY KEY*N s:name w:sec t:text" (menu rows are digit keys, i/k jump to views). Run it from
   d.sh: `cd work; DISPLAY=:100 timeout 560 python3 drv.py "$1"`; shots go to sh/. Keep a script under 175 s: keys left half typed after a
   timeout upset the next run. Waits of 5 s after a menu, 15 s after a load, 25 s after a save, on a very busy machine.
+
+## Faster and repeatable: the step-list emulator (31 Dec)
+`new/film/tools/caprice32-film.patch` gives a Caprice32 that plays a list of keys with no window and no speed limit (a drawing takes 3-5 s
+and every run gives the same result). `tools/make_set/` drives it: `vg.py` (commands), `set.py` (the drawings), `draw.py`, `run.sh`,
+`batch.sh`, `reopen.sh`, `print.sh`. Menus need about 3 emulated seconds before the next key, a big revolve 90; after `->`, wait 2.5 s
+before Return or the Return is lost. Copying an object needs `fin` twice afterwards, choosing one (nuobj) three times.

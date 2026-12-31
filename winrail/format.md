@@ -93,3 +93,38 @@ The Windows FILE: driver route emits PostScript when the default printer is the 
 - **Terrain axes can be shared independently of point identities.** The survey's surface and measured-point entries cover general meshes and points. These files carry a rectangular lattice with nonuniform axes, colour and elevation per intersection, plus a cell flag. The two test edits show that a point can introduce a whole column. Preserve both axis arrays, matrix values and the unresolved flags. A triangulated surface can show the result but does not preserve its editing grid.
 - **Article quantities can be reported in packs and compared with independent stock.** The survey's parts/price points 86 and 87 cover item costing. Here a single article can have packaging quantity, price per pack and a separate owned quantity keyed by article code. Retain those quantities and currency rather than storing one unqualified price and count.
 - The paired 2D/3D parts are another use of point 64. Part geometry, terrain, purchasing data and printer state can all survive in the editable plan or its companion files even when a graphical export contains only strokes and labels.
+
+## Object records in detail (from the pairs in `testdata/fine/`)
+
+`O` is the offset of an object's tag. All the object tags below use record version `0x0a14` and share this layout. `read_ral.py` reads the fields and agrees with the typed values in all files of the set.
+
+| Offset | Field | Shown by |
+| --- | --- | --- |
+| O+6, O+8 | u16 version, u32 object ID (from 2; the next new object after a deletion got 3 again) | two-deleted-then-new |
+| O+12 | u32 line width in mm | line / line-w5 (0 / 5) |
+| O+16 | u32 layer | line / line-layer1 |
+| O+20, O+30 | x, y origin, x87 extended, y upwards | line-moved, line-negative, line-far |
+| O+48 | u32 number of primitive records, which follow | poly-closed has 4 |
+| after the primitives | x87 price (0 for lines and text) | track-price: 202.5 to 9.9 |
+| then | two label records `0x271e`: description and article number. For wiring the second is the colour name | line / line-colorname |
+| then | x87 rotation angle in radians, counterclockwise. 4 bytes. u32 COLORREF of the element | line-rot30, line-rot0.1, line-red |
+| later | third label record `0x271e` (height text). The x87 height in mm is the 10 bytes before it. The byte 19 before it is 1 normally and 0 when **Fixiert** | line-height50, line-fixed, track-fixed |
+
+The polyline's primitive endpoints are relative to the origin and are rewritten when the object is rotated: line-rot30 holds both the angle and the turned coordinates.
+
+Type-specific fields:
+
+| Tag | Object | Fields |
+| --- | --- | --- |
+| `0x2725` | line or wiring | last u32 of the record is the solder pad. **Lötaugen-Durchmesser** 10 is stored as 20, and DXF draws a circle of radius 20 (one sample). |
+| `0x271f` | text field | the record ends with a 60-byte Windows `LOGFONTA` (height in 0.1 mm as a negative number, escapement and orientation in 0.1 degree clockwise on screen, weight, italic, face name), u32 COLORREF of the text, u32 length and the text in cp1252, lines separated by CR LF |
+| `0x272f` | dimension | last byte: **Text um 180° gedreht** |
+| `0x2717` | stock track, track display | in track-straight (absolute offsets): `0x9d7` byte **Füllen**, `0xaf0` byte **Böschung drucken**, `0xaf1` COLORREF of the fill, `0xaf6` byte **Schwellen** |
+| `0x272e` | flex track, straight, from **Spezial → Flexgleis formen** | primitive `0x2719`. Length appears as x87. Not decoded further |
+| `0x272a` | flex track, curved, same command | primitive `0x271a`; the radius appears twice as x87 at primitive +28 and +38. Angle not located |
+| `0x2730` | ramp (**Rampe/Sockel**) | the faces are `0x2713` segments. Not decoded further |
+| `0x272c` | inserted bitmap | holds a Windows DIB (`BITMAPINFOHEADER`). Not decoded further |
+
+**Spiegeln** adds a mirrored copy as a second object; the original stays. Grouping two objects makes each record 4 bytes longer (two-grouped). **Nach vorne stellen** changes the order of the records, not the IDs (two-front). Layer names are in the 256-string table (line-layer1-named has `Scenery` as layer 1). In the area record the two u32 after the end offset stayed 3 and 4 whatever was drawn, added or deleted, so the second is not the next ID.
+
+Still open: the flex track and easement (`0x2729`) control data, the helix as a whole (it saves as eight `0x2717` pieces), the terrain cell flag, `0x2719` and `0x271b`.

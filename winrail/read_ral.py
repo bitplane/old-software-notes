@@ -12,6 +12,12 @@ LAYER_TABLE = 0x193
 OBJECT_NAMES = {
     0x2716: "structure",
     0x2717: "stock track",
+    0x271F: "text field",
+    0x272F: "dimension",
+    0x272A: "flex arc",
+    0x272C: "graphic",
+    0x272E: "flex straight",
+    0x2730: "ramp",
     0x2725: "line or wiring",
     0x2729: "flex track",
 }
@@ -41,6 +47,61 @@ class Layout:
             raise ValueError(f"nonfinite extended value at {offset:#x}")
         value = math.ldexp(mantissa, max(1, exponent) - 16383 - 63)
         return -value if exponent_sign & 0x8000 else value
+
+    def style(self, cursor, end):
+        """Common fields after the primitives: price, two labels, angle, colour."""
+        out = {"price": self.extended(cursor)}
+        cursor += 10
+        labels = []
+        for _ in range(2):
+            kind, after = self.record(cursor, end)
+            if kind != 0x271E:
+                return out, cursor
+            labels.append(self.label(cursor, after))
+            cursor = after
+        out["angle_rad"] = self.extended(cursor)
+        out["colorref"] = f"0x{struct.unpack_from('<I', self.data, cursor + 14)[0]:08x}"
+        out["labels"] = labels
+        # third label (height): the height precedes it, the movable flag 9 bytes before that
+        at = cursor + 18
+        while True:
+            at = self.data.find(b"\x1e\x27", at, end)
+            if at < 0:
+                break
+            after, = struct.unpack_from("<I", self.data, at + 2)
+            if at + 6 < after <= end:
+                out["height_mm"] = self.extended(at - 10)
+                out["fixed"] = self.data[at - 19] == 0
+                break
+            at += 2
+        return out, cursor + 18
+
+    def label(self, offset, end):
+        """Text of a label record (colour name, article number), or None."""
+        length, = struct.unpack_from("<I", self.data, offset + 8)
+        if 0 < length <= end - offset - 12:
+            text = self.data[offset + 12:offset + 12 + length]
+            if all(b >= 32 for b in text):
+                return text.decode("cp1252", errors="replace")
+        return None
+
+    def text(self, start, end):
+        """A text field ends with a Windows LOGFONTA, a COLORREF and the string."""
+        for at in range(end - 4, start + 64, -1):
+            length, = struct.unpack_from("<I", self.data, at)
+            if at + 4 + length == end:
+                font = at - 64
+                height, _, escapement, _, weight = struct.unpack_from("<5i", self.data, font)
+                if not (50 <= -height <= 5000 and 0 <= weight <= 900):
+                    continue
+                face = self.data[font + 28:font + 60].split(b"\0")[0].decode("cp1252", "replace")
+                return {
+                    "text": self.data[at + 4:end].decode("cp1252", errors="replace"),
+                    "font": face, "font_height_0.1mm": -height, "angle_deg_cw": escapement / 10,
+                    "weight": weight, "italic": bool(self.data[font + 20]),
+                    "text_colorref": f"0x{struct.unpack_from('<I', self.data, at - 4)[0]:08x}",
+                }
+        return {}
 
     def connectors(self, start, end):
         # The tested version-8 connector run is immediately before a 35-byte
@@ -75,6 +136,7 @@ class Layout:
         if version != 0x0A14:
             return values, end
         values["origin_xy_mm"] = [self.extended(offset + field) for field in (20, 30)]
+        values["line_width_mm"], values["layer"] = struct.unpack_from("<II", self.data, offset + 12)
 
         primitive_count, = struct.unpack_from("<I", self.data, offset + 48)
         cursor = offset + 52
@@ -92,6 +154,14 @@ class Layout:
             primitives.append(primitive)
             cursor = next_offset
         values["primitives"] = primitives
+        fields, cursor = self.style(cursor, end)
+        values.update(fields)
+        if kind == 0x2725:
+            values["pad_stored"], = struct.unpack_from("<I", self.data, end - 4)
+        if kind == 0x271F:
+            values.update(self.text(cursor, end))
+        if kind == 0x272F:
+            values["text_flipped"] = bool(self.data[end - 1])
         if kind == 0x2717:
             values["endpoints"] = self.connectors(cursor, end)
         return values, end

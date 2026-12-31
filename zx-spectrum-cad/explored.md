@@ -18,5 +18,6 @@ Evidence: memory dumps and screenshots in the work folder (`shots/`).
 - [x] x, c move vanishing point; [ ] Shift+x/c (Shift+x changed the value +5), Shift+v redraw
 - [x] b, n, m; [x] Shift+n
 - [x] Shift+z menu, s, l, c; tape save and load
-- [ ] Microdrive (needs Interface 1 ROM)
+- [x] Microdrive (Interface 1 ROM in Fuse): FORMAT, save 4 drawings, load them back; ERASE ? answered n; menu stays after a save
+- [x] (data job) name cut to 10, empty name CAD-FILE, z centre, view not saved, redraw keeps one line
 - [ ] 9 COPY; Shift+9, Shift+t (Shift+t tried once, no note seen)
