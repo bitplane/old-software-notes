@@ -1,6 +1,6 @@
 # DeedPlot 0.53 drawing format
 
-The writer is David Perry Beiter's DOS `DEEDPLT0.EXE`, build `DPN021+0`, compiled 4 April 1995. `WRITE_EM` in the distribution describes the record layout. The bytes were checked in the eight supplied DeedPlot drawings, including the older 1993 headers, and in the new drawings in [testdata](testdata/README.md). `READ_EM` also claims CAVEMAP1 compatibility. No independent file from that program was examined.
+The writer is David Perry Beiter's DOS `DEEDPLT0.EXE`, build `DPN021+0`, compiled 4 April 1995. `WRITE_EM` in the distribution describes the record layout. The bytes were checked in the eight supplied DeedPlot drawings, including the older 1993 headers, and in the new drawings in [testdata](testdata/README.md) and [testdata/fine](testdata/fine/README.md). `READ_EM` also claims CAVEMAP1 compatibility. No independent file from that program was examined.
 
 ## Record layout
 
@@ -26,7 +26,7 @@ Each station then takes four lines:
 
 Read line groups in multiples of four. Numeric fields are ordinary signed decimal text with optional `E` exponent, often in single-precision BASIC formatting. Leading and trailing spaces around numeric values are common. Keep station names as strings to preserve identifiers such as `00`. A new traversal normally starts with a station referencing its own name with zero call and coordinates. Subsequent stations reference named predecessors. A predecessor can be earlier than the record immediately before the call. A second full header can appear after appending another drawing with **R**. The program wrote `MERGED.PLT` as the byte-for-byte concatenation of `RECT.PLT` and `BRANCH.PLT`. It opened that file with **R**, then **M** treated the second header description as a station name and aborted with `Sta A program to plat a deed. missing, plot aborted`. Keep header boundaries, call order and named references. The reader interprets each header as a new group so a preview can show both sets of linework.
 
-The raw input text is deliberately preserved verbatim. New observations include ` c90A t120F δ 0`, ` cN 30/15/30 EA t100/6F δ 0`, and ` c90A t1/25G δ 0`, where `c` precedes the course, `t` the distance, and the field suffixes match the selected input conventions. A title may directly follow the declination number. Original files also have repeated course and distance fragments and omit some suffixes. The display values can be read from lines 1 and 3 without interpreting this text.
+The raw input text is deliberately preserved verbatim. New observations include ` c90A t120F δ 0`, ` cN 30/15/30 EA t100/6F δ 0`, and ` c90A t1/25G δ 0`, where `c` precedes the course, `t` the distance, and the field suffixes match the selected input conventions. A title directly follows the declination number in the start record. Direction input in gradians, mils and radians is stored unconverted and plotted as degrees, and reading stops after 99 stations; see [notes/format.md](notes/format.md). Original files also have repeated course and distance fragments and omit some suffixes. The display values can be read from lines 1 and 3 without interpreting this text.
 
 ## Geometry and closure
 
