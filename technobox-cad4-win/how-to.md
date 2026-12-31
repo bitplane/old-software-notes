@@ -37,7 +37,7 @@ Tested: starts, CAD4 runs, screenshots and xdotool work. Give `D=2774` (or your 
 
 ## Reading the help and resources
 `help.txt` here is CAD4BHV.HLP as text (helpdeco, then `tools/rtf2txt.py`; topics are split by `=====`).
-`resources.txt` is the menus, dialogs, strings and accelerators of the EXE and DLLs (`tools/ne_res.py FILE`).
+`tools/ne_res.py FILE` lists the menus, dialogs, strings and accelerators of the EXE and DLLs.
 
 ## Notes of the writing stage (29 Dec)
 - Run with `export D=2774` (or your own number) before start.sh, d.sh and lib.sh.

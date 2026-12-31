@@ -1,7 +1,7 @@
 # Technobox CAD4 bhv Edition 4.1: what is explored
 
 `[x]` tried to completion here, `[ ]` open, `(help)` = from CAD4BHV.HLP only, not tried.
-German name first, English in brackets. Full menus and dialogs: `resources.txt`; help text: `help.txt`
+German name first, English in brackets. Full menus and dialogs: `tools/ne_res.py`
 (topic numbers below as H<n>). Screen positions: `how-to.md`.
 
 ## For the writer
@@ -27,7 +27,7 @@ as TCB.
   (lines; circle + text; marked and not; a sample drawing; TMP set). The save dialog has no options button;
   status says "100% erstellt." Help and README say it exports (R10, ellipses as polylines).
 - Vergrößere takes X and Y factors separately from the two points: a circle can become an ellipse.
-- String 1024 (resources.txt): "Zeichnungen werden in dieser Version nur mit den ersten %ld Elementen
+- String 1024: "Zeichnungen werden in dieser Version nur mit den ersten %ld Elementen
   abgespeichert..." i.e. this edition may cut off large drawings on saving. Limit unknown, **not tested**.
 - File names are DOS 8.3 ("Der Dateiname ist zu lang.").
 - Coordinates typed with XY active are relative to the last point; AX (Alt+A) is absolute. The mode
