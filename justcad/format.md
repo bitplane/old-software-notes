@@ -73,7 +73,7 @@ offsets below are relative to each entity.
 | 0–75 | Type-specific numeric slots, predominantly float32 with several float64 angles. |
 | 76–79 | COLORREF. The paired layer-0 strokes change aqua (`00 ff ff 00`) to red (`ff 00 00 00`). JustCad's DXF lists aqua as color 3 and red as color 4. |
 | 80–81 | Layer number. The coincident lines in `circle.jcd` are on layers 0 and 1. |
-| 82–83 | Line style code. Solid 0, dash 1 and dot 2 are verified. Dash-dot and dash-dot-dot follow in menu order. |
+| 82–83 | Line style code. Solid 0, dash 1, dot 2, dash-dot 3, dash-dot-dot 4, all verified. DXF writes them as CONTINUOUS, DASHED, DOT, DASHDOT and PHANTOM. |
 | 84–85 | Entity type code. |
 | 86 onward | Two length-prefixed strings. For text and dimensions these are label and font. For a layer-name record they are name and an empty string. |
 
@@ -90,6 +90,37 @@ offsets below are relative to each entity.
 | 9 | Leader | 0, 4 arrow tip, 8, 12 elbow point, 16, 20 horizontal shoulder end. |
 | 10 | Angular dimension | 0, 4 vertex, 8–23 one point on each measured ray, 48 radius of dimension arc. Float64 52 and 60 give the start and end angles in radians. |
 | 25 | Layer name | Float32 at 0 stores the named layer plus 2 in the fixtures. Values 2, 3 and 4 name layers 0, 1 and 2, respectively. The layer-number slot at 80 is zero for either entry. |
+
+### Pens
+
+The COLORREF at 76 names the pen. DXF group 62 is the pen number.
+
+| Pen | 1 blue | 2 green | 3 aqua | 4 red | 5 purple | 6 brown | 7 yellow | 8 white |
+|---|---|---|---|---|---|---|---|---|
+| value | `0x00ff0000` | `0x0000ff00` | `0x00ffff00` | `0x000000ff` | `0x00ff00ff` | `0x000080ff` | `0x0000ffff` | `0x00ffffff` |
+
+### Text
+
+* Float64 at 52 is the text angle in **degrees**, counterclockwise (30 in
+  `testdata/fine/text-30deg.jcd`). Arcs use radians in the same place.
+* The point at 0, 4 is the top left of left-justified text. Text turns about it.
+  DXF puts the baseline one stored height below: insertion (200, −200),
+  height 20 gives DXF (200, −220).
+* For centre and right text, 0, 4 is the computed left start, not the clicked
+  point (180.31 and 156.69 for a click at 200). DXF group 10 repeats this start,
+  group 72 is 1 (centre) or 2 (right), and group 11 is 200.71 and 201.63.
+* DXF text height (group 40) is two thirds of the stored height.
+* Return ends one record. Several lines are separate records, here 22 inches
+  apart at height 20. An empty entry writes no record.
+* A typed string of about 225 characters was stored as its first 99.
+* Accented characters are Windows-1252 bytes.
+
+Slots that a type does not use may hold leftovers from earlier drawing (see
+`testdata/fine/text-left.jcd`, offsets 32–47). Do not read them.
+
+Deleted objects are not kept: `ell-deleted.jcd` is one 90-byte record shorter
+than `ell.jcd`. An empty drawing is the 103-byte header alone. Circle by centre
+and by three points write identical files. Hiding a layer changes no byte.
 
 Editing text or its font can move its record to the end of the stream. Compare
 the geometry and text strings when matching records across a pair.
@@ -125,7 +156,13 @@ and 68 starts the pattern-name string. In `stripe.jch` that string is
 `tripestripe`. Its tile is approximately 123.955 × 8.815 inches and
 contains a 120-inch horizontal stroke. `ringtile.jch` has a circle and a
 horizontal segment. Both records repeat the same 78.111 × 71.663-inch
-tile dimensions. Arc records are still unverified.
+tile dimensions.
+
+An arc (type 3, `testdata/fine/arctile.jch`) has the centre at 0, start point at
+8, end point at 16, midpoint of the sweep at 24, radius (float32) at 40, and
+float64 start and end angles in radians at 44 and 52, counterclockwise. These
+are the JCD arc fields with the radius and angles 8 bytes earlier. The name
+string is the pattern name given at Create.
 
 ## JCM multiple lines
 
