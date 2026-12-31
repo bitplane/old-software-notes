@@ -30,3 +30,16 @@ Work folder `~/work/allycad` (inside the box also `~/work/allycad`; set `ALLY_WO
 - `reopen2.sh FILE...` (open, paper view, zoom window on the middle) and `reopen3.sh NAME...` (open NAME.DRG, Load Geom NAME.GEO); `mk2.py DRAWINGSDIR` writes `mod.mac`, `dim.mac`, `geo.mac`.
 - Reopening a file that is already open in the session gave a blank view; restart first.
 - Symbol icon 90,338; Cut/Copy/Paste icons 157/180/204,102; Undo/Redo 233/257,102; select 289,102.
+
+## Added with the one-of-each drawings
+The scripts are in `tools/fine/`; they work in `~/work/allycad` on display :1361. `gen.py PREFIX/drive_c` writes one macro per drawing (settings, drawing, save, every export), `make.sh NAME...` runs them, `fresh.sh` restarts the program, `reopen.py out OUTDIR NAME...` opens each again and takes its picture, `versions.sh` saves for the later AutoCAD versions.
+- `DELALL "NO"` clears without saving. `DELALL "YES"` saves the current drawing first, over the file it came from.
+- DELALL leaves the construction lines and the parent name: add `DELGEOM "YES"` and `PARENT "A"`.
+- `STORE "file" [0,0] [#]` and `WRITEDOSALLY "file" [0,0] [#]` in Cartesian drawings; in surveyor's ones without the points.
+- `WRITEANYFILE "file.cex" "Y" !` (or .dxf, .dwg) writes without dialogs; DXF and DWG are then release 12. Without arguments it asks, and the ending typed decides the kind.
+- `DUMPDATA "*" "* *" "Y" "file"` lists everything with coordinates, and adds to a file that is there already.
+- `UNITS 0` keeps the old symbol: `UNITS 1 " mm"` first, then `UNITS 0`.
+- `SETANGFORMAT 1 2 3 0`, or an INSERT at 0 comes out at 270.
+- `OPENDR` with a file name still showed the Open box here; the Open icon and a typed path works.
+- Macro files need CR LF at the end of every line.
+- The DXF/DWG import wizard: Next and Finish are both at (570,545).
