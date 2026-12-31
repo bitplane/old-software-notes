@@ -1,0 +1,22 @@
+intro	The mill's water wheel has rotted off its axle, and the county wants it turning again for the school children. This is Mini Cad plus one point oh, for the Macintosh, from nineteen eighty eight. It is an early member of the family that later became Vector Works.
+scale	First the scale. Page, Scale, and half an inch to the foot. After that I type real sizes.
+rim	Double click the oval tool and a box asks for sizes. Seven foot high, seven foot wide, set on the middle.
+rim2	Again, six foot. That is the inside of the rim.
+nofill	I leave the rim see through. Fill, None. Filled in, it would hide the arms.
+hub	Fill goes back to white, and then the hub, one foot four inches across.
+spoke	One arm, from the rectangle tool. Two foot four long and six inches wide.
+arr	Hold the Option key and pick Duplicate. Circular array, seven more, forty five degrees apart, around the middle. And there are eight arms.
+float	Now one float, the board that catches the water. Nine inches by three.
+floats	Same thing again. Eleven copies, thirty degrees apart. That is a lot of sawing I did not have to draw.
+save	Save it under mill wheel.
+extrude	So far it is flat. Select all of it, and under Three D Creation pick Extrude.
+depth	Nothing seems to happen, from on top. The Reshape command tells how deep it is. I make it two foot.
+view	Now I turn the view and look at it from an angle.
+render	Then Render, with hidden surfaces and hidden lines, so the near boards cover the far ones.
+save2	Save it again, just as it stands.
+quit	Now I will quit, so I know it is really on the disk.
+open	Start the program again and open mill wheel. There it is, with the shading still on it, the way I left it.
+outro	That is the mill wheel. Eight arms and twelve floats, drawn up for the man who is going to build it.
+axle	The axle goes through there.
+turned	Each one comes out turned to face away from the middle, and I did not have to ask twice.
+there	There. Anybody can see that is a water wheel now, even from the back of a school wagon.

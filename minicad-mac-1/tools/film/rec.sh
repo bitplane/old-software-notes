@@ -1,0 +1,3 @@
+# rec.sh TAKE STEP...
+cd ~/work/minicad-mac-1; export DISPLAY=:397 WORK=$PWD; . scripts/lib.sh; resume
+timeout ${T:-160} python3 scripts/film.py record "$@" 2>&1 | tail -30; pause
