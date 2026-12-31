@@ -29,6 +29,14 @@ Settings and things: line type and width on a circle; which end of an arc an arr
 | "in Ablage" writes no file (nothing new on drive C:) | | |
 | Ids came out the same in separate starts of the program on the same setup, so pairs compare byte for byte | 4 | all pairs |
 
+## Found while writing files
+
+- **Records are drawn in order, and fillings and texts cover what's behind them.** A white text is a white block. Where the macro records are in the file makes no difference to the order.
+- Zoom factors go from 0.2 to 3.0, and the page view has 40 units to a dot.
+- The program opens files with other addresses in `next` and `prev`. When it saves, it writes new ones and puts the macro records first.
+- An empty drawing is saved as a file of 0 bytes.
+- A drawing of 9000 lines opens.
+
 ## Reader
 
 `tools/student-cad2.py` here is the laptop reader with one fix: it decoded names and texts as cp437, which showed ß as ₧ and § as ▌. It now has the Atari table, and reads E1 as ß too (the samples use it). Signed positions and status 1 were already handled. It reads all 35 new drawings without a `??`, and the numbers listed match what was drawn.
