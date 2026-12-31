@@ -5,8 +5,8 @@ def num(b):                       # 8 bytes, big-endian: sign, 8-bit exponent (b
     q = int.from_bytes(b, 'big'); e = q >> 55 & 255
     return 0.0 if not e else (-1) ** (q >> 63) * (1 + (q & (1 << 55) - 1) / 2**55) * 2.0 ** (e - 129)
 NAMES = {'l': ('Line', 'x1 y1 x2 y2'), 'm': ('Line (grouped with next)', 'x1 y1 x2 y2'), 'e': ('Ellarc', 'x y a b w u v'),
-         't': ('Text', 'x y h b w sl'), 'p': ('Point', 'x y'), 'S': ('Shade', ''), 'd': ('Detail', ''),
-         'f': ('Type f (seen in prosit.zng only)', 'x y n3 n4 n5 n6 n7')}
+         't': ('Text', 'x y h b w sl'), 'p': ('Point', 'x y'), 'S': ('Shade', ''), 'd': ('Detail', ''), 'c': ('Detail (grouped with next)', ''),
+         'f': ('Ellarc (grouped with next)', 'x y a b w u v'), 's': ('Text (grouped with next)', 'x y h b w sl'), 'T': ('Shade (grouped with next)', '')}
 class Zng:
     def __init__(s, d, out): s.d, s.o, s.out, s.count = d, 0x100, out, collections.Counter()
     def u16(s): v = struct.unpack('>H', s.d[s.o:s.o+2])[0]; s.o += 2; return v
@@ -22,19 +22,19 @@ class Zng:
         if t == '\0': return False
         if t not in NAMES: raise ValueError(f'unknown type {ord(t):#x} at {s.o-2:#x}')
         name, fields = NAMES[t]; s.count[name] += 1
-        if t == 'd':
+        if t in 'cd':
             s.detail(depth)
             while s.obj(depth + 1): pass        # the detail's own objects end with a type 0
             return True
         head = '' if t == 'p' else s.head()
-        if t == 'S':
+        if t in 'ST':
             n = s.u16(); s.out(f'{pad}{name} {head}: {n} lines')
             for _ in range(n): s.out(f'{pad}    {s.vals(4)}')
             return True
         v = dict(zip(fields.split(), s.vals(len(fields.split()))))
-        if t == 't':
+        if t in 'ts':
             v['font'] = 'ABCDE'[s.u16() % 5]; n = s.u16()
-            v['text'] = s.d[s.o:s.o+n].rstrip(b'\0').decode('cp437'); s.o += n                    # no padding: the next record may start at an odd offset
+            v['text'] = s.d[s.o:s.o+n].rstrip(b'\0').decode('cp437').replace('\u20a7', '\u00df'); s.o += n                    # no padding: the next record may start at an odd offset
         s.out(f'{pad}{name} {head} {v}'); return True
 def read(path, short):
     d = open(path, 'rb').read()

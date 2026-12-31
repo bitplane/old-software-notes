@@ -49,3 +49,10 @@ Quirk: every other load fails (the file selector ignores the keys when freshly o
 - Plot files: `PFAD ÜBERNEHMEN?` comes only after the stroke sorting; wait 30 s before pressing Return.
 - Scripts longer than 180 s go to the background; keep the inner `timeout` below 600.
 - The C-- editor: `#` Return, `xdotool key alt+h`, `ctrl+x`.
+
+## Added (test drawing set, 31 Dec)
+- Several statements on one command line work (`ALLDELETE();RMPOINTS();NORTHSEA()`); `ALLSELECT();SHADE()` on one line gave no hatching: type them apart.
+- `TRDETAIL()` leaves you inside the detail: `CLOSEDETAIL()` before saving.
+- Do not cache the pointer offset: forms move the pointer. Locate it again before every click.
+- Keys held shorter than about 0.05 s get lost or stick when the machine is loaded (a stuck `c` fills the command line): restart the program.
+- After a load type `REDRAW()`. If the file selector ignores the keys, send Esc, the name and Return again while it is still open.
