@@ -1,0 +1,44 @@
+i1 | This is Larshee-tekt, also called Arcos, for the Atari S T, from nineteen eighty seven.
+i2 | It draws houses, and it talks French. I'll give you the English as we go.
+i3 | Where we vote, you stand behind a booth of boards. Last fall a long necked fellow, waiting his turn, read the ballot right over the side.
+i4 | So I'm drawing the booth, to look at it from where he stood.
+s1 | Menus along the top, and one frame to draw in. That's the whole of it.
+s2 | View menu, then scale. One to eight, so a booth will fill the screen.
+s3 | Points snap to a step, set at a hundred millimeters. I'll make it ten.
+b1 | Everything gets a bottom and a top. The old boards ran from the floor up to twelve hundred millimeters. Just under four feet.
+b2 | Elements, then surface or volume. Line type nine, a solid line with a hatching to go with it. I click the front corner.
+b3 | From there I type. Keyboard move, sideways and then up. Forty thick. Six hundred sixty back. Eight hundred across, and down again. Then forty more, up seven hundred, and around the outside to where I began. Minus means left, or down.
+b4 | End of element. Skip that, and it isn't kept.
+b5 | Hatching on, and draw it over. Those are boards an inch and a half thick.
+h1 | The shelf gets its own heights, a thousand to a thousand forty. About belt high on me.
+h2 | Eight hundred wide, three hundred deep, typed the same way.
+p1 | The ballot's a thin slab lying on the shelf.
+p2 | This one I just click, corner by corner. Two hundred by two hundred eighty. Near enough a letter sheet.
+x1 | And it's been marked. A check, right on top of the paper. That's what he had no business seeing.
+d1 | Down to the floor for a size. Eight hundred eighty across. That's two foot eleven.
+n1 | A name on it, in French to match the program. It means voting booth.
+v1 | Save it. Plan, save, drive C. Escape clears the name it offers, which is Dutch, and I type my own.
+m1 | Now the fellow. The perspective menu. First, where he stands: a step to the left of the booth.
+m2 | His eyes, eighteen hundred fifty off the floor. He's a tall one.
+m3 | Then what he's looking at. The ballot, ten hundred fifty up.
+m4 | And how wide he takes it in. A hundred degrees. Never leave that one empty, or the thing locks up.
+l1 | Perspective. There's what he sees.
+l2 | It draws right through wood, so you read it like this. That's the upper edge of the near board.
+l3 | The ballot sits clear over it, mark and all. Nothing's in his way.
+f1 | Back to the plan. Change height and type. I click a corner of the boards, and click it again to say so.
+f2 | Keep the line type. Keep the floor. Top goes to sixteen hundred. Five foot three.
+f3 | Same man, same spot. Perspective.
+f4 | Now the board's upper edge runs above the ballot. All he gets is lumber.
+r1 | Save it over the old one. It asks first, and J means yes, which isn't French either.
+r2 | Now I shut the machine off, and start it fresh.
+r3 | Plan, open, drive C, and there it is.
+r4 | Boards, shelf, ballot, sizes. All back.
+e1 | One more, from the front, where the voter walks up, a little from above.
+e2 | Sixteen hundred keeps a ballot secret. That fellow can wait in line all he likes.
+l4 | Those old boards were too low.
+h2x | Every number goes in its own little box.
+x1x | This one's a plain line, not a surface.
+x1y | Two moves from one click: down a little, then up and across.
+d1x | I click where it starts and type the length. The program writes the number itself.
+n1x | I set the letters small first, then click where it starts and which way it runs.
+e1x | Same questions as before: where I stand, what I look at, and how wide.
