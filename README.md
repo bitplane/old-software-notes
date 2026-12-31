@@ -257,6 +257,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [Hi Res Architectural Design (Apple II, 1982)](hi-res-architectural-design/) | no, layout known | yes | yes | a pool table in a back room | made, not uploaded |
 | [Metasequoia LE 2.1a (Windows, 2003)](metasequoia-le/) | no, layout known | yes | yes | a wooden owl | made, not uploaded |
 | [FLASH! CAD (DOS, 1994)](flash-cad/) | no, layout known | yes | yes | not yet | not yet |
+| [Animasia 3-D (Apple IIGS, 1998)](animasia-3d/) | no, layout known | yes | yes | not yet | not yet |
 
 ## What is in a folder
 
