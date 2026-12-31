@@ -69,7 +69,7 @@ def read(path):
         d = dict(definition(defs, first), box=(x0, y0, x1, y1), position=(x, y))
         d["angle"] = round((turn - 0x20000000) / 0x80000000 * 360, 2)
         if len(g) == 36 and "lines" in d:
-            tag, base, high = struct.unpack("<HhH", g[24:30])
+            tag, base, high = struct.unpack("<Hhh", g[24:30])
             if tag == 0x0180:
                 d["view_point"] = {"height": base, "rotation": high}
             elif tag == 0x0580:
