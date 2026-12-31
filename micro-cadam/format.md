@@ -17,7 +17,7 @@ The first entry is element 1, the next 7, then 13: numbers go up by 6, the numbe
 
 | offset | size | meaning |
 |---|---|---|
-| 0 | u16 | flags. 0x2000: shown. Bits 8 to 11: which sort, see the kinds below. On lines, arcs and texts: part of a dimension (1 and 6 the halves of the dimension line, 2 and 3 the extension lines, 3 also its text) |
+| 0 | u16 | flags. 0x8000: shown. 0x2000: in the window when it was filed. Bits 8 to 11: which sort, see the kinds below. On lines, arcs and texts: part of a dimension (1 and 6 the halves of the dimension line, 2 and 3 the extension lines, 3 also its text) |
 | 2 | u16 | kind, below. In a free place, the number of the next free one |
 | 4 | u8 | line style: 0 solid (medium), 1 solid light (also dimensions and arrows), 2 solid heavy, 3 dash, 4 dash heavy, 5 centre line, 6 phantom, 7 NC, 8 break line. On a ditto or symbol: 1 filled, 2 hatched at 45, 3 at 135 |
 | 5 | u8 | colour, as typed (1 green, 2 cyan, 3 red). 127 on a hidden part of a dimension |
