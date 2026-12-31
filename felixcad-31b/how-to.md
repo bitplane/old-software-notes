@@ -27,3 +27,11 @@ Everything runs through `tools/box`; the program itself through `tools/sandbox` 
 - `reopen.sh FILES...` opens each file, screenshots it, closes it. `dx.sh` exports DXF. `exp.sh NAME N` saves in the Nth format of the list.
 - A stale `.FLK` lock stops a file opening ("File ... locked on ... by NAME!") after a hard stop: delete that one `.FLK`.
 - Evaluation: 30 days, first start 29 December 2026 in the original prefix; clock not touched.
+
+## Making many drawings (31 December 2026, the set in `testdata/fine/`)
+- The earlier prefix is gone. FelixCAD was installed afresh from `original/` as the evaluation version in `~/work/felixcad-31b/wp`; that install was first started on 31 December 2026, so its 30 days end about 30 January 2027. Clock not touched.
+- **Commands without dialogs:** `(setvar "FILEDIA" 0)`, `(setvar "EXPERT" 1)` (no overwrite questions), `(setvar "ATTDIA" 0)`. Then from Lisp: `QOPEN`, `SAVEAS21` (FLX 2.1), `QHATCH` (objects, empty, pattern, angle, factor), `QINSERT`, `LOADLTYPE` (file, name), `QVIEWPORT`, `QWMFOUT` (E, F, file), `DIMSAVE`, `PFACE`, `GROUP`, `PARTEXP`. R13 and R14 go only through the Save As dialog.
+- **`entmake`, `tblmake`, `tblmod`, `entget`, `tblnext` work.** They make text, layers, styles and attributes without a dialog. Angles in `entmake` are radians, but the slant of a style in `tblmake` is degrees.
+- `TRAPEZOID`, `SPLINE`, `PCURVE`, `DIMCON`, `DIMBAS` are "Unknown command" from `(command ...)`: type them. DIMCON needs Enter first.
+- `DIMORD` gives an X ordinate unless `Y` is the first answer. `POLYLINE` takes one width before the first point; for a taper give `W` after it. `2DFACE` with three corners: end with `C`.
+- `tools/fine/` holds the Lisp (`h.lsp` helpers and the batches) and `pass2.sh`, which opens every drawing after a restart, takes its picture and writes WMF, R13 and R14. Batch `a2.lsp` lacks the lines for shapes that had to be typed or were done first.

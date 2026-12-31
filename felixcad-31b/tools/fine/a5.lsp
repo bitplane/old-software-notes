@@ -1,0 +1,5 @@
+(load "C:/T/h.lsp")
+(mk "many-400-lines") (setq i 0) (while (< i 400) (entmake (list '(0 . "LINE") (list 10 (+ 1.0 (* 0.5 (rem i 20))) (+ 1.0 (* 0.4 (/ i 20))) 0.0) (list 11 (+ 1.3 (* 0.5 (rem i 20))) (+ 1.0 (* 0.4 (/ i 20)) (* 0.01 (rem i 7))) 0.0))) (setq i (1+ i))) (done)
+(mk "all") (command "LINE" "1,1" "4,3" "") (command "CIRCLE" "6,4" "1.5") (command "ARC" "8,1" "9,2" "10,1") (command "NGON" "6" "2,6" "3,6") (command "ELLIPSE" "8,6" "10,6" "9,7") (command "POINT" "1,8" "") (command "2DFACE" "7,7" "8,7" "8,8" "7,8" "") (command "RING" "D" "0.5" "1" "12.5,1" "") (tx "Test 123" '(1.0 0.3 0.0) 0.2 nil) (command "DIMHOR" "4,6" "6,6" "5,7" "") (done)
+(mk "dim-chain") (command "DIMHOR" "2,3" "5,3" "4,5" "") (command "DIMCON" "7,3" "" "") (done)
+(lg "a5 end")

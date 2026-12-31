@@ -3,6 +3,7 @@
 
 import argparse
 import json
+import math
 import struct
 from pathlib import Path
 
@@ -13,9 +14,13 @@ KINDS = {
     1: "text",
     2: "line",
     3: "rectangle",
+    4: "rounded_rectangle",
     5: "circle",
-    6: "circular_arc",
+    6: "arc",
+    7: "freehand",
+    8: "polyline",
     13: "wall",
+    14: "point",
     26: "group_start",
     27: "group_end",
 }
@@ -186,7 +191,37 @@ def valid_object_runs(data, start, descriptors):
     return True
 
 
+def plausible_runs(data, start, descriptors):
+    """Stricter than valid_object_runs: known kinds and sizes that fit a sheet."""
+    end = start + sum(row[30] for row in descriptors)
+    if end > len(data) or not valid_object_runs(data, start, descriptors):
+        return False
+    for offset in range(start, end, OBJECT_SIZE):
+        bounds = struct.unpack_from(">4i", data, offset)
+        if data[offset + 17] & 0x1F not in KINDS or not any(bounds):
+            return False
+        if any(abs(value) >= 4000 << 16 for value in bounds):
+            return False
+        if (bounds[2] - bounds[0]) + (bounds[3] - bounds[1]) < 65536:
+            return False
+        if data[offset + 20] not in (0, 0x10, 0x20, 0x40) or data[offset + 21] > 31:
+            return False
+        kind = data[offset + 17] & 0x1F
+        if kind in (6, 7, 8, 13) and not data[offset + 16] & 0x40:
+            return False
+        if kind not in (1, 26, 27) and not (data[offset + 18] and data[offset + 19]):
+            return False
+    return True
+
+
 def find_objects(data, heap_end, descriptors):
+    # Between the heaps and the objects is what Undo needs for the last
+    # command. Its size varies (0, 2, 4, 6, 16, 22, 32 ... bytes) and it can
+    # look like object records, so take the last start that fits.
+    if sum(row[30] for row in descriptors):
+        for start in range(min(heap_end + 4096, len(data) - OBJECT_SIZE), heap_end - 1, -2):
+            if plausible_runs(data, start, descriptors):
+                return start
     if valid_object_runs(data, heap_end, descriptors):
         return heap_end
 
@@ -203,6 +238,11 @@ def find_objects(data, heap_end, descriptors):
     return matches[0]
 
 
+def pattern_ref(word):
+    """0x4000 marks a colour (3 red, 5 blue); otherwise a pattern number (6 black), 0 none."""
+    return {"colour": bool(word & 0x4000), "number": word & 0x3FFF}
+
+
 def read_object(data, offset, heaps):
     top, left, bottom, right, flags, type_byte, pen, pattern, style, ref, tail = (
         struct.unpack_from(">4i4B3I", data, offset)
@@ -215,26 +255,71 @@ def read_object(data, offset, heaps):
         "bounds_pt": [fixed(left), fixed(top), fixed(right), fixed(bottom)],
         "flags": flags,
         "type_byte": type_byte,
-        "pen_and_pattern_bytes": [pen, pattern],
+        "ruler_number": pen,
+        "pen_size_index": pattern,
+        "pen_pattern": pattern_ref(style >> 16),
+        "fill_pattern": pattern_ref(style & 0xFFFF),
         "style_word": style,
         "reference_word": ref,
         "tail_word": tail,
         "raw": data[offset:offset + OBJECT_SIZE].hex(),
     }
-    if kind == 2 and type_byte == 2 and flags in (0, 8, 12):
+    obj["deleted"] = bool(flags & 0x02)
+    if kind not in (26, 27):
+        obj["locked"] = bool(flags & 0x20)
+    if kind == 2:
         obj["object_id"] = tail
-        angle = int.from_bytes((ref & 0xFFFFFF).to_bytes(3, "big"), "big", signed=True)
-        obj["angle_rad"] = fixed(angle)
+        angle = fixed(int.from_bytes((ref & 0xFFFFFF).to_bytes(3, "big"), "big", signed=True))
+        obj["angle_rad"] = angle
+        obj["line_style_byte"] = ref >> 24
+        # Clockwise on the screen (y downwards), from the first point to the second.
+        xs = [fixed(left), fixed(right)]
+        ys = [fixed(top), fixed(bottom)]
+        if math.cos(angle) < -1e-4:
+            xs.reverse()
+        if math.sin(angle) < -1e-4:
+            ys.reverse()
+        obj["ends_pt"] = [[xs[0], ys[0]], [xs[1], ys[1]]]
+    if kind == 3 and flags & 0x40:
+        payload = read_chunk(data, heaps[2], heaps[3], ref)
+        if payload is not None and len(payload) >= 24:
+            # A turned rectangle: the angle (radians, clockwise on screen), then
+            # the box before turning (top, left, bottom, right) from the object's top left.
+            angle, t, l, b, r = [fixed(v) for v in struct.unpack_from(">5i", payload, 4)]
+            obj["rotation_rad"] = angle
+            obj["unturned_box_pt"] = [fixed(left) + l, fixed(top) + t, fixed(left) + r, fixed(top) + b]
+    if kind in (7, 8) and flags & 0x40:
+        payload = read_chunk(data, heaps[2], heaps[3], ref)
+        if payload is not None and len(payload) >= 12:
+            # One leading word, then (y, x) pairs from the object's top left.
+            # A spline: the leading word counts control points; after them come
+            # the points of the drawn curve.
+            words = [fixed(v) for v in struct.unpack_from(f">{(len(payload) - 4) // 4}i", payload, 4)]
+            points = [[fixed(left) + x, fixed(top) + y] for y, x in zip(words[0::2], words[1::2])]
+            control = struct.unpack_from(">I", payload)[0]
+            if control and control < len(points):
+                obj["control_points_pt"] = points[:control]
+                obj["curve_points_pt"] = points[control:]
+            else:
+                obj["points_pt"] = points
+            obj["closed"] = bool(type_byte & 0x20)
     if kind in (5, 6, 13) and flags & 0x40:
         payload = read_chunk(data, heaps[2], heaps[3], ref)
         if payload is not None:
             obj["geometry_payload"] = payload.hex()
-            if kind == 6 and len(payload) >= 28:
-                angle, sweep, _, _, radius = struct.unpack_from(">5i", payload, 4)
+            if kind == 6 and len(payload) >= 44:
+                # After a leading word: start and sweep (degrees), start point,
+                # end point (y, x), then the full ellipse's box (t, l, b, r).
+                v = [fixed(w) for w in struct.unpack_from(">10i", payload, 4)]
+                x, y = fixed(left), fixed(top)
                 obj["arc_fields"] = {
-                    "start_deg_stored": fixed(angle),
-                    "sweep_deg_stored": fixed(sweep),
-                    "radius_pt": fixed(radius),
+                    "start_deg_stored": v[0],
+                    "sweep_deg_stored": v[1],
+                    "start_point_pt": [x + v[3], y + v[2]],
+                    "end_point_pt": [x + v[5], y + v[4]],
+                    "centre_pt": [x + (v[7] + v[9]) / 2, y + (v[6] + v[8]) / 2],
+                    "radius_x_pt": (v[9] - v[7]) / 2,
+                    "radius_y_pt": (v[8] - v[6]) / 2,
                 }
     if kind == 1:
         info = read_chunk(data, heaps[2], heaps[3], ref)
@@ -245,6 +330,22 @@ def read_object(data, offset, heaps):
             if payload is not None and length <= len(payload):
                 obj["text"] = payload[:length].decode("mac_roman")
     return obj
+
+
+def text_styles(data, directory):
+    """The text styles used, just before the layer directory: 18-byte entries
+    (uses, line height, ascent, font id, face bits, pad, size, 6 bytes)."""
+    styles = []
+    start = directory - 18
+    while start >= 0:
+        uses, height, ascent, font, face, pad, size = struct.unpack_from(">4H2BH", data, start)
+        if not (0 < size <= 500 and 0 < ascent <= height <= 700 and not pad
+                and face < 128 and data[start + 12:start + 18] == bytes(6)):
+            break
+        styles.insert(0, {"uses": uses, "line_height": height, "ascent": ascent, "font_id": font,
+                          "bold": bool(face & 1), "italic": bool(face & 2), "size_pt": size})
+        start -= 18
+    return styles
 
 
 def read_drawing(blob):
@@ -263,7 +364,9 @@ def read_drawing(blob):
         end = offset + descriptor[30]
         layers.append({
             "name": names[(descriptor[31] - 8) // 4],
-            "id": descriptor[0] & 0x7FFFFFFF,
+            "id": descriptor[0] & 0x3FFFFFFF,
+            "hidden": bool(descriptor[0] & 0x80000000),
+            "locked": bool(descriptor[0] & 0x40000000),
             "descriptor_offset": directory + index * LAYER_SIZE,
             "objects": [
                 read_object(data, item, heaps) for item in range(offset, end, OBJECT_SIZE)
@@ -278,6 +381,7 @@ def read_drawing(blob):
         "bytes_between_heaps_and_objects": start - heap_end,
         "trailing_data_bytes": len(data) - offset,
         "library": library,
+        "text_styles": text_styles(data, directory),
         "layers": layers,
     }
 

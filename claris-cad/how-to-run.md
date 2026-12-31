@@ -85,3 +85,13 @@ as CAD documents. The plain Object Data export was opened in SimpleText.
 The supplied **FLOORPLAN (Complete)** exercise also opened with color,
 dimension text and visible drawing layers. It was used for compatibility
 checking only.
+
+## Driving it by script (31 December 2026)
+
+- Screen `win/832/624`, `displaycolordepth 8`. With openbox the Mac screen starts at (96,81) of a 1024x768
+  display; at 100 % a drawing inch is 72 pixels and sheet (0,0) is at (165,136).
+- Command is `Alt_L`. A tool in a flyout: press on the tool, drag right, release. The flyouts reorder
+  so the last used tool comes first.
+- Fillet and chamfer worked with the third method icon: drag from one line to the other, then click inside the corner.
+- Never close an unsaved drawing without clicking **No** in the dialog, and never click the desktop outside a
+  document window: that switches to Finder, and Command-N then makes folders.

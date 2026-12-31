@@ -13,6 +13,8 @@ DRAWING_END = b"\xff" * 4
 SYMBOL_PAGE_TABLE = 0x70
 SYMBOL_DATA_START = 0x670
 NO_POINTER = 0xFFFFFFFF
+TEXT_STYLES = {0: "normal", 1: "bold", 2: "italic", 3: "underline"}
+JUSTIFICATIONS = {0: "left", 1: "center", 2: "right"}
 
 
 class FormatError(ValueError):
@@ -64,9 +66,12 @@ def read_element_payload(data, start, end):
         if text_size == size - 34:
             text = data[start + 34:end]
             placement = floats(data, start + 16, 4)
+            font, _, style, justify = data[start + 12:start + 16]
             return {"kind": "text", "style_bytes_hex": data[start + 12:start + 16].hex(),
+                    "font": font, "style": TEXT_STYLES.get(style, style),
+                    "justification": JUSTIFICATIONS.get(justify, justify),
                     "insertion": placement[:2], "height": placement[2],
-                    "orientation_stored": placement[3], "text": dos_string(text),
+                    "rotation_rad": placement[3], "text": dos_string(text),
                     "text_bytes_hex": text.hex()}
 
     if element_type == 4 and size == 20:
@@ -76,13 +81,17 @@ def read_element_payload(data, start, end):
     if element_type == 5 and size == 52:
         xy = floats(data, start + 12, 10)
         return {"kind": "elliptical", "start": xy[:2], "end": xy[2:4],
-                "center": xy[4:6], "radii": xy[6:8], "orientation_pair": xy[8:]}
+                "center": xy[4:6], "radii": xy[6:8],
+                "axis_angle_rad": math.atan2(xy[8], xy[9]),
+                "axis_sin_cos": xy[8:]}
 
     if element_type == 6 and size >= 22:
         count = word(data, start + 12)
         if size == 22 + 8 * count:
             xy = floats(data, start + 22, count * 2)
-            return {"kind": "spline", "endpoint_angles_stored": floats(data, start + 14, 2),
+            start_angle, end_angle = floats(data, start + 14, 2)
+            return {"kind": "spline", "start_direction_rad": start_angle,
+                    "end_direction_rad": end_angle,
                     "points": list(zip(xy[::2], xy[1::2]))}
 
     return {"kind": "unknown", "payload_hex": data[start + 12:end].hex()}
@@ -150,7 +159,20 @@ def read_symbol_library(data):
         })
         start = end
 
-    return {"page_offsets": [None if offset == NO_POINTER else offset for offset in table],
+    # The table has one entry per page: its first record. +08 chains the rest.
+    by_offset = {record["offset"]: record for record in records}
+    pages = {}
+    for page, offset in enumerate(table, 1):
+        chain = []
+        while offset != NO_POINTER and offset is not None:
+            if offset not in by_offset or offset in chain:
+                raise FormatError(f"bad symbol chain for page {page}")
+            chain.append(offset)
+            offset = by_offset[offset]["next_offset"]
+        if chain:
+            pages[page] = chain
+
+    return {"pages": pages, "page_offsets": [None if offset == NO_POINTER else offset for offset in table],
             "symbols": records}
 
 
