@@ -1,5 +1,5 @@
-J=$HOME/work/minicad-mac-1
-W_=${W_:-~/oldcad-data}
+J=~/work/minicad-mac-1
+W_=${W_:-${OLDCAD_DATA:-..}}
 export DISPLAY=:395
 tree() { local c; for c in $(ps -o pid= --ppid $1); do tree $c; done; echo $1; }
 ours() { local P=$(cat $J/emu/b2.pid 2>/dev/null); [ -n "$P" ] || return; { tree $P; ps -eo pid,sess | awk -v s=$P '$2==s{print $1}'; } | sort -u; }

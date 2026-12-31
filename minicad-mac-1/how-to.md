@@ -32,3 +32,13 @@ Use disk 2 only. (`oc-try-mac-two`'s boot disk has the disk-1 copy in its `:Mini
 - Keep one box call under about 170 s (six drawings are too many). A killed script leaves dialogs up, and the next typing lands in them.
 - `act.sh`: `dbl:X,Y` is the double click the Mac takes (`dc:` often misses; check the dialog is up before typing). Option key = `kd:Super_L ... ku:Super_L`.
   `mi:`/`ms:` move straight down first, so that an open submenu does not catch the pointer. A box call over 170 s is cut off.
+
+## Many drawings at once: write them as text
+File > Import > Text runs a MiniPascal program: the language that Export > Text writes. All 244 drawings in `testdata/fine` were made like that, about 20 s each on three Macs side by side.
+- `tools/gen.py DIR` writes the texts (Mac line ends, one per drawing). Plain statements are enough, without a PROCEDURE. Menu commands work too: `DoMenu(MClipSurf,NoKey);`, and `SelectObj(Name:'ONE')` after `NameObject('ONE')`. A mistake gives
+  "A MiniPascal error has occurred" and a file `Error Output`. Colours, patterns, arrowheads and text settings stay from the drawing before: set them all first.
+- `tools/drv.py N boot | make NAMES | open NAMES | do ACTIONS | stop` drives Mac number N (display 395 + N, folder `iN` in the work folder with its own disk and shared folder `iN/xfer`). `make`: new, import, extra mouse actions from `post/NAME`, save, export text and PICT,
+  close; `tools/pack.py` then collects data fork, MacBinary and exports in `out/`. `open`: opens again and takes a picture. The paths at the top need changing for another work folder. Never boot a Mac while a run on it is still going.
+- Saving to the "Unix" volume (Basilisk's shared folder) puts the resource fork in `.rsrc/NAME` and the type in `.finf/NAME`; without them the program says "Resource Manager error!".
+- MiniCad gets short of memory after about 15 drawings: raise its size in Get Info (SIZE resource) to 7000 K and give the emulator 32 MB.
+- Placing a dimension by click: select the object, Tool > Dimension, move, wait a second, click. The pointer lags; clicks sent straight after a jump land short.
