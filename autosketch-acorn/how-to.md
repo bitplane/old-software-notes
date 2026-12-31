@@ -33,3 +33,13 @@
 - F12 + `Obey HostFS::HostFS.$.GO` types reliably. Scripts `tools/g.sh` (helpers, pauses on exit), `tools/bad.py` (detects the bad-point box).
 - `GO2,feb` = GO with `Dir HostFS::HostFS.$.Work` (short Open list; `Work/SKD`, `DXF`, `BAK`, `SLD`, `SHX`). Open list: row 0 is `<^>`, then names sorted, row y = 215+8n.
 - A script cut off by `timeout` can leave a dialog with a value box open: the next keys go into it. Keep scripts under 100 s; look before going on.
+
+## Fine test drawings (quiet use of typed points)
+- Everything can be typed, also at `Select object:` and window corners: `tools/sk.py` (on top of `au.py`, `acorn.py`) draws, sets, saves and writes the DXF, and prints what the reader finds. Typed text arrived without a lost letter with 0.055 s down and up. File dialogs take a typed name in the File box.
+- The disc unpacks without the emulator: `tools/adfs.py IMAGE OUTDIR` (old-map ADFS). The box needs `libqt5widgets5t64` and `libqt5network5t64` (now in the Containerfile).
+- `tools/boot2.sh` restarts the emulator and AutoSketch. `tools/reopen.py` opens every drawing after a restart and makes picture, slide and plot; `tools/plotters.py` answers the set-up questions for each plotter.
+- **Group** is only made when the next drawing or editing command is chosen. Saving straight after the window gives a file with a half-made group.
+- In Settings > Text wait after each click: tick the font, 1 s, Load Font, up to 6 s, tick it under Pick Active Font, 1 s, OK. Too fast gives `You have not selected a loaded font`.
+- An array of 300 needs 10 s to draw, and again after Accept; a plot of it takes half a minute. Before the emulator is stopped or frozen the file must have grown to its end (HP-GL ends with `SP;`).
+- Plot puts its OK 16 lines lower when the plotter has many paper sizes (DMP-56). LaserJet also asks for the resolution, Epson and Plotmate for model or paper.
+- A box of paper bigger than the drawing doesn't move it: what lies left of or below 0,0, or far outside, is not plotted.

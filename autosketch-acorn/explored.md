@@ -39,14 +39,14 @@ The guide is written (`../guide.md`). What is tried, from texts only, open, and 
 - [x] Box Array: done with point method (Accept). Earlier: after selecting a circle asked `Column spacing  First point:` (not finished). [x] Ring Array
 
 ## View (all open)
-- [x] Last plot box (`No plot box found.`), Zoom box, Zoom limits, Zoom full, Pan, Redraw
+- [x] Last plot box (`No plot box found.`), Zoom box, Zoom limits, Zoom full, Pan, Redraw (`shots/f/s12-s14.png`)
 - [x] Last view (menu), Zoom X (factor 2 doubles the picture about the middle).
 
 ## Assist
 - [x] Coords: shows `6.0000,4.0000` at the bottom. [x] Grid (A6): dots. [x] Snap (A7): points go to whole units.
 - [x] Ortho (clicks and typed points pulled level/upright), [x] Frame (control polygon), [x] Attach (end, mid, centre by pointing at the object; wins over Snap, but Snap moves the pointer first).
 
-## Settings (all dialogs seen, defaults below)
+## Settings (all dialogs seen, defaults below; picture `pictures/settings-dialogs.png`)
 Applied in session 4: all the entries still shown `[ ]` except Chamfer and Fillet (standard values used). Effects are in the guide's Settings table; pictures were checked on screen, test drawings in `../testdata`.
 - [ ] Attach: End point, Midpoint, Quadrant, Center, Node point all On; Attach mode Off
 - [ ] Box Array: Point (ticked) or Fit; Row distance 1, Column distance 1, Rows 2, Columns 2, Baseline angle 0
@@ -82,6 +82,7 @@ Applied in session 4: all the entries still shown `[ ]` except Chamfer and Fille
 - [x] Make slide: `Make Slide file`, into `SLD`. [x] View slide (`Select slide file`; Redraw removes it)
 - [x] Quit: leaves a `*` prompt; Return goes back to the desktop.
 
+Menu picture: `pictures/menus.png`.
 
 ## Typed points (session 4)
 [x] `x,y`, `r(dx,dy)`, `p(d,a)`, `p(d<a)` taken; `(x,y)`, `d<a`, `r(d<a)` give `Bad point specification.`; the text stays on the line until the command is chosen again. Files `typed`, `typed_snap`.
