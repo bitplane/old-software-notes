@@ -27,11 +27,34 @@ repeat the first point at the end (the first 6 surfaces of `ob.wuerfel`), others
 
 Flag bit 7 (0x80): the surface is a hole (entered with `@`) in the surface before it (our `ob.loch`, seen once).
 
-Flag byte: the low bits are the part number (our cone 0x01; samples 0x01-0x04, 0x41-0x43); bit 6 (0x40) is unknown.
+Flag byte: the low bits are the part number (our cone 0x01; samples 0x01-0x04, 0x41-0x43); bit 6 (0x40) is
+"edge lines visible" (`Randlinien sichtbar ? ja`): `ob.edges-ja` differs from `ob.rect` only in the flag (0x40), and
+`ob.rot-cylinder-lines` from `ob.rot-cylinder` in 0x41 against 0x01 on all 24 surfaces (2026-12-31, `../testdata/fine/`).
 
 Seen with two parts (`ob.box3`, `ob.box4`): the flag byte of each surface is the number of its part (0x01, 0x02), and the tail
 has one name per part, upper case with a trailing space (`KASTEN \r`, `KASTEN2 \r`). A copy made with Makro A is stored in full
 (its own surfaces and points), not as a reference.
+
+Further points from the fine set (`../testdata/fine/`, reader `tools/gigaread.py`):
+- A part can be in the header count and the tail with no surface belonging to it (`ob.part-empty`: Shift+M without M).
+- A full circle or a 360 degree arc repeats the first point as its last one (`ob.circle-8`: 9 points). Surfaces
+  whose corners are fired one by one do not.
+- Deleting a surface or a part leaves no trace (`ob.deleted-first` and `ob.part-deleted` are byte-identical).
+- The program does not ask for a name when the object is empty (Disk, B, a), so there is no empty `ob.` file.
+
+# Macro file `ma.NAME` (SEQ): one named part
+Text ` N ` CR (N = number of points: 4 for `ma.blatt`, 96 for `ma.rolle`), the part's name CR, then per surface a flag
+byte, a count byte and count points of 3 x int16 LE (x, y, z in 1/16 unit), and a last byte 0xFF. The flag byte is 0
+in our two files (the part number is not stored).
+
+# Matrix file `tm.NAME` (SEQ)
+12 numbers as PETSCII text, each followed by CR: a 3 x 4 matrix by rows, applied as new = M * (x, y, z, 1) with z
+positive down. `tm.move` (6, 20): identity with 20 in row 2, column 4. `tm.turn` (2, 30):
+(.866025404 .5 0 0) (-.5 .866025404 0 0) (0 0 1 0).
+
+# Variable axis `va.NAME` (SEQ)
+18 numbers as text: a 3 x 4 matrix (ours: a turn of 45 degrees about X) and two points, the ends of the axis
+(ours, never moved: 1, -1500, 1500 and 1, 1500, -1500).
 
 # Picture file `pi.NAME` (PRG)
 
@@ -41,4 +64,6 @@ cells of 8 bytes, set bit = dark); the picture drawn from them is the one on the
 bitmap (values 0, 8, 16, 128, 238, 247 in ours), meaning unknown. No colours are stored as far as seen.
 `hv.*` and multicolour pictures were not looked at.
 
-Not looked at: files `ma.*` (macros), variable axis, matrix, `hv.*`, `fi.*` (films).
+`hv.NAME 1` to `hv.NAME 4` (4x resolution) have the same layout as `pi.` (8194 bytes each); the four are 640 x 400:
+parts 1, 2 on top, 3, 4 below. `fi.NAME n` (film frame) is a PRG with load address $2000 and 1920 bytes: a hires
+bitmap of 160 x 96 (12 rows of 20 cells). Not looked at: `hz.*` (10x resolution), multicolour pictures.
