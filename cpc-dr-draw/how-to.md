@@ -17,3 +17,10 @@ Work folder used: `~/work/cpc-dr-draw/w2` (kit/ copied from the job folder, scri
 - `tools/helpers.sh` (copy as `s/h.sh`): `m1 I`, `m2 I`, `pk X Y WAIT`, `dn WAIT`, `s NAME`, `sheet`. `tools/boot.sh DATA.dsk "-O system.printer=1"` boots and starts DRAW; printer bytes go to `printer.dat`.
 - The machine was busy: boot to menu 100 s, grid 30 s, save 25 s. Keep a script under 175 s or run it in the background.
 - `at` types arrow keys: never call it while a text prompt is open. After `Save` the picture is closed: `Rec` it again.
+
+## MAME instead (31 Dec, the `testdata/fine/` set)
+`notes/tools/mame/`: MAME `cpc6128` headless (`-video none -nothrottle`, about 20x real speed), driven frame by frame by `drive.lua`. No lost keys, the pointer is exact, so nothing needs a screenshot to steer.
+- Work folder `~/work/cpc-dr-draw`: these scripts in `tools/` (with `put.py`, `readpix.py` from `notes/tools/`, `cpcdsk.py`, `unhfe.py` from the film job), `roms/cpc6128/`, `boot.dsk`, `draw.dsk` as above. Run inside the box.
+- `python3 -B -I tools/b1.py` makes a batch (`draw.py` has the commands); `reopen.py re.list` opens every file in a fresh machine; `scr.py` takes `Outp Scr1` pictures; `prt.py` prints with `-centronics printer -prin FILE`.
+- Screen pixels of the 768x272 snapshot: page x = (px-74)/72.8, y = 9.25-(py-100)/34.2. Cursor step 20x10 px, with Shift 2x1. `Cre` and `Rec` put the pointer back in the middle: the scripts run it into the top left corner before each menu pick.
+- Give a save at least 35 emulated seconds, much more for a big picture: ending MAME earlier leaves a short file.

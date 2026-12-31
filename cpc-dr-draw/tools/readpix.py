@@ -4,6 +4,10 @@ import math
 import sys
 
 REC = 188
+LINE = {1: 'solid', 2: 'long dash', 3: 'dots', 4: 'dash-dot', 5: 'dashes'}
+MARKER = {1: '.', 2: '+', 3: '*', 4: 'o', 5: 'x'}
+LETTERING = {1: 'machine', 2: 'simplex', 3: 'complex', 4: 'italic'}
+HATCH = {1: 'vertical', 2: 'horizontal', 3: 'diagonal /', 4: 'diagonal \\', 5: 'square grid', 6: 'diagonal grid'}
 NAMES = {1: 'line', 2: 'polygon', 3: 'arc', 4: 'text', 5: 'bar', 6: 'markers', 7: 'circle'}
 
 def num(b):
@@ -46,6 +50,24 @@ def arc_shape(el):
         ang = lambda q: round(math.degrees(math.atan2(q[1]-y, q[0]-x)) % 360, 1)
         el['derived'] = dict(centre=(round(x, 3), round(y, 3)), radius=round(r, 3), start=ang(p[0]), end=ang(p[-1]))
 
+def header(data):
+    """record 0: page layout, view windows (top, bottom, right, left), grid. See ../format.md."""
+    h = data[:REC]
+    four = lambda o: tuple(num(h[o+4*k:o+4+4*k]) for k in range(4))
+    return dict(layout={'s': 'full', 'p': 'portrait', 'l': 'landscape'}.get(chr(h[26]), h[26]), view=four(43), page=four(59),
+                grid=(num(h[75:79]), num(h[79:83])), grid_shown=h[91] == 1, snap=h[92] == 1)
+
+def meaning(el):
+    """what the style word (and, for fills, the index word) means"""
+    s, i, t = el['style'], el['index'], el['type']
+    if t == 'markers':
+        return MARKER.get(s, '?')
+    if t == 'text':
+        return LETTERING.get(s, '?')
+    if t == 'line' or (t in ('arc', 'circle') and el['chunk'] == 1):
+        return LINE.get(s, '?')
+    return {0: 'hollow', 1: 'solid', 2: 'dot pattern %d' % i, 3: HATCH.get(i, 'hatch %d' % i)}.get(s, '?')
+
 def elements(data):
     n = len(data) // REC
     recs = [data[i*REC:(i+1)*REC] for i in range(n)]
@@ -56,7 +78,7 @@ def elements(data):
             continue
         el = {'record': i, 'type': NAMES[r[0]], 'code': r[0],
               'box': dict(zip(('top', 'bottom', 'right', 'left'), (num(r[1+4*k:5+4*k]) for k in range(4)))),
-              'a1': word(r, 17), 'style': word(r, 19), 'colour': word(r, 21), 'points': []}
+              'index': word(r, 17), 'style': word(r, 19), 'colour': word(r, 21), 'points': []}
         j = i
         while True:
             r = recs[j]
@@ -64,6 +86,8 @@ def elements(data):
             nxt, kind = word(r, 23), r[25]
             el.setdefault('chunk', kind)             # kind of the first record
             if kind in (1, 2, 3, 6, 7, 31):          # counted list of x,y
+                if word(r, 26) > 20:                  # the program counted a 21st point but did not store it
+                    el['lost_points'] = el.get('lost_points', 0) + word(r, 26) - 20
                 for k in range(min(word(r, 26), 20)):
                     o = 28 + 8*k
                     el['points'].append((num(r[o:o+4]), num(r[o+4:o+8])))
@@ -79,6 +103,7 @@ def elements(data):
             if nxt == 0xffff or nxt >= n or nxt in used:
                 break
             j = nxt
+        el['means'] = meaning(el)
         if el['code'] == 3:
             arc_shape(el)
         yield el
@@ -87,6 +112,7 @@ if __name__ == '__main__':
     for f in sys.argv[1:]:
         data = open(f, 'rb').read()
         print('%s: %d bytes' % (f, len(data)))
+        print('   header', ' '.join('%s=%s' % kv for kv in header(data).items()))
         for el in elements(data):
             p = el.pop('points')
             if len(p) > 6:
