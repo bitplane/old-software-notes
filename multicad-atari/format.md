@@ -10,7 +10,7 @@ Big-endian (68000). Floats are IEEE single. Reader: `tools/mdf.py`. Worked out f
 | 0x1C | name of the settings file (`LINE.INF` NUL), 12 bytes, leftovers after the NUL |
 | 0x28 | u16 units: 9 = inches, 5 = mm, 6 = cm (seen) |
 | 0x2A, 0x2E | float sheet width and height in **mm**, always as for portrait (210, 297 = A4; 297, 420 = A3) |
-| 0x32, 0x36 | u32, u32 drawing scale (1, 1; 1:2 is 1, 2) |
+| 0x32, 0x36 | u32, u32 drawing scale (1, 1; with 1, 2 it draws things at twice their size) |
 | 0x3A | float inches per drawing unit (1.0; mm 0.03937; cm 0.393701) |
 | 0x3E | u8 1 = landscape |
 | 0x3F | u8 1 or 3, not known |
