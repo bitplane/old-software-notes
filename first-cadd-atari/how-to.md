@@ -16,7 +16,10 @@ Work folder `~/work/first-cadd-atari` (inside the box): `c/FCADD` is the install
 - One `SL` with two typed points draws one segment. Repeat `SL` for the next.
 - Cancel a prompt with `k:Escape` or by BackSpace and re-answering.
 - Saving: `SD`, name, Return (.DWG); `SA`, name, Return (.TXT). If the file exists it asks `FILE EXISTS, OVERWRITE OR RENAME (O/R) >>`: answer it, or the next command letters go into it.
-- Clear the drawing: `ED`, `Y`, Return.
+- Clear the drawing: `ED`, `Y` (no Return: at Y/N prompts a Return is taken as a point pick).
+- Text (`TP`): the first use of each letter loads it from the font; type a letter every 1.2 s or keys get lost.
+- After `SA` wait several seconds (more for text or hundreds of objects) before `ED`. `SA` on an empty drawing after `ED` can hang: restart.
+- Reopening a set: C: = a second folder holding the finished files; check each by saving it as ASCII again and comparing.
 
 - Menu: `c:600,Y,3` (right button) picks the entry at height Y; a left click there only places a point. A full-page print takes about 3 minutes.
 - Desktop only (`start.sh desk`): `d:197,45` opens C:, `d:63,162` FCADD, `c:311,110` full size; CONVDWG.TTP's icon moves as files are added (7 per row, by name).

@@ -1,0 +1,844 @@
+######## CAD4BHV.EXE
+DIALOG 25080 'Drucken' Infotext / Zeichnung / F&enster / &Ganzes Blatt / &X: / &Y: / &Breite: / H&öhe: / Gewünschte Ausgabe / &Druckerformat / Fak&tor: / % / Format: / 420mm x 297mm / Druckerausgabe / Format: / 420mm x 297mm / x: / 00000 Blätter / y: / 00000 Blätter / Blätter / &Alle / Blatt&nr.: / &Offset / X: / Y: / Lage / &Quer / &Hochkant / Einstellungen / &Kopien: / &Schnittkanten / &Passerkreuze / &Linienbreiten / &Farbe / Ent&wurf / &Drucker... / Einrichten... / OK / Abbruch / Hilfe
+DIALOG 899 '' Technobox CAD4 / Daten erzeugt: / 0% / . / Zeichnung wird ausgegeben / Abbrechen / Bitte warten.
+DIALOG 25420 'Kurve' Kurve / &Punkte pro Span: / &Gewichtung: / OK / Abbruch / Hilfe
+DIALOG 25490 'Eingabe' Eingabe: / (Maximal 512 Zeichen) / OK / Abbruch / Hilfe
+DIALOG 25470 'Texteingabe' Text: / (Maximal 512 Zeichen - nächste Zeile mit Strg+Return) / &Textparameter... / OK / Abbruch / Hilfe
+DIALOG 25170 'Konturinformation' Höhe / h : / Grundfläche / A : / Wand Oberfläche / Aw : / Volumen / V : / Umfang / U : / Schwerpunkt / X(S) : / Y(S) : / Trägheitsmoment / I(S) : / I(K) : / OK / Hilfe
+DIALOG 25500 'Textparameter' &Font: / Ausrichtung / &Links / &Rechts / &Mittig / Stil / &Kursiv / &Fett / &Unterstrichen / &Höhe: / &Winkel: / &Abstand: / OK / Abbruch / Hilfe
+DIALOG 25320 'Punktdefinition' Wählen Sie bitte hier die Namen der Variablen, auf die das / Koordinatenpaar gelegt werden soll. / &X: / = / 123456789123456 / &Y: / = / 123456789123456 / OK / Abbrechen
+DIALOG 25530 'Variableneinstellung' Definition / &Variable: / &Wert: / &Typ: / &System / &Benutzer / &Neu / &Ändern / &Löschen / OK / Abbrechen
+DIALOG 25010 '' 
+DIALOG 25390 'Farbauswahl' &rot / 000 / &grün / 000 / &blau / 000 / OK / Abbruch / Hilfe
+DIALOG 25050 'Zeichnungsinformation' &Zeichnungsbeschreibung / Zeichnungs&bild / OK
+DIALOG 25030 'Zeichnung importieren' Ebenen / in die &bestehenden Ebenen einmischen. / alle Ebenen in die &aktive Ebene einfügen. / OK / Abbruch / Hilfe
+DIALOG 25520 'Abrunden - Trimmen - Fasen ' Abrunden / Abrundungs&radius: / &Beide Elemente ändern / &Erstes Element ändern / Nur &Kreisbogen zeichnen / Trimmen / Bei&de Elemente ändern / Er&stes Element ändern / Fasen / Fasen&winkel: / F&asenbreite: / Be&ide Strecken ändern / E&rste Strecke ändern / Nur &Fase zeichnen / OK / Abbrechen
+DIALOG 25160 'Konstruktion' Kreis/Ellipse konzentrisch / mit definiertem &Abstand / A&bstand: / N-Eck / &Eckmaß / S&chlüsselmaß / Anzahl der Ec&ken: / Parallele / mit definiertem Ab&stand / Abs&tand: / Tangente / mit definiertem &Winkel / W&inkel: / OK / Abbrechen
+DIALOG 25380 'Transformation' Rotieren / &Anzahl der Kopien: / &Einzelwinkel: / &Gesamtwinkel: / Vergrößern - Symbole / &mit festen Faktoren / &X-Faktor: / &Y-Faktor: / Mehrfachkopie / &Verteilen / Ein&passen / &Kopien in X-Richtung: / K&opien in Y-Richtung: / &Drehwinkel: / OK / Abbrechen
+DIALOG 25340 'Punktart' P&unkte / MARKE01 / MARKE02 / MARKE03 / MARKE04 / MARKE05 / MARKE06 / MARKE07 / MARKE08 / MARKE09 / MARKE10 / Darstellungsbezogene &Größe / &Punktgröße: / &Drehwinkel: / OK / Abbruch / Hilfe
+DIALOG 25200 '' St&ift: / &Linienart: / E&bene: / Mittelpunkt &X: / Mittelpunkt &Y: / &Radius: / &Startwinkel: / &Endwinkel: / OK / Abbruch / Hilfe
+DIALOG 25110 '' St&ift: / &Linienart: / E&bene: / Mittelpunkt &X: / Mittelpunkt &Y: / Radius &1: / Radius &2: / &Drehwinkel: / &Startwinkel: / &Endwinkel: / OK / Abbruch / Hilfe
+DIALOG 25210 '' St&ift: / Liniena&rt: / E&bene: / Startpunkt &X: / Startpunkt &Y: / &Endpunkt X: / E&ndpunkt Y: / Winkel und Längen Eingabe / bezogen auf &Startpunkt / bezogen auf En&dpunkt / XY Ein&gabe / OK / Abbruch / Hilfe
+DIALOG 25480 '' St&ift: / E&bene: / Startpunkt &X: / Startpunkt &Y: / &Höhe: / &Winkel: / &Abstand: / Ausrichtung / &Links / &Mittig / &Rechts / Stil / &Kursiv / &Fett / &Unterstrichen / Text:   (Neue Zeile mit Strg + Return) / OK / Abbruch / Hilfe
+DIALOG 25100 '' St&ift: / &Linienart: / E&bene: / OK / Abbruch / Hilfe
+DIALOG 25220 'Linienparameter' Linienfarben - Linienbreiten / Stift &1 / Stift &2 / Stift &3 / Stift &4 / Stift &5 / Stift &6 / Stift &7 / Stift &8 / 255 / 255 / 255 / &rot / &grün / b&lau / Linienarten / in 1/100 Millimeter / &A / &B / &C / &D / &E / &F / OK / Abbruch / Hilfe
+DIALOG 25070 'Drucker wechseln' &Drucker: / OK / Abbruch / Hilfe
+DIALOG 25280 'Mehrfach drucken' &mögliche Dateien: / &Auswählen... / &Hinzufügen -> / Alle H&inzufügen / &zu druckende Dateien: / <- &Entfernen / Alle E&ntfernen / OK / Abbruch
+DIALOG 25090 'Ebenenauswahl' Ebenenname / &Name: / (Eingabe von maximal 30 Zeichen ohne Leerzeichen) / Än&dern / &Aktiv / &Sichtbar / &Gesperrt / &Löschen / &Neu... / OK / Abbruch / Hilfe
+DIALOG 25060 '' BLATTNEU / BLATTOEFFNEN / BLATTSPEICHERN / VOLLFORMAT / REDRAW / ZOOM / ZOOMIN / ZOOMOUT / LASTZOOM / ZOOMMARK / PFEIL / KOORXY / KOORWL / KOORAXAY / KOORUXUY / URSPRUNG / UNDO / REDO / FEND / FMITTE / FNAECHST / FSCHNITT / FRASTER / FLINEAL
+DIALOG 25240 '' VOLLFORMAT / REDRAW / ZOOM / ZOOMIN / ZOOMOUT / PFEIL / URSPRUNG / FEND / FMITTE / FNAECHST / FSCHNITT / FRASTER / FLINEAL / YYYYYYYY / YYYYYYYY / XX / XX
+DIALOG 25350 'Punkt ändern' St&ift: / E&bene: / Punkttyp: / MARKE01 / MARKE02 / MARKE03 / MARKE04 / MARKE05 / MARKE06 / MARKE07 / MARKE08 / MARKE09 / MARKE10 / Punkt &X: / Punkt &Y: / Darstellungsbezogene &Größe / &Punktgröße: / &Drehwinkel: / OK / Abbruch / Hilfe
+DIALOG 25190 'Koordinateneingabe' KOORXY / KOORWL / KOORAXAY / KOORUXUY / AB: / AB: / OK / Abbruch / Hilfe / FEND / FMITTE / FNAECHST / FSCHNITT / FRASTER / FLINEAL
+DIALOG 25560 'Farbfläche ändern' Farbflächen / RGB-Farben / &Rot / 000 / &Grün / 000 / &Blau / 000 / &Stiftfarben / &Füllart / N&ur RGB-Farben verwenden / Nur Stiftf&arben verwenden / &Ebene: / OK / Abbruch / Hilfe
+DIALOG 25570 'Bitmap ändern' Bitmap ändern / Datei: / &Laden... / HHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH / &Ebene: / OK / Abbruch / Hilfe
+######## CAD4BHV.DLL
+MENU 2103
+  > &Datei
+    &Neu... | Strg+F11  #10
+    Ö&ffnen... | F11  #20
+    S&chließen  #46
+    &Speichern | F3  #35
+    Speichern &unter... | F12  #30
+    ---
+    &Metafile speichern...  #90
+    &Drucken... | Strg+F12  #40
+    ---
+    &Beenden | Alt+F4  #70
+  > &Bearbeiten
+    &Rückgängig | Strg+Z  #520
+    &Wiederherstellen | Strg+Y  #530
+    ---
+    &Ausschneiden | Strg+X  #540
+    &Kopieren | Strg+C  #500
+    &Einfügen | Strg+V  #510
+    &Löschen | Entf  #550
+    ---
+    Markieren | F2  #2009
+    Alles &markieren | Strg+Pos1  #560
+    &Ändern | Einfg  #551
+    ---
+    Koordinateneingabe |  0 -> 9  #570
+  > &Parameter
+    &Programm... | Strg+P  #230
+    Bl&att... | Strg+A  #240
+    &Fangen... | Strg+F  #610
+    &Linienart... | Strg+L  #718
+    ---
+    &Raster... | Strg+R  #430
+    &Ebenen... | Strg+E  #360
+    ---
+    > &Befehle
+      &Abrunden...  #452
+      &Bemaßungseinstellung...  #464
+      &Fasen...  #454
+      Kur&ve...  #451
+      &N-Eck...  #458
+      &Parallele...  #455
+      &Rotieren...  #460
+      &Schraffur...  #461
+      Ska&lierung...  #466
+      &Tangente...  #462
+      Te&xtparameter...  #453
+      Tr&immen...  #463
+  > Ansi&cht
+    &Gesamtes Blatt anzeigen | Shift+Pos1  #2000
+    &Bildneuaufbau | Pos1  #2001
+    &Ausschnitt verändern | F5  #2004
+    ---
+    Dars&tellung größer | Hoch  #2002
+    Da&rstellung kleiner | Runter  #2003
+    &Darstellungsfaktor... | Strg+D  #370
+  > &Fenster
+    &Navigator  #4011
+  > &Hilfe
+    &Index  #800
+    &Befehle  #801
+    &Koordinateneingabe  #804
+    B&enutzeroberfläche  #805
+    ---
+    Über Technobox &CAD4 bhv Edition  #80
+MENU 2100
+  > &Datei
+    Ö&ffnen... | F11  #20
+    ---
+    &Schließen  #70
+  > &Bearbeiten
+    &Löschen | Entf  #550
+    &Entleeren  #47
+    ---
+    &Skalierung...  #2122
+MENU 2101
+  > &Datei
+    &Beenden | Alt+F4  #70
+  > &Bearbeiten
+    &Rückgängig | Strg+Z  #520
+    ---
+    &Ausschneiden | Strg+X  #540
+    &Kopieren | Strg+C  #500
+    &Einfügen | Strg+V  #510
+    &Löschen | Entf  #550
+    ---
+    Alles &markieren | Strg+Pos1  #560
+  > &Hilfe
+    &Index  #800
+    &Befehle  #801
+    &Koordinateneingabe  #804
+    B&enutzeroberfläche  #805
+    ---
+    Über Technobox &CAD4 bhv Edition  #80
+MENU 2102
+  > &Datei
+    &Neu... | Strg+F11  #10
+    Ö&ffnen... | F11  #20
+    ---
+    &Beenden | Alt+F4  #70
+  > &Hilfe
+    &Index  #800
+    &Befehle  #801
+    &Koordinateneingabe  #804
+    B&enutzeroberfläche  #805
+    ---
+    Über Technobox &CAD4 bhv Edition  #80
+DIALOG 25310 'Mehrfachpolygon' Parallele Polygone / A&bstand: / Linien&farbe: / Linien&art: / &Löschen / &Übernehmen / Optionen / &Geschlossen / Minimaler &Winkel: / OK / Abbruch / Hilfe
+DIALOG 25180 'Parallele' Parallele / mit definiertem &Abstand / A&bstand: / OK / Abbruch / Hilfe
+DIALOG 25290 'N-Eck' N-Eck / &Eckmaß / S&chlüsselmaß / Anzahl der Ec&ken: / OK / Abbruch / Hilfe
+DIALOG 25460 'Tangente' Tangente / mit definiertem &Winkel / W&inkel: / OK / Abbruch / Hilfe
+DIALOG 25510 'Trimmen' Trimmen / &Beide Elemente ändern / &Erstes Element ändern / OK / Abbruch / Hilfe
+DIALOG 25130 'Fasen' Fasen / Fasen&winkel: / Fasen&breite: / Be&ide Strecken ändern / &Erste Strecke ändern / Nur &Fase zeichnen / OK / Abbruch / Hilfe
+DIALOG 25020 'Abrunden' Abrunden / Abrundungs&radius: / &Beide Elemente ändern / &Erstes Element ändern / Nur &Kreisbogen zeichnen / OK / Abbruch / Hilfe
+DIALOG 25370 'Rotieren' Rotieren / &Anzahl der Kopien: / &Einzelwinkel: / &Gesamtwinkel: / OK / Abbruch / Hilfe
+DIALOG 25150 'Knacken' Knacken / L&öschen / &Markieren / OK / Abbruch / Hilfe
+DIALOG 25330 'Programmparameter' Zeichenfenster / &Text als Rechteck darstellen / &Fadenkreuz / Gesperrte &Ebenen in der Farbe / E&benenfarbe... / &Gruppen in der Farbe: / G&ruppenfarbe... / &Markiertes in der Farbe: / Markier&farbe... / &Konstruktionsvorschau / Einheiten / &Längen: / &Winkel: / &Nachkommastellen: / Sonstiges / Autosave &Zeit: / Warnt&on / &Einstellung speichern / Fensterrand / Line&ale darstellen / B&ildlaufleisten darstellen / OK / Abbruch / Hilfe / Linien&breiten darstellen / Tooltips anzeigen
+DIALOG 25300 'Blattparameter' Blatteinheiten / Zeichnungs&maßstab: / &/: / Arbeitseinheit: / &Inch / Mi&llimeter / Blattgöße / A&0 / A&1 / A&2 / A&3 / A&4 / D&rucker / Format: / &A / &B / &C / &D / &E / Lage: / &Quer / Hoch&kant / Größe &X: / &Y: / Hintergrundbitmap / Datei: / HHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH / Lade&n... / X-&Position: / Y-P&osition: / &Breite: / Hö&he: / &Keine Bitmap / Bitmap darstellen / OK / Abbruch / Hilfe / Blattfarbe...
+DIALOG 25410 'Skalierung' Vergrößern - Symbole / &X-Faktor: / &konstant / &Y-Faktor: / k&onstant / OK / Abbruch / Hilfe
+DIALOG 140 'Bemaßungseinstellung' Bemaßung mit Zusätzen / mit &Maßhilfslinien / &Obere Toleranz: / &Untere Toleranz: / P&räfix / S&uffix / Streckenbemaßungsart / nach Definitions&punkten / &Horizontal / &Vertikal / &Winkel von: / OK / Abbruch / Hilfe / W&eitere...
+DIALOG 25350 'Punkt ändern' St&ift: / E&bene: / Punkt &X: / Punkt &Y: / Darstellungsbezogene &Größe / &Punktgröße: / &Drehwinkel: / OK / Abbruch / Hilfe
+DIALOG 25430 '' 
+DIALOG 25440 'Neues Symbol definieren'  Neues Symbol  / &Name: / (Max.12 Zeichen) /  Kopie in Bibliothek  / &In folgender Bibliothek zusätzlich speichern: / &Bestehende... / yBibliothek / Neu &anlegen... / Bitte bestimmen Sie anschließend den ersten und zweiten Referenzpunkt dieses Symbols durch das Anklicken zweier Punkte. / OK / Abbruch / Hilfe
+DIALOG 25450 'Symbol Info' St&ift: / &Linienart: / E&bene: / &Symbolname: / OK / Abbruch / Hilfe
+DIALOG 25360 'Raster' Rasterart / &Linealraster / &2D-Punktraster / &3D-Raster X-Y Ebene / &3D-Raster X-Z Ebene / &3D-Raster Y-Z Ebene / Achsenwinkel / X-&Achse: / Y-A&chse: / Z-Achse:     90 Grad / &Dimetrie / &Isometrie / &Kavalier / Rasterabstand / &X-Abstand: / &Y-Abstand: / &Z-Abstand: / OK / Abbrechen / &Rasterfarbe... / Hilfe
+DIALOG 25260 'Massinfo' St&ift: / E&bene: / &Text: / &Farbe: / &Oberer: / &Unterer: / Farbe: / OK / Abbruch / Maßtext / Toleranztext / Gesamte Bemaßung / Hilfe
+DIALOG 25230 'Lot' Lot / W&inkel: / OK / Abbruch / Hilfe
+DIALOG 25540 'Weitere Bemaßungseinstellungen' Maßtext / Zeichen&satz: / &Bemaßungstexthöhe: / &Maßtextfarbe: / &Toleranztextfarbe: / Nachfolgende '&0' abschneiden / letzte &Nachkommastelle hochstellen / &Nachkommastellen: / Maßlinienbegrenzung / &Erste: / &Zweite: / Maßhilfslinie / &Obere Länge: / &Untere Länge: / &Abstand zum Körper: / Maßfarbe / Maß&farbe: / OK / Abbruch / Hilfe
+DIALOG 25140 'Laden' Datei&name: / &Verzeichnisse: / &Dateiformat: / &Laufwerke: / OK / Abbruch / Hilfe / &Read Only
+DIALOG 25400 'Schraffur' &Schraffurmuster: / 1. Schraffurdurchlauf / &Winkel: / Absta&nd: / Offset: Ursprung / &Stift: / &Art: / 2. Schraffurdurchlauf / W&inkel: / Abstan&d: / &Offset: / Sti&ft: / Ar&t: / Schraffurmuster / Wi&nkel: / &Höhe: / &Breite: / St&ift: / A&rt: / Abstand zweier Muster / &Vertikal: / Hori&zontal: / Farbflächen / RGB-Far&ben / &Rot / &Grün / &Blau / &Stiftfarben / &Füllart / N&ur RGB-Farben verwenden / Nur Stiftf&arben verwenden / Bitmaps / Datei: / HHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH / Lade&n... / OK / Abbruch / Hilfe / 000 / 000 / 000
+DIALOG 25080 'Drucken' Infotext / Zeichnung / F&enster / &Ganzes Blatt / &X: / &Y: / &Breite: / H&öhe: / Gewünschte Ausgabe / &Druckerformat / Fak&tor: / % / Format: / 420mm x 297mm / Druckerausgabe / Format: / 420mm x 297mm / &Offset / X: / Y: / Lage / &Quer / &Hochkant / Einstellungen / &Kopien: / &Linienbreiten / &Farbe / Ent&wurf / &Drucker... / Einrichten... / OK / Abbruch / Hilfe
+DIALOG 25541 'Raster' Rasterart / &Linealraster / &2D-Punktraster / Rasterabstand / &X-Abstand: / &Y-Abstand: / OK / Abbrechen / &Rasterfarbe... / Hilfe
+DIALOG 25120 'Fangen - Markieren' Elemente / &Punkt / &Strecke / &Kreis / Elli&pse / &Text / Alle &Elemente / Gruppen / S&ymbol / S&chraffur / &Bemassung / Alle &Gruppen / Be&wegen / Kopieren  / einschließlich teilmarkierter Strecken / &Fangradius: / OK / Abbruch / Hilfe
+STR 0 'Ein unbekannter Fehler ist aufgetreten. Die Funktion wird abgebrochen.'
+STR 1 'Ihre Zeichnung enthält keine Elemente. Es kann keine Flächeninformation ausgegeben werden.'
+STR 2 'Die umschlossene Fläche hat den Wert Null. Die weitere Auswertung wird daher abgebrochen.'
+STR 3 'Die angegebene Kontur ist nicht geschlossen.'
+STR 16 '²'
+STR 17 '³'
+STR 18 '^4'
+STR 19 '?'
+STR 20 'Die Dialogbox kann nicht dargestellt werden.'
+STR 100 'Einfache Schraffur'
+STR 101 'Kreuzschraffur'
+STR 102 'Mit einer Farbe füllen'
+STR 103 'Mit einer Bitmap füllen'
+STR 111 'Bitmap Dateien(*.bmp)\t*.bmp\t\t'
+STR 112 'Es ist keine Bitmap ausgewählt.'
+STR 113 "Die Bitmap '%s' konnte nicht dargestellt werden."
+STR 114 "Die Bitmap '%s' konnte nicht geladen werden."
+STR 120 'Keine Konstruktionsvorschau'
+STR 121 'Rahmenvorschau'
+STR 122 'Reale Konstrutionsvorschau'
+STR 700 'SysFilterExit'
+STR 701 'SysFilterInit'
+STR 710 'ModifyElement 0x%lx'
+STR 711 'CreateElement 0x%lx'
+STR 712 'DeleteElement 0x%lx'
+STR 1000 'Das Lot konnte nicht gefällt werden. Bitte wählen Sie gegebenenfalls einen anderen Lotwinkel.'
+STR 1001 ' Zeichnung auswählen'
+STR 1002 ' Zeichnung importieren'
+STR 1003 ' Zeichnung speichern unter'
+STR 1004 ' Bildneuaufbau!'
+STR 1005 ' Setze Ursprung: Bestimmen Sie den Ursprung!'
+STR 1006 ' Ausschnitt verändern: Bestimmen Sie die erste Ecke des neuen Ausschnitts!'
+STR 1007 ' Ausschnitt verändern: Bestimmen Sie die zweite Ecke des neuen Ausschnitts!'
+STR 1008 ' %d%% Daten erstellt!'
+STR 1009 ' Alle Elemente markieren.'
+STR 1010 ' Es ist kein Befehl aktiv. Warte auf Eingabe.'
+STR 1011 ' Gesamtes Blatt anzeigen!'
+STR 1012 ' Ermittel die Außenkontur!'
+STR 1013 ' Habe %d Inseln ermittelt!'
+STR 1014 ' Element markieren.'
+STR 1015 ' Bereich markieren.'
+STR 1016 ' Element hinzu markieren.'
+STR 1017 ' Bereich hinzu markieren.'
+STR 1018 ' Markierungen aufheben.'
+STR 1019 ' %s - %d - %s%%'
+STR 1020 ' Verschieben: Bestimmen Sie den ersten Referenzpunkt!'
+STR 1021 ' Verschieben: Positionieren Sie den ersten Referenzpunkt!'
+STR 1022 "Text '%s' auf %d%% verkleinert."
+STR 1023 'Es wurden %ld Texte verkleinert.'
+STR 1090 ' Alle sichtbaren Ebenen ausblenden und Schraffurebene aktivieren.'
+STR 1091 ' Schraffur ausführen.'
+STR 1129 'Maßtexteingabe'
+STR 1130 'Keine Koordinaten'
+STR 1131 ' (Urspr.)'
+STR 1133 ' (%d Pkt.)'
+STR 1136 ' %d Prozent berechnet. %d. Durchlauf'
+STR 1143 ' Schraffurebene löschen.'
+STR 1145 ' Alle unsichtbaren Ebenen einblenden und Schraffurebene ausblenden.'
+STR 1148 ' Die Technobox CAD4 bhv Edition Hilfe aufrufen.'
+STR 1149 ' Die Technobox CAD4 bhv Edition Online Hilfe aufrufen.'
+STR 1178 'Keine Koordinaten'
+STR 1183 'Infozeile'
+STR 1186 '%s-%s\t%s =\t%s'
+STR 1187 '%s-%s\t%s =\t%s'
+STR 1194 ' Strecke doppelt!'
+STR 1195 ' Kreis doppelt!'
+STR 1196 ' Ellipse doppelt!'
+STR 1197 ' Schraffur doppelt!'
+STR 1198 ' Maß doppelt!'
+STR 1199 ' Text doppelt!'
+STR 1200 ' Symbol doppelt!'
+STR 1201 ' Es wurden %d doppelte Elemente entfernt.'
+STR 1202 ' Es wurde kein doppeltes Element gefunden.'
+STR 1203 ' ACHTUNG! Fehler beim Speichern der Zeichnung.'
+STR 1205 ' Die Zeichnung ist LEER!'
+STR 1206 " Zeichnung '%s' als '%s' speichern"
+STR 1224 ' Bitte Warten! Die Undofunktion wird aktualisiert!'
+STR 1226 ' Elemente optimieren'
+STR 1227 ' Gruppen optimieren'
+STR 1230 'Alte Bemaßungen werden angepaßt.'
+STR 1254 "Strecke:\nStrichart '%c', Stift Nr. %d, Ebene '%s'"
+STR 1255 "Kreis:\nStrichart '%c', Stift Nr. %d, Ebene '%s'"
+STR 1256 "Ellipse:\nStrichart '%c', Stift Nr. %d, Ebene '%s'"
+STR 1257 "Text:\nStift Nr. %d, Ebene '%s'"
+STR 1258 "Schraffur:\nEbene '%s'"
+STR 1259 "Bemaßung:\nEbene '%s'"
+STR 1260 "Symbol:\nEbene '%s'"
+STR 1266 '%d Prozent geladen.'
+STR 1268 ' Zusatzinformationen: '
+STR 1269 'Keine Zusatzinformationen vorhanden.'
+STR 1270 '%d Prozent geschrieben.'
+STR 1278 ' Autosave! Zeichnung wird gesichert.'
+STR 1279 ' Autosave beendet.'
+STR 1286 ' Neues Fenster: Bestimmen Sie die erste Ecke des neuen Zeichenfensters!'
+STR 1287 ' Neues Fenster: Bestimmen Sie die zweite Ecke des neuen Zeichenfensters!'
+STR 1288 ' Darstellung größer'
+STR 1289 ' Darstellung kleiner'
+STR 1290 '%d Prozent getestet.'
+STR 1291 'Technobox CAD4 bhv Edition (%s). ©1987-95 by Technobox Software GmbH'
+STR 1292 'Technobox CAD4 bhv Edition (%s). ©1987-95 by Technobox Software GmbH'
+STR 1293 'OK'
+STR 1294 'Abbrechen'
+STR 1295 'Symbol: %s'
+STR 1296 ' Es wurden unzulässige Rasterabstände definiert!'
+STR 1297 '%d Prozent gesammelt.'
+STR 1298 'Technobox CAD4 bhv Edition (%s). ©1987-95 by Technobox Software GmbH'
+STR 1299 '%d Prozent transformiert.'
+STR 1300 'Technobox CAD4 bhv Edition (%s). ©1987-95 by Technobox Software GmbH'
+STR 1302 'ASG'
+STR 1303 ' %d%% erstellt.'
+STR 1304 ' %ld Metaobjekte gelesen.'
+STR 1305 ' %ld neue CAD-Objekte erzeugt. Als Symbol zusammenfassen.'
+STR 1306 ' %ld neue CAD-Objekte darstellen.'
+STR 1500 'Sie haben keine Elemente markiert. Es kann kein Zoombereich gesetzt werden.'
+STR 2005 'Die Eingabezeile ist zu lang!\nEs sind maximal %d Zeichen erlaubt.'
+STR 2006 'Die Winkeldifferenz sollte größer als 10 Grad sein!'
+STR 2007 'Technobox CAD4 bhv Edition erfordert einen mathematischen Koprozessor!'
+STR 2008 'Technobox CAD4 bhv Edition erfordert einen mathematischen Koprozessor!'
+STR 2011 'Die maximale Darstellung wurde erreicht!\nDer Befehl wird nicht ausgeführt.'
+STR 2012 'Die Punkte dürfen nicht\nauf einer Geraden liegen!'
+STR 2013 'Die Tangente konnte nicht\nangelegt werden. Bitte\nüberprüfen Sie die Kreis- bzw. Ellipsenbögen!'
+STR 2014 'Der Radius von Kreis Nr.1\nist kleiner/gleich Null!'
+STR 2015 'Der Radius von Kreis Nr.2\nist kleiner/gleich Null!'
+STR 2016 'Die Kreise sind gleich!'
+STR 2017 'Die Kreise liegen ineinander!'
+STR 2018 'Eine diagonale Tangente\nexistiert nicht, da sich\ndie Kreise schneiden!'
+STR 2019 'Die Punkte bestimmen die Lage\nder Tangente nicht eindeutig.\nBitte andere Punkte wählen!'
+STR 2020 'Nicht definierter Fehler!'
+STR 2021 "Die Datei '%s'\nentspricht nicht dem\nTechnobox CAD4 bhv Edition Datenformat!"
+STR 2022 'Die Eingabe ist unvollständig!'
+STR 2023 "Die Zeichnung '%s'\nwurde noch nicht gespeichert.\nSoll die Zeichnung nun gespeichert werden?"
+STR 2024 "Die Parameter der Zeichnung '%s'\nwurden verändert.\nSoll die Zeichnung nun gespeichert werden?"
+STR 2025 'Die Änderungen können nicht gespeichert werden, da die Lizenzkontrolle noch nicht abgeschlossen ist.\nMöchten Sie warten, um die Zeichnung später zu speichern?'
+STR 2026 'Keine gültige Ziffer.'
+STR 2027 "Die Datei '%s'\nentspricht nicht dem\nTechnobox CAD4 bhv Edition Datenformat!"
+STR 2029 'Die Symbolbibliothek bzw. das Symbol ist nicht vorhanden!'
+STR 2030 'Es können keine weiteren Zeichnungen geöffnet werden! Bitte schließen Sie erst eine oder mehrere Zeichnungen.'
+STR 2031 'Die maximale Verschachtelungstiefe von Gruppen wurde erreicht! Der Befehl wird nicht ausgeführt.'
+STR 2032 'Da keine Lizenz vorliegt, kann dieser Befehl nicht ausgeführt werden.'
+STR 2033 "Soll das Symbol '%s' wirklich aus der Bibliothek '%s' gelöscht werden? Es ist kein Undo möglich."
+STR 2034 "Der Symbolname '%s' existiert bereits in der Bibliothek '%s' als Stammsymbol! Soll das existierende Symbol gelöscht werden (es ist kein Undo möglich)? Bitte vergessen Sie nicht die Symbolreferenzpunkte."
+STR 2035 'Das Symbol wurde erzeugt, jedoch nicht in der Bibliothek abgespeichert!'
+STR 2036 "Fehler beim Öffnen\nder Datei '%s'!"
+STR 2037 "Fehler beim Erstellen\nder Datei '%s'!"
+STR 2039 'Es wurde kein Schnittpunkt gefunden!'
+STR 2043 'Dem Technobox CAD4 bhv Edition steht zuwenig Speicher-\nplatz zur Verfügung. Bitte schließen\nSie andere Applikationen oder\nüberprüfen Sie Ihre Systemkonfiguration!'
+STR 2044 'Dem Technobox CAD4 bhv Edition steht zuwenig Speicher-\nplatz zur Verfügung. Bitte schließen\nSie andere Applikationen oder\nüberprüfen Sie Ihre Systemkonfiguration!'
+STR 2047 "Ebene '%s' ist schon vorhanden!"
+STR 2048 "Die Bibliothek '%s' konnte nicht gelesen werden!"
+STR 2049 "Das Symbol '%s' wurde nicht gefunden!"
+STR 2050 "Die Environment-Variable 'TMP' ist in Ihrer 'AUTOEXEC.BAT' nicht definiert! Einige Technobox CAD4 bhv Edition Funktionen können deswegen nicht ausgeführt werden. Sie sollten deshalb  den 'TMP'-Pfad dedinieren."
+STR 2051 "Die Environment-Variable 'TMP' ist in Ihrer 'AUTOEXEC.BAT' nicht definiert! Einige Technobox CAD4 bhv Edition Funktionen können deswegen nicht ausgeführt werden. Sie sollten deshalb  den 'TMP'-Pfad dedinieren."
+STR 2053 'Kein gültiger Maßstab.'
+STR 2054 'Die DLL-Funktion ist nicht definiert!'
+STR 2055 'Neue Ebene:'
+STR 2056 'Ungültige Zahl und/oder Zeichen\nin der Eingabezeile!'
+STR 2057 "Kann\n'%s auf %s'\nnicht öffnen!"
+STR 2058 "Das Raster im Fenster '%d' wird wieder eingeschaltet."
+STR 2059 'Konnte Drucker-Job nicht starten!'
+STR 2060 'Kein Ausgabegerät gefunden!'
+STR 2061 'Zu viele Ebenen vorhanden!\nEs werden nicht alle dargestellt!'
+STR 2062 "Konnte den Gerätetreiber '%s'\nnicht laden!"
+STR 2063 "Konnte keinen Gerätetreiber\nzu '%s' finden!"
+STR 2064 'Sollen die geänderten Variablen\ngespeichert werden?'
+STR 2066 'Fehlerhafte Eingabe!\nDie Werte werden nicht übernommen!'
+STR 2067 'Fehler beim Erstellen des Metafiles aufgetreten!'
+STR 2068 'Soll der Gruppenstatus dieser Gruppe wirklich gelöscht werden!'
+STR 2069 'Ab der Technobox CAD/3 Version 3.03 hat sich die Textdarstellung geändert. Sollten Sie eine ältere Zeichnung geladen haben, können Sie jetzt die zu großen Texte verkleinern lassen (kein Undo möglich!). Wollen Sie das?'
+STR 2070 'Der gewählte Befehl und der aktive Befehl schließen sich gegenseitig aus! Der Befehl wird nicht ausgeführt.'
+STR 2071 'Der Bemaßungstext\nist zu lang!\nTrotzdem bemaßen?'
+STR 2072 'Bei dieser Kreisbemaßung\nmuß die Maßzahl außerhalb\ndes Vollkreises stehen!'
+STR 2073 "Das Raster im Fenster '%d' wird nicht dargestellt, da es zu dicht werden würde!"
+STR 2074 'Die Ebene ist\nnicht\nvorhanden!'
+STR 2075 'Die Schraffur kann nicht ausgeführt werden!'
+STR 2076 'Es sind keine Elemente markiert!'
+STR 2077 'Die gewählte Ebene\nist nicht vorhanden!\nDer Befehl wird nicht\nausgeführt!'
+STR 2078 'Der Kopier- bzw.\nBewegungsmaßstab\nist zu klein!'
+STR 2079 'Es können nur zwei\nunterschiedliche Elemente\nbearbeitet werden!'
+STR 2080 'Fehler beim Strecke/Strecke-Abrunden!'
+STR 2081 'Fehler beim Strecke/Kreis-Abrunden!'
+STR 2082 'Der Radius des ersten Kreises\nist kleiner/gleich Null!'
+STR 2083 'Der Radius des zweiten Kreises\nist kleiner/gleich Null!'
+STR 2084 'Der Abrundungsradius ist für\ndiese Verrundungsart zu groß!'
+STR 2085 'Der Abrundungsradius ist für\ndiese Verrundungsart zu klein!'
+STR 2086 'Der Programm- oder DLL-Name ist nicht definiert!'
+STR 2087 'Beide Kreise sind gleich!'
+STR 2088 'Der Abrundungsbogen ist\nkleiner/gleich Null!'
+STR 2089 'Der Abrundungsbogen liegt\nauf einem der Kreise!'
+STR 2090 'An diese Kreise kann kein\nAbrundungsbogen angelegt werden!'
+STR 2091 'Die angegebenen Punkte legen den\nAbrundungsbogen nicht eindeutig fest!\nBitte geben Sie andere Punkte an.'
+STR 2092 'Nicht definierter Fehler beim Abrunden!'
+STR 2093 'Die Elemente schneiden sich nicht!'
+STR 2094 'Die Lizenzkontrolle konnte nicht richtig terminiert werden. Es besteht die Möglichkeit, daß diese Lizenz nicht freigegeben wurde. Um das zu vermeiden, sollten Sie Ihren Rechner neu starten.'
+STR 2095 'Das Technobox CAD4 bhv Edition kann diese TCAPI-Version NICHT benutzen! Bitte verwenden Sie die zu dieser Technobox CAD4 bhv Edition passende TCAPI-Version.'
+STR 2096 "Es kann keine NEUE Zeichnung erstellt werden, da die Grundzeichendatei 'cad4bhv.tcd' nicht geöffnet werden konnte!"
+STR 2097 'Sie befinden sich auf der Schraffurebene.\nAuf dieser Ebene kann keine Kontur\ndefiniert werden.'
+STR 2098 "Das Raster in Fenster '%d' wird nicht berücksichtigt. Es ist zu klein."
+STR 2099 'Nicht genügend Speicherplatz vorhanden!'
+STR 2100 'Technobox CAD4 bhv Edition'
+STR 2101 'Allgemeiner Fehler'
+STR 2102 'Nicht genügend Speicherplatz\nauf der Festplatte vorhanden!'
+STR 2103 'Nicht genügend Speicherplatz vorhanden!'
+STR 2104 'Benutzerabbruch'
+STR 2105 'Spuler-Job wurde abgebrochen!'
+STR 2106 'Unbekannter Fehler'
+STR 2107 'Es stehen keine weiteren Fenster zur Verfügung!'
+STR 2108 'Bitte geben Sie zwei unterschiedliche\nPunkte zum Auftrennen an!'
+STR 2109 'Beide Punkte müßen\nauf einem Element liegen!'
+STR 2110 'Der Maßstab muß muß zwischen 1 : 10000 oder 10000 : 1 liegen. Der Befehl wird nicht ausgeführt!'
+STR 2111 'Das Technobox CAD4 bhv Edition kann nicht\nvon Diskette gestartet werden!'
+STR 2112 'Diese Technobox CAD4 bhv Edition Version läuft nur\nmit einer höheren Windowsversion!\nBitte installieren Sie neuste Windowsversion.'
+STR 2113 'Der Maßstab muß muß zwischen 1 : 10000 oder 10000 : 1 liegen. Der Maßstab wird auf 1 : 1 gesetzt.'
+STR 2114 "Das Raster in Fenster '%d' wird aktiv geschaltet."
+STR 2115 'In dieser Technobox CAD4 bhv Edition kann dieser Befehl nicht ausgeführt werden.'
+STR 2116 'Es sind zu viele Uhren\noder Timer installiert!'
+STR 2117 'Das Technobox CAD4 bhv Edition kann diese TCAPI-Version NICHT benutzen! Bitte verwenden Sie die zu dieser Technobox CAD4 bhv Edition passende TCAPI-Version.'
+STR 2118 "Es kann keine NEUE Zeichnung erstellt werden, da die Grundzeichendatei 'cad4bhv.tcd' nicht geöffnet werden konnte!"
+STR 2119 'Technobox CAD4 bhv Edition'
+STR 2120 'Das Technobox CAD4 bhv Edition kann nicht\nvon Diskette gestartet werden!'
+STR 2121 'Die Punkte dürfen\nnicht gleich sein!'
+STR 2122 'Diese Technobox CAD4 bhv Edition läuft nur\nmit einer höheren Windowsversion!\nBitte installieren Sie neuste Windowsversion.'
+STR 2123 'Datenlesefehler!\nDie Datei enthält fehlerhafte Daten.\nFehlerkorrekturversuch?'
+STR 2124 'Die Zeichnung wird unvollständig geladen.\nNach Möglichkeit sollte mit dieser Zeichnung nicht\nmehr weitergearbeitet werden.'
+STR 2125 'Die Zeichnung konnte nicht rekonstruiert werden.\nSie wird nur unvollständig geladen.\nNach Möglichkeit sollte mit dieser\nZeichnung nicht mehr weitergearbeitet werden.'
+STR 2126 'Die Zeichnung konnte teilweise\nrekonstruiert werden. Sie wird nun geladen.\nNach Möglichkeit sollte mit dieser Zeichnung\nnicht mehr weitergearbeitet werden.'
+STR 2127 'Die Namen der Variablen sind gleich! Bitte geben Sie einer der Variablen eine andere Bezeichnung.'
+STR 2128 'Es sind maximal %d Symboleinträge\nin der Symbolauswahl möglich!'
+STR 2129 'Resource nicht gefunden!\nEventuell Fehler bei der Windowsinstallation?'
+STR 2130 'Initialisierungsfehler beim Dateiauswahldialog!\nEventuell zu wenig Speicher?'
+STR 2131 'Resource kann nicht angesprochen werden!\nEventuell zu wenig Speicher?'
+STR 2132 'Resource kann nicht geladen werden!\nEventuell zu wenig Speicher?'
+STR 2133 'Eine Zeichenkette kann nicht geladen werden!\nEventuell zu wenig Speicher?'
+STR 2134 'Zu wenig Speicher für interne Strukturen des Dateiauswahldialogs!'
+STR 2135 'Der dialoginterne Speicher kann nicht angesprochen werden!'
+STR 2136 'Der Bemaßungsradius ist zu klein!'
+STR 2137 'Fataler Fehler in der Dateiauswahl! Fehlernummer: %lu'
+STR 2138 'In dieser Technobox CAD4 bhv\nEdition Version kann dieser\nBefehl nicht ausgeführt werden.'
+STR 2139 'Der minimale Winkel wurde unterschritten. Der Punkt kann nicht gesetzt werden.'
+STR 2140 'Der minimale Winkel wird unterschritten. Kann den Polgonzug nicht schließen.'
+STR 2141 'Es existiert bereits eine Parallele mit diesem Abstand! Geben Sie bitte einen anderen Abstand ein.'
+STR 2142 'Die Gewichtung der Kurve muß zwischen 2 und 5 liegen.'
+STR 2143 'Der minimale Wert für Punkte pro Span darf 3 nicht unterschreiten.'
+STR 2144 'Zum Konstruieren der Kurve werden mindestens %d Punkte benötigt.'
+STR 2145 'Die Combo/Listbox kann nicht mit Fonts gefüllt werden! Druckertreiber installiert?'
+STR 2146 'Sollen die Ebenen wirklich gelöscht werden?'
+STR 2159 'Dieser Befehl erfordert\ndas Einschalten einer Fangart!'
+STR 2160 "Fehler: Division durch Null.\n'%s'"
+STR 2161 "Fehler in ASN: Wertebereich von > -1 bis < 1.\n'%s'"
+STR 2162 "Fehler in ACS: Wertebereich von > -1 bis < 1.\n'%s'"
+STR 2163 "Fehler in SQR: Wurzel aus negativer Zahl.\n'%s'"
+STR 2164 "Fehler in LOG: Wertebereich > 0.\n'%s'"
+STR 2165 "Fehler in LN: Wertebereich > 0.\n'%s'"
+STR 2166 "Fehler in ASNH: Wertebereich > 0.\n'%s'"
+STR 2167 "Fehler in ATNH: Wertebereich > 0.\n'%s'"
+STR 2168 "Fehler im Operator: Operator unbekannt.\n'%s'"
+STR 2169 "Systemfehler: 100.\n'%s'"
+STR 2170 "Klammerfehler: Eine ')' zuviel.\n'%s'"
+STR 2171 "Klammerfehler: Eine ')' zuwenig.\n'%s'"
+STR 2172 "Variablen Fehler: Variable ist zu lang.\n'%s'"
+STR 2174 'Der Variablenspeicher ist erschöpft!\nBitte löschen Sie einige Variablen.'
+STR 2175 'Die Variable existiert bereits! Soll sie überschrieben werden?'
+STR 2176 'Die Variable existiert bereits.'
+STR 2177 'Es können keine Systemvariablen erzeugt werden!'
+STR 2178 "Die Variable '%s' ist nicht vorhanden!\r\nBitte mit 'DEF Typ Name=Wert' definieren."
+STR 2179 "Die Variable '%s' ist bereits unter einem anderen Variablentyp vorhanden!."
+STR 2180 'Kein weiterer Befehlswiderruf möglich!'
+STR 2181 'Der aktuelle Befehl wurde erreicht!'
+STR 2182 "Der Wert %d der Systemvariablen '%s'\nmuß zwischen %d und %d liegen! Es wird der Standardwert %d gesetzt."
+STR 2183 'Eine Systemvariable kann nicht gelöscht werden!'
+STR 2184 "Kein Wertebereich definiert! Das Ändern der Systemvariablen '~%d' kann das Programm in einen nicht definierten Zustand bringen! Ändern?"
+STR 2185 'Falsche Variablen-ID!'
+STR 2186 "Mathematik-Fehler: '%s'\r\nFunktion '%s'\r\nArgumente '%f' und '%f'\r\nRückgabe '%f'\r\nNeue Rückgabe '%f'"
+STR 2190 'Makro AUFZEICHNEN beenden?'
+STR 2191 'Makro ABSPIELEN beenden?'
+STR 2194 'Es wird bereits ein\nMakro aufgezeichnet!'
+STR 2196 'Fehlerhafte Installation! Das Programm ist nicht serialisiert!'
+STR 2197 'Fehlerhafte Installation!\n[%s-%s]\n[%ld-%d-%ld]'
+STR 2198 "Fehlerhafte Installation! Der Installationspfad existiert nicht in der 'cad4bhv.ini'-Datei!"
+STR 2199 "Fehlerhafte Installation! Der 'Technobox CAD4 bhv Edition' Eintrag in der 'win.ini'-Datei ist nicht vorhanden oder fehlerhaft!"
+STR 2200 "Fehlerhafte Installation! Der Installationspfad existiert nicht in der 'cad4bhv.ini'-Datei!"
+STR 2201 'Die erste Kante darf nicht auf\neiner gesperrten Ebene liegen.'
+STR 2202 'Gewählter Befehl und definiertes\nElement passen nicht zusammen.'
+STR 2203 'Es wurde eine Gruppe, Bemaßung oder Schraffur definiert.\nÜberprüfen Sie die Reihenfolge der Elementdefinitionen\nund die eingestellten Kantenparameter.'
+STR 2204 "Fehler beim Lesen der Bibliothek '%s'! Die Bibliothek wird nicht geladen."
+STR 2205 'Das definierte Element liegt\nauf einer gesperrten Ebene!'
+STR 2206 'Ein Element liegt auf einer gesperrten Ebene\nund wird nicht geändert!'
+STR 2207 'Ein Zeichnungsausschnitt mit diesem Namen existiert bereits!'
+STR 2208 'Konnte den Zeichnungsausschnitt nicht speichern!'
+STR 2209 'Konnte den Zeichnungsausschnitt nicht setzen!'
+STR 2210 "Fehlerhafte Installation! Der 'Technobox CAD4 bhv Edition' Eintrag in der 'win.ini'-Datei ist nicht vorhanden oder fehlerhaft!"
+STR 2211 'Die Bibliothek ist bereits addiert worden!'
+STR 2212 'IF ohne ENDIF!'
+STR 2213 'WHILE ohne ENDWIHLE!'
+STR 2214 'SWITCH ohne ENDSWITCH!'
+STR 2215 'GOTO Label nicht gefunden!'
+STR 2216 'Die in der Kontur vorhandenen Lücken wurden automatisch geschlossen und mit einem Dreieck gekennzeichnet.'
+STR 2217 "Die Zeichnung '%s' wurde mit der Technobox CAD/3 Version 3.0 erstellt. Sie können die Ladezeiten minimieren, indem Sie jetzt diese Zeichnung im Format der Technobox CAD4 LT abspeichern. Wollen Sie das?"
+STR 2218 'Die TCAPI-Schnittstelle wurde nicht initialisiert! Der TCAPI-Befehl wird nicht ausgeführt.'
+STR 2219 'Der Dateiname ist zu lang.'
+STR 2220 'Der Dateiname ist nicht vorhanden.'
+STR 2221 'Dieser Befehl erwartet eine Streckenbemaßung!'
+STR 2222 "Die Zeichnung '%s' wurde mit der Technobox CAD/3 Version 3.0 erstellt. Sie können die Ladezeiten minimieren, indem Sie jetzt diese Zeichnung im Format der Technobox CAD4 bhv Edition abspeichern. Wollen Sie das?"
+STR 2250 'Der Konverter wandelt DXF-Dateien bis AutoCAD Release 10. Diese hat eine höhere Versionsnummer. Trotzdem lesen?'
+STR 2251 'Der Konverter wandelt DXF-Dateien bis AutoCAD Release 10. Diese hat eine AutoCAD Release 11/12 DXF-Datei. Trotzdem lesen?'
+STR 2252 'Der Konverter wandelt DXF-Dateien bis AutoCAD Release 10. Die vorliegende DXF-Datei enthält keine oder eine fehlerhafte Versionsangabe. Trotzdem lesen?'
+STR 2270 'INVALID'
+STR 2271 'DENORMAL'
+STR 2272 'ZERODIVIDE'
+STR 2273 'OVERFLOW'
+STR 2274 'UNDERFLOW'
+STR 2275 'INEXACT'
+STR 2276 'UNEMULATED'
+STR 2277 'SQRTNEG'
+STR 2278 'STACKOVERFLOW'
+STR 2279 'STACKUNDERFLOW'
+STR 2280 'EXPLICITGEN'
+STR 2281 'UNKNOWN'
+STR 2283 "Es ist eine mathematische Ausnahmesituation vom Typ '%s' aufgetreten!"
+STR 2284 'Diese Zeichnung enthält Flächen. Diese können im Technobox CAD4 bhv Edition nicht verarbeitet werden. '
+STR 3002 'Fangen: '
+STR 3003 'Punkt, '
+STR 3004 'Strecke, '
+STR 3005 'Kreis, '
+STR 3006 'Ellipse, '
+STR 3007 'Text, '
+STR 3008 'Schraffur, '
+STR 3009 'Bemaßung, '
+STR 3010 'Symbole, '
+STR 3011 'Endpunkt'
+STR 3012 'Mittelpunkt'
+STR 3013 'Schnittpunkt'
+STR 3014 'Nächsten Punkt'
+STR 3015 'Zeichnung öffnen'
+STR 3016 'Zeichnung importieren'
+STR 3017 'Zeichnung speichern unter'
+STR 3020 '%s, %s\n#%09ld, %03d Lizenz(en)'
+STR 3021 '%c Ebene %04d'
+STR 3022 'Maßpfeil'
+STR 3023 'Maßstrich'
+STR 3024 'Maßpunkt'
+STR 3025 'Ohne alles'
+STR 3026 'Durchmesser'
+STR 3027 'Quadratzeichen'
+STR 3028 'Plus / Minus'
+STR 3029 'Ungefähr'
+STR 3030 'Grad'
+STR 3031 'Punkt ändern'
+STR 3032 'Strecke ändern'
+STR 3033 'Kreis ändern'
+STR 3034 'Ellipse ändern'
+STR 3035 'Text ändern'
+STR 3036 'Symbol ändern'
+STR 3037 'Mass ändern'
+STR 3038 'Schraffur ändern'
+STR 3039 'Elemente ändern'
+STR 3040 'Blatt%d'
+STR 3041 'Benennung:\r\nNorm:\r\nWerkstoff:\r\nGewicht:'
+STR 3043 'Metafile speichern'
+STR 3044 'Keine TC3-Zeichnung'
+STR 3045 '%s auf %s'
+STR 3046 'Symbolbibliothek öffnen'
+STR 3047 'Datei: '
+STR 3048 '%d Symbol(e) / %d Bibliothek(en)'
+STR 3050 '%c Linienart'
+STR 3051 'Startpunkt &X:'
+STR 3052 'Startpunkt &Y:'
+STR 3053 '&Endpunkt X:'
+STR 3054 'E&ndpunkt Y:'
+STR 3055 '&Winkel:'
+STR 3056 '&Länge:'
+STR 3060 'A,U,X,Y,W,L'
+STR 3069 ' ???? '
+STR 3070 'Beibehalten'
+STR 3071 'Navigator - %s'
+STR 3072 'Unbekanntes Dateiformat!'
+STR 3073 'Technobox CAD4 bhv Edition - Keine Lizenz - KEIN SPEICHERN'
+STR 3074 'Diese Zeichnung ist bereits geladen!'
+STR 3075 'Ebene%d'
+STR 3076 'Diese Datei wird bereits benutzt. Sie ist gesperrt!'
+STR 3077 'Technobox CAD4 bhv Edition - Keine Lizenz - KEIN SPEICHERN'
+STR 3081 '%s\tStift %d\tArt %c'
+STR 3082 'Stift %d'
+STR 3083 'Art %c'
+STR 3084 'Nicht belegt'
+STR 3086 'Konsole'
+STR 3087 'Technobox CAD4 bhv Edition DEMO'
+STR 3088 'Datei: %.12s - Datum: %s - Uhrzeit: %s'
+STR 3089 'Technobox CAD4 bhv Edition DEMO'
+STR 3090 'Makro aufzeichnen'
+STR 3091 'Makro abspielen'
+STR 3092 'Darstellung:'
+STR 3093 '&Neu'
+STR 3094 '&%c\t%s'
+STR 3095 '[Diese Maustaste ist mit keinem Befehl belegt!]'
+STR 3096 'Statusmeldung zum Punkt:'
+STR 3097 'Orginalwerte -> x=%s y=%s'
+STR 3098 'Bitte bestimmen Sie den VARIABLEN PUNKT.'
+STR 3100 'Navigator'
+STR 3101 'Blattfarbe'
+STR 3104 "'Die Eingabe '%s' konnte nicht interpretiert werden!'"
+STR 3105 'Eingabe:'
+STR 3106 'A&ufzeichnen beenden\tStrg+Q'
+STR 3107 '&Abspielen beenden\tStrg+W'
+STR 3108 'A&ufzeichnen ...\tStrg+Q'
+STR 3109 '&Abspielen...\tStrg+W'
+STR 3112 'Neues Blatt'
+STR 3120 'File List'
+STR 3121 'File_'
+STR 3122 'Library List'
+STR 3131 'Darstellungsfaktor:'
+STR 3137 '%s - Blatt %d von %d'
+STR 3139 'Technobox CAD4 bhv Edition'
+STR 3140 '%s x %s'
+STR 3141 '%s auf %s'
+STR 3142 'Kein Blatt'
+STR 3143 'Blätter'
+STR 3144 'ax = %.*fmm, ay = %.*fmm'
+STR 3145 'Blatt'
+STR 3146 'Blatt %d von %d'
+STR 3147 'Technobox CAD4 bhv Edition'
+STR 3150 'Info...'
+STR 3151 'mit Info'
+STR 3152 'Alle Dateien(*.*)\t*.*\t\t'
+STR 3153 'Zeichnung (*.TCD;TC3)\t*.tcd;*.tc3\tBibliothek (*.TCB;*.SY3)\t*.tcb;*.sy3'
+STR 3154 'Bibliothek'
+STR 3155 'Windows Metafile(*.WMF)\t*.wmf\t\t'
+STR 3156 'Bibliothek (*.TCB;*.SY3)\t*.tcb;*.sy3\tZeichnung  (*.TCD;*.TC3)\t*.tcd;*.tc3'
+STR 3157 'in 1/100 Millimeter'
+STR 3158 'in 1/1000 Inch'
+STR 3159 'Zeichnung (*.TCD)\t*.tcd\tBibliothek (*.TCB)\t*.tcb'
+STR 3160 'CAD4 bhv Edition Makro(*.TCM;*.TM3)\t*.tcm;*.tm3\t\t'
+STR 3161 '(Maximal %d Zeichen)'
+STR 3162 'Bibliothek (*.TCB)\t*.tcb\tZeichnung (*.TCD)\t*.tcd'
+STR 3163 ' ???? '
+STR 3164 ' ???? '
+STR 3165 'Eingabe>'
+STR 3166 'CAD4 bhv Edition Makro(*.TCM;*.TM3)\t*.tcm;*.tm3\t\t'
+STR 3170 'BREAK'
+STR 3171 'DLLRUN'
+STR 3173 'DEL VARI'
+STR 3174 'ALL'
+STR 3175 'DEFAULT'
+STR 3176 'EXERUN'
+STR 3177 'GETPOINT'
+STR 3178 'SETPOINT'
+STR 3179 'USERPOINT'
+STR 3180 'DEF PAGE'
+STR 3181 'DEF REAL'
+STR 3182 'DEF ANGLE'
+STR 3183 'DEF NUMBER'
+STR 3184 'DEF STRING'
+STR 3200 'SIN'
+STR 3201 'COS'
+STR 3202 'TAN'
+STR 3203 'ARCSIN'
+STR 3204 'ARCCOS'
+STR 3205 'ARCTAN'
+STR 3206 'SQR'
+STR 3207 'LOG'
+STR 3208 'LN'
+STR 3209 'INT'
+STR 3210 'ABS'
+STR 3211 'SGN'
+STR 3212 'RAD'
+STR 3213 'DEG'
+STR 3214 'GON'
+STR 3215 'SINH'
+STR 3216 'COSH'
+STR 3217 'TANH'
+STR 3218 'ARSINH'
+STR 3219 'ARCOSH'
+STR 3220 'ARTANH'
+STR 3221 'END'
+STR 3250 'Blatt'
+STR 3251 'Welt'
+STR 3252 'Winkel'
+STR 3253 'Zahl'
+STR 3254 'Text'
+STR 3255 'System'
+STR 3260 'Benutzer'
+STR 3261 'System'
+STR 3300 'Millimeter'
+STR 3301 'Zentimeter'
+STR 3302 'Dezimeter'
+STR 3303 'Meter'
+STR 3304 'Kilometer'
+STR 3305 'Zoll'
+STR 3306 'Fuß'
+STR 3307 'Yard'
+STR 3308 'Meile'
+STR 3320 'Grad'
+STR 3321 'Gon'
+STR 3322 'Radiant'
+STR 3400 'ToleranceUpper'
+STR 3410 'ToleranceLower'
+STR 3420 'Linetypes'
+STR 3430 'Linethickness'
+STR 3440 'Linecolors'
+STR 3450 'TextInput'
+STR 3460 'LibraryPath'
+STR 3465 'DefLibraryPath'
+STR 3470 'SymbolName'
+STR 3475 'DefSymbolName'
+STR 3480 'SymbolInfo'
+STR 3485 'DefSymbolInfo'
+STR 3490 'LayerExclude'
+STR 3500 'LayerActiv'
+STR 3510 'LayerHide'
+STR 3520 'LayerVisible'
+STR 3530 'LayerDelete'
+STR 3550 'NewParameters'
+STR 3560 'NewUnits'
+STR 3561 'GetDrawingName'
+STR 3562 'GetActiveLayer'
+STR 3563 'FontName'
+STR 3570 'DimAnnoText'
+STR 3571 'ModifyDimTextDist'
+STR 3572 'ModifyDimTextAngle'
+STR 3580 'LoadPath'
+STR 3590 'MetafilePath'
+STR 3600 'Printer'
+STR 3610 'SetZoom'
+STR 3620 'Help'
+STR 3640 'InfoText'
+STR 3650 'BitmapFile'
+STR 3651 'BitmapPath'
+STR 3801 'ACHTUNG! Ein Punkt hat eine Größe von Null! Das Element wird gelöscht.'
+STR 3803 'ACHTUNG! Ein Strecke hat eine Länge von Null! Das Element wird gelöscht.'
+STR 3805 'ACHTUNG! Ein Kreis hat einen Radius von Null! Das Element wird gelöscht.'
+STR 3807 'ACHTUNG! Die Ellipse hat eine Hauptachse von Null! Das Element wird gelöscht.'
+STR 3809 'ACHTUNG! Ein Text hat eine Buchstabenhöhe von Null! Das Element wird gelöscht.'
+STR 3820 "Der Zeichensatz '%s' ist auf dem installierten Ausgabegerät '%s' nicht verfügbar."
+STR 3821 "Es wird der Zeichensatz '%s' benutzt."
+STR 3822 'Es ist kein Ausgabegerät installiert!'
+STR 3830 'Technobox_Working_Layer'
+STR 3831 'Technobox_Basis1_Layer'
+STR 3832 'Technobox_Basis2_Layer'
+STR 3833 'Technobox_Basis3_Layer'
+STR 3834 'Technobox_Region_Layer'
+STR 3835 'Technobox_Debug1_Layer'
+STR 3836 'Technobox_Debug2_Layer'
+STR 3837 'Technobox_Debug3_Layer'
+STR 3838 'Technobox_Debug4_Layer'
+STR 3840 'Grundebene'
+STR 3841 'Konturlücken'
+STR 3842 'Elemente markieren'
+STR 3843 'XY - Koordinaten'
+STR 3844 'WL - Koordinaten'
+STR 3845 'Absolute Koordinaten'
+STR 3846 'Ursprung - Koordinaten'
+STR 3847 'Endpunkt fangen'
+STR 3848 'Mittelpunkt fangen'
+STR 3849 'Nächsten Punkt fangen'
+STR 3850 'Raster fangen'
+STR 3851 'Schnittpunkt fangen'
+STR 3852 'Raster sichtbar'
+STR 3853 'Ebene aktivieren'
+STR 3854 'Linienart auswählen'
+STR 3855 'Stift auswählen'
+STR 1024 'Zeichnungen werden in dieser Version nur mit den ersten %ld Elementen abgespeichert. Symbole, Schraffuren und Bemaßungen werden aufgelöst. Die restlichen %ld Elemente dieser Zeichnung gehen verloren. Wollen Sie trotzdem speichern?'
+ACCEL 1352 (0b 65 240) (13 65 12103) (0b 66 140) (0b 67 500) (0b 68 370) (0b 69 360) (13 69 1101) (0b 70 610) (0b 72 25420) (13 73 1120) (0b 75 100) (0b 76 718) (13 76 12140) (13 77 1102) (0b 78 25160) (13 78 1108) (0b 79 150) (0b 80 230) (0b 82 430) (13 82 1116) (0b 83 25400) (13 83 1104) (0b 84 25500) (13 84 12130) (13 85 12104) (0b 86 510) (0b 8 520) (07 8 530) (03 46 550) (0b 40 1036) (13 40 1040) (07 40 1032) (03 35 2009) (03 122 20) (0b 122 10) (03 123 30) (0b 123 40) (03 113 2009) (03 114 35) (03 116 2004) (03 118 2006) (03 36 2001) (0b 36 560) (07 36 2000) (03 45 551) (0b 45 500) (13 45 1038) (07 45 510) (0b 37 1034) (13 37 1041) (07 37 1030) (03 34 2002) (03 33 2003) (0b 39 1035) (13 39 1042) (07 39 1031) (0b 38 1037) (13 38 1039) (07 38 1033) (13 87 12102) (0b 88 540) (13 88 12101) (0b 89 530) (0b 90 520) (93 90 12120) (00 0 0) (00 0 0)
+######## DXF4BHV.DLL
+DIALOG 100 'Technobox DXF Konverter - Version 3' Copyright 1994 by / Technobox Software GmbH / &von: / c:\windows\cad3 / &nach: (Laufwerk:\Pfad) / &Auswahl... / &Umwandlungsrichtung: / DXF nach TC3 / TC3 nach DXF / OK / Schliessen
+STR 1000 'Copyright 1992-1994 by'
+STR 1001 'Technobox Software GmbH'
+STR 1002 'Fehlerhafte Kommandozeile! Moegliche Eingaben:\n[-D -T -E -O] Laufwerk:\\Pfad\\Quelle.ext Laufwerk:\\Pfad'
+STR 1004 'Soll die Konvertierung wirklich abgebrochen werden?'
+STR 1005 'Unbekanntes Element in der Datei enthalten!'
+STR 1006 'Die Datei entspricht nicht dem Technobox Format'
+STR 1007 'Die Datei existiert bereits:\n%s.\nÜberschreiben?'
+STR 1008 'DXF-Dateiauswahl'
+STR 1009 'TC3-Dateiauswahl'
+STR 1011 "Konnte die Datei '%s' nicht finden!"
+STR 1012 "Fehler beim öffnen der Datei '%s'!"
+STR 1013 "Fehler beim schliessen der\nDatei '%s'!"
+STR 1014 'Fehler bei der Konvertierung aufgetreten!\nEventuell zu wenig Speicherplatz auf der Festplatte?'
+STR 1015 "Die Datei '%s'\nexistiert nicht!"
+STR 1021 'Konvertierung: DXF-Filter; Datei:%.12s; Datum:%02d.%02d.%04d; Uhrzeit:%02d:%02d:%02d'
+STR 1022 'Abbrechen'
+STR 1023 'Schliessen'
+STR 1024 'Der DXF-Konverter kann DXF-Dateien bis AutoCAD Release 10 lesen. Die zulesende Datei hat eine höhere Versionnummer. Trotzdem lesen?'
+STR 1060 'Nicht genug Speicherplatz vorhanden.'
+STR 1061 'Kann DXF Datei nicht finden.'
+STR 1062 'Fehler bei der Konvertierung aufgetreten! Eventuell zu wenig Speicherplatz auf der Festplatte?'
+STR 1070 'Technobox DXF Filter Version 4 für Technobox CAD4'
+STR 1071 'Technobox DXF %s'
+STR 1051 'Zähle Ebenen und Elemente!'
+STR 1052 'Konvertierung läuft.'
+STR 1100 'Error 4 in %s'
+STR 1101 'Error 01 in goto_last:%s'
+STR 1102 'Error 02 in goto_last:%s'
+STR 1103 'Error 10 in goto_last:%s'
+STR 1104 'Error 11 in goto_last:%s'
+STR 1105 'Error 31 in goto_last:%s'
+STR 1106 "101 can't create block"
+STR 1107 'Error 30 in goto_last:%s'
+STR 1108 'Error 32 in goto_last:%s'
+STR 1109 'x1 informations read after blockend'
+STR 1110 'Error 33 in goto_last:%s'
+STR 1111 "Can't find block %s"
+STR 1112 "Can't open block %s"
+STR 1113 'Entity VERTEX without predefined Entity POLYLINE'
+STR 3110 'DXF-Datei größer Release 11/12'
+STR 3111 'DXF-Datei Release 11/12'
+STR 3112 'DXF-Datei Release 10'
+STR 3113 'DXF-Datei Release 9'
+STR 3114 'DXF-Datei Release 8/Version 2.6'
+STR 3115 'DXF-Datei Release 7/Version 2.5'
+STR 3116 'DXF-Datei.Unbekannte Version!'
+STR 4000 'Drawing Exchange Format (*.DXF)\t*.dxf'
+STR 4010 'Drawing Exchange Format (*.DXF)\t*.dxf'
+STR 1072 'Lese Zeile: %ld '
+STR 1073 'Schreib Element: %ld'
+######## HPGL4BHV.DLL
+DIALOG 160 'Technobox HPGL-Konverter - Version 3.1' OK / Schließen / &Auswahl ... / (c) Copyright 1994 by / Technobox Software GmbH / &von: / &nach: Laufwerk:\Pfad / Blattparameter / Maßstab: / x1: / y1: / x2: / y2: / mm / mm / mm / mm
+STR 99 'Nicht genügend Speicherplatz.'
+STR 100 'Technobox HPGL'
+STR 101 '(c) Copyright 1992-1995 by'
+STR 102 'Technobox Software GmbH'
+STR 110 'Fehler in der Kommandozeile!\n\nSyntax: hpltotc3 [Optionen] Quelldatei Zielpfad\n\nOptionen:\n -E: sofort starten\n -O: bestehende Dateien überschreiben\n'
+STR 200 'Schließen'
+STR 201 'Abbruch'
+STR 1000 "Datei '%s' existiert nicht!"
+STR 1001 'Fehler bei der Werteingabe!'
+STR 1002 'Fehler bei der Eingabe! Der Wert darf nicht 0.00 sein.'
+STR 1003 "Fehler beim Öffnen der Datei '%s'!"
+STR 1004 'Lesefehler'
+STR 1005 'Schreibfehler'
+STR 1006 'Soll die Konvertierung wirklich abgebrochen werden?'
+STR 1007 'Falschen oder keinen Zielpfad angegeben!'
+STR 1008 'Keine oder falsche PLO-Datei angegeben!'
+STR 1009 "Die Zieldatei '%s' existiert bereits:|Soll sie überschrieben werden?"
+STR 1010 'HP Graphic Language - HPGL (*.PLO;*.PLT;*.HGL)\t*.plo;*.plt;*.hgl'
+STR 1011 'HPGL-Datei-Auswahl'
+STR 1012 'Abbruch durch Benutzer!'
+STR 1050 'Konvertierung läuft ...'
+STR 1052 "Befehl '%s' unbekannt!"
+STR 1053 "Befehl '%s' nicht implementiert!"
+STR 1054 'Stack Ueberlauf! Befehl ist zu groß!'
+STR 2000 'Konvertierung: HPGL; File: %.12s; Datum: %s; Uhrzeit: %s'
+STR 3007 'ÀÂÈÊËÎÏ‘’^~ÙÛ£¯  °ÇçÑñ¡¿¤£¥§?¢âêôûáéóúàèòùäëöüÅîØÆåíøæÄìÖÜÉïßÔÁÃãÐðÍÌÓÒÕõ??Ú  ?    \xad¼½ªº«?»±'
+STR 1070 'Technobox HPGL Filter Version 4 für Technobox CAD4'
+STR 1071 'Technobox HPGL %d Prozent gelesen'
+STR 1072 'HPGL-Datei: %s'
+######## TOOLBHV4.DLL
+STR 100 'TOOLBOX-DLL v1.0, ©1992 by Techonbox Software GmbH\n\n'
+STR 200 'TOOLGROUP'
+STR 201 'ICONPATH'
+STR 202 'TOOLBOX'
+STR 203 'COUNT'
+STR 204 'VISIBLE'
+STR 205 'LEFT'
+STR 206 'TOP'
+STR 207 'NRX'
+STR 208 'NRY'
+STR 209 'NAME'
+STR 210 'COLORUP'
+STR 211 'COLORDOWN'
+STR 212 'COLORHIGH'
+STR 213 'COLORSHADE'
+STR 214 'ICON'
+STR 215 'ICONSIZE'
+STR 216 'ICONLIB'
+STR 300 'Toolboxen Editieren...'
+STR 301 'Toolboxen Farben ändern...'
+STR 4097 'Fehler in der Speicherverwaltung!\nErstellen der Werkzeugfenster nicht möglich!'
+STR 4112 'Fehler in Windows Komponenten (Bitmap, Fenster, ...)!\nErstellen der Werkzeugfenster nicht möglich!'
+STR 4113 'Die vorligenden Version unterstützt nicht den momentan eingestellte Videomodus!'
+STR 4352 "Das Erstellen der Werkzeugfenster ist aufgrund falscher oder fehlender Angaben nicht möglich!\nÜberprüfen Sie die Datei '%s' !"
+STR 4353 "Das Werkzeugfenster ist größer als der Bildschierm.\nÜberprüfen Sie die Datei '%s' !"
+STR 4354 'Die maximale Anzahl von Applikationen ist erreicht!\nErstellen der Werkzeugfenster nicht möglich!'
+STR 4355 'Das Werkzeugfenster kann nicht ins Menü eingetragen werden!'
+STR 4356 "Die Icon-Datei '%s' ist nicht vorhanden oder fehlerhaft! Es könnte ein Fehler in der Installation vorliegen. Wollen Sie trotzdem fortfahren?"
+STR 4357 "Die Farbangaben für das Werkzeugfenster konnten nicht übernommen werden.\nÜberprüfen Sie die Datei '%s' !"
+STR 4358 "Die Ausdehnung des Werkzeugfensters stimmt nicht mit der Anzahl der Button überein.\nÜberprüfen Sie die Datei '%s' !"
+STR 4359 'Die Applikation ist bereits angemeldet!'
+STR 4360 'Die Angaben zu %s sind unvollständig oder fehlen! Es könnte ein Fehler in der Installation vorliegen. Wollen Sie trotzdem fortfahren?'

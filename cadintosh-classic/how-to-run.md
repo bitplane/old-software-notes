@@ -17,3 +17,7 @@ The native SheepShaver AppImage failed with “Cannot map Low Memory Globals” 
 - **Example.CAD** and **Draw.Documentation.CAD** from the supplied archive opened with native marker `02 52`. **Flansch.CAD** opened with marker `02 50` and prompted for a replacement font. Those are on-disk markers and do not establish the releases that wrote them.
 - The release also reopened its DXF, HPGL, PICT and IGES exports. **Zoom all** can be necessary after an import. PICT appeared as a picture with the standard open options. The open filter also shows **STL, Selig, Eppler, Coordinates** and **CNO**.
 - **Layer > Define**, **Layer > Filter** and **File > Open 2nd** were disabled in the trial. The trial did create, populate, close and reopen a symbol library through **Symbol > Management**. The shared V6 manual's registration notice for that dialog did not match this build.
+
+## Native SheepShaver in the box (31 December 2026)
+
+A SheepShaver built from source, with a New World ROM and a Mac OS 9 disk image, runs inside the box: start script, click and key script, and disk copy scripts are in the job's work folder `oc-cadintosh-classic-data` (`start.sh`, `act.sh`, `lib.sh`, `get.sh`, `split.py`). After quitting the program, shut the Mac down with Special > Shut Down, or Disk First Aid runs at the next start. Alt is Command, Super is Option, keypad Enter is Enter. `hfsutils` reads the disk image with both forks.

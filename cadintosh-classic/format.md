@@ -4,42 +4,41 @@ The evidence is the English PowerPC release dated 2009-08-05 and [the original d
 
 ## Native data fork
 
-These offsets are zero-based and the numbers are big-endian. In this writer, geometry is IEEE binary64 in drawing millimeters, Y up, with angles in degrees. Other versions can differ, as noted for early CADintosh in the shared survey. The checks here distinguish 6.1.1 writer output from older file variants.
+These offsets are zero-based and the numbers are big-endian. Geometry is IEEE binary64 in millimetres **on paper**, Y up, angles in degrees: at drawing scale 1:10, a line typed as 800 long is stored as 80 with scale 0.1 in its record (`testdata/fine/scale-1-10.cad`). Real size = stored / scale. Established from the files in `testdata/fine/`.
 
 | Offset or location | Observed content |
 | --- | --- |
-| `0x0000` | First eight bytes `00 00 00 10 03 50 09 04`. Treat these as a format discriminator rather than the About-box version. The unsigned word at `0x08` is 20 in the default files and 187 in the drawing with the named print area and view. |
-| `0x000c` | A uint32 internal size quantity. It is 0 for empty, 84 for one line, 90 for one arc, and 174 for the line plus circle. Use the record layouts to advance through the on-disk geometry. |
-| `0x0014` | UInt32 value 1488 in the examined native files, consistent with the size of the following drawing data block. |
-| `0x0018`, `0x0248` | Pascal strings for drawing number and scale label, respectively. The examples store `plate-a` and `1:1`. |
-| `0x08a6`, `0x08c6` | HPGL and PICT extents respectively, each four doubles in the order xmin, ymin, xmax, ymax. All zero here with no extent. |
-| `0x27d4` | Pascal layer names, all 1024 default names `Layer_0000` through `Layer_1023` in the fixtures. Settings or metadata preceding the table can change its file position. |
-| Following the layer names | A uint16 matching the number of inline variables, then a uint16 matching the number of named area/view records for these files. The sole named record starts with Pascal `sheet-crop`, 133 bytes after the name before its extent of four doubles, and ends after the extent. The test adds both a print area and view via one dialog. The subset does not identify which fields distinguish those roles. |
-| `0x5456` in most fixtures, `0x5506` in `areas.cad` | Eight observed uint32 geometry counts. The investigated slots in order are lines, arcs/circles, text, dimensions, symbol placements, an untested slot, symbol definitions, and another untested slot. |
-| After the entities | Four zero bytes in this fixture set. |
+| `0x0000` | `00 00 00 10 03 50 09`, then `00` (files of 31 December 2026) or `04` (the 29 December set, made in another Mac). |
+| `0x0008` | uint16, 20, 45 or 187 in different sets. |
+| `0x000c` | uint32, grows with the entities (0 empty, 84 one line); probably their size in memory. |
+| `0x0018`, `0x0248` | Pascal strings: drawing number, scale label. |
+| `0x08a6`, `0x08c6` | HPGL and PICT areas, each xmin, ymin, xmax, ymax doubles. |
+| `0x27d4` | 1024 Pascal layer names, `Layer_0000` to `Layer_1023` by default. |
+| after the names | uint16 inline variable count, uint16 named area count (a named record: Pascal name, 133 bytes, 4 doubles). |
+| 126 bytes further (`0x5456` by default) | 8 uint32 counts: lines, arcs/circles, texts, dimensions, symbol instances, X-lines, symbol definitions, hatches. |
+| then | records in this order: lines, arcs, texts, dimensions, instances, X-lines, hatches, **definitions**; then 4 zero bytes. |
 
-One settings stretch contains nonzero bytes even in an empty drawing. Some resemble old machine code words. It is present verbatim in the supplied fixtures. No meaning has been assigned to that stretch and it is irrelevant to the supported geometry.
+A deleted object leaves no record. A rectangle is four lines. Copies are stored newest first. The lines and arcs of a symbol definition are in the line and arc lists with group word `ffff`.
 
-### Entity records
+### Records (offsets from the start of each)
 
-The lists are grouped by type. Offsets in this table are relative to the start of each record. Placement and definition counts were checked with one symbol in one drawing. Text and dimension strings are MacRoman Pascal strings.
-
-| Entity | Verified layout |
+| Record | Layout |
 | --- | --- |
-| Line, 64 bytes | Layer/pen/style as uint16 at +4/+6/+8. Doubles X0, Y0, X1, Y1 and scale at +10. Width word 25 observed at +58 for the 0.25 mm default. The 80-to-100 pair changes only one byte in this entity and two elsewhere in the saved display settings. |
-| Arc or circle, 70 bytes | Layer/pen/style at +2/+4/+6. Doubles center X/Y, radius, start angle, end angle and scale at +8. Full circle has start 0 and end 360. Width word 25 observed at +64. |
-| Horizontal text | Layer at +2. X/Y insertion point at +12/+20, height at +68, and the string at +180, followed by eight bytes in the fixture. `scale ^07` is literal. The separate `^07` and `^52` strings stay stored as codes even when they display as scale and filename. |
-| Horizontal dimension | Reference points at +6 and +22 as two pairs of doubles. Four corners of its text bounds begin at +62, and its displayed string is at +190. The test label is `60.0`. The stored coordinates of the box include the entered Y position −10. |
-| Symbol instance, 120 bytes in the sole verified case | Layer word at +2. At +38, four pairs of bounding-box coordinates. The first word of the two definition geometry records is `ffff`, while their standalone counterparts have zero there. The placed symbol and the definition are distinct from that geometry. |
-| Symbol definition | Four bounds doubles at +0 and Pascal name at +32, then 18 bytes. A scale of 1 appears as a double 10 bytes after the Pascal name ends. Other record fields are unclassified. |
-
-The supplied examples with marker `02 52` or `02 50` open in the application, but have settings from other writer variants. The reader here checks the verified `03 50` family, default layer table and supported record cases. It rejects unknown trailers and count slots. It does not implement all CADintosh entity types or all possible save settings.
+| Line, 64 | group, end symbols (`0x10` arrow to end, `0x30` circle), layer, pen, style as uint16 at +0..+8; x0, y0, x1, y1, scale doubles at +10; RGB as 3 uint16 at +52; width in 1/100 mm at +58. |
+| Arc/circle, 70 | group, layer, pen, style at +0..+6; cx, cy, r, start, end, scale at +8; RGB at +58; width at +64. Arcs run counter-clockwise from start to end; a circle is 0 to 360. |
+| Text | group +0, layer +2, pen +4, catch point +8 (6 bottom left, 4 centre), frame byte +10 (`40` rectangle, `80` item number circle); x, y at +12; angle +44; inclination +52; height +68; double +76 (1.0, or 1.00076 after the Text dialog was confirmed); QuickDraw font id +84 (0, 22 Courier, 2002 Charcoal); MacRoman Pascal string +180, then uint32 0, uint32 n, n bytes. Size 180+1+len+8+n. Notes and item numbers are this record. |
+| Text box | As text, but at +180 a uint32 length and the text (CR between lines), then uint32 0, uint32 22, a TextEdit style scrap (count and one 20-byte style). |
+| Dimension | group, layer, pen at +0..+4; two points at +6 and +22; text box corners from +62; Pascal label at +190 (`Ø` diameter, `R` radius, `°` angle). Size 190+1+len. One record per span of a chain or multiple dimension. The kind byte is not identified. |
+| Instance, 120 | group +0, layer +2, `ffff` +4; x, y at +6; angle +22; x scale +30 (negative = mirrored); four bounds corners from +38; drawing scale +102; y scale +112. |
+| X-line, 78+16n | group, layer, pen, style at +0..+6; type at +10 (0 polyline, also closed and N-agon; 1 Bezier; 2 spline; 3 markers; 11 ellipse; 12 rounded rectangle); three parameter doubles at +18 (ellipse: start and end angle; rounded rectangle: corner radius); point count +42; scale +56; RGB +66; width +72; points from +78. A closed polyline repeats its first point. Ellipse and rounded rectangle points are the four corners of the rectangle. |
+| Hatch, 80+34m | group, layer, pen at +0..+4; angle +6; distance +14 (grey: 11 for 50 %, 5 for 20 %; material and pattern: 1); type +22 (`fffe` lines, 0 material, 1 grey, 2 pattern); bounds +24; island index +56 (`ffff` none, so m = 1; else m = index+2); scale +58; RGB +68; width +74; contour m×34 from +78: uint16 `ffff` (circle), centre x, y, radius x, y. Only circle contours were made. The material and pattern names were not located. |
+| Symbol definition, 62 | bounds at +0; Pascal name in a 20-byte field at +32 (rest of the field is junk); `ffff` at +52; scale at +54. |
 
 ## Other formats from the Classic build
 
 - **Symbol library.** `pin-profile.bib` starts `01 02 03 ff`. Directory entry at byte 4 begins with the Pascal name, and the uint32 at byte 24 gives the definition offset, `0x6804` in the one-entry fixture. The definition has the same bounds and name layout as above. After it, the reader verifies the fixture's list marker `ffff`, one counted line and one counted arc, using the same geometry record sizes. The archive’s larger libraries have directory entries at 26-byte intervals, and their index offsets point to the payloads. The reader supports the controlled one-entry case.
 - **Variable list.** UInt16 count followed by that many Pascal MacRoman strings, here `WIDTH=100` and `HEIGHT=50`. The separate file stores the definitions as typed, so a reader should preserve the expression spelling and case.
-- **DXF.** The default R12 export reports `AC1009`. The entity section contains a LINE and a CIRCLE with original coordinates. The source native file uses layer 1, while the importer can remap layer numbering.
+- **DXF.** Hatch lines are not exported and a spline becomes a polyline of its own points (an ellipse is sampled, 341 vertices). The default R12 export reports `AC1009`. The entity section contains a LINE and a CIRCLE with original coordinates. The source native file uses layer 1, while the importer can remap layer numbering.
 - **IGES.** Units are MM. The global data identifies the exporter and the output filename. The small export has type 410 (view), 110 (line) and 100 (arc), with the arc endpoints equal for the full circle.
 - **HPGL.** Coordinates use 40 plotter units/mm in this export. The window shifts the origin. A line from (130,93) to (4130,93) remains 100 mm long, and the radius from (1930,1293) to center (1530,1293) is 400 plotter units. The full circle uses `AA` with 360° sweep.
 - **PICT.** Standard 512-byte prefix, 76-byte QuickDraw PICT v2 payload. Bounds are 302×133 at 72 dpi and matching line and oval opcodes can be seen after the header.
@@ -60,4 +59,4 @@ python3 read_cadintosh.py --library ../testdata/pin-profile.bib
 python3 read_cadintosh.py --variables ../testdata/plate-vars
 ```
 
-The output is JSON. The reader preserves caret strings and reports the geometry it can locate, with symbol-owned linework nested under the definition. It is a fixture reader, so full format support requires further comparisons across builds, non-default settings and object families.
+The output is JSON. It reads all native files in `testdata/` and `testdata/fine/`; inline variables, renamed-area layouts beyond one, and contours other than circles are not covered. The reader preserves caret strings and reports the geometry it can locate, with symbol-owned linework nested under the definition. It is a fixture reader, so full format support requires further comparisons across builds, non-default settings and object families.

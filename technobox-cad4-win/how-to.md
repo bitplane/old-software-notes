@@ -36,8 +36,8 @@ Tested: starts, CAD4 runs, screenshots and xdotool work. Give `D=2774` (or your 
 - One big pointer move lands in the wrong place (d.sh moves in small steps).
 
 ## Reading the help and resources
-the extracted help text here is CAD4BHV.HLP as text (helpdeco, then `tools/rtf2txt.py`; topics are split by `=====`).
-the extracted resources text is the menus, dialogs, strings and accelerators of the EXE and DLLs (`tools/ne_res.py FILE`).
+`help.txt` here is CAD4BHV.HLP as text (helpdeco, then `tools/rtf2txt.py`; topics are split by `=====`).
+`resources.txt` is the menus, dialogs, strings and accelerators of the EXE and DLLs (`tools/ne_res.py FILE`).
 
 ## Notes of the writing stage (29 Dec)
 - Run with `export D=2774` (or your own number) before start.sh, d.sh and lib.sh.
@@ -45,3 +45,11 @@ the extracted resources text is the menus, dialogs, strings and accelerators of 
   click its OK button (it appears near the pointer). With no drawing open, Datei is at x=17, not 43.
 - Do not send Alt+F4: openbox closes DOSBox-X. Quit CAD4 with Datei > Beenden (click 43 27, `k b`).
 - DOSBox-X uses F11/F12; open and save from the menu.
+
+## Notes of the fine test drawings (31 Dec)
+- Quit CAD4: `c 43 27` then `c 80 337`. Close a drawing: `c 43 27 w 1 c 80 82`. Start again: `dd 368 245`.
+- Double-clicking a toolbox button to set a command up, with nothing marked, ends in `Es sind keine Elemente
+  markiert!` after OK: press Return, or every later menu click is swallowed.
+- Hatch and layer settings belong to the drawing that is open. Layer box: move the mouse to 600,200 before Ctrl+E
+  so it opens at a fixed place; the list is re-sorted, so look before clicking a row.
+- Alt codes need the keypad by X keycode (0-9: 90 87 88 89 83 84 85 79 80 81) with Alt held; key names type nothing.
