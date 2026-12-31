@@ -130,3 +130,8 @@ free, grid, endpoints, centre, middle, intersection auto, intersection manual, d
 
 ## Library browser
 [ ] not opened. Libraries in /usr/share/qcad/libraries: 3rd, misc, screws, templates.
+
+## Test-drawing stage (31 Dec, testdata/fine)
+- Tried: File > Open on a .cxf loads the installed font of that file name, else Courier (not the chosen file).
+- Tried: Move/Copy box keeps the last number typed. Library Factor does not change Length.
+- Tried: font CXF save of own glyphs; EPS after reopening keeps dimension arrows and numbers.
