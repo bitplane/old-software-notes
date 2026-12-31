@@ -1,0 +1,1048 @@
+CAD project 1.3 demo: the text of PROJECT.HLP, as the HELP key shows it (decoded from the Atari character set).
+~N numbers: see ../explored.md
+
+~0
+INFO
+Der Informationsdialog ermöglicht Ihnen
+- wie jeder Dialog in CAD project - den
+Zugang zu Desk-Accessories.
+Im Dialog finden sie die Anzeige
+des Speichers, der von Objekten genutzt
+wird (weißer Balken).
+~1
+MARKER
+LMT: Sie können jetzt Marker setzen. Das
+sind wiederauffindbare Stützstellen
+zur Konstruktionserleichterung, die
+im Ausdruck nicht dargestellt wer-
+den. Die gesetzten Marker werden
+mit dem nächsten REDRAW unsichtbar,
+lassen sich aber jederzeit durch
+Anwählen des Icons wieder sichtbar
+machen. Mit FIND in der Einstellung
+ALLES können Sie die Koordinaten
+von Markern ermitteln. Marker wer-
+den gelöscht, indem Sie einen zwei-
+ten Marker auf den zu löschenden
+setzen.
+~2
+PUNKT
+LMT: Danach können Punkte mit der Maus
+gesetzt werden.
+RMT: Sie rufen damit das Eingabefenster
+auf, in dem die gewünschten Koordi-
+naten für einen zu setzenden Punkt
+eingetragen werden können. ACHTUNG:
+das Eingabefenster übernimmt auch
+die Mittelpunktskoordinaten eines
+zuvor selektierten Kreises!So las-
+sen sich Bohrungen einfach mit
+einem Achsenkreuz versehen(und
+umgekehrt)
+~3
+GERADE
+LMT: Danach können Geraden gezeichnet
+werden. Mit LMT erster Punkt, beim
+Loslassen wird der zweite Punkt
+gesetzt.
+RMT: Aufruf des Dialoges zur Direktein-
+gabe der Geradendaten. Ist vorher
+eine Gerade selektiert, werden
+deren Daten im Dialog angezeigt.
+Sie haben die Wahl zwischen 2 Er-
+stellungsarten. Wahl mit LMT.
+~4
+POLGONZUG
+LMT: Danach können Sie Polygone
+zeichnen. Die Stützpunkte werden
+mit LMT gesetzt, der letzte mit
+RMT.
+RMT: Setzen des letzten Stützpunktes
+eines Polygonzuges und Beenden der
+Eingabe.
+~5
+AUTO-FREIHANDLINIE
+LMT: Sie setzen damit nur noch Ihnen
+wichtige Stützpunkte für eine Frei-
+handlinie die, nachdem der LETZTE
+Stützpunkt mit RMT gesetzt wurde,
+automatisch gezeichnet wird.
+RMT: Zum Setzen des letzten Stützpunk-
+tes.
+~6
+FREIHANDLINIE
+LMT: Danach können Freihandlinien
+gezeichnet werden, wobei LMT
+gedrückt gehalten wird.
+RMT: Dialog für die Einstellung des
+Glättungsparameters aufrufen.
+Die Glättung nimmt mit kleineren
+Werten zu. Jedoch auch Verkürzung
+der möglichen Gesamtlänge.
+~7
+KREIS/BOGEN/SEKTOR
+LMT: Danack können Kreise mit LMT und
+Bögen mit RMT aufgezogen werden.
+LMT drücken bestimmt Mittelpunkt,
+die Taste weiter weiter gedrückt
+halten, bis der Radius bestimmt
+ist.
+RMT: Direkte Eingaben eines Kreises oder
+Kreisbogens im Dialog. Zuschalten
+der Radiusstrahlen mit Taste.
+Beachten Sie den Gegenuhrzeigersinn
+bei allen Winkeleingaben in CAD
+PROJECT und die Nullage rechts vom
+Mittelpunkt !
+~8
+KREISBOGEN DURCH 3 PUNKTE
+LMT: Jetzt können die Stützpunkte für
+den Kreis bestimmt werden. Wenn Sie
+beim 3.Punkt die Maustaste gedrückt
+halten, wird die Kreisdarstellung
+am Schirm nachgeführt !
+RMT: Hiermit wird das Eingabefenster zur
+numerischen Festlegung der Punkte
+aufgerufen.
+~9
+TASCHE / NUT
+RMT: Es erscheint das Eingabefenster,das
+Ihnen die Eingabefelder zur Bestim-
+mung für NUT und TASCHE zeigt.
+Wählen Sie die gewünschte Objektart
+durch LMT Klick auf das Titelfeld.
+NUR IN DER VOLLVERSION ENTHALTEN !
+~10
+N-ECK
+Defaulteinstellung ist das 6-Eck.
+Sie können jedoch Eckenzahlen bis
+99 eingeben.
+LMT: erlaubt das Aufziehen eines N-Ecks
+mit der eingestellten Eckenzahl wie
+beim Kreis.
+RMT: öffnet das Eingabefeld, in dem sich
+Zahl der Ecken, Hüllkreis-
+durchmesser und die Winkellage
+einer Ecke bestimmen lassen.
+(erübrigt nachfolgendes Rotieren)
+~11
+ABGERUNDETES RECHTECK
+Wenn etwa für Ablaufdiagramme o.ä.
+kein bestimmter Radius erforderlich
+ist, kann diese Objekt anstelle der
+TASCHE verwendet werden. Dabei
+sollte darauf geachtet werden, daß
+sich die damit erzeugten Objekte
+nicht automatisch vermaßen lassen.
+Das "rounded rectangle"ist also nur
+ein schneller Ersatz für unter-
+geordnete Zeichenaufgaben!
+LMT: erlaubt Aufziehen mit der Maus. Mit
+RMT: lassen sich Länge und Breite
+eingeben-nicht jedoch der Radius.
+~12
+RECHTECK
+LMT: Damit läßt sich bei gedrückt
+gehaltener Maustaste ein Rechteck
+aufziehen. Ist die gewünschte
+Größe erreicht, wird die Taste
+losgelassen.
+RMT: öffnet das Eingabefenster, in dem
+sich Startpunkt/Länge(X)/Breite(Y)
+bzw. Start-/Endpunkt bestimmen
+lassen. Wählen Sie durch Mausklick
+auf die jeweilige Taste den
+gewünschten Weg der Erstellung aus.
+~13
+VERRUNDEN / FACETTIEREN
+LMT: Sie können danach ein ZUVOR
+selektiertes Rechteck oder Polygon
+durch Mausklick in der Nähe des zu
+ändernden Eckpunktes bearbeiten.
+Wirksam sind dabei die gemachten
+Einstellungen im Eingabefenster
+(Wiederholungen)
+RMT: Öffnet das Eingabefenster,in dem
+durch Mausklick die Art der Ver-
+änderung (Verrunden/Facettieren)
+und die dafür gewünschten Werte
+eingestellt werden. Dieselben Eck-
+punkte lassen sich  NICHT wieder-
+holt verrunden ! (Ggf. zuvor Kopie
+erstellen)
+~14
+KOPIEREN
+LMT: Jeder Mausklick auf das Icon
+erstellt eine Kopie des
+selektierten Objektes bzw. wenn
+mehrere selektiert sind, jeweils
+eine Kopie derselben. Die Funktion
+läßt sich auch auf Gruppen belie-
+bigen Umfanges sowie auf Text-
+elemente anwenden.
+~15
+ALLES SELEKTIEREN
+LMT: Damit werden alle Objekte, die in
+das augenblickliche Schirmbild
+hineinragen oder sich darin
+befinden, automatisch selektiert.
+~16
+ALLES SELEKTIEREN AUSSER
+LMT: Es werden alle Objekte, die sich im
+augenblicklichen Schirmbild
+befinden oder darin teilweise er-
+scheinen automatisch selektiert.
+Davon sind DIEJENIGEN Objekte aus-
+genommen, die VOR dem Aufruf der
+Funktion bereits selektiert waren !
+~17~18
+VERGRÖSSERTE(VERKLEINERTE*) DARSTELLUNG
+LMT: Das Schirmbild mit seinem Mittel-
+punkt als Zentrum wird
+vergrößert(*). Jeder Klick auf das
+Icon vergrößert(*) um eine Stufe.
+RMT: Sie gelangen unmittelbar in die
+Gesamtübersicht, in der Sie nun mit
+LMT durch Aufziehen eines Rahmens
+den gewünschten Vergrößerungs-
+ausschnitt bestimmen. Um sicher-
+zugehen, daß dieser Überblick dem
+neuesten Zeichnungsstand
+entspricht, kann zuvor mit RMT auf
+REDRAW ein Update ausgelöst werden.
+Jeder programmseitig erfolgende
+Redraw bringt die Übersichts-
+darstellung automatisch auf den
+jeweils aktuellen Stand.
+~19
+GESPEICHERTER SCHIRMAUSSCHNITT
+LMT: Das Schirmbild springt in den
+abgespeicherten Ausschnitt.
+RMT: Es wird das Fenster aufgerufen, mit
+dem sich der augenblickliche
+Schirmausschnitt speichern
+läßt. Gespeichert wird die LAGE
+des Ausschnittes - nicht dessen
+Inhalt !
+~20
+ELEMENTZOOM
+LMT: Löst eine Größenänderung des
+selektierten Objektes (der selekt.
+Objekte) gemäß der gültigen Ein-
+stellungen im Eingabefenster aus
+RMT: Ruft das Eingabefenster auf, in dem
+sich der Faktor der Größenänderung
+und Vergrößerung / Verkleinerung
+als Maßgabe wählen lassen. Zwei
+Nachkommastellen sind eingebbar.
+~21
+LÖSCHEN
+LMT: Löst UNMITTELBAR das Löschen aller
+selektierten Objekte aus! Bei ver-
+sehentlicher Betätigung können die
+gelöschten Objekte noch reaktiviert
+werden - JEDOCH NUR, wenn unmit-
+telbar darauf das Icon UNDELETE
+(LÖSCHUNG RÜCKGÄNGIG MACHEN) ange-
+klickt wird.
+~22
+LÖSCHUNG RÜCKGÄNGIG MACHEN-UNDELETE
+LMT: Objekte, die von einer UNMITTELBAR
+vorhergegangenen Löschung betroffen
+waren, lassen sich so noch zurück-
+holen.
+~23
+IN DEN VORDERGRUND STELLEN
+LMT: Alle zuvor selektierten Objekte
+werden in den Vordergrund gestellt.
+Deren Tiefenstaffelung unter-
+einander bleibt dabei erhalten.
+~24
+IN DEN HINTERGRUND STELLEN
+LMT: Alle zuvor selektierten Objekte
+werden in den Hintergrund gestellt.
+Deren Tiefenstaffelung unter-
+einander bleibt dabei erhalten.
+~25
+GROUP-ZUSAMMENFASSEN ALS GRUPPE
+LMT: Alle selektierten Objekte werden -
+auch hinsichtlich ihrer Lage zu-
+einander - als Gruppe zusammen-
+gefaßt und lassen sich dann wie
+ein Objekt manipulieren. BEACHTEN
+Sie jedoch, daß Texte bei Größen-
+änderungen an einer Gruppe NICHT
+hinsichtlich ihrer Schriftgröße
+mitverändert werden, da diese
+festen Stufungen unterliegt ! Für
+die Größe von Gruppen bestehen
+keine Beschränkungen.
+~26
+UNGROUP-GRUPPE AUFLÖSEN
+LMT: Alle selektierten Gruppen werden
+aufgelöst, jedoch jeweils nur in
+die Bestandteile, aus denen die
+Gruppe zuletzt gebildet wurde-waren
+dabei schon Gruppen vorhanden, so
+bleiben diese von der Auflösung
+unberührt. Die Gruppenhyrarchie
+kann so in Stufen rückwärts auf-
+gelöst werden.
+~27
+POINTER-ZEIGEFINGER
+LMT: jetzt lassen sich Objekte
+selektieren, mit der Maus in ihrer
+Größe verändern, verschieben,
+spiegeln, verzerren...... Der
+Editor-Modus ist damit einge-
+schaltet.
+RMT: Es erscheint ein Eistellfenster,
+mit dem Sie sich alle Objekte
+anzeigen lassen können, die in der
+( augenblicklich eingestellten )
+Linienstärke gezeichnet sind. Durch
+Linienverdickung angezeigt wird
+jeweils NUR die eingestellte
+Liniendicke. Sie können so bequem
+Zeichnungen abschließend kontrol-
+lieren, die geplottet werden sol-
+len.
+~28
+REDRAW-SCHIRMBILD NEU AUFBAUEN
+LMT: Sollte der Schirm ( etwa nach aus-
+gelaufenem Fill Area wegen nicht
+geschlossener Kontur ) verunreinigt
+sein, kann damit ein neuer Bildauf-
+bau ausglöst werden.
+RMT: Der Speicher für die Gesamtüber-
+sicht wird so auf den aktuellen
+Stand gebracht. So etwa, bevor mit
+RMT auf eines der Zoom-Icons ein
+Schirmfenster festgelegt wird.
+~29
+CALC-BERECHNUNGEN
+LMT: Ruft das Ein-/Ausgabefeld auf, mit
+dem sich an einem einfachen, zuvor
+selektierten Objekt Berechnungen
+der Fläche, des Rotationsvolumens,
+der Masse und des Massenträgheits-
+momentes vornehmen lassen. Fest
+bestimmt ist dabei die Winkel- lage
+der Rotationsachse mit 90 Grad Ist
+die Berechnung erwünscht, sind ggf.
+deren X-Position und die Dichte des
+Materials einzugeben. Die Berech-
+nung der ermittelbaren Werte wird
+ausgelöst mit LMT Klick auf den
+CALC-Knopf des Rechenfeldes.
+NUR IN DER VOLLVERSION ENTHALTEN !
+~30
+FILL AREA DEFINITION
+LMT: Sie können danach eine vollständig
+umschlossene Fläche beliebiger
+Gestalt mit dem gerade gewählten
+Muster füllen. Dazu wird die Fläche
+mit Markierungslinien, die im Druck
+nicht erscheinen, gekennzeichnet.
+Mit je einem LMT Klick bestimmen
+Sie den Anfangs- bzw. Endpunkt
+einer solchen Linie. Dabei ist nur
+wichtig, daß die Fläche jeweils
+durchgehend vom Ort ihrer gering-
+sten und größten Ausdehnung entlang
+jeder der beiden Achsen markiert
+wird. Dabei können beliebig viele
+Markierungslinien verwendet werden.
+Diese Funktion erlaubt die
+Musterung von solchen Teilflächen,
+die als Objekt nicht vorhanden und
+damit an sich nicht füllbar wären.
+In der Regel ergeben sich solche
+Probleme dauernd bei Schnitt-
+darstellungen, wo die Überlappungs-
+fläche mehrerer beteiligter Objekte
+mit einer Schraffur angelegt werden
+soll. Die Markierungslinien lassen
+sich löschen. Ein etwa aus-
+gelaufenes Fill-Area ist nach einem
+abschließenden Redraw kein Malheur.
+Dennoch ist es empfehlenswert, vor
+Einsatz der Funktion jeweils ein
+BACKUP zu erstellen und unmittelbar
+vorher REDRAW aufzurufen, um
+fehlende Pixel gegebenenfalls zu
+ergänzen.
+~31
+FIND-SUCHE END-/ECK-/SCHNITTPUNKT
+LMT: Danach erscheint das Fangquadrat
+als Cursor, innerhalb dessen gemäß
+des mit RMT eingestellten Suchauf-
+trages entsprechende Punkte ermit-
+telt werden.
+RMT: Es erscheint das Find-Einstell-
+fenster in dem Sie den Suchauftrag
+spezifizieren können:
+SCHNITTPUNKTE läßt alle anderen
+Punkte außer Betracht.
+ALLES sucht auch nach Endpunkten
+und Eckpunkten.
+MARKER erfordern die Einstellung
+ALLES !
+In der Vollversion lassen sich die
+gefundenen Koordinatenwerte für X
+UND Y mit einem Mausklick in einen
+Zwischenspeicher übernehmen, von
+dem sie später durch einen Druck
+auf die Funktionstaste (1-3) in
+Eingabezeilen übernommen werden
+können, in denen der Cursor steht.
+~32
+TEXTMODUS
+LMT: Sie schalten die Betriebsart Text
+ein. Dies ist Voraussetzung zum
+Editieren vorhandener Textteile.
+RMT: Wenn Sie im Textmodus einen Text
+mit RMT anklicken, kann er editiert
+werden. Je nach getroffener Ein-
+stellung in PARAMETER gilt dies nur
+für ein Wort oder aber für die
+gesamte Zeile.
+~33
+TEXT FORMATIEREN
+LMT: Es erscheint der Formatiercursor,
+mit dem Sie nun Textteile einrahmen
+können,um sie danach mit LMT am
+rechten Ende der erscheinenden Um-
+randungsfläche anzufassen und auf
+die gewünschte Länge zu dehnen.
+ACHTUNG: Editieren macht diese
+Änderung rückgängig. Selektierte
+Textteile erscheinen INVERTIERT !
+~34
+ZEICHEN-SATZ UND -GRÖSSEN
+LMT: Die darunterliegenden vier Icons
+werden mit den jeweils vorher nicht
+sichtbaren Schriftgrößen belegt.
+Es wird also der Bereich der
+Schriftgrößen umgeschaltet.
+RMT: Damit gelangen Sie in das Auswahl-
+feld für Zeichensätze. Sie wählen
+hier den zu verwendenden Zeichen-
+satz; bestimmen rechts davon die
+Zeichensätze, die geladen werden
+sollen und legen unterhalb fest,
+von welchem Laufwerk und aus wel-
+chem Ordner diese Zeichensätze
+geladen werden sollen. Während des
+Programmlaufes lassen sich andere
+Zeichensätze nachladen bzw. vor-
+handene aus dem Speicher entfernen,
+falls dieser zu knapp wird.
+VORÜBERGEHENDE Änderungen mit OK.
+DAUERHAFT gewünschte Einstellungen
+mit OK+SAVE vornehmen. Falls Sie
+von Diskette arbeiten, MUSS bei
+Programmende die Programmdiskette
+im Laufwerk sein, damit das geän-
+derte PARAMETERFILE geschrieben
+werden kann, in dem alle Ihre Ein-
+stellungen vermerkt sind, die Sie
+mit OK+SAVE bestätigt haben. Sie
+können hier den geänderten SYSTEM-
+Font eintragen, bei dem wie auch
+bei SWISS alle Umlaute vorhanden
+sind, ferner finden Sie das hoch-
+gestellte Gradzeichen auf |, das
+Durchmesserzeichen auf $ und
++- übereinander als ein Zeichen auf
+#.
+~35~36~37~38
+WAHLTASTEN SCHRIFTGRÖSSE
+LMT: Sie bestimmen so die gewünschte
+Schriftgröße, mit der gearbeitet
+werden soll. BITTE BEACHTEN Sie,
+daß die SYSTEMFONTS nur die Größen
+6, 8 und 10 enthalten! Im Augen-
+blick nicht wählbare Größen
+erreichen Sie durch LMT auf das BB
+Icon unmittelbar darüber.
+~39
+TEXT ROTIEREN
+LMT: Zuvor selektierte Textteile werden
+um jeweils 90 Grad gegen den Uhr-
+zeigersinn gedreht. Dabei können
+jedoch nur Worte einzeln gedreht
+werden. NICHT rotiert werden Text-
+teile, die in einer GROUP befind-
+lich sind.
+~40~41~42~43~44~45
+SCHRIFTSTIL-WAHLTASTEN
+LMT: SelektierterText werden mit LMT auf
+diese Icons entsprechend ge-
+ändert. Die Schriftstile lassen
+sich auch KOMBINIEREN! BEACHTEN
+Sie, daß nicht jeder Drucker in der
+Lage ist, Draft wiederzugeben!
+~46
+AUSGABEFENSTER DRUCKER/PLOTTER
+von hier aus über die Taste PARAMETER
+erreichbar: die Drucker- bzw. Plotter-
+anpassung.
+LMT: Das Ausgabefenster erscheint, in
+dem Sie zunächst MATRIXDRUCKER bzw.
+PLOTTER anwählen, um die Art der
+Ausgabe festzulegen. Es lassen sich
+hier Verkleinerungen bestimmen. Die
+gewünschte Druckqualität wird durch
+LMT eingeschaltet.
+Bei Plotterausgabe kann auch nur
+die DATEI.PLT geschrieben werden,
+wenn beispielsweise im HIDDEN LINE
+Modus unbeaufsichtigt gerechnet
+werden soll. Bitte nehmen Sie
+Änderungen in der von hier aus
+zugänglichen Drucker/ Plotter-
+anpassung nur vor, wenn Ihnen dieses
+Sachgebiet völlig vertraut ist.
+START der Ausgabe mit OK. Abbruch
+der Druckausgabe mit UNDO der ST-
+Tastatur.
+PLOTTERTREIBER NUR IN DER VOLLV.!
+~47
+PRINTJOB / PLOTJOB
+Diese Funktion ermöglicht die unbeauf-
+sichtigte Abarbeitung von mehreren
+Druckausgaben und Plotkalkulationen
+nacheinander, etwa über Nacht. Näheres
+darüber finden Sie im Handbuch. Wir
+empfehlen dringend, Printjobs nur dann
+laufen zu lassen, wenn Sie über einen
+Drucker verfügen, bei dem hinsichtlich
+Papierstau etc. absolut sichere
+Betriebsverhältnisse für unbeauf-
+sichtigten Einsatz vorliegen.
+~48
+EXTERNES KLICKFELD
+LMT: Mit einem Mausklick hierauf können
+Sie jederzeit deselektieren OHNE
+einen Ort am Schirm suchen zu
+müssen, an dem durch das Klicken
+kein anderes Objekt selektiert
+wird. Dies erleichtert die Arbeit
+gerade in dichteren Zeichnungen
+sehr.
+~49
+LINIENEDITOR
+RMT: Sie können sich in dem er-
+scheinenden Editor eine zusätz-
+liche Linienart definieren, die mit
+LMT: aufgerufen wird.
+~50
+LINIENBREITE
+RMT: Das Fenster zur Festlegung der
+Linienbreite, mit der gearbeitet
+werden soll, erscheint. Auswahl mit
+LMT: auf die Taste der gewünschten
+Größe. Die Linienbreite kann auf
+Drucker nur angenähert werden, bei
+der Ausgabe auf Plotter bestimmen
+Sie hiermit über die Verwendung von
+bis zu 8 Plotterstiften, die Ihr
+Plotter ggf. dann automatisch
+wechselt.
+~51~52~53~54
+LINIENWAHLTASTEN
+LMT: Sie bestimmen damit die Linienart,
+mit der Sie arbeiten wollen.
+~55~56
+PFEIL ALS LINIENENDE
+LMT: Sie schalten damit am Linienende
+bzw. -anfang Pfeile zu. Diese er-
+scheinen bei der Ausgabe in guter
+Annäherung an die DIN Vorgabe für
+Maßpfeile-der Bildschirm verwendet
+VDI-Pfeile, die ihre Größe beim
+Zoomen nicht ändern, weil sie
+besser zu erkennen sind.
+~57
+KEINE LINIE-NO LINE
+LMT: wird dieses Icon mit LMT ein-
+geschaltet, erhalten die Objekte
+keinen Konturzug mehr - sie werden
+also, sofern ihre Fläche nicht
+gefüllt ist, UNSICHTBAR.
+Die Funktion läßt sich auch zum
+vorübergehenden Ausblenden von
+Objekten verwenden, die so ihren
+genauen Ort beibehalten.
+~58
+LINIEN-TEXTFARBE
+LMT: Das Icon wechselt von schwarz auf
+weiß und zurück. Angezeigt wird
+jeweils die Farbe, in der Linien
+und Text erstellt werden.
+~59
+KEIN MUSTER-NO FILL
+LMT: Sie wählen durch Anklicken die
+"leere", d.h. musterlos durch-
+sichtige Erscheinungsweise
+flächiger Objekte. Das Icon er-
+scheint nach Einschalten
+invertiert.
+~60
+MUSTERAUFRUF BZW: AUSWAHL
+LMT: setzt selektierte Objekte auf das
+vorgewählte Muster.
+RMT: ruft das Musterauswahlfeld auf, in
+dem mit LMT ein Muster gewählt und
+zugleich voreingestellt werden
+kann. Die Taste EDIT übernimmt das
+eingestelllte Muster in den er-
+scheinenden Mustereditor, mit dem
+sich alle 38 Füllmuster ändern
+lassen. (Legen Sie zuvor eine Sich.
+kopie der Originalmusterdatei
+'PROJECT.PAT' an !)
+Für die Ausgabe auf Plotter läßt
+sich jedem Muster eine Schraffur
+zuordnen, die statt dessen ver-
+wendet wird.
+~61
+TRANSPARENT
+LMT: schaltet das Icon jeweils um. Sie
+ändern damit einerseits die
+Eigenschaft der Musterflächen, die
+dann durchsichtig erscheinen. Zum
+anderen können Sie so Text auch
+freistellend (mit Hintergrundfarbe)
+verwenden. ( Wie in der auto-
+matischen Bemaßung )
+~62
+PIXELSCROLL VORWAHLTASTE
+LMT: wählt die Lauflinie vor, die dann
+solange erscheint, wie eine der
+Bildschirm-Richtungstasten gedrückt
+wird und so den künftigen Schirm-
+rand anzeigt.
+~63
+BILDVERSCHIEBUNG 1/n
+LMT: wählt als Verschiebeweg den einge-
+stellten Bruchteil der Schirm-
+kantenlänge vor, der mit Anklicken
+einer der Richtungstasten ausgelöst
+wird.
+RMT: es erscheint das Eingabefenster, in
+dem Sie den Betrag der Verschiebung
+als Bruchteil der Schirmkantenlänge
+selbst festlegen können.
+~64
+BILDVERSCHIEBUNG 1/1
+LMT: wählt als Verschiebeweg für das
+Schirmfenster dessen Länge vor.
+~65~66~67~68
+BILDVERSCHIEBUNG
+LMT: löst eine Verschiebung des Schirm-
+bildes aus gemäß des rechts davon
+vorgewählten Verschiebeweges
+Ist PIX (Lauflinie) vorgewählt,
+drücken Sie LMT bis die Lauflinie
+die gewünschte Stelle erreicht hat.
+RMT: Der Bildschirm springt in die
+Gesamtübersicht, wo Sie einen
+Rahmen, der den Schirmausschnitt
+darstellt, verschieben können, um
+diesen so neu zu bestimmen. Diese
+Übersicht zeigt nicht immer die
+neuesten Objekte, ist dies
+erwünscht, vorher RMT auf REDRAW
+(löst Update aus).
+~69
+NORMALQNSICHT EINZELFORMAT
+LMT: Löst den Sprung in die
+Normalvergrößerung aus, wobei der
+Bildausschnitt in der linken oberen
+Ecke des jeweiligen Blattes
+beginnt. Sind mehrere Zeichnungen
+eröffnet, erscheint zuvor der
+QUADRANTEN-WÄHLER, in dem Sie die
+gewünschte Zeichnung mit LMT an-
+geben.
+~70
+GESAMTÜBERSICHT ARBEITSRAUM
+LMT: Die Bildschirmdarstellung springt
+in die Gesamtübersicht, in der ggf.
+alle vier Zeichnungsformate darge-
+stellt werden.
+~71
+HILFSLINIEN-RASTER
+LMT: schaltet das Hilsliniengitter in
+der gesetzten Weite und Art ein
+bzw. aus.
+RMT: ruft das Eingabefeld auf, in dem
+Sie Gitterweite und Darstellung be-
+stimmen ( Linien/Punkte). Die ein-
+getragene Gitterweite wird von der
+SNAP Funktion ÜBERNOMMEN !
+~72
+NUM.SNAP-EINRASTEN AUF GITTERPUNKTE
+LMT: schaltet die SNAP Funktion ein bzw.
+aus. Im eingeschalteten Zustand
+lassen sich fortan Zeichenoperatio-
+nen NUR NOCH auf den Gitterpunkten
+beginnen oder beenden.
+~73
+VISUELLER SNAP
+LMT: schaltet die Funktion ein bzw. aus.
+Im eingeschalteten Zustand werden
+neue achsparallele Linien, die am
+Schirm mit alten zusammenfallen,
+diesen numerisch gleichgesetzt.
+~74
+NULLPUNKTE SETZEN
+LMT: sie können jetzt einen Nullpunkt
+mit der Maus setzen, indem Sie an
+der gewünschten Stelle klicken.
+RMT: es erscheint das Eingabefeld, in
+dem sich die Koordinaten für den
+neuen Nullpunkt eintragen lassen.
+Tragen Sie hier jeweils NULL ein,
+wird der bestehende Nullpunkt ge-
+löscht. Ist kein freier Nullpunkt
+gesetzt, ist jeweils die linke
+obere Zeichungsecke Maßursprung.
+Sie können den Nullpunkt mehrfach
+während Ihrer Arbeit in einer
+Zeichnung versetzen - In jeder ist
+jeweils nur ein Nullpunkt möglich.
+~75
+DIN-FORMATFESTLEGUNG, MASSEINHEIT -STAB
+LMT: öffnet das Auswahlfenster, in dem
+Sie die Zeichenblattgröße und
+Blattlage wählen. Sie bestimmen
+darin die zu verwendende Maßeinheit
+und legen den Arbeitsmaßtab fest.
+Das DIN Format kann nachträglich
+noch geändert werden. Je nach ge-
+wählter Größe können Sie mit bis zu
+vier Zeichnungen arbeiten.
+~76
+PROGRAMMENDE-QUIT
+LMT: Sie verlassen damit das Programm.
+Wenn Sie während des Programmlaufes
+Parameter geändert haben und diese
+mit OK+SAVE gespeichert haben
+wollen, MUSS bei Diskettenbetrieb
+die Programmdiskette eingelegt
+sein,da auf dieser die Änderungen
+abgespeichert werden.
+Diese Parameter sind in der Datei
+PROJECT.PAR vermerkt.
+~77~78~79~80~81
+BIBLIOTHEKS AUFRUFTASTEN
+LMT: Es wird jeweils die Bibliotheks-
+datei aufgerufen, die den Namen
+LIB1 (bis LIB 5).LIB trägt und
+unter dem angegebenen Pfad abge-
+speichert ist.
+RMT: hier wird der Pfad angegeben, unter
+dem die Bibliotheksdateien gesucht
+werden sollen.
+Es wird also das Laufwerk und der
+Name des Ordners eingetragen, in
+dem die Datei zu finden ist.
+Wenn Sie mehrere Ordner verwenden,
+in denen sich jeweils LIB1 bis LIB5
+befinden, haben Sie so Zugriff auf
+mehr als 5 Bibliotheksdateien.
+Sie ersparen sich durch den Wechsel
+der LIB.Ordner die jeweiligen fünf
+Namenseintragungen der Dateien bei
+Umbelegung.
+~82
+PROGRAMMPARAMETER
+LMT: Das Auswahlfeld Programmparameter
+erscheint, in dem die Darstellung
+von Strichbreiten bestimmen, die
+Datei festlegen, aus der die
+Musterauswahl geladen werden soll.
+Ferner können Sie hier das automa-
+tische Erstellen von Backups veran-
+lassen und schließlich kann für die
+Textausgabe bestimmt werden, ob die
+Zeichenabstände wie im Original-
+Font verwendet werden sollen (ENG)
+oder ob der Text bei Ausgabe auf
+seine Bildschirmausdehnung hin
+optimiert werden soll ( NORMAL ).
+Wenn Sie diese Angaben mit OK+SAVE
+abschließen, werden entsprechende
+Einträge bei Programmende in der
+Datei PROJECT.PAR gesichert.
+Vorübergehende Änderungen
+schließen Sie dagegen mit OK ab,
+diese gelten dann nur bis zum
+Programmende.
+~83
+FILEMANAGER
+Der FILEMANEGER dient der Verwaltung der
+bis zu vier Teilbereiche der Zeichen-
+fläche. Er kann auch dazu benutzt
+werden, Dateien zu kopieren, umzunennen
+zu löschen etc. - Näheres finden Sie im
+Handbuch.
+Wenn Sie mit dem Zeichnen beginnen
+wollen, muß zuerst eine Datei dafür
+angelegt werden. Dazu öffnen sie den
+FILEMANAGER mit Mausklick auf das Icon.
+Im Quadrantenwähler unten links wird
+dann die Lage und ganz rechts die
+gewünschte Ebene angeklickt (Der Hinter-
+grund ist NICHT bearbeitbar). In der
+Mitte zwischen den beiden Knöpfen wird
+der Dateinamen eingetippt. Ein an-
+schließender Mausklick auf 'ÖFFNEN'
+erledigt den Rest. Unterhalb von ÖFFNEN
+sind die Knöpfe 'SICHERN ALS' und
+'ENTFERNEN' angebracht. Sie dienen dazu,
+einen Quadranten unter neuem Namen auf
+Disk zu sichern, bzw. alle Objekte in
+ihm zu löschen. Näheres zur Verwendung
+des FILEMANEGERS finden Sie im Handbuch.
+~84
+SAVE-SICHERN DER DATEI(EN)
+LMT: Die zuvor geladenen Dateien werden
+gesichert.
+BEACHTEN Sie, daß hierfür jeweils
+der Name der Datei verwendet wird,
+die ALS ERSTE in einen (Vordergrd.)
+Zeichnungsbereich geladen wurde !
+Wenn Sie das nicht wünschen, können
+Sie im Filemanager ( das Icon
+darunter ) einen neuen Namen ein-
+geben und die Datei dann mit
+'SICHERN-ALS' auf Disk schreiben.
+~85
+ZOOMAUSSCHNITTDATEI -SCREEN SAVE
+LMT: mit diesem Klick informieren Sie
+den Filemanager über die Absicht,
+aus der am Schirm sichtbaren Datei
+nur den AUSSCHNITT als neue Datei
+abzuspeichern, der im Augenblick
+sichtbar ist.
+Grundsätzlich wird dabei das Format
+DIN A 5 quer verwendet, um dem
+visuellen Eindruck möglichst nahe
+zu kommen. Diese Funktion versetzt
+Sie in die Lage, aus komplexen
+Zeichnungen einfachst Auszüge für
+Detailangaben zu erstellen. BITTE
+BEACHTEN Sie, daß sich SCREEN
+COPIES nicht mehr auflösen
+(ungroup) lassen, da diese wegen
+der erforderlichen Beschneidung der
+Objekte eine Sonderform der Gruppe
+darstellen, deshalb kann aus screen
+copies auch KEINE WEITERE screen
+copy erstellt werden !
+~86
+GERADE VERLÄNGERN
+LMT: Wenn Sie sich jetzt mit dem Cursor
+in die Zeichenfläche zurückbewegen,
+erscheint je nach Voreinstellung
+eine X oder Y achsparallele
+punktierte Linie bis zur Ver-
+längerung der zuvor selektierten
+Geraden. Ein LMT Klick an der
+gewünschten Position löst die Ver-
+längerung aus.
+RMT: es erscheint das Eingabefeld, in
+dem Sie die Achse wählen, auf der
+die Verlängerung dargestellt wird
+(LMT) bzw. für die ein Wert einge-
+tragen werden kann, bis zu dem die
+Verlängerung erfolgt.
+Wählen Sie BIS ZUM...OBJEKT, kann
+nach Verlassen des Eingabefeldes
+ein in Verlängerung liegendes
+Objekt selektiert werden. Es
+erfolgt dann eine Verlängerung bis
+zum ersten Schnittpunkt mit diesem.
+~87
+GERADE VERKÜRZEN
+LMT: Hier erfolgt sinngemäß dasselbe wie
+beim Icon darunter, nur daß jeweils
+eine Aufteilung der ursprünglich
+selektierten einen Geraden in zwei
+erfolgt. Die Option 'verlängern bis
+Objekt' hat hier keine Ent-
+sprechung.
+~88
+TRANSFORMIEREN
+LMT: führt zu einer Kopieerstellung
+gemäß den Eintragungen im Eingabe-
+feld. Eine gemachte Erst-
+transformation wird dadurch also
+wiederholt.
+RMT: Öffnet das Eingabefeld, in dem
+zunächst angeklickt wird, ob nach
+karthesischen Koordinaten oder nach
+Polarkoordinaten verfahren werden
+soll. Voraussetzung ist jeweils ein
+selektiertes Objekt oder eine GROUP
+wofür ein BEZUGSPUNKT eingetragen
+wird (dieser kann beliebig liegen).
+Erstellt wird jeweils eine Kopie
+des ursprünglich selektierten
+Objektes am gewünschten Ort.
+Wird, wenn diese Kopie selektiert
+erscheint, mit LMT auf das
+TRANSFORM Icon geklickt, kommt es
+jedesmal zu einer Wiederholung des
+Kopiervorganges gemäß den anfangs
+getroffenen Einstellungen. NUR IN
+DER VOLLVERSION ENTHALTEN !
+~89
+STRECKE TEILEN
+LMT: Löst die Unterteilung der
+selektierten Geraden aus gemäß den
+im Eingabefenster getroffenen Vor-
+einstellungen.
+RMT: öffnet das Eingabefenster, in dem
+die Anzahl der Abschnitte ein-
+getragen werden kann, die dann
+durch kurze Linien markiert werden.
+Weiter bietet sich die Möglichkeit,
+die Unterteilung LINEAR, LOGARITH-
+MISCH, dito mit bis zu 10 DEKADEN
+und schließlich unter Zugrunde-
+legung des GOLDENEN SCHNITTES vor-
+zunehmen. Die selektierte Linie
+wird NICHT unterteilt, vielmehr
+werden an den entsprechenden Stel-
+len Lote errichtet.
+~90
+RADIUS ANFÜGEN
+LMT: übernimmt die im Eingabefenster
+voreingestellten Werte und wartet
+auf den Mausklick, mit dem Seite
+und Richtung für die Anfügung des
+Bogens bestimmt werden.
+RMT: öffnet das Eingabefenster, in dem
+die gewünschte Länge des Bogens und
+dessen Radius eingetragen werden.
+Nach verlassen des Fensters wird
+wiederum auf den bestimmenden Maus-
+klick gewartet.
+Die BOGENSTÜCKE werden ALS GROUP
+zusammen mit ihrem Mittelpunkt aus-
+gegeben, um Ihnen diesbezügliche
+Konstruktionen abzunehmen.
+Deshalb muß eine solche Group ERST
+AUFGELÖST werden, wenn der darin
+enthaltene Bogen erneut um ein
+Bogenstück erweitert werden soll !
+~91
+INTERPOLATIONSKURVEN
+LMT: ruft die im Einstellfenster
+gewählte Kurvenform auf und wartet
+auf Mauseingabe durch LMT Klicks.
+RMT: öffnet das Einstellfenster, in dem
+drei verschiedene Kurvenformen zur
+Wahl stehen. Näheres wollen Sie
+darüber bitte dem Handbuch ent-
+nehmen.
+~92
+WINKELHALBIERENDE
+LMT: Voraussetzung sind zwei selektierte
+Geraden, zu denen jetzt die Winkel-
+halbierenden ausgegeben werden. Sie
+können diese durch zentrisches
+Strecken mit der RECHTEN Maustaste
+einfach verlängern, deren Winkel
+bleibt so unbeeinflusst.
+Die Funktion liefert, wenn zwei
+PARALLELEN selektiert sind, deren
+MITTELPARALLELE .
+~93
+LOT FÄLLEN
+LMT: Voraussetzung ist eine selektierte
+Gerade. Klicken Sie anschließend,
+so wird von diesem Punkt aus das
+Lot auf die Gerade ( oder  deren
+Verlängerung ) gefällt. Liegt der
+Klick auf der Geraden, wird das Lot
+errichtet.
+RMT: es erscheint das Eingabefenster, in
+dem Sie die Koordinaten eines
+Punktes vorschreiben können, von
+dem aus das Lot gefällt werden
+soll.
+~94
+BEMASSUNG-RUNDUNGSVORGABE
+LMT: löst den Bemaßungsvorgang in Bezug
+auf zuvor selektierte Objekte aus.
+Die automatische Bemaßung IST NUR
+IN DER VOLLVERSION ENTHALTEN !
+Bei dieser wird die Kombination von
+Maßlinien und Maßhilfslinien, die
+automatisch erstellt werden, mit
+der LINKEN Maustaste geändert,
+sobald die Bemaßung am Schirm
+erscheint. Plaziert wird die Be-
+maßung mit der RECHTEN Maustaste.
+Näheres entnehmen Sie bitte dem
+Handbuch.
+Die Grundversion verlangt die ma-
+nuelle Erstellung von Maßlinien
+und Maßhilfslinien - sie gibt
+lediglich die Maßzahl aus.
+RMT: öffnet das Einstellfenster, in dem
+Sie die Rundungsvielfachen vor-
+wählen können, mit denen die
+Maßausgabe erscheinen soll.
+Hinzufügungen zur Maßzahl, wie zum
+Beispiel Toleranzangaben lassen
+sich von den Funktionstasten ab-
+rufen. ( Belegung durch F-10 )
+~95
+TANGENTENKONSTRUKTION
+LMT: Sind zwei Kreise oder ein Punkt und
+ein Kreis selektiert, werden die
+Tangenten gemäß der gemachten Vor-
+einstellungen erstellt.
+RMT: öffnet das Eingabefenster, in dem
+Sie die gewünschte Art der
+Tangenten (INNEN/AUSSEN) wählen -
+ferner lassen sich Zentren und
+Radien auch numerisch eingeben. Mit
+OK wird die Funktion ausgelöst.
+~96
+ROTATION
+LMT: Löst eine Rotation der selektierten
+Objekte aus. Es können mehrere
+Objekte zugleich rotiert werden,
+dies erfolgt dann jeweils um deren
+Selektrahmenzentrum !
+Es wird der voreingestellte
+Rotationswinkel übernommen. Die
+Voreinstellung ist 45 Grad.
+RMT: öffnet das Eingabefenster, in dem
+der Rotationswinkel eingegeben
+werden kann. Ferner läßt sich ein
+Punkt bestimmen, dessen Koordinaten
+zum Zentrum der Rotation werden -
+Wahlweise kann die Bestimmung
+dieses Punktes mit der Maus NACH
+VERLASSEN des Eingabefensters
+gewählt werden.
+Die Rotation erstellt KEINE KOPIE,
+wenn dies gewünscht ist, verwenden
+Sie dazu TRANSFORM ( nur in der
+Vollversion ) oder erstellen Sie
+vor der Rotation eine Kopie um die
+Nullage aufzubewahren (das erspart
+die  Berechnung  eventuell erfor-
+derlicher Differenzwinkel ! )
+~
+
+

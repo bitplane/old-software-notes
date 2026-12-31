@@ -1,8 +1,8 @@
 #!/bin/bash
 # tools/box bash start.sh [desk]   CAD project 1.3 demo in Hatari (mono ST, 4 MB, EmuTOS 1.3) on hidden display :149.
-# Settings: CADP_WORK (work folder, default $HOME/tmp/oc-learn-cad-professional-atari), CADP_ZIP (GC_100.ZIP),
+# Settings: CADP_WORK (work folder, default ~/work/cad-professional-atari), CADP_ZIP (GC_100.ZIP),
 # SHOP (the workshop), ROM (another TOS image), MEM (megabytes). C: = $W/c. "desk" boots the desktop only.
-SHOP=${SHOP:-~/oldcad-data}; W=${CADP_WORK:-$HOME/tmp/oc-learn-cad-professional-atari}
+SHOP=${SHOP:-$PWD}; W=${CADP_WORK:-~/work/cad-professional-atari}
 ZIP=${CADP_ZIP:-$SHOP/programs/cad-professional-atari/original/GC_100.ZIP}; here=$(dirname "$(readlink -f "$0")")
 mkdir -p "$W/run/shots" "$W/unpack"
 if [ ! -f "$W/c/PROJECT.PRG" ]; then

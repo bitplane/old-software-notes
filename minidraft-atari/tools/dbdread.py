@@ -36,8 +36,9 @@ def read(path):
     d = open(path, 'rb').read(); out = []
     if d[:5].upper() == b'MINID':
         h = struct.unpack_from('>4hBB7H4B', d, 36)
-        out.append('origin %d,%d screen %d,%d printer %d ratio %d cols %d dots %d grid %d sheet %dx%d mm size-code %d land %d pages %dx%d'
-                   % (h[0], h[1], h[2], h[3], h[4], h[5], h[6], h[7], h[9], h[10], h[11], h[13], h[14], h[15], h[16]))
+        # word at 50: 1 landscape, 0 portrait; word at 58: printer pins per screen pixel (1:3=1, 1:2=2, 1:1=3; 9 pin 1:1=1)
+        out.append('origin %d,%d screen %d,%d printer %d byte45 %d cols %d dots %d %s grid %d sheet %dx%dmm pins/pixel %d size-code %d bytes61-63 %d,%d,%d'
+                   % (h[0], h[1], h[2], h[3], h[4], h[5], h[6], h[7], 'landscape' if h[8] else 'portrait', h[9], h[10], h[11], h[12], h[13], h[14], h[15], h[16]))
         o = 64
     else:
         o = 0

@@ -2,7 +2,7 @@
 
 ## Start, drive, stop (all in the box)
 ```
-tools/box timeout 90 bash programs/cad-professional-atari/new/notes/tools/start.sh   # makes $HOME/tmp/oc-learn-cad-professional-atari/c from the zip; display :149
+tools/box timeout 90 bash programs/cad-professional-atari/new/notes/tools/start.sh   # makes ~/work/cad-professional-atari/c from the zip; display :149
 tools/box timeout 60 bash .../new/notes/tools/d.sh home w:1 m:99,9 w:1 k:Help w:6 s:x   # drive; shots in run/shots
 tools/box timeout 30 bash .../new/notes/tools/stop.sh all
 ```
@@ -52,7 +52,7 @@ ROM in `shared/` or any `setup/`. So it has not been run without the fix on anyt
 - A screenshot with blank icon rows is normal after a dialog or an attribute click.
 
 ## Added by the finisher
-- Helper functions in `$HOME/tmp/oc-learn-cad-professional-atari/fin/lib.sh` (work folder, not kept): boot, newfile, openfile, saveas,
+- Helper functions in `~/work/cad-professional-atari/fin/lib.sh` (work folder, not kept): boot, newfile, openfile, saveas,
   swap (empty area, open another file), text, contact sheets with `montage`.
 - The INFO box does not close on a click from drive.py; send `k:Return`.
 - The sheet window presets `Hoch`; one click on `Quer` often does not take: click twice (464,185 then 465,187) and look.

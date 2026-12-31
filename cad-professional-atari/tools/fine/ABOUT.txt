@@ -1,0 +1,4 @@
+# The scripts of testdata/fine (31 December 2026)
+Copy this folder to ~/work/cad-professional-atari-data/d2, set SHOP to the workshop, and run in the box:
+`bash d2/go.sh make.py` (names from d2/list, recipes in items.py), then `bash d2/go.sh re2.py` to open them again.
+Also needs FONTFIX.PRG (../) beside start.sh. Display 419. PATTERNS was made by pats.py.
