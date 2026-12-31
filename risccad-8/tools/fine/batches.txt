@@ -1,0 +1,232 @@
+empty|w:1
+point|T:point1 P:100,220
+line|T:line1 P:60,220 P:120,220 PA:130,200
+line-reversed|T:line1 P:120,220 P:60,220 PA:130,200
+line-vertical|T:line1 P:60,220 P:60,250 PA:130,200
+line-sloped|T:line1 P:60,200 P:120,240 PA:130,200
+line-chain|T:line1 P:60,200 P:120,200 P:120,240 P:60,200 PA:130,240
+line-fixed-30deg|TM:line2 u:30 k:Down u:50 k:Return w:.5 P:60,200 PA:130,240
+line-parallel|T:line1 P:60,200 P:120,240 PA:130,200 TM:line8 u:10 k:Return P:90,220 P:80,230 PA:150,200
+line-divide|T:line1 P:60,200 P:120,200 PA:130,230 TM:line7 u:4 k:Return P:90,200 PA:150,230
+line-tangent|T:circle1 P:150,200 P:170,200 T:line4 P:60,200 P:140,217 PA:60,150
+line-two-tangents|T:circle1 P:60,200 P:70,200 P:140,200 P:160,200 T:line5 P:60,210 P:140,220 PA:100,150
+line-normal|T:circle1 P:100,200 P:120,200 TM:line6 u:15 k:Return P:100,220 P:114,214 PA:60,150
+line-bisect|T:line1 P:60,200 P:120,200 PA:130,240 P:60,200 P:120,240 PA:130,160 TM:line9 u:50 k:Return P:90,200 P:90,220 P:90,212 PA:60,150
+rect|T:line10 P:60,200 P:120,240 PA:150,150
+rect-grouped|TM:line10 c:287,268 c:289,418 w:.5 P:60,200 P:120,240 PA:150,150
+rect-centre-corner|TM:line10 c:287,268 c:175,268 c:289,418 w:.5 P:90,220 P:120,240 PA:150,150
+rect-3-point|TM:line10 c:209,268 c:289,418 w:.5 P:60,200 P:120,220 P:110,250 PA:150,150
+rect-fixed-20deg|TM:line10 c:243,268 c:268,306 u:60 k:Down u:40 k:Down u:20 s:d/rf c:289,418 w:.5 P:90,220 PA:150,150
+polygon-triangle|TM:line10 c:141,268 c:289,418 w:.4 TM:line11 c:299,406 c:299,406 c:299,406 s:d/pt c:308,452 w:.5 P:100,220 P:130,220 PA:150,150
+polygon-side|TM:line11 c:315,406 c:315,406 c:250,332 s:d/ps c:308,452 w:.5 P:80,200 P:110,200 PA:150,150
+polygon-corners|TM:line11 c:315,406 c:216,332 c:308,452 w:.5 P:100,220 P:130,220 PA:150,150
+polygon-flats|TM:line11 c:182,332 c:308,452 w:.5 P:100,220 P:130,220 PA:150,150
+circle|T:circle1 P:100,220 P:130,220 PA:150,150
+circle-same-other-point|T:circle1 P:100,220 P:100,250 PA:150,150
+circle-2-point|T:circle2 P:70,220 P:130,220 PA:150,150
+circle-3-point|T:circle3 P:60,200 P:120,200 P:100,240 PA:150,150
+circle-radius-12.5|TM:circle4 u:12.5 k:Return w:.4 P:100,220 PA:150,150
+circle-diameter-33|TM:circle5 u:33 k:Return w:.4 P:100,220 PA:150,150
+circle-divide|T:circle1 P:100,220 P:130,220 PA:150,150 TM:circle6 k:Return w:.4 P:130,220 PA:150,150
+circle-parallel|T:circle1 P:100,220 P:130,220 PA:150,150 TM:circle7 u:5 k:Return w:.4 P:130,220 P:140,220 PA:150,150
+circle-centre-mark|T:circle1 P:100,220 P:130,220 PA:150,150 T:circle9 P:130,220 PA:150,150
+arc|T:arc1 P:100,220 P:130,220 P:100,250 PA:150,150
+arc-across-0|T:arc1 P:100,220 P:130,190 P:130,250 PA:150,150
+arc-half|T:arc1 P:100,220 P:130,220 P:70,220 PA:150,150
+arc-270deg|T:arc1 P:100,220 P:130,220 P:100,190 PA:150,150
+arc-clockwise|T:arc1 P:100,220 P:130,220 P:100,250 PA:150,150 s:d/cw k:Control_L+F8 w:.4
+arc-3-point|T:arc3 P:70,200 P:100,230 P:130,200 PA:150,150
+arc-end-then-middle|T:arc2 P:70,200 P:130,200 P:100,230 PA:150,150
+arc-fixed-30deg|TM:arc4 u:30 k:Return w:.4 P:100,220 P:130,220 PA:150,150
+arc-radius-25|TM:arc5 u:25 k:Return w:.4 P:100,220 P:130,220 P:100,250 PA:150,150
+arc-radius-25-60deg|TM:arc6 u:25 k:Down u:60 k:Return w:.4 P:100,220 P:130,220 PA:150,150
+arc-parallel|T:arc1 P:100,220 P:130,220 P:100,250 PA:150,150 TM:arc8 u:5 k:Return w:.4 P:121,241 P:125,245 PA:150,150
+point-mid|T:point2 P:60,200 P:120,240 PA:150,150
+point-corner|T:point3 P:60,200 P:120,240 PA:150,150
+point-crossing|T:line1 P:60,200 P:120,240 PA:150,150 P:60,240 P:120,200 PA:150,150 T:point4 P:90,220 PA:150,150
+text|T:text1 MP:100,221 w:.4 t:Sample_text P:100,220 PA:150,150
+text-size-5mm|T:text1 MP:100,221 w:.4 t:Sample_text k:Shift_L+F5 w:.7 s:d/ts u:5 k:Return w:.5 P:100,220 PA:150,150
+text-angle-30|T:text1 MP:100,221 w:.4 t:Sample_text k:Shift_L+F6 w:.7 s:d/ta u:30 k:Return w:.5 P:100,220 PA:150,150
+text-angle-90|T:text1 MP:100,221 w:.4 t:Sample_text k:Shift_L+F7 w:.7 P:100,220 PA:150,150
+text-angle-340|T:text1 MP:100,221 w:.4 t:Sample_text k:Shift_L+F6 w:.7 u:340 k:Return w:.5 P:100,220 PA:150,150
+text-centred|T:text1 MP:100,221 w:.4 t:Sample_text k:F6 w:.4 P:100,220 PA:150,150 k:F5
+text-right|T:text1 MP:100,221 w:.4 t:Sample_text k:F7 w:.4 P:100,220 PA:150,150 k:F5
+text-italic|T:text1 MP:100,221 w:.4 t:Sample_text k:Control_L+i w:.4 P:100,220 PA:150,150 k:Control_L+i
+text-underline|T:text1 MP:100,221 w:.4 t:Sample_text k:Control_L+Shift_L+u w:.4 P:100,220 PA:150,150 k:Control_L+Shift_L+u
+text-boxed|T:text1 MP:100,221 w:.4 t:Sample_text k:Control_L+b w:.4 P:100,220 PA:150,150 k:Control_L+b
+text-boxed-bar|T:text1 MP:100,221 w:.4 t:Left|Right k:Control_L+b w:.4 P:100,220 PA:150,150 k:Control_L+b
+text-one-letter|T:text1 MP:100,221 w:.4 t:A P:100,220 PA:150,150
+text-one-space|T:text1 MP:100,221 w:.4 t:_ P:100,220 PA:150,150
+text-long|T:text1 MP:60,221 w:.4 t:THE_QUICK_BROWN_FOX_JUMPS_OVER_THE_LAZY_DOG_0123456789_the_quick_brown_fox_jumps_over_the_lazy_dog P:60,220 PA:150,150
+text-punctuation|T:text1 MP:100,221 w:.4 t:!"$%^&*()-+=[]{};:'@#~,.<>/?\ P:100,220 PA:150,150
+text-scaled|T:text2 MP:100,221 w:.4 t:Sample_text P:70,220 P:130,220 PA:150,150
+text-rotated|T:text3 MP:100,221 w:.4 t:Sample_text P:70,200 P:110,230 PA:150,150
+text-descenders|T:text1 MP:100,221 w:.4 t:gypsy_jug k:Control_L+b w:.4 P:100,220 PA:150,150 k:Control_L+b
+dim-linear-internal|T:dim1 P:60,200 P:120,240 P:80,230 PA:150,150
+dim-linear-external|T:dim2 P:60,200 P:120,240 P:80,230 PA:150,150
+dim-linear-external-left|T:dim3 P:60,200 P:120,240 P:80,230 PA:150,150
+dim-linear-external-right|T:dim4 P:60,200 P:120,240 P:80,230 PA:150,150
+dim-horizontal-internal|T:dim5 P:60,200 P:120,240 P:90,260 PA:150,150
+dim-horizontal-external|T:dim6 P:60,200 P:120,240 P:90,260 PA:150,150
+dim-vertical-internal|T:dim7 P:60,200 P:120,240 P:140,220 PA:150,150
+dim-vertical-external|T:dim8 P:60,200 P:120,240 P:140,220 PA:150,150
+dim-diameter-internal|T:dim9 P:100,220 P:130,220 P:100,220 PA:150,150
+dim-diameter-external-1|T:dim10 P:100,220 P:130,220 P:150,240 PA:150,150
+dim-diameter-external-2|T:dim11 P:100,220 P:130,220 P:150,240 PA:150,150
+dim-diameter-external-3|T:dim12 P:100,220 P:130,220 P:150,240 PA:150,150
+dim-diameter-external-4|T:dim13 P:100,220 P:130,220 P:150,240 PA:150,150
+dim-radius-internal|T:dim14 P:100,220 P:130,220 P:100,220 PA:150,150
+dim-radius-external-1|T:dim15 P:100,220 P:130,220 P:150,240 PA:150,150
+dim-radius-external-2|T:dim16 P:100,220 P:130,220 P:150,240 PA:150,150
+dim-radius-external-3|T:dim17 P:100,220 P:130,220 P:150,240 PA:150,150
+dim-radius-external-4|T:dim18 P:100,220 P:130,220 P:150,240 PA:150,150
+dim-pointer-1|T:dim19 P:60,200 P:120,240 PA:150,150
+dim-pointer-2|T:dim20 P:60,200 P:120,240 PA:150,150
+dim-pointer-3-bubble|T:dim21 P:60,200 MP:119,239 t:B1 w:.3 P:120,240 PA:150,150
+dim-pointer-4-bubble|T:dim22 P:60,200 P:100,240 MP:119,239 t:B2 w:.3 P:120,240 PA:150,150
+dim-style-base|T:dim6 P:60,200 P:120,200 P:90,180 PA:150,150
+dim-style-decimals-1|TM:dim23 c:1178,776 s:d/ds-decimals-1 c:1081,917 w:.5 T:dim6 P:60,200 P:120,200 P:90,180 PA:150,150 TM:dim23 c:1144,776 c:1081,917 w:.5
+dim-style-decimals-2|TM:dim23 c:1210,776 s:d/ds-decimals-2 c:1081,917 w:.5 T:dim6 P:60,200 P:120,200 P:90,180 PA:150,150 TM:dim23 c:1144,776 c:1081,917 w:.5
+dim-style-decimals-3|TM:dim23 c:1245,776 s:d/ds-decimals-3 c:1081,917 w:.5 T:dim6 P:60,200 P:120,200 P:90,180 PA:150,150 TM:dim23 c:1144,776 c:1081,917 w:.5
+dim-style-leading|TM:dim23 c:1068,774 u:L= s:d/ds-leading c:1081,917 w:.5 T:dim6 P:60,200 P:120,200 P:90,180 PA:150,150 TM:dim23 c:1068,774 u: c:1081,917 w:.5
+dim-style-trailing|TM:dim23 c:1068,805 u:TYP s:d/ds-trailing c:1081,917 w:.5 T:dim6 P:60,200 P:120,200 P:90,180 PA:150,150 TM:dim23 c:1068,805 u: c:1081,917 w:.5
+dim-style-text-size-5|TM:dim23 c:1068,838 u:5 s:d/ds-text-size-5 c:1081,917 w:.5 T:dim6 P:60,200 P:120,200 P:90,180 PA:150,150 TM:dim23 c:1068,838 u:2.5 c:1081,917 w:.5
+dim-style-arrow-size-5|TM:dim23 c:1068,870 u:5 s:d/ds-arrow-size-5 c:1081,917 w:.5 T:dim6 P:60,200 P:120,200 P:90,180 PA:150,150 TM:dim23 c:1068,870 u:2 c:1081,917 w:.5
+dim-style-arrow-slash|TM:dim23 c:1068,870 u:-2 s:d/ds-arrow-slash c:1081,917 w:.5 T:dim6 P:60,200 P:120,200 P:90,180 PA:150,150 TM:dim23 c:1068,870 u:2 c:1081,917 w:.5
+dim-style-left|TM:dim23 c:1144,811 s:d/ds-left c:1081,917 w:.5 T:dim6 P:60,200 P:120,200 P:90,180 PA:150,150 TM:dim23 c:1178,811 c:1081,917 w:.5
+dim-style-right|TM:dim23 c:1210,811 s:d/ds-right c:1081,917 w:.5 T:dim6 P:60,200 P:120,200 P:90,180 PA:150,150 TM:dim23 c:1178,811 c:1081,917 w:.5
+dim-style-boxed|TM:dim23 c:1245,811 s:d/ds-boxed c:1081,917 w:.5 T:dim6 P:60,200 P:120,200 P:90,180 PA:150,150 TM:dim23 c:1245,811 c:1081,917 w:.5
+dim-style-manual-75|TM:dim23 c:1140,886 c:1200,916 u:75 s:d/ds-manual-75 c:1081,917 w:.5 T:dim6 P:60,200 P:120,200 P:90,180 PA:150,150 TM:dim23 c:1140,886 c:1081,917 w:.5
+text-superscript|TM:text6 c:1120,568 u:12_ c:1008,661 c:1038,661 c:1059,661 c:1087,661 c:1114,661 c:1008,691 c:1031,691 c:1055,691 s:d/tss c:1246,735 w:.5 P:100,220 PA:150,150
+text-umlauts|TM:text6 c:1120,568 u:_ c:1175,661 c:1200,661 c:1229,661 c:1255,661 c:1175,691 c:1200,691 c:1229,691 s:d/tum c:1246,735 w:.5 P:100,220 PA:150,150
+text-numbered|TM:text4 c:997,584 u:N k:Down u:x k:Down u:5 k:Down u:10 k:Down u:4 c:1084,660 c:1130,692 u:0 k:Down u:10 s:d/tn c:1246,758 w:.7 P:100,200 PA:150,150
+symbol-dot|T:sym P:100,220 PA:150,150
+symbol-resistor|TM:sym c:151,285 s:d/sy c:144,396 w:.4 P:100,220 PA:150,150
+symbol-resistor-90deg|T:sym MP:100,221 k:Shift_L+F7 w:.4 P:100,220 PA:150,150
+symbol-resistor-size-10|T:sym MP:100,221 k:Shift_L+F5 w:.7 s:d/ssz u:10 k:Return w:.4 P:100,220 PA:150,150
+symbol-resistor-30deg|T:sym MP:100,221 k:Shift_L+F6 w:.7 u:30 k:Return w:.4 P:100,220 PA:150,150
+symbols-electrical-27|TM:sym c:135,285 c:144,396 w:.4 P:20,270 PA:150,150 TM:sym c:151,285 c:144,396 w:.3 P:40,270 PA:150,150 TM:sym c:151,285 c:144,396 w:.3 P:60,270 PA:150,150 TM:sym c:151,285 c:144,396 w:.3 P:80,270 PA:150,150 TM:sym c:151,285 c:144,396 w:.3 P:100,270 PA:150,150 TM:sym c:151,285 c:144,396 w:.3 P:120,270 PA:150,150 TM:sym c:151,285 c:144,396 w:.3 P:140,270 PA:150,150 TM:sym c:151,285 c:144,396 w:.3 P:160,270 PA:150,150 TM:sym c:151,285 c:144,396 w:.3 P:180,270 PA:150,150 TM:sym c:151,285 c:144,396 w:.3 P:20,240 PA:150,150 TM:sym c:151,285 c:144,396 w:.3 P:40,240 PA:150,150 TM:sym c:151,285 c:144,396 w:.3 P:60,240 PA:150,150 TM:sym c:151,285 c:144,396 w:.3 P:80,240 PA:150,150 TM:sym c:151,285 c:144,396 w:.3 P:100,240 PA:150,150 TM:sym c:151,285 c:144,396 w:.3 P:120,240 PA:150,150 TM:sym c:151,285 c:144,396 w:.3 P:140,240 PA:150,150 TM:sym c:151,285 c:144,396 w:.3 P:160,240 PA:150,150 TM:sym c:151,285 c:144,396 w:.3 P:180,240 PA:150,150 TM:sym c:151,285 c:144,396 w:.3 P:20,210 PA:150,150 TM:sym c:151,285 c:144,396 w:.3 P:40,210 PA:150,150 TM:sym c:151,285 c:144,396 w:.3 P:60,210 PA:150,150 TM:sym c:151,285 c:144,396 w:.3 P:80,210 PA:150,150 TM:sym c:151,285 c:144,396 w:.3 P:100,210 PA:150,150 TM:sym c:151,285 c:144,396 w:.3 P:120,210 PA:150,150 TM:sym c:151,285 c:144,396 w:.3 P:140,210 PA:150,150 TM:sym c:151,285 c:144,396 w:.3 P:160,210 PA:150,150 TM:sym c:151,285 c:144,396 w:.3 P:180,210 PA:150,150 
+symbols-mechanical-8|TM:sym c:26,346 c:144,396 w:.4 P:20,270 PA:150,150 TM:sym c:151,285 c:144,396 w:.3 P:40,270 PA:150,150 TM:sym c:151,285 c:144,396 w:.3 P:60,270 PA:150,150 TM:sym c:151,285 c:144,396 w:.3 P:80,270 PA:150,150 TM:sym c:151,285 c:144,396 w:.3 P:100,270 PA:150,150 TM:sym c:151,285 c:144,396 w:.3 P:120,270 PA:150,150 TM:sym c:151,285 c:144,396 w:.3 P:140,270 PA:150,150 TM:sym c:151,285 c:144,396 w:.3 P:160,270 PA:150,150 TM:sym c:26,320 c:144,396
+line-layer-heavy-outlines|c:135,70 w:.7 c:235,449 c:497,572 w:.4 T:line1 P:60,200 P:120,240 PA:150,150 
+line-layer-hatching|c:135,70 w:.7 c:235,383 c:497,572 w:.4 T:line1 P:60,200 P:120,240 PA:150,150 
+line-layer-dimensions|c:135,70 w:.7 c:235,405 c:497,572 w:.4 T:line1 P:60,200 P:120,240 PA:150,150 
+line-layer-0|c:135,70 w:.7 g:443,390,443,320 w:.4 c:361,349 w:.2 c:235,349 w:.2 s:d/l0 c:497,572 w:.4 T:line1 P:60,200 P:120,240 PA:150,150
+line-layer-31|c:135,70 w:.7 g:443,390,443,540 w:.4 s:d/l31 c:361,536 w:.2 c:388,536 w:.2 c:235,536 c:497,572 w:.4 T:line1 P:60,200 P:120,240 PA:150,150 
+layer-colour-changed|T:line1 P:60,200 P:120,240 PA:150,150 c:135,70 w:.7 c:416,427 w:.3 c:497,572 w:.4 
+layer-renamed|T:line1 P:60,200 P:120,240 PA:150,150 c:135,70 w:.7 c:235,572 u:Walls c:404,572 w:.3 c:497,572 w:.4 
+two-layers|T:line1 P:60,200 P:120,240 PA:150,150 c:135,70 w:.7 c:235,449 c:497,572 w:.4 T:line1 P:60,190 P:120,230 PA:150,150 c:135,70 w:.7 c:235,405 c:497,572 w:.4 
++two-layers-one-locked|c:135,70 w:.7 c:361,471 w:.3 s:d/lk c:497,572 w:.4 
++two-layers-one-hidden|c:135,70 w:.7 c:388,471 w:.3 s:d/hd c:497,572 w:.4 
+line-thickness-0|T:line1 P:60,200 P:120,240 PA:150,150 c:200,70 w:.7 c:344,370 c:344,370 c:344,370 w:.3 c:382,416 w:.5 
+line-thickness-0.5|T:line1 P:60,200 P:120,240 PA:150,150 c:200,70 w:.7 c:361,370 c:361,370 w:.3 c:382,416 w:.5 
+line-thickness-1.3|T:line1 P:60,200 P:120,240 PA:150,150 c:200,70 w:.7 c:361,370 c:361,370 c:361,370 c:361,370 c:361,370 c:361,370 c:361,370 c:361,370 c:361,370 c:361,370 w:.3 c:382,416 w:.5 
+line-style-2|T:line1 P:60,200 P:120,240 PA:150,150 c:200,70 w:.7 c:258,283 w:.3 c:382,416 w:.5 
+line-style-3|T:line1 P:60,200 P:120,240 PA:150,150 c:200,70 w:.7 c:337,283 w:.3 c:382,416 w:.5 
+line-style-4|T:line1 P:60,200 P:120,240 PA:150,150 c:200,70 w:.7 c:178,307 w:.3 c:382,416 w:.5 
+line-style-5|T:line1 P:60,200 P:120,240 PA:150,150 c:200,70 w:.7 c:258,307 w:.3 c:382,416 w:.5 
+line-style-6|T:line1 P:60,200 P:120,240 PA:150,150 c:200,70 w:.7 c:337,307 w:.3 c:382,416 w:.5 
+setup-paper-a0|T:line1 P:60,200 P:120,240 PA:150,150 c:700,940 k:Shift_L+F10 w:1 c:502,407 w:.3 s:d/ds c:709,608 w:1 
+setup-paper-a4|T:line1 P:60,200 P:120,240 PA:150,150 c:700,940 k:Shift_L+F10 w:1 c:502,513 w:.3 s:d/ds c:709,608 w:1 
+setup-paper-a5|T:line1 P:60,200 P:120,240 PA:150,150 c:700,940 k:Shift_L+F10 w:1 c:502,539 w:.3 s:d/ds c:709,608 w:1 
+setup-paper-a4-portrait|T:line1 P:60,200 P:120,240 PA:150,150 c:700,940 k:Shift_L+F10 w:1 c:502,513 c:632,512 w:.3 s:d/ds c:709,608 w:1 
+setup-paper-user-500x100|T:line1 P:60,200 P:120,240 PA:150,150 c:700,940 k:Shift_L+F10 w:1 c:502,564 c:670,412 u:500 c:670,444 u:100 w:.3 s:d/ds c:709,608 w:1 
+setup-paper-colour|T:line1 P:60,200 P:120,240 PA:150,150 c:700,940 k:Shift_L+F10 w:1 c:703,562 w:.3 s:d/ds c:709,608 w:1 
+setup-units-cm|T:line1 P:60,200 P:120,240 PA:150,150 c:700,940 k:Shift_L+F10 w:1 c:821,410 w:.3 s:d/ds c:709,608 w:1 
+setup-units-m|T:line1 P:60,200 P:120,240 PA:150,150 c:700,940 k:Shift_L+F10 w:1 c:887,410 w:.3 s:d/ds c:709,608 w:1 
+setup-units-inch|T:line1 P:60,200 P:120,240 PA:150,150 c:700,940 k:Shift_L+F10 w:1 c:757,437 w:.3 s:d/ds c:709,608 w:1 
+setup-units-feet|T:line1 P:60,200 P:120,240 PA:150,150 c:700,940 k:Shift_L+F10 w:1 c:821,437 w:.3 s:d/ds c:709,608 w:1 
+setup-units-yard|T:line1 P:60,200 P:120,240 PA:150,150 c:700,940 k:Shift_L+F10 w:1 c:887,437 w:.3 s:d/ds c:709,608 w:1 
+setup-units-user-2540|T:line1 P:60,200 P:120,240 PA:150,150 c:700,940 k:Shift_L+F10 w:1 c:757,466 c:885,466 u:2540 w:.3 s:d/ds c:709,608 w:1 
+setup-scale-1-50|T:line1 P:60,200 P:120,240 PA:150,150 c:700,940 k:Shift_L+F10 w:1 c:899,538 u:50 w:.3 s:d/ds c:709,608 w:1 
+setup-scale-2-1|T:line1 P:60,200 P:120,240 PA:150,150 c:700,940 k:Shift_L+F10 w:1 c:837,538 u:2 w:.3 s:d/ds c:709,608 w:1 
+setup-origin-100-50|T:line1 P:60,200 P:120,240 PA:150,150 c:700,940 k:Shift_L+F10 w:1 c:867,570 u:100 c:867,603 u:50 w:.3 s:d/ds c:709,608 w:1 
+grid-shown|T:line1 P:60,200 P:120,240 PA:150,150 n:236,70 w:.7 c:237,81 w:.3 s:d/gr c:392,198 w:.5 
+grid-dotted-25mm-5|T:line1 P:60,200 P:120,240 PA:150,150 n:236,70 w:.7 c:237,81 c:329,81 c:373,120 u:25 c:373,152 u:5 w:.3 s:d/gr c:392,198 w:.5 
+display-points-off|T:line1 P:60,200 P:120,240 PA:150,150 c:167,70 w:.7 c:186,367 w:.3 s:d/dc c:551,594 w:.7 
+display-lines-off|T:line1 P:60,200 P:120,240 PA:150,150 c:167,70 w:.7 c:186,397 w:.3 s:d/dc c:551,594 w:.7 
+display-text-off|T:line1 P:60,200 P:120,240 PA:150,150 c:167,70 w:.7 c:186,487 w:.3 s:d/dc c:551,594 w:.7 
+display-line-styles-off|T:line1 P:60,200 P:120,240 PA:150,150 c:167,70 w:.7 c:319,367 w:.3 s:d/dc c:551,594 w:.7 
+display-line-weights-off|T:line1 P:60,200 P:120,240 PA:150,150 c:167,70 w:.7 c:319,397 w:.3 s:d/dc c:551,594 w:.7 
+display-redraw-by-layer-off|T:line1 P:60,200 P:120,240 PA:150,150 c:167,70 w:.7 c:319,427 w:.3 s:d/dc c:551,594 w:.7 
+display-fast-text-on|T:line1 P:60,200 P:120,240 PA:150,150 c:167,70 w:.7 c:319,457 w:.3 s:d/dc c:551,594 w:.7 
+display-text-origin-on|T:line1 P:60,200 P:120,240 PA:150,150 c:167,70 w:.7 c:319,487 w:.3 s:d/dc c:551,594 w:.7 
+display-page-rulers-on|T:line1 P:60,200 P:120,240 PA:150,150 c:167,70 w:.7 c:319,517 w:.3 s:d/dc c:551,594 w:.7 
+display-print-border-on|T:line1 P:60,200 P:120,240 PA:150,150 c:167,70 w:.7 c:319,547 w:.3 s:d/dc c:551,594 w:.7 
+display-crossed-zero-off|T:line1 P:60,200 P:120,240 PA:150,150 c:167,70 w:.7 c:458,367 w:.3 s:d/dc c:551,594 w:.7 
+line-fractions|T:line1 XY:33.333,200.125 XY:77.777,240.001 c:24,514 PA:150,150
+line-tiny-0.01mm|T:line1 XY:100,200 XY:100.01,200 c:24,514 PA:150,150
+line-off-paper-negative|T:line1 XY:-50,-20 XY:450,310 c:24,514 PA:150,150
+line-10-metres|T:line1 XY:0,0 XY:10000,5000 c:24,514 PA:150,150
+line-from-origin|T:line1 XY:0,0 XY:420,297 c:24,514 PA:150,150
+circle-tiny-0.05mm|T:circle1 XY:100,220 XY:100.05,220 c:24,514 PA:150,150
+circle-2-metres|T:circle1 XY:100,220 XY:2100,220 c:24,514 PA:150,150
+two-layers-one-locked|T:line1 P:60,200 P:120,240 PA:150,150 c:135,70 w:.7 c:235,449 c:497,572 w:.4 T:line1 P:60,190 P:120,230 PA:150,150 c:135,70 w:.7 c:235,405 c:497,572 w:.4  c:135,70 w:.7 c:361,449 w:.3 s:d/lk c:497,572 w:.4
+two-layers-one-hidden|T:line1 P:60,200 P:120,240 PA:150,150 c:135,70 w:.7 c:235,449 c:497,572 w:.4 T:line1 P:60,190 P:120,230 PA:150,150 c:135,70 w:.7 c:235,405 c:497,572 w:.4  c:135,70 w:.7 c:388,449 w:.3 s:d/hd c:497,572 w:.4
+hatch-none|T:line10 P:60,200 P:120,240 PA:150,150 SEL k:Control_L+g w:.6 k:Control_L+z w:.5
+hatch-single-line|T:line10 P:60,200 P:120,240 PA:150,150 SEL k:Control_L+g w:.6 m:700,900 k:Control_L+f w:1.2 c:830,176 w:.8 c:1139,427 w:3 m:700,940 k:Control_L+z w:.5
+hatch-double-rule|T:line10 P:60,200 P:120,240 PA:150,150 SEL k:Control_L+g w:.6 m:700,900 k:Control_L+f w:1.2 c:830,196 w:.8 c:1139,427 w:3 m:700,940 k:Control_L+z w:.5
+hatch-3-of-5|T:line10 P:60,200 P:120,240 PA:150,150 SEL k:Control_L+g w:.6 m:700,900 k:Control_L+f w:1.2 c:830,216 w:.8 c:1139,427 w:3 m:700,940 k:Control_L+z w:.5
+hatch-4-of-5|T:line10 P:60,200 P:120,240 PA:150,150 SEL k:Control_L+g w:.6 m:700,900 k:Control_L+f w:1.2 c:830,236 w:.8 c:1139,427 w:3 m:700,940 k:Control_L+z w:.5
+hatch-solid-0.2mm|T:line10 P:60,200 P:120,240 PA:150,150 SEL k:Control_L+g w:.6 m:700,900 k:Control_L+f w:1.2 c:830,256 w:.8 c:1139,427 w:3 m:700,940 k:Control_L+z w:.5
+hatch-solid-0.5mm|T:line10 P:60,200 P:120,240 PA:150,150 SEL k:Control_L+g w:.6 m:700,900 k:Control_L+f w:1.2 c:830,276 w:.8 c:1139,427 w:3 m:700,940 k:Control_L+z w:.5
+hatch-single-line-0deg|T:line10 P:60,200 P:120,240 PA:150,150 SEL k:Control_L+g w:.6 m:700,900 k:Control_L+f w:1.2 c:830,176 w:.8 c:1089,353 u:0 c:1139,427 w:3 m:700,940 k:Control_L+z w:.5
+hatch-single-line-scale-10|T:line10 P:60,200 P:120,240 PA:150,150 SEL k:Control_L+g w:.6 m:700,900 k:Control_L+f w:1.2 c:830,176 w:.8 c:1089,321 u:10 c:1139,427 w:3 m:700,940 k:Control_L+z w:.5
+hatch-single-line-indent-2mm|T:line10 P:60,200 P:120,240 PA:150,150 SEL k:Control_L+g w:.6 m:700,900 k:Control_L+f w:1.2 c:830,176 w:.8 c:1089,385 u:2 c:1139,427 w:3 m:700,940 k:Control_L+z w:.5
+hatch-with-round-hole|T:line10 P:60,200 P:120,240 T:circle1 P:90,220 P:100,220 PA:150,150 SEL k:Control_L+g w:.6 m:700,900 k:Control_L+f w:1.2 c:830,176 w:.8 c:1089,385 u:0.2 c:1139,427 w:3 m:700,940 k:Control_L+z w:.5
+hatch-circle|T:circle1 P:90,220 P:110,220 PA:150,150 SEL k:Control_L+g w:.6 m:700,900 k:Control_L+f w:1.2 c:830,176 w:.8 c:1139,427 w:3 m:700,940 k:Control_L+z w:.5
+hatch-pattern-brick|T:line10 P:60,200 P:120,240 PA:150,150 SEL k:Control_L+g w:.6 m:700,900 k:Control_L+f w:1.2 c:876,427 w:.8 s:d/pp d:830,176 w:1 c:830,176 w:1 s:d/pa c:1139,427 w:3 m:700,940 k:Control_L+z w:.5
+hatch-pattern-brick-90deg|T:line10 P:60,200 P:120,240 PA:150,150 SEL k:Control_L+g w:.6 m:700,900 k:Control_L+f w:1.2 c:830,176 w:1 c:1089,353 u:90 s:d/p90 c:1139,427 w:3 m:700,940 k:Control_L+z w:.5
+hatch-pattern-tiles|T:line10 P:60,200 P:120,240 PA:150,150 SEL k:Control_L+g w:.6 m:700,900 k:Control_L+f w:1.2 c:830,256 w:.8 s:d/pt2 c:1139,427 w:3 m:700,940 k:Control_L+z w:.5
+triangle|T:line1 P:100,200 P:130,200 P:130,220 P:100,200 PA:150,150 
+triangle-selected|T:line1 P:100,200 P:130,200 P:130,220 P:100,200 PA:150,150 SEL
+triangle-moved-20-minus10|T:line1 P:100,200 P:130,200 P:130,220 P:100,200 PA:150,150 SEL MENU:752,904,1 u:20 k:Down u:-10 k:Return w:.6 m:700,940 k:Control_L+z w:.5
+triangle-grouped|T:line1 P:100,200 P:130,200 P:130,220 P:100,200 PA:150,150 SEL k:Control_L+g w:.6 m:700,940 k:Control_L+z w:.5
+triangle-grouped-ungrouped|T:line1 P:100,200 P:130,200 P:130,220 P:100,200 PA:150,150 SEL k:Control_L+g w:.5 k:Control_L+u w:.6 m:700,940 k:Control_L+z w:.5
+triangle-to-layer-heavy|T:line1 P:100,200 P:130,200 P:130,220 P:100,200 PA:150,150 SEL MENU:752,1007,1 c:609,611 w:.6 m:700,940 k:Control_L+z w:.5
+triangle-rotated-30|T:line1 P:100,200 P:130,200 P:130,220 P:100,200 PA:150,150 SEL PC:100,200 MENU:772,792,1 u:30 s:d/r30 k:Return w:.6 m:700,940 k:Control_L+z w:.5
+triangle-x-scaled-2|T:line1 P:100,200 P:130,200 P:130,220 P:100,200 PA:150,150 SEL PC:100,200 MENU:772,812,1 u:2 k:Return w:.6 m:700,940 k:Control_L+z w:.5
+triangle-y-scaled-2|T:line1 P:100,200 P:130,200 P:130,220 P:100,200 PA:150,150 SEL PC:100,200 MENU:772,832,1 u:2 k:Return w:.6 m:700,940 k:Control_L+z w:.5
+triangle-magnified-half|T:line1 P:100,200 P:130,200 P:130,220 P:100,200 PA:150,150 SEL PC:100,200 MENU:772,852,1 u:0.5 k:Return w:.6 m:700,940 k:Control_L+z w:.5
+triangle-array-2-rows-3-columns|T:line1 P:100,200 P:130,200 P:130,220 P:100,200 PA:150,150 SEL PC:100,200 MENU:772,892,1 u:2 k:Down u:3 k:Down u:35 k:Down u:25 s:d/ra k:Return w:.5 k:Escape w:.6 m:700,940 k:Control_L+z w:.5
+triangle-polar-array-6|T:line1 P:100,200 P:130,200 P:130,220 P:100,200 PA:150,150 SEL PC:100,200 MENU:772,872,1 s:d/po k:Return w:.5 k:Escape w:.6 m:700,940 k:Control_L+z w:.5
+triangle-step-repeat-4|T:line1 P:100,200 P:130,200 P:130,220 P:100,200 PA:150,150 SEL PC:100,200 MENU:772,912,1 u:15 k:Down u:5 k:Down u:4 s:d/st k:Return w:.5 k:Escape w:.6 m:700,940 k:Control_L+z w:.5
+objects|TM:sym c:151,285 c:144,396 w:.4 T:line1 P:60,200 P:80,210 PA:150,150 T:circle1 P:100,200 P:110,200 T:arc1 P:130,200 P:140,200 P:130,210 PA:150,150 T:text1 MP:60,231 w:.3 t:Word P:60,230 PA:150,150 T:sym P:100,230 PA:150,150 T:dim6 P:130,230 P:160,230 P:145,240 PA:150,150 
+objects-group|T:line1 P:60,200 P:80,210 PA:150,150 T:circle1 P:100,200 P:110,200 T:arc1 P:130,200 P:140,200 P:130,210 PA:150,150 T:text1 MP:60,231 w:.3 t:Word P:60,230 PA:150,150 T:sym P:100,230 PA:150,150 T:dim6 P:130,230 P:160,230 P:145,240 PA:150,150 SEL k:Control_L+g w:.6 m:700,940 k:Control_L+z w:.5
+objects-rotated-30|T:line1 P:60,200 P:80,210 PA:150,150 T:circle1 P:100,200 P:110,200 T:arc1 P:130,200 P:140,200 P:130,210 PA:150,150 T:text1 MP:60,231 w:.3 t:Word P:60,230 PA:150,150 T:sym P:100,230 PA:150,150 T:dim6 P:130,230 P:160,230 P:145,240 PA:150,150 SEL PC:60,200 MENU:772,792,1 u:30 k:Return w:.6 m:700,940 k:Control_L+z w:.5
+objects-magnified-1.5|T:line1 P:60,200 P:80,210 PA:150,150 T:circle1 P:100,200 P:110,200 T:arc1 P:130,200 P:140,200 P:130,210 PA:150,150 T:text1 MP:60,231 w:.3 t:Word P:60,230 PA:150,150 T:sym P:100,230 PA:150,150 T:dim6 P:130,230 P:160,230 P:145,240 PA:150,150 SEL PC:60,200 MENU:772,852,1 u:1.5 k:Return w:.6 m:700,940 k:Control_L+z w:.5
+objects-x-scaled-1.5|T:line1 P:60,200 P:80,210 PA:150,150 T:circle1 P:100,200 P:110,200 T:arc1 P:130,200 P:140,200 P:130,210 PA:150,150 T:text1 MP:60,231 w:.3 t:Word P:60,230 PA:150,150 T:sym P:100,230 PA:150,150 T:dim6 P:130,230 P:160,230 P:145,240 PA:150,150 SEL PC:60,200 MENU:772,812,1 u:1.5 k:Return w:.6 m:700,940 k:Control_L+z w:.5
+objects-y-scaled-1.5|T:line1 P:60,200 P:80,210 PA:150,150 T:circle1 P:100,200 P:110,200 T:arc1 P:130,200 P:140,200 P:130,210 PA:150,150 T:text1 MP:60,231 w:.3 t:Word P:60,230 PA:150,150 T:sym P:100,230 PA:150,150 T:dim6 P:130,230 P:160,230 P:145,240 PA:150,150 SEL PC:60,200 MENU:772,832,1 u:1.5 k:Return w:.6 m:700,940 k:Control_L+z w:.5
+objects-mirrored-x|T:line1 P:60,200 P:80,210 PA:150,150 T:circle1 P:100,200 P:110,200 T:arc1 P:130,200 P:140,200 P:130,210 PA:150,150 T:text1 MP:60,231 w:.3 t:Word P:60,230 PA:150,150 T:sym P:100,230 PA:150,150 T:dim6 P:130,230 P:160,230 P:145,240 PA:150,150 SEL MENU:772,772,1 c:590,772 w:.6 m:700,940 k:Control_L+z w:.5
+objects-mirrored-y|T:line1 P:60,200 P:80,210 PA:150,150 T:circle1 P:100,200 P:110,200 T:arc1 P:130,200 P:140,200 P:130,210 PA:150,150 T:text1 MP:60,231 w:.3 t:Word P:60,230 PA:150,150 T:sym P:100,230 PA:150,150 T:dim6 P:130,230 P:160,230 P:145,240 PA:150,150 SEL MENU:772,772,1 c:590,792 w:.6 m:700,940 k:Control_L+z w:.5
+objects-group-mirrored-y|T:line1 P:60,200 P:80,210 PA:150,150 T:circle1 P:100,200 P:110,200 T:arc1 P:130,200 P:140,200 P:130,210 PA:150,150 T:text1 MP:60,231 w:.3 t:Word P:60,230 PA:150,150 T:sym P:100,230 PA:150,150 T:dim6 P:130,230 P:160,230 P:145,240 PA:150,150 SEL k:Control_L+g w:.5 MENU:772,772,1 c:590,792 w:.6 m:700,940 k:Control_L+z w:.5
+objects-group-rotated-30|T:line1 P:60,200 P:80,210 PA:150,150 T:circle1 P:100,200 P:110,200 T:arc1 P:130,200 P:140,200 P:130,210 PA:150,150 T:text1 MP:60,231 w:.3 t:Word P:60,230 PA:150,150 T:sym P:100,230 PA:150,150 T:dim6 P:130,230 P:160,230 P:145,240 PA:150,150 SEL PC:60,200 k:Control_L+g w:.5 MENU:772,792,1 u:30 k:Return w:.6 m:700,940 k:Control_L+z w:.5
+group-in-group|T:circle1 P:100,200 P:110,200 P:130,200 P:140,200 PA:150,150 SEL k:Control_L+g w:.6 T:line10 P:80,180 P:150,220 PA:150,150 SEL k:Control_L+g w:.6 m:700,940 k:Control_L+z w:.5
+line-and-circle|T:line1 P:60,200 P:120,240 PA:150,150 T:circle1 P:140,200 P:150,200 PA:150,150
+line-and-circle-one-deleted|T:line1 P:60,200 P:120,240 PA:150,150 T:circle1 P:140,200 P:150,200 PA:150,150 T:sel P:150,200 w:.4 k:Control_L+k w:1 s:d/del c:747,631 w:.6 m:700,940 k:Control_L+z w:.5
+line-copied-pasted|T:line1 P:60,200 P:80,220 PA:150,150 SEL PC:60,200 k:Control_L+c w:.5 k:Control_L+z MP:100,200 w:.3 k:Control_L+v w:.8 w:.6 m:700,940 k:Control_L+z w:.5
+line-broken|T:line1 P:60,200 P:120,200 PA:150,150 T:con2 P:90,200 P:80,200 w:.5
+line-trimmed-by-10|T:line1 P:60,200 P:120,200 PA:150,150 T:con3 P:115,200 P:115,200 w:.5
+fillet-5mm|T:line1 P:60,200 P:120,200 PA:150,240 P:60,200 P:60,250 PA:150,150 T:con4 P:80,200 P:60,220 P:64,204 w:.5
+chamfer-5mm|T:line1 P:60,200 P:120,200 PA:150,240 P:60,200 P:60,250 PA:150,150 T:con5 P:65,200 P:60,205 P:63,203 w:.5
+lines-joined|T:line1 P:60,200 P:100,200 PA:150,240 P:110,210 P:110,250 PA:150,150 T:con6 P:95,200 P:110,215 w:.5
+stretched|T:line10 P:60,200 P:120,240 PA:150,150 T:con1 P:110,190 P:130,250 P:120,200 P:140,210 w:.5
+rectangles-10-by-10|T:line10 P:60,170 P:70,175 PA:150,150 SEL PC:60,170 MENU:772,892,1 u:10 k:Down u:10 k:Down u:12 k:Down u:8 s:d/many k:Return w:4 k:Escape w:.6 m:700,940 k:Control_L+z w:1
+one-of-everything|T:point1 P:50,170 PA:150,150 T:line10 P:60,170 P:90,190 PA:150,150 SEL k:Control_L+g w:.6 m:700,900 k:Control_L+f w:1.2 c:830,176 w:1 c:1139,427 w:3 m:700,940 k:Control_L+z w:.5 T:line1 P:100,170 P:130,190 PA:150,150 T:circle1 P:60,220 P:70,220 T:arc1 P:100,215 P:115,215 P:100,230 PA:150,150 T:text1 MP:60,241 w:.3 t:Word P:60,240 PA:150,150 T:sym P:100,240 PA:150,150 T:dim6 P:130,200 P:160,200 P:145,215 PA:150,150 T:dim19 P:120,240 P:140,250 PA:150,150 c:135,70 w:.7 c:235,449 c:497,572 w:.4 T:line1 P:50,160 P:170,160 P:170,260 P:50,260 P:50,160 PA:150,150
+everything-but-lines|T:circle1 P:60,220 P:70,220 T:arc1 P:100,215 P:115,215 P:100,230 PA:150,150 T:text1 MP:60,241 w:.3 t:Word P:60,240 PA:150,150 T:sym P:100,240 PA:150,150
+dim-units-inch|T:dim6 P:60,200 P:120,200 P:90,180 PA:150,150 c:700,940 k:Shift_L+F10 w:1 c:757,437 w:.3 c:709,608 w:1
+dim-scale-1-50|T:dim6 P:60,200 P:120,200 P:90,180 PA:150,150 c:700,940 k:Shift_L+F10 w:1 c:899,538 u:50 w:.3 c:709,608 w:1
+dim-of-group-member|T:line1 P:60,200 P:120,200 PA:150,150 T:dim6 P:60,200 P:120,200 P:90,180 PA:150,150 SEL k:Control_L+g w:.6 m:700,940 k:Control_L+z w:.5
+symbol-flag-placed-once|T:line1 PA:100,150 c:376,70 w:1.2 c:454,155 w:.6 c:765,365 w:.6 P:60,200 PA:150,150 c:696,365 w:.3 m:700,940 k:Control_L+z
+symbol-flag-placed-twice|T:line1 PA:100,150 c:376,70 w:1.2 c:454,155 w:.6 c:765,365 w:.6 P:60,200 P:120,200 PA:150,150 c:696,365 w:.3 m:700,940 k:Control_L+z
+symbol-flag-turned-90|T:line1 PA:100,150 c:376,70 w:1.2 c:454,155 w:.6 c:765,365 w:.6 c:696,365 w:.3 MP:60,201 k:Shift_L+F7 w:.5 P:60,200 PA:150,150 w:.3 m:700,940 k:Control_L+z
+symbol-flag-scaled-2|T:line1 PA:100,150 c:376,70 w:1.2 c:454,155 w:.6 c:765,365 w:.6 c:696,365 w:.3 MP:60,201 k:Shift_L+F5 w:.8 s:d/s2 u:2 k:Return w:.5 P:60,200 PA:150,150 w:.3 m:700,940 k:Control_L+z
+symbol-flag-mirrored|T:line1 PA:100,150 c:376,70 w:1.2 c:454,155 w:.6 c:765,365 w:.6 c:696,365 w:.3 MP:60,201 k:Control_L+F10 w:.5 P:60,200 PA:150,150 w:.3 m:700,940 k:Control_L+z
++hatch-pattern-brick|c:1139,427 w:3 m:700,940 k:Control_L+z w:.5
+hatch-pattern-brick-scale-2|T:line10 P:60,200 P:120,240 PA:150,150 SEL k:Control_L+g w:.6 m:700,900 k:Control_L+f w:1.2 c:830,176 w:1 c:1089,321 u:2 c:1139,427 w:3 m:700,940 k:Control_L+z w:.5
+hatch-pattern-stone|T:line10 P:60,200 P:120,240 PA:150,150 SEL k:Control_L+g w:.6 m:700,900 k:Control_L+f w:1.2 c:876,427 w:.8 d:830,176 w:1 d:830,176 w:1 c:830,296 w:1 s:d/ps c:1139,427 w:70 m:700,940 k:Control_L+z w:.5
+hatch-pattern-letters|T:line10 P:60,200 P:120,240 PA:150,150 SEL k:Control_L+g w:.6 m:700,900 k:Control_L+f w:1.2 c:784,393 w:.8 c:784,393 w:.8 d:830,236 w:1 c:830,176 w:1 s:d/pl c:1139,427 w:15 m:700,940 k:Control_L+z w:.5
+hatch-pattern-heath|T:line10 P:60,200 P:120,240 PA:150,150 SEL k:Control_L+g w:.6 m:700,900 k:Control_L+f w:1.2 c:784,393 w:.8 d:830,196 w:1 c:830,216 w:1 s:d/pm c:1139,427 w:15 m:700,940 k:Control_L+z w:.5
+hatch-ring|T:circle1 P:90,220 P:110,220 P:90,220 P:100,220 PA:150,150 SEL k:Control_L+g w:.6 m:700,900 k:Control_L+f w:1.2 c:876,427 w:.8 d:830,176 w:1 c:830,176 w:.8 s:d/rg c:1139,427 w:15 m:700,940 k:Control_L+z w:.5
+two-objects-same-place|T:line1 P:60,200 P:120,240 PA:150,150 P:60,200 P:120,240 PA:150,150
+line-zero-length|T:line1 XY:100,200 XY:100,200 c:24,514 PA:150,150
+circle-zero-radius|T:circle1 XY:100,220 XY:100,220 c:24,514 PA:150,150
