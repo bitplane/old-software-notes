@@ -199,7 +199,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [CAD 64 by Orpheus (Commodore 64, 1985)](cad-64-orpheus/) | no, layout known | yes | yes | a wedding cake | [YouTube](https://youtu.be/w8S0a-mg4Ks) |
 | [CAD-M (Commodore 64, 1989)](cad-m-c64/) | no, layout known | yes | yes | a water tank on legs | [YouTube](https://youtu.be/78gudwnDNbA) |
 | [DR Draw 1.0.1 (Amstrad CPC 6128, 1985)](cpc-dr-draw/) | no, layout known | yes | yes | a crop rotation chart | [YouTube](https://youtu.be/c8gI34LfVTQ) |
-| [DynaCADD 2.04 (Atari ST, 1993)](dynacadd-atari/) | no, layout known | yes | yes | not yet | not yet |
+| [DynaCADD 2.04 (Atari ST, 1993)](dynacadd-atari/) | no, layout known | yes | yes | a bell for a ferry landing | made, not uploaded |
 | [ESCAD A.63 (Atari ST, 1994)](escad-atari/) | no, layout known | yes | yes | a flat key for a pump house | [YouTube](https://youtu.be/PRAgdPq0jJ0) |
 | [GFA-DRAFT plus 1.5E (Atari ST, 1987)](gfa-draft-plus-15e/) | no, layout known | yes | yes | a wheelbarrow | [YouTube](https://youtu.be/p_Rjgxcd7NA) |
 | [Malz++Kassner CAD 5 (Windows, 2001)](malz-kassner-cad-5/) | no, layout known | no | yes | not yet | not yet |

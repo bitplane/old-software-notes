@@ -1,0 +1,3 @@
+#!/bin/bash
+# like tools/box, but by number: "podman exec" by the name "user" began failing on 31 Dec
+exec podman exec -i -u 1000:1000 -e HOME=/home/user -w ~/work/dynacadd-atari oldcad env "$@"

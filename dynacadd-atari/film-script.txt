@@ -1,0 +1,43 @@
+01a | The bell down at the ferry landing has cracked. Folks on the far bank ring it when they want the boat, and now it just goes clunk.
+01b | The foundry says they'll cast another, if I can send them a drawing they can work from. So that's tonight.
+01c | It's been hanging there since before the ferry had a motor, and nobody ever drew it. So I will.
+02a | This is DynaCADD two point oh four, for the Atari S T, from nineteen ninety three.
+02b | First it wants a name for the part. I'll call it Bell.
+02c | A part can have several sheets of drawing in it. I only need the one.
+02d | Inches, and thirty four by twenty two. That's paper enough to draw a twelve inch bell at full size, and leave room for a second picture.
+03a | I like to see a thing from two sides while I'm drawing it. This icon looks after the views.
+03b | I pick the front, and tell it where the bottom of the bell goes on the paper. Return opens the box, and I type the place.
+03c | Then two corners, and there's my window for the front.
+03d | Same again for the second one. This time I pick Iso. That's looking down on it from one corner.
+04a | This button says two D. I press it and it says three D. Now I'm drawing the bell, and not the paper.
+04b | There's a set of arrows in each window. The upright one is the middle of the bell.
+05a | A bell is the same all the way round, so I only draw the edge of it, and only on one side. Insert, then Line.
+05b | It starts at the lip, six inches out from the middle. That makes twelve across the mouth.
+05c | Then in and up, a little at a time. The first number is how far out I am. The last one is how high.
+05d | It's steep through the waist, and rolls over at the shoulder. I took these off the old one with a stick and a square.
+05e | The neck goes straight up to ten inches, where it bolts to the yoke. Right button, and the line's finished.
+06a | Now for the part I bought the program for. This one's Transform, and the curly arrow is Revolve.
+06b | How far round? All the way. Three hundred and sixty.
+06c | And how many copies of my line. Sixteen will do. More makes a rounder bell and a longer wait.
+06d | All means every line I've drawn. They turn to dots, so I know it's got them.
+06e | It needs to know what to turn them round. That's the middle line, from the floor up to the top.
+06f | Right button once more, and round she goes.
+07w | Sixteen lines, and every one has to be worked out on a little eight megahertz machine. I'll let it get on.
+07a | It draws the front and the corner view together. It puts a face between every two lines, like staves in a barrel.
+07c | You can watch it go. Each line gets joined to the one before it, right on round till it meets itself.
+07b | That's a bell all right, but I can see clean through it. A man could count the lines wrong.
+08a | Back to the views, and this last icon takes out what you couldn't see from where you're standing.
+08w | Now it has to figure which face stands in front of which. It goes through them one at a time. Good time to fill a pipe.
+08x | There's the front done. Now it starts all over on the other one. Same bell, more arithmetic.
+08b | There. That's something you could hang on a post.
+09a | A picture won't cast a bell, though. They need sizes. So I go back to two D, to write on the paper.
+09b | The lettering comes out very small unless you tell it. I'll make it three quarters of an inch.
+09c | Across the mouth first. One side, the other side, and where the figure should go. It does the measuring itself.
+09d | Twelve inches. And up the side, from the lip to the top of the neck. Ten.
+10a | And a name on it, so it doesn't get cast for somebody's cow. This key on the number pad takes the words, and I say where they go.
+10b | Two views, two sizes and a name. That's all the paper it needs.
+11a | File, Save Part. It keeps the bell and the sheet together.
+12a | While I'm at it, File Transfer. It'll write the bell out as a D X F, so the foundry can read it on whatever they've got.
+11b | The foundry gets the sizes, and the fellow with the clay gets a look at what he's making.
+11d | And if the new one ever cracks, the drawing's on the disk.
+11c | It'll be a few weeks. Till then they can holler.
