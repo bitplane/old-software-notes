@@ -5,7 +5,7 @@ Reader: `python3 -I tools/read_fcadd.py FILE...` (.DWG and .CMP, ST or PC form).
 ## .DWG and .CMP
 A bare stream of 10-byte records, ending `ff ff` + 8 zeros. No header, version, limits, layer table or view. A .CMP holds one component definition (types 30, members, 31) and the end record.
 
-**Entity header:** `00 00 TT LL MM CC LT xx nn nn`: type, layer, component level (below), colour, line type, a per-type byte, number of records that follow (16-bit).
+**Entity header:** `00 00 TT LL MM CC LT xx nn nn`: type, layer, component number (below), colour, line type, a per-type byte, number of records that follow (16-bit).
 - Seen by one-difference pairs (LINE against LINELAY, LINECOL, LINETYPE): byte 3 = 05 for layer 5, byte 5 = 02 for colour 2, byte 6 = 02 for line type 2. Nothing else changes.
 - Byte 7 (`T#` in the ASCII file): 6 for the hexagon (number of sides); the character code for font entities; 0 otherwise.
 
@@ -30,7 +30,7 @@ A text string is not stored as a string: each letter is its own type 22 entity, 
 
 ## Layout of a file (seen in `../testdata/fine`)
 - **Name fields are 20 bytes**: records 2-3 of types 20 and 30, records 4-5 of types 22 and 32. The name ends at the first zero; the rest is leftover memory (old points, spaces). This is the "second name record".
-- **Component level (byte 4).** 0 for ordinary entities. A component with no components inside has level 1, one that holds a level-1 component level 2, and so on (NESTED, NEST3). The definition's records, its members and each placement of it carry that level; a top-level placement does too, so byte 4 = 0 does not mark "top level": count the 30/31 pairs instead.
+- **Component number (byte 4).** 0 for ordinary entities, and otherwise which component of the drawing it is, counting from 1. The definition's records, its members and each placement of it carry that number. One that's used inside another is defined first and has the lower number: 1, 2 and 3 in NEST3. (We took it for how deep a component is nested before. Our own drawings with more than one all have them nested, so they can't tell the two apart; it was seen while testing written files.) The program goes by the names. A top-level placement has it too, so byte 4 = 0 does not mark "top level": count the 30/31 pairs instead.
 - **Definitions first.** The `.DWG` writes all component and character definitions before the entities (ALLKINDS, TXLINES), whatever order they were made in.
 - **Only what is used is saved.** A component that is defined but not placed, or whose only placement was erased, and the definition of an erased character are not in the `.DWG` (CPUNUSED, CPERASE, TXERASE). The `.TXT` still has them. Erased, moved-away and broken-off objects leave nothing behind (ERASE1, WERASE, BREAK).
 - **A space is stored** as a character like any other (type 22, byte 7 = 32), after its own empty definition (TXSPACE).
