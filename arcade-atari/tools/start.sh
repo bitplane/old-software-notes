@@ -1,9 +1,9 @@
 #!/bin/bash
 # tools/box bash start.sh   - Xvfb :$N + Hatari (ST, 4 MB, mono 640x400, EmuTOS 1.3).
 # C: = WORK/st (program folder in C:\ARCADE; drawings are saved there). No floppy.
-W=${WORK:-$HOME/work/arcade-atari}
+W=${WORK:-~/work/arcade-atari}
 N=${N:-128}
-S=${SHOP:-~/oldcad-data}
+S=${SHOP:-$HOME/tmp/oldcad-data}
 ROM=$S/shared/emutos/original/emutos/x/emutos-1024k-1.3/etos1024k.img
 mkdir -p "$W/shots" "$W/home" "$W/st"; cd "$W" || exit 1
 if [ ! -d st/ARCADE ]; then
