@@ -79,6 +79,10 @@ class Records:
 
     def real(self):
         value = self.peek()
+        if value.startswith("NaN"):
+            # Written by the program itself after a bad Scale: "NaN0.000000".
+            self.index += 1
+            return None
         try:
             result = float(value)
         except ValueError:
@@ -129,7 +133,9 @@ def read_entity(rows, depth=0):
         entity["text"] = rows.pop()
         entity["font"] = rows.pop()
         entity["font_size"] = rows.integer()
-        entity["font_flags"] = [rows.integer(), rows.integer()]
+        # Amiga TextAttr: ta_Style (2 bold, 4 italic), ta_Flags.
+        entity["font_style"] = rows.integer()
+        entity["font_flags"] = rows.integer()
         entity["position"] = rows.pair()
     elif type_id == 8:
         entity["symbol_file"] = rows.pop()
@@ -165,7 +171,10 @@ def read_project(rows):
     rows.expect("PREFS")
     prefs = rows.consume_until("ENDPREFS")
     result["preferences"] = prefs
-    result["unit"] = {"2": "cm", "3": "mm"}.get(prefs[4]) if len(prefs) > 4 else None
+    if len(prefs) > 4:
+        result["grid_type"] = {"0": "dots", "1": "lines"}.get(prefs[1])
+        result["grid_spacing"] = float(prefs[2])
+        result["unit"] = {"0": "m", "1": "dm", "2": "cm", "3": "mm"}.get(prefs[4])
 
     rows.expect("VIEWS")
     views = []
@@ -178,6 +187,7 @@ def read_project(rows):
     while rows.peek() != "EOF":
         rows.expect("LAYER")
         layer = {"number": rows.integer(), "name": rows.pop(), "state": rows.integer()}
+        layer["shown"] = layer["state"] != 0
         entities = []
         while rows.peek() not in ("LAYER", "EOF"):
             entities.append(read_entity(rows))
