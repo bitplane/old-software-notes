@@ -7,6 +7,47 @@ import math
 from pathlib import Path
 from struct import Struct, unpack_from
 
+JUSTIFY = {76: "left", 67: "centre", 82: "right"}
+
+
+def decode_property(tag, payload, extra):
+    """Decode the property records whose layout one-change pairs have shown."""
+    if tag == 33 and len(payload) >= 8:
+        colour, layer, linetype, width = unpack_from("<4H", payload)
+        item = {"colour": colour, "layer": layer, "line_type": linetype, "line_width": width}
+        if len(payload) >= 12:
+            item["serial"] = unpack_from("<I", payload, 8)[0]
+        return item
+    if tag == 2 and len(payload) >= 104:
+        height, factor, rotation, slant = unpack_from("<4d", payload, 4)
+        spacing, line_spacing = unpack_from("<2d", payload, 79)
+        item = {"vector_font": bool(payload[3]), "height": height, "width_factor": factor,
+                "rotation_deg": math.degrees(rotation), "slant_deg": math.degrees(slant),
+                "weight": unpack_from("<H", payload, 36)[0], "italic": bool(payload[38]),
+                "underline": bool(payload[97]), "justify": JUSTIFY.get(payload[40], payload[40]),
+                "font": terminated_text(payload[41:73]), "char_spacing": spacing,
+                "line_spacing": line_spacing, "proportional": bool(payload[95]),
+                "aspect": unpack_from("<f", payload, 99)[0], "filled": bool(payload[103])}
+        if len(extra) >= 4:
+            length, = unpack_from("<H", extra, 2)
+            item["text"] = extra[4:4 + length].decode("cp1252", errors="replace")
+        return item
+    if tag == 9 and len(payload) >= 57:
+        rotation, scale_x, scale_y = unpack_from("<3d", payload, 33)
+        return {"rotation_deg": math.degrees(rotation), "scale_x": scale_x, "scale_y": scale_y}
+    if tag == 10 and len(payload) >= 48:
+        angle, scale = unpack_from("<2d", payload, 33)
+        return {"angle_deg": math.degrees(angle), "scale": scale}
+    if tag == 5 and len(payload) >= 8:
+        return {"dimension_text_height": unpack_from("<d", payload)[0]}
+    if tag in (6, 25) and len(payload) >= 17:
+        angle, size = unpack_from("<2d", payload, 1)
+        return {"arrow_type": payload[0], "arrow_angle_deg": math.degrees(angle), "arrow_size": size}
+    if tag == 32 and len(payload) >= 2:
+        return {"closed": bool(unpack_from("<H", payload)[0])}
+    return None
+
+
 POINT = Struct("<dd")
 ENTITY = Struct("<4H")
 PROPERTY = Struct("<5H")
@@ -15,15 +56,23 @@ KINDS = {
     1: "line",
     2: "three-point arc",
     3: "circle",
+    4: "ellipse",
     5: "cubic Bezier",
     6: "point",
     7: "symbol instance",
     8: "text",
-    9: "dimension",
+    9: "linear dimension",
+    10: "angular dimension",
+    11: "radial dimension",
+    12: "diameter dimension",
     13: "fill",
     14: "hatch",
     15: "attribute",
-    19: "rectangle contour",
+    17: "curve",
+    18: "elliptical arc",
+    19: "contour",
+    20: "continuous Bezier",
+    21: "leader",
 }
 
 
@@ -65,6 +114,9 @@ def read_properties(data, start, limit):
         }
         if tag in (9, 10):
             item["name"] = terminated_text(payload[:32])
+        decoded = decode_property(tag, payload, data[payload_at + payload_size:end])
+        if decoded:
+            item["decoded"] = decoded
         properties.append(item)
         cursor = end
     return {"property_count": count, "properties": properties}, cursor
@@ -83,14 +135,23 @@ def read_entity(data, start, limit, *, nested=False):
     }
     cursor = body
     if kind in (13, 14) and not nested and body + 4 <= end:
-        loops, members = unpack_from("<HH", data, body)
-        if loops == 1:
-            try:
-                boundary, cursor = read_items(data, body + 4, end, members, nested=True)
-            except ValueError:
-                pass
-            else:
-                result["boundary"] = boundary
+        # u16 loop count, then for each loop a u16 member count and that many records
+        loops, = unpack_from("<H", data, body)
+        position, boundary, sizes = body + 2, [], []
+        try:
+            for _ in range(loops):
+                if position + 2 > end:
+                    raise ValueError("loop outside record")
+                members, = unpack_from("<H", data, position)
+                items, position = read_items(data, position + 2, end, members, nested=True)
+                boundary += items
+                sizes.append(members)
+        except ValueError:
+            pass
+        else:
+            cursor = position
+            result["loops"] = sizes
+            result["boundary"] = boundary
     elif kind in KINDS and kind not in (13, 14):
         after_points = body + count * POINT.size
         if after_points + 2 <= end:
@@ -138,19 +199,21 @@ def inspect_drawing(data):
         "trailing_bytes": len(data) - end,
     }
 
-    # The single version 2.04 definition observed in symbol.vcd has a 16-byte
-    # name, 17 other bytes, then a uint32 child count followed by the entities.
+    # Symbol definitions of version 2.04: a name (NUL-terminated in 16 bytes),
+    # 17 bytes not understood, a u32 record count and the records.
     first, last = offsets[4:6]
-    if version == "2.0.4" and 112 <= first < last <= start and last - first >= 37:
-        name = terminated_text(data[first:first + 16])
-        count, = unpack_from("<I", data, first + 33)
+    if version == "2.0.4" and 112 <= first < last <= start:
+        definitions, cursor = [], first
         try:
-            children, consumed = read_items(data, first + 37, last, count)
+            while cursor + 37 <= last:
+                name = terminated_text(data[cursor:cursor + 16])
+                count, = unpack_from("<I", data, cursor + 33)
+                children, cursor = read_items(data, cursor + 37, last, count)
+                definitions.append({"name": name, "entities": children})
         except ValueError:
             pass
-        else:
-            if consumed == last:
-                result["symbol_definition"] = {"name": name, "entities": children}
+        if definitions and cursor == last:
+            result["symbol_definitions"] = definitions
     return result
 
 
@@ -196,7 +259,7 @@ def main():
         if args.summary:
             counts = Counter(item["type"] for item in result.pop("entities"))
             result["entity_counts"] = dict(sorted(counts.items()))
-            result.pop("symbol_definition", None)
+            result.pop("symbol_definitions", None)
         results.append(result)
     print(json.dumps(results[0] if len(results) == 1 else results, indent=2, allow_nan=False))
 
