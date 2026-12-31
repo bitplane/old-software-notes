@@ -1,0 +1,52 @@
+i1	The neighbor's youngster has a little wooden engine, and nothing for it to pull.
+i2	So I'm drawing a passenger coach to go behind it, in Risk CAD, on an Acorn computer running Risk O S, from two thousand and one.
+lay	Color goes by layer here. Each click on a swatch steps to the next one.
+lay2	Blue for windows, green for the body.
+win	There's five windows, all alike, so I draw just one. A rectangle, and a smaller one inside.
+mid	Mid line snap puts the sash bar square across the middle.
+grp	I gather it into one group. End snap, and control click, pins its corner.
+sym	Copy it, then shift F three, and it goes in the library under a name.
+del	Now I can throw the drawing of it away.
+roof	The roof, on the red layer. Straight sides first.
+arcs	Then round the corners. Center, start, and end, and there's a quarter circle.
+fill	The six pieces make one group, and area fill paints a group.
+fill2	Solid fill. That's a roof.
+body	Body next, on the green layer, and I make its lines heavy. One and a half millimeters.
+body2	One rectangle does it, corner to corner, and there's the side of the car.
+ins	Now the library. My window's in there, under its name.
+ins2	Every click sets down another. Five clicks, five windows.
+whl	Wheels, on the black layer. A heavy line again, one millimeter.
+pol	Under transform there's polar array, and the box comes out from the arrow.
+pol2	Six spokes. Now a rim around them, and a hub in the middle.
+txt	A road needs a name. Ten millimeter letters, typed, then set down.
+dim	Sizes, for whoever runs the saw. Long, high, and window to window.
+dim2	The figures start out small as gnats, so I make them bigger.
+save	Now save it. The disk button, a path, and a name.
+quit	And I shut the program clean down, to be sure of it.
+open	Double click the drawing, and Risk CAD starts up with it.
+open2	It even comes back at the scale I had it. The view box says sixty six percent.
+e1	All there. Windows, roof, wheels and sizes, just as I left her.
+e2	Now she needs some passengers.
+lay3	Red for the roof. And black wheels, on a spare layer I switch on.
+sym2	The library's a shelf of parts. Anything on it can go in any drawing.
+roof2	Four straight lines, and I leave the corners open. Each string ends with the right hand button.
+fill1	Area fill has its folders of hatching. Standard has what I want.
+fill3	There. Red as a new barn.
+body0	Line weight belongs to the layer, so all that's on it comes out alike.
+ins1	I drag it down where I can work, and pick it. A cross marks the corner I pinned.
+ins3	They can't help but match. They're all the one drawing.
+whl2	And just one spoke.
+pin2	Control click marks the hub. That's the pin it swings on.
+pol1	Six copies, sixty degrees apart, counting mine.
+pol3	Group the lot, copy it, and roll out three more wheels.
+txt2	A pull toy ought to have somewhere to go.
+dim0	The dimension tools get out of the way, down in the corner.
+dim3	Length first, end to end along the bottom.
+dim4	Then how high, from the rail to the top of the roof.
+dim5	And from one window to the next, so the holes come out even.
+save2	The name is coach.
+open1	There it sits.
+rail	A length of track, so it has something to stand on.
+paste	The button with the arrow pastes, and every click sets one down by its hub.
+sel	Then the arrow tool, to pick that spoke up.
+x3	That's the same drawing, to the line.
