@@ -18,7 +18,7 @@ Coordinates are f64. **Drawing units = stored x scale / unit**, both from record
 | 28 | 48 | grid |
 | 20 | 86 | text style: the current one, and one inside every text |
 | 46 | 106 | a line type, @48 its name; only those in use. Bigger with 47 |
-| 30 | 62 | a layer: @10 flags (1 visible, 4 locked), @12 and @16 f32 magnification, @20 u32 line type, @24 u32 pen, @30 name. Layers are numbered from 0 in file order |
+| 30 | 62 | a layer: @10 flags (1 visible, 4 locked), @12 and @16 f32 magnification, @20 u32 pen, @24 u32 line type, @30 name. Layers are numbered from 0 in file order |
 | 31 | 30 | number of layers @10 |
 | 1000 | varies | preview picture of the drawing; changes with every save, some of it leftover memory |
 | 21, 23, 26, 27, 32, 35, 38, 41, 42, 45 | fixed | defaults for dimensions, arrows, lines (35), views (45); not worked out |
