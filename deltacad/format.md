@@ -41,7 +41,7 @@ The line records store extents and an orientation code. Code 0 is horizontal, 1 
 | 5, dimension or leader | 52-byte extension and a counted label. See the variants below |
 | 9, center-radius arc | Subtype 1 in the test. Nine signed integers and a double follow. The integers begin with center, start and end pairs and two radii. The double is the sweep in degrees |
 | 10, rotated ellipse | Subtype 0 in the two tests. The 28-byte extension is three signed integers and two doubles. The first two integers are minor and major radii, the last integer is unresolved, and the doubles are sine then cosine of the major-axis angle. The center is the midpoint of the stored bounds |
-| 11, elliptical arc | Subtype 2 in ELLARC. The 60-byte extension starts with center, start and end pairs and major and minor radii as eight signed integers. One more signed integer is unresolved. The next three doubles are axis cosine, axis sine and counterclockwise sweep in degrees |
+| 11, elliptical arc | Subtype 2 in ELLARC. The 60-byte extension starts with center, start and end pairs and major and minor radii as eight signed integers. One more signed integer is unresolved. The next three doubles are axis cosine, minus the axis sine and counterclockwise sweep in degrees |
 | 12, polygon | A 32-bit point count and that many signed coordinate pairs. The triangle, four-point polygon and regular pentagon use this representation |
 | 14, spline | A 32-bit segment count, the first point and three pairs per segment. These fit cubic control points. Subtype 1 is closed in SPLCLOSE, with the first point repeated as the last endpoint |
 | 16, group instance | 28-byte extension with group ID, insertion point, scale, and rotation fields |
