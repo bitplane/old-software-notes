@@ -24,10 +24,10 @@ exclude the archive tag and any class declaration.
 | --- | ---: | --- |
 | `CLine` | 28 | Two 32-bit pen fields |
 | `CRectangle`, `CRectRound`, `CCircle` | 32 | Three 32-bit fields |
-| `CCircleFill`, `CRectFill`, `CRectRoundFill` | 28 | Fill style and centre flag |
+| `CCircleFill`, `CRectFill`, `CRectRoundFill` | 28 | Pen width, centre cross flag, fill style (see "Corrections") |
 | `CFloodFill` | 28 | Fill style and brush colour |
 | `CArc`, `CChord`, `CPie`, `CBezier` | 48 | Two further XY pairs and three 32-bit fields |
-| `CPieFill` | 44 | Two further XY pairs, fill style and centre flag |
+| `CPieFill` | 44 | Two further XY pairs, pen width, centre cross flag, fill style |
 | `CTrigon` | 28 | Thread distance setting and vertical-axis flag |
 | `CText` | 21 + text length | Length-prefixed string |
 | `CMeasure` | 25 + text length | Length-prefixed string, then a 32-bit flag |
@@ -159,3 +159,9 @@ CRectRound, CRectRoundFill, CCircle, CCircleFill, CArc, CChord, CChordFill, CPie
 CBezier, CMeasure, CPolygon, CTrigon, CText, CFloodFill (and the base CFigure, schema 2).
 Only CChordFill has not been produced: Filled Chord, from the button and from the menu,
 writes CPieFill. `read_2d.py` does not read CChordFill.
+
+## Corrections, found by writing files
+
+- The field that these notes call the centre flag is the pen width. The flag for the cross in the centre comes after it, and then the style.
+- A `CChordFill` that's written by hand opens and is drawn, though no command in the program makes one.
+- An empty drawing is two zero bytes. The program opens a drawing of 70,000 objects.
