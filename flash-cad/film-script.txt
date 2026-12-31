@@ -1,0 +1,40 @@
+o1	That there is my grandmother's birthday cake. Three teers and nine candles, and nobody has baked it yet.
+o2	This is Flash CAD, version one point eight, for DOS, from nineteen ninety four. A company called Digitarch made it, out in California.
+o3	She turns ninety Saturday. The woman at the bakery won't start till she sees what I want, and how big.
+intro	It starts out empty, in what it calls the construction area. Lines in here are only pencil marks. Make them into a group, and Flash will keep it. What ain't a group don't get saved.
+colour	Six colors along the top. I walk the cross up to number six with the arrow keys, and press enter. That's the frosting.
+tier1	The key marked one brings up the menu. Polly gons. Twelve sides is round enough for a cake.
+tier1b	Enter puts down the middle. Then F ten, and I type where the edge goes. Eight across, and none up. That makes a sixteen inch pan.
+block1	Now three D blocks. Make it four inches tall. Then a window round the thing, one corner, and then the other.
+grouped	It's gone to dots. That means it's a group now, and it stands four inches tall.
+tier2	Second tier. Light blue, six inches out from the middle. Same as before.
+block2	Only this one don't sit on the table. Z axis is where it starts. Four. The other number is how tall it is. Also four.
+tier3	Top tier is green, four inches out. It starts at eight, and it's four tall.
+candle	Candles are red. Six sides will do for a candle. I put its center up back of the middle, and one step over for the edge.
+radial	Nine candles, one for every ten years. Ninety of them would take the ceiling with it.
+radial2	I ain't drawing it nine times. Radial copy. A window round the candle, then the middle of the cake, then how many.
+wax	Then up they go, all together. They start on the top tier, at twelve, and stand three inches.
+flame	Flames. Yellow, four sides, on the same spot.
+flame2	Same nine copies, and these start at fifteen, where the wax leaves off.
+cherry	Cherries on the bottom ledge. I draw one red one out front, seven inches down from the middle, and give it an inch of height.
+copy	Five takes me over to the groups area. A cherry is a group now, so I can copy it whole. Random copy, single.
+copy2	I pick it, take hold of it, and type where the next one goes. Seven over and seven up.
+copy3	Then seven back, and seven up. Then seven back, and seven down. Four cherries, and I drew one.
+zoom	Two backs me off a step, so there's room to write.
+dim	The baker will want it measured. Small lettering first. Then dimension, set to one side. One end, the other end, and where the figure goes.
+dim2	One foot four. It worked that out itself. I'd have got there too, given time.
+text	And a name over the top. Text. Ninety.
+view	Now to see it standing up. Two again, for elbow room. View point, make. I put my eye out front.
+view2	It asks how high, and how far I tip my head. Twenty two inches up, and down thirty two degrees. Down is a minus number.
+f2	Those lines show what I'll see. F two.
+there	There she is. Three teers, the cherries on, and the candles lit. It's all wire, so you see right through it, but a baker knows a cake.
+save	Six takes me back. Then save the file. I call it Ninety, and write down that it's a birthday cake.
+saved	It says it's saved. I've been told things before. So I'm getting out.
+quit	Quit. Then back in from the top.
+wipe	It asks to carry on where I left off. I take that, and the old picture comes right back, which proves nothing. So I wipe it, both areas.
+load	Now load files, new, and ask for Ninety.
+loaded	F one shows the whole board. All back. Cake, figure and name.
+view3	It even knows where I put my eye. Six, and then F two.
+end	So that's pans of sixteen, twelve and eight inches. Nine candles and four cherries. I'll take it down to the bakery first thing, before she finds it.
+tier3b	Another window, and that's three tiers.
+flame2b	A window round the lot, and they're lit.
