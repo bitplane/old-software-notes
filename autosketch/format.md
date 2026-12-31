@@ -71,7 +71,7 @@ A leader is not one object: it is saved as a marker, a polyline and a text. Draw
 - `Symbol Definitions` (only when the drawing uses a symbol): a count or version u16, then name string, u32 size and the definition, whose entities have the normal records, relative to the base point. A definition that no insert uses is not saved.
 - `Layer`: u16 `01 00`, then for each layer a name string and 17 bytes. The second of those bytes is the state: 0 current, 1 editable, 2 background, 3 masked.
 - `Scene` (saved views): u16, name string, u32, then the window as 4 f64. `Field`: u16, name string, type byte, u16 width, more bytes.
-- `Drawing Variables`: tagged values. In pairs against `base.skf`, the length unit is the value near payload offset 331 (0 inches, 3 metres), grid spacing 0.25 to 0.5 changes doubles near offsets 187 to 250, and the drawing title is a string near offset 277. A deleted entity is not kept in the file (`line-deleted.skf`).
+- `Drawing Variables`: a u16 version (3; older files have 2), then one entry for each setting until a zero number: u32 number, u8 kind, 3 more bytes, value. The kinds are 1 and 2 (i32), 3 (f64), 4 (string), 5 (2 f64), 6 (6 f64) and 9 (2 i32). In version 3, settings 3 and 4 have a name string after the value, and 0x48, 0x60, 0xC5 and 0xC9 are only a string. Known numbers: 1 current colour, 2 current width, 0x1E length unit shown (0 inches, 3 metres), 0x20 and 0x9C digits of lengths and angles, 0x28 page, 0x49 scale, 0x5A spacing, 0x8F paper.
 
 ## Exchange files
 
