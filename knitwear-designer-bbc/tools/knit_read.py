@@ -6,6 +6,10 @@ Prints units, tension and the pieces BACK, FRONT, SLEEVE with their points in sc
 import sys
 
 
+class NotAPattern(ValueError):
+    pass
+
+
 def values(data):
     """BBC BASIC II PRINT# items: &40 + 4 bytes integer (high first), &FF + 4 mantissa bytes (low first) + exponent."""
     i = 0
@@ -21,11 +25,14 @@ def values(data):
             yield -v if m & 0x80000000 else v
             i += 6
         else:
-            raise ValueError('unknown item type &%02X at byte %d' % (t, i))
+            raise NotAPattern('unknown item type &%02X at byte %d' % (t, i))
 
 
 def read(path):
-    it = iter(values(open(path, 'rb').read()))
+    data = open(path, 'rb').read()
+    if not any(data):
+        raise NotAPattern('empty or all zero bytes: the program was left before it closed the file')
+    it = iter(values(data))
     step, sts, rows = next(it), next(it), next(it)
     pat = {'grid_step': step, 'units': 'inch' if step == 1 else 'cm', 'stitches_per_unit': sts,
            'rows_per_unit': rows, 'pieces': []}
@@ -63,7 +70,10 @@ def svg(pat, out):
 
 
 if __name__ == '__main__':
-    pat = read(sys.argv[1])
+    try:
+        pat = read(sys.argv[1])
+    except NotAPattern as e:
+        sys.exit('%s: %s' % (sys.argv[1], e))
     print('units %s, grid every %s, %g stitches and %g rows per %s' % (pat['units'], pat['grid_step'],
           pat['stitches_per_unit'], pat['rows_per_unit'], pat['units']))
     for p in pat['pieces']:
