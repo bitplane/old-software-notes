@@ -61,6 +61,15 @@ Each group code and value occupies its own line. In the tested outputs the `HEAD
 
 The Qt 4 print dialog in this run offered **Print to File (PDF)** and **Print to File (Postscript)**. These are finished paper views. The examples include the data sheet, projected drawing, and development pages with plotted contours and point-coordinate tables. PDF and PostScript use their standard renderers; the Sailcut reader targets editable and exchange drawing files.
 
+## Seen in the finer set (`testdata/fine/`, 38 definitions, 9 rigs)
+
+- **Placeholder panels.** The wing sails write 23 panel records, of which 13 (indices 5 and 11 to 22) have every coordinate zero. They are in 3D and flat `.sail3d`, TXT and Hand-plotting. In the flat XML they have `hasHems` 0 and no `cut*` sides, while SP4 gives them a zero cut circuit and the flat DXF a polyline pair each (46 polylines, layers 1 to 23, more than the 16 the table advertises). The 3D DXF writes no faces for them (layers 1-5 and 7-11). Skip them, but keep the indices.
+- **Cut allowances, cross cut.** The cut line lies `leechHemW` outside the leech (right), `hemsW` outside the luff (left), `seamW` outside the top of a panel and nothing below it, with `hemsW` at the foot and head. Confirmed by changing each value alone.
+- **Cross-format agreement.** Per panel, XML, TXT and Hand-plotting hold the same points, and SP4 `draw`/`cut` equal left, top, reversed right, reversed bottom. Flat DXF loops have the same lengths (moved and rotated). The 3D DXF can add an interior vertex that is not a sampled point, used to fan a panel with a degenerate side.
+- **Numbers.** Six significant digits everywhere: a typed 1000.123456 is saved as 1000.12. Large values appear as `4e+06`, tiny residues as `1.96027e-13`.
+- **Names.** ` (3D)` or ` (flat)` is appended to `sailID` on export. `< > & " '` are escaped by the XML writer and come back intact; non-ASCII text is UTF-8 in XML, and in TXT under a UTF-8 locale.
+- **Rigs.** `filename` is the full path picked in the file dialog. Sail order in the `rigsail` vector is the tab order. Origins can be negative. An empty rig is a `rigdef` with an empty vector. A flat `.sail3d` can be added as a source, and its cut sides are stored in the rig.
+
 ## Reader
 
 `read_sailcut.py FILE` returns structured JSON. `--summary` gives the record kind and counts. `--svg` previews sampled XML, panel text, SP4 or the two DXFs. The preview stacks panel-local flat outlines for legibility, preserves DXF arrangement, and uses an oblique view for 3D. XML and TXT retain four separate sides including join duplicates. SP4 retains the flattened draw and cut circuits. DXF preserves entities, ACI colours where present and panel layers. No third-party Python packages are needed.
