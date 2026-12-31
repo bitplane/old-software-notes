@@ -12,7 +12,7 @@ same drawings. Reader: `tools/read_vcad.py`.
 |---|---|---|
 | 0x00 | u16 | 1 |
 | 0x02 | u16 | 0x36 |
-| 0x04 | u16 | drawing: number of header records, 7 |
+| 0x04 | u16 | drawing: number of header records. Use it: it is usually 7, but not always |
 | 0x06 | u16 | **number of object records** that follow the header (a long text counts as 2; symbol definitions and their objects do not count) |
 | 0x10 | u16 or longer | drawing time in seconds: changes at every save, ignore it when comparing |
 | 0x82 | double x 4, twice | view windows: left 0, right 300, bottom 0, top 201.76 at the start |
@@ -70,7 +70,7 @@ All distances from 0x50 on are from x,y.
   Both angles 0: a full circle or ellipse. Else an arc from angle 1 to angle 2, anticlockwise, or clockwise with bit 2
   (`arc-ccw` and `arc-cw` differ in this bit only). Do not take the value 2 for "circle".
 * **Text**: the byte at 0x61 is twice the number of characters and the text starts at 0x62 (MacRoman). With its lowest bit set
-  the text is in the **next record** instead: u16 length, then the text. Seen: 24 characters inside, 40 in the next record.
+  the text is in the **next record** instead: two bytes (the low four bits of the second are 8, a note), then the text; the length is still the byte at 0x61 / 2. Seen: 24 characters inside, 40 in the next record.
   The insertion point is the lower left corner. The fonts draw ? for äöüß, but the right letters are in the file.
 * **Linear dimension flags**, byte 0x79: bits 2-3 dimension line style, bits 4-5 line 0 normal, 1 broken for the number,
   2 arrows from outside, bits 6-7 kind of end mark. The number is a separate text record after the dimension and does not
