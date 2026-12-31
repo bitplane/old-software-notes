@@ -42,7 +42,9 @@ def read(data):
     state = dict(lines=g[0], verts=g[1],
                  position=tuple(word(g[6 + 2 * i:], True) for i in range(3)),
                  last_factor=(g[12] - 256 if g[12] > 127 else g[12]) / 10,
-                 scale=number(g[13:17]))
+                 # bytes 13-16 are the size of the number typed; byte 12's sign says times or divided by
+                 scale=1 / number(g[13:17]) if g[12] > 127 else number(g[13:17]),
+                 extend_from=(g[18], g[19]))        # lines, vertices: where the next EXTEND starts
     return verts, lines, state
 
 
@@ -105,7 +107,7 @@ if __name__ == "__main__":
                     print('<line x1="%g" y1="%g" x2="%g" y2="%g" stroke="black"/>' % (*pts[a], *pts[b]))
                 print("</svg>")
             else:
-                print("%s: %d lines, %d vertices, position %s, scale %s" %
-                      (name, len(lines), len(verts), st["position"], n(st["scale"])))
+                print("%s: %d lines, %d vertices, position %s, scale %s, extend from line %d vertex %d" %
+                      (name, len(lines), len(verts), st["position"], n(st["scale"]), *st["extend_from"]))
                 for a, b in lines:
                     print("  (%s) - (%s)" % (",".join(map(n, verts[a])), ",".join(map(n, verts[b]))))

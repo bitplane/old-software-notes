@@ -13,3 +13,8 @@ ENLARGE wants two digits from 10; menu keys need pauses.
 - [x] display mode: f7, f6, cursor, SHIFT up/down, S, D, V  [ ] f2 f4 f8 f9, TAB
 - [ ] PARAMETERS (prompt seen, no value confirmed), RESET (model seen upright again, not isolated), OUTPUT
 - [ ] joystick, mouse
+
+## Added by the finer drawing set (31 Dec 2026; testdata/fine/)
+- Seen: VIEWPOINT 2 and 4; EXT. FLAG SAME; ENLARGE counts from the unenlarged size (20 twice, 20 then -20, -20 twice);
+  CIRCLE first corner per plane; cursor stops at 250; SAVE with no lines writes nothing; CTRL+C after EXTEND again.
+- Not done: OUTPUT > BASIC exports of the new models (plotter text, MODEL2's image.bin), EPSON, TA.
