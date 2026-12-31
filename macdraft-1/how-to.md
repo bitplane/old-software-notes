@@ -19,3 +19,19 @@ Traps: open menus do not show in screenshots, but press-move-release on an item 
 pixels high, the first centred at y=28; separators count). Opening a file takes about 10 s; the
 dialog needs 6 s after Cmd-O. act.sh takes its own screenshot at the END under its first argument,
 so never give a `shot:` action the same name. Keep each box call under 6 files when reopening.
+
+## Faster: tools/fine (31 December 2026)
+
+Used for ../testdata/fine. Basilisk's `extfs` shows a host folder as the disk "Unix"; MacDraft runs from there, so its own save box opens there and
+every saved file is at once a plain file outside (type and creator in `.finf/`, resource forks in `.rsrc/`). Paths in the scripts name the work folder.
+`build.sh SIT` once, `start.sh`, `first.py` (puts MacDraft on that disk and opens it); later `restart.sh` (fresh boot disk, then MacDraft).
+`go.py jobs NAME...` draws and saves (jobs, jobs2 to jobs5 hold the drawings), `reopen.py [pict] NAME...` opens and photographs. About 15 s a drawing.
+- A new window has the program's own settings again: use one window for each drawing.
+- Menus are 16 dots an item, `item(title x, n)`; the dialogs' buttons are looked up in the program's resources (`dlg`).
+- Rotate: press on a handle and slide sideways, one degree a dot, in steps of 5. The pointer's angle doesn't matter.
+- To pull a handle, select the object by its edge first, then press one dot up and left of the corner. Otherwise the object moves.
+- Split Poly Handle: choose it, click the corner; that corner is then two, and one can be pulled away.
+- Distribute on Line: choose it, then click the line. Edit Pattern, Drawing Size and Option + Fill (ink) work too.
+- A polygon can't be left open, and Return doesn't end one. While one is being drawn the menus are dead: double-click first.
+- With no window open, clicks go to the Finder behind. After some 300 windows the Mac restarted itself: restart now and then.
+- A file renamed outside needs its `.finf` file renamed too, or MacDraft doesn't list it.
