@@ -39,7 +39,7 @@ Plot output through the default "CalComp 5624 inkjet" driver is HPGL text (`IN;D
 - Object flags (upper half of the first word): 0x0100 italic (textital), 0x0200 underline (textunder), 0x0400 boxed (textboxed). 0x0800 is set on text whose style was changed. 0x0001 is set on objects that were selected when saved (ellmirror, slantmirror, hatch).
 - The box of boxed and underlined text is larger than the plain one; italic is wider (97374 against 96499).
 - Layer table (32 bytes a layer): the last of the first 8 bytes after the name (file offset 0xC8+32*n+31) is the line style: 0 solid, 1 dashed (sline, slinedash). Colour and thickness: see the last section.
-- Dimension record type depends on the kind: 0x51 horizontal external (plate), 0x46 linear external (dim).
+- Dimension record type depends on the kind: 0x51 horizontal external (plate), 0x5b vertical external (coach), 0x46 linear external (dim).
 - The Rectangle tool saves four loose lines, no group (rect, plate); Polygon saves a group (type 0xC8).
 - A library symbol inserted into a drawing is stored as a group of its objects (symuse). A saved symbol or template is an ordinary drawing file.
 - Header offset 136 counts minutes of editing (two saves of one drawing differed only there).

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """riscad.py FILE... - lists the objects of a RiscCAD 8 drawing (filetype &020). See notes/format.md."""
 import struct,sys
-TYPES={1:'point',2:'line',3:'circle',4:'arc',5:'text',0x46:'dimension (linear external)',0x51:'dimension (horizontal external)',0xC8:'group',0xFF:'end'}
+TYPES={1:'point',2:'line',3:'circle',4:'arc',5:'text',0x46:'dimension (linear external)',0x51:'dimension (horizontal external)',0x5B:'dimension (vertical external)',0xC8:'group',0xFF:'end'}
 def objects(d,o,end,depth=0):
     while o+4<=end:
         w0=struct.unpack_from('<I',d,o)[0]; t=w0&255
