@@ -105,8 +105,15 @@ def read_xyz(path):
     for line in path.read_text(encoding="cp1252").splitlines():
         fields = line.split(maxsplit=3)
         if fields:
+            comment = fields[3] if len(fields) == 4 else ""
+            if fields[0][:1] in "NS" and fields[1][:1] in "EW":
+                # Lat/Lon save: minutes are not zero padded (N456 = 45 deg 6 min), so
+                # degrees and minutes cannot be split safely. Keep the tokens.
+                points.append({"lat": fields[0], "lon": fields[1],
+                               "z": number(fields[2]), "comment": comment})
+                continue
             x, y, z = map(number, fields[:3])
-            points.append({"xyz": [x, y, z], "comment": fields[3] if len(fields) == 4 else ""})
+            points.append({"xyz": [x, y, z], "comment": comment})
     return points
 
 

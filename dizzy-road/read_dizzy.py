@@ -286,7 +286,9 @@ def sequence_plan(sequence, points, start_station):
             if radius == 0 or not math.isclose(radius, math.dist(end, center), abs_tol=0.001):
                 raise ValueError(f"radii disagree at control point {-key}")
             sweep = (heading(center, end) - heading(center, current)) % math.tau
-            if (sweep > math.pi) != (next_key < 0):
+            if next_key < 0 and math.dist(current, end) < 1e-6:
+                sweep = math.tau  # PT on top of PC, negative: a full circle, counterclockwise
+            elif (sweep > math.pi + 1e-9) != (next_key < 0):
                 sweep -= math.tau
             segment = circular(current, end, center, sweep)
             segment["radius_point"] = -key
@@ -314,6 +316,10 @@ def point_list_plan(records, points):
             p, q = xy(points[start]), xy(points[next_point])
             if row["radius"] == -1:
                 plan.append(straight(p, q))
+            elif math.dist(p, q) < 1e-6 and row["sweep_flag"] == "L":
+                # A full circle: the list gives the radius but not where the centre is.
+                plan.append({"kind": "full_circle", "start": p, "end": q, "radius": row["radius"],
+                             "turn": row["turn"], "length": math.tau * row["radius"]})
             else:
                 plan.append(arc_from_chord(
                     p, q, row["radius"], row["turn"] == "L", row["sweep_flag"] == "L",
@@ -339,6 +345,8 @@ def roadline_plan(vertices):
             segment = arc_from_chord(start, end, abs(radius), radius < 0, long)
         else:
             segment = straight(start, end)
+        if radius and "spiral_a" not in first and abs(segment["length"] - distance) > 0.01:
+            segment["warning"] = "arc between these vertices does not match the station difference"
         plan.append({**segment, "start_station": first["station"], "end_station": last["station"]})
     return plan
 

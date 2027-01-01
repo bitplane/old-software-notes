@@ -161,6 +161,38 @@ has nine faces instead of 18, preserving the material and outline
 scheme. Read what is emitted and keep QG alongside when original
 height datum matters.
 
+## What the second set added (5.4)
+
+Files are in [testdata/fine](../testdata/fine/README.md).
+
+- **QG offset** (third number of line 1) is minus the lowest *input* height as seen
+  in every case tried: 0 where the lowest was 0, 25 for a lowest of -25, -0.125 for
+  0.125, -7 for a flat surface at 7 (all stored values 0), -40.971 for the scattered
+  set (no node is stored as 0 there, since the low input point is between nodes).
+  So it can be negative, and `value - offset` still applies.
+- **Lat/lon QG** axes carry float noise (`-73.3999999985` for a typed -73.4).
+- **ERS: a node stored as 0 in the QG is written to the raster as 0.0**, not as its
+  height. This explains the southwest -2 becoming 0 above. In `z-flat.ers` all 20
+  nodes are 0 instead of 7.
+- **GRD and ERS cannot hold uneven axes** (`axes-uneven`: X 0,1,3,7,15). GRD stores
+  the two extents only; ERS takes the first spacing as `Xdimension`.
+- **XYZ with View as LatLon on** is `N450 W7330 z`: latitude first, degrees followed
+  directly by minutes with no zero padding (`N456` is 45 deg 6 min, `S346` is 34 deg
+  6 min, `W7330` is 73 deg 30 min, `S3360` is how -34.0 came out). It cannot be
+  split safely, so the reader returns the two tokens as they are (`lat`, `lon`).
+  QuikGrid's own Lat/Lon import stopped with `Error interpreting "Lat/Lon number"
+  "W7330" at line number 1`; padded `N4506.00 W07330.00` loads.
+- **XYZ options:** undefined nodes written with `-99999` or the value typed (`-1`
+  in `xyz-tab-null`), tabs in place of spaces. GRD uses the same typed value.
+- **DXF:** with grid lines displayed, layer `GRID` holds one LINE per node-to-node
+  edge. Displayed data points are `POINT` on `SCATDATA`. Bold contours as polylines
+  carry groups 39, 40, 41. A custom label keeps its quotes in group 1 (`"zero"`).
+  No colours, outline vertex titles or drawing title are written.
+- **3DFACE** heights were not scaled with vertical scale factor 60 and the Output
+  Options scale box ticked; the VRML of the same drawing was.
+- **Flat surfaces** crash both the 3DFACE and VRML exports under Wine, leaving
+  truncated files (`z-flat.3df` is 75 bytes, which the reader rejects).
+
 ## Using the reader
 
 From the `new` directory:
