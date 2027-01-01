@@ -23,7 +23,7 @@ Types: 1 line, 2 rectangle, 3 arc / ellipse, 4 polygon, 5 text, 10 group.
 | Word | Meaning |
 |---|---|
 | 6 | 1 = member of the group before it, else 0 |
-| 7 | fill pattern 0-35, plus 40 when turned 90°, plus 80 when mirrored (the pattern turns with the object; a polygon carries it even with pattern 0) |
+| 7 | fill pattern 0-35, plus 40 for a quarter turn anticlockwise, 80 for half a turn, 120 for three quarters (the pattern turns with the object; a polygon carries it even with pattern 0) |
 | 8 | line style 1-6 |
 | 9 | line width in pixels: 1, 3, 5, 7, 9 |
 | 10 | 0 |
@@ -57,7 +57,7 @@ layers B1-B6, 7-9 symbol files S1-S3; unused ones are empty. Then 80 bytes of se
 | 732 | 1 | how many are shown |
 | 734 | 1 | active layer, 0 = none |
 | 736 | 1 | 2 in all our files |
-| 742 | 1 | sheet: 0 = A4 portrait, 3 = A3 landscape (1, 2 and up presumably the window's other formats) |
+| 742 | 1 | sheet: 0 to 5 are A4, A3 and A2, each upright and then sideways; 6 and 7 are the user's own |
 | 744 | 2 | user sheet, 14500 x 10000 = 29 x 20 cm |
 | 748 | 1 | rulers: 0 cm, 1 inch (geometry is stored the same) |
 | 750 | 2 | 500, 500 (1 cm): probably the copy offsets |
@@ -86,8 +86,13 @@ Then one entry per symbol (in HAUS.SMD numbers are missing where symbols were de
 | 12 | 2 | symbol number |
 | 14 | 4 | float: scale of the little picture |
 | 18 | 16 | name, NUL terminated (16 characters fill it); bytes after the NUL are leftovers |
-| 34 | 6 | words: length of what follows + 3, 3, 0 |
+| 34 | 6 | words: x and y of the little picture in its frame, then 0 |
 | 40 | | a group record and its members, as in `.BID`, coordinates from the symbol's own top left corner |
 
 ## Open
-The header check words; text word 12; ZNG bytes 736, 754-799; sheet numbers 1, 2, 4 and up; SMD bytes 28-39.
+The header check words; text word 12; ZNG bytes 736, 754-759 and 796-799; SMD bytes 28-33.
+
+## Found while writing files
+- ZNG bytes 760-795 are nine 32-bit file lengths, in words. If they're wrong, ARCADE won't open the file.
+- Groups can be inside groups.
+- ARCADE crashes on a polygon of more than 50 points, and on a text with any of the characters 233-255.
