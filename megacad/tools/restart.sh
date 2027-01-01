@@ -1,3 +1,3 @@
 #!/bin/bash
-# restart.sh - (emulator machine) ends the program and starts it again, past the title
-cd ~/tmp/megacad-learn; bash tools/stop.sh >/dev/null 2>&1; bash tools/boot.sh; tools/app.sh; sleep 9; tools/m 500,250 w:1.5
+# (in the box) end the session and start a new one, past the title; leaves it frozen
+cd ~/work/megacad/fine; python3 -B -I ctl.py cont; python3 -B -I ctl.py kill; sleep 2; bash run.sh "${1:-Wmega.Exe}" ${2:-10}

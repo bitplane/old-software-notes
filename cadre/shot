@@ -1,0 +1,2 @@
+#!/bin/bash
+cd ~/work/cadre; import -display :536 -window root -crop 1026x792+0+0 +repage +dither -colors 200 PNG8:shots/$1.png

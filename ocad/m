@@ -1,0 +1,49 @@
+#!/bin/bash
+# m WORDS... - small mouse and key language: "x,y" click; "r:x,y" right click; "d:x,y" double; "m:x,y" move; "t:text"; "k:key"; "w:secs"; "drag:x,y:x,y"; "shot:name"
+export DISPLAY=:535
+for a in "$@"; do case $a in
+ r:*) c=${a#r:}; xdotool mousemove ${c/,/ }; sleep .1; xdotool click 3;;
+ d:*) c=${a#d:}; xdotool mousemove ${c/,/ }; sleep .1; xdotool click --repeat 2 --delay 80 1;;
+ fly:*) IFS=: read _ y p <<<"$a"; xdotool mousemove 20 $y; sleep .15; xdotool mousedown 1; for i in 3 6 9; do xdotool mousemove $((20+i)) $((y+i)); sleep .1; done; sleep .5; xdotool mousemove ${p/,/ }; sleep .4; xdotool mouseup 1; sleep .4;;
+ new) xdotool key alt+f; sleep .5; xdotool key n; sleep 1.5; xdotool search --onlyvisible --name "^Floor options" >/dev/null || { xdotool key n; sleep 1.5; }; xdotool search --onlyvisible --name "^Floor options" >/dev/null || { echo "no floor options" >&2; exit 1; }; xdotool key Return; sleep 2;;
+ newq) xdotool key alt+f; sleep .5; xdotool key n; sleep 1.5; xdotool search --onlyvisible --name "^Floor options" >/dev/null || { xdotool key n; sleep 1.5; }; xdotool search --onlyvisible --name "^Floor options" >/dev/null || { echo "no floor options" >&2; exit 1; }; :;;
+ save:*) xdotool key alt+f; sleep .5; xdotool key a; sleep 1.6; xdotool key ctrl+a; xdotool type --delay 20 -- 'c:\work\'"${a#save:}"; sleep .2; xdotool key Return; sleep 2;;
+ st:*) import -display :535 -window root -crop 560x14+4+756 +repage PNG8:~/work/ocad/shots/${a#st:}.png;;
+ h:*) c=${a#h:}; xdotool mousemove ${c/,/ }; sleep .3; xdotool mousedown 1; sleep .25; xdotool mouseup 1;;
+ hr:*) c=${a#hr:}; xdotool mousemove ${c/,/ }; sleep .3; xdotool mousedown 3; sleep .25; xdotool mouseup 3;;
+ dn:*) c=${a#dn:}; xdotool mousemove ${c/,/ }; sleep .1; xdotool mousedown 1;;
+ up:*) c=${a#up:}; xdotool mousemove ${c/,/ }; sleep .3; xdotool mouseup 1;;
+ n:*) IFS=, read -ra q <<<"${a#n:}"; for ((i=0;i<${#q[@]};i++)); do ((i)) && { xdotool key Tab; sleep .08; }; xdotool type --delay 15 -- "${q[i]}"; done; sleep .1; xdotool key Return; sleep .3;;
+ F:*) IFS=, read -ra q <<<"${a#F:}"; for v in "${q[@]}"; do [ -n "$v" ] && { xdotool key Home shift+End; sleep .05; xdotool type --delay 20 -- "$v"; }; xdotool key Tab; sleep .12; done;;
+ col:*) xdotool mousemove 930 178; sleep .1; xdotool click 1; sleep .3; xdotool key Home; for ((i=0;i<${a#col:};i++)); do xdotool key Down; sleep .04; done; xdotool key Return; sleep .2;;
+ set:*) IFS=: read _ p v <<<"$a"; xdotool mousemove ${p/,/ }; sleep .1; xdotool click --repeat 2 --delay 60 1; sleep .1; xdotool key ctrl+a Home shift+End; xdotool type --delay 20 -- "$v"; xdotool key Tab; sleep .15;;
+ lw:*) $0 set:880,240:${a#lw:};;
+ dia:*) $0 set:880,329:${a#dia:};;
+ ic:*) IFS=: read _ t c p q <<<"$a"; case $t in pen) t=365,315;; rect) t=389,315;; circle) t=413,315;; line) t=365,339;; box) t=389,339;; disc) t=413,339;; esac; c1=$(( 485+24*(c%8) )); c2=$(( 315+24*(c/8) )); IFS=, read x1 y1 <<<"$p"; IFS=, read x2 y2 <<<"$q"; $0 $c1,$c2 $t drag:$((420+5*x1)),$((374+5*y1)):$((420+5*x2)),$((374+5*y2));;
+ cb:*) IFS=: read _ p v <<<"$a"; xdotool mousemove ${p/,/ }; sleep .1; xdotool click 1; sleep .3; xdotool key Home; for ((i=0;i<v;i++)); do xdotool key Down; sleep .04; done; xdotool key Return; sleep .2;;
+ z:*) IFS=: read _ Z O <<<"$a"; export Z O;;
+ settle) settle 10;;
+ win:*) for i in 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 FAIL; do [ "$i" = FAIL ] && { echo "no window ${a#win:}" >&2; exit 1; }; xdotool search --onlyvisible --name "^${a#win:}" >/dev/null 2>&1 && break; sleep .25; done;;
+ edit:*) for i in 1 2 3 4 FAIL; do [ $i = FAIL ] && { echo "editor didnt open" >&2; exit 1; }; c=${a#edit:}; xdotool mousemove ${c/,/ }; sleep .2; xdotool click 1; for j in 1 2 3 4 5 6; do sleep .3; [ $(import -display :535 -window root -crop 70x12+72+105 +repage png:- | convert - -colorspace gray -threshold 50% txt:- | grep -c "gray(0)\|black") -gt 40 ] && break 2; done; import -display :535 -window root -crop 1x1+376+396 +repage txt:- | grep -qi "red\|(2[0-9][0-9],[0-9]*[0-9]," && { echo "program error at $c" >&2; xdotool key Return; sleep .4; }; done; sleep .2;;
+ dn2:*) IFS=: read -ra P <<<"${a#dn2:}"; p=($(mm ${P[0]})); xdotool mousemove ${p[@]}; sleep .15; xdotool mousedown 1; sleep .1; for c in "${P[@]:1}"; do q=($(mm $c)); for f in 1 2 3 4 5 6; do xdotool mousemove $(( p[0]+(q[0]-p[0])*f/6 )) $(( p[1]+(q[1]-p[1])*f/6 )); sleep .02; done; p=(${q[@]}); done; sleep .1; xdotool mouseup 1; sleep .15;;
+ free:*) IFS=: read -ra P <<<"${a#free:}"; slow "${P[@]}";;
+ D:*) IFS=: read _ a b <<<"$a"; p=($(mm $a)); q=($(mm $b)); xdotool mousemove ${p[@]}; sleep .2; xdotool mousedown 1; sleep .15; for f in 1 2 3 4 5 6 7 8; do xdotool mousemove $(( p[0]+(q[0]-p[0])*f/8 )) $(( p[1]+(q[1]-p[1])*f/8 )); sleep .05; done; sleep .2; xdotool mouseup 1; sleep .2;;
+ fresh|ask:*) W="New Map"; K=ctrl+n; [ "$a" != fresh ] && { IFS=: read _ K W <<<"$a"; }; xdotool key $K; for i in 1 2 3 4 5 6 7 8 9 10 11 12; do sleep .35; xdotool search --onlyvisible --name "^$W" >/dev/null 2>&1 && break; asked && { xdotool key n; sleep .5; }; done;;
+ yes) sleep .6; xdotool search --onlyvisible --name "^(Save As|Print EPS)" >/dev/null 2>&1 && { xdotool key Return; sleep .6; };;
+ g:*) q=($(mm ${a#g:})); xdotool mousemove ${q[@]}; sleep .15; xdotool mousedown 1; sleep .1; xdotool mouseup 1; sleep .15;;
+ gr:*) q=($(mm ${a#gr:})); xdotool mousemove ${q[@]}; sleep .15; xdotool mousedown 3; sleep .1; xdotool mouseup 3; sleep .15;;
+ gm:*) q=($(mm ${a#gm:})); xdotool mousemove ${q[@]}; sleep .15;;
+ G:*) IFS=: read -ra P <<<"${a#G:}"; for ((i=0;i+1<${#P[@]};i++)); do p=($(mm ${P[i]})); q=($(mm ${P[i+1]})); xdotool mousemove ${p[@]}; sleep .12; xdotool mousedown 1; sleep .08; for f in 1 2 3 4; do xdotool mousemove $(( p[0]+(q[0]-p[0])*f/4 )) $(( p[1]+(q[1]-p[1])*f/4 )); sleep .03; done; sleep .08; xdotool mouseup 1; sleep .12; done;;
+ kd:*) xdotool keydown ${a#kd:};;
+ ku:*) xdotool keyup ${a#ku:};;
+ m:*) c=${a#m:}; xdotool mousemove ${c/,/ };;
+ drag:*) IFS=: read _ p q <<<"$a"; xdotool mousemove ${p/,/ }; sleep .1; xdotool mousedown 1; sleep .1; xdotool mousemove ${q/,/ }; sleep .15; xdotool mouseup 1;;
+ p:*) IFS=, read x y <<<"${a#p:}"; xdotool mousemove ${PT:-300 400}; sleep .1; xdotool click 3; sleep .45; xdotool type --delay 20 -- "$x"; xdotool key Tab; xdotool type --delay 20 -- "$y"; sleep .1; xdotool key Return; sleep .15;;
+ a:*) c=${a#a:}; xdotool key alt+${c:0:1}; sleep .25; for ((i=1;i<${#c};i++)); do xdotool key ${c:i:1}; sleep .1; done;;
+ v:*) xdotool key ctrl+a; xdotool type --delay 20 -- "${a#v:}"; xdotool key Return;;
+ t:*) xdotool type --delay 25 -- "${a#t:}";;
+ k:*) xdotool key ${a#k:};;
+ w:*) sleep ${a#w:};;
+ shot:*) import -display :535 -window root +dither -colors 200 PNG8:~/work/ocad/shots/${a#shot:}.png;;
+ *,*) xdotool mousemove ${a/,/ }; sleep .1; xdotool click 1;;
+ *) echo "what is $a?" >&2; exit 1;; esac; sleep ${PACE:-.1}; done

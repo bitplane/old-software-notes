@@ -1,0 +1,82 @@
+# table.py - every file of testdata/fine: (name, pair of, what is in it, values that pvread.py must give)
+# Keys: p0.x = part 1's x, d0.x = detail 1's x, s.x = a setting, other keys are fields of the file.
+SH = dict(nparts=1, ndetails=0, **{'p0.kind': 'cylinder', 'p0.diameter': 36, 'p0.length': 6, 'p0.wall': 0.5, 'p0.from': 10, 'p0.to': 20, 'p0.material': 'SA516-70', 'p0.orient_name': 'down'})
+def sh(**k): return {**SH, **{('p0.' + a): b for a, b in k.items()}}
+def noz(**k):
+    d = dict(kind='nozzle', name='N1', dist=2, size=4, schedule='SCH 10', angle=0, blind='N', weight=0, grade='GR 1.1'); d['class'] = 150; d.update(k)
+    return {**SH, 'ndetails': 1, **{'d0.' + a: b for a, b in d.items()}}
+def det(kind, name, dist, **k):
+    return {**SH, 'ndetails': 1, 'd0.kind': kind, 'd0.name': name, 'd0.dist': dist, **{'d0.' + a: b for a, b in k.items()}}
+def one(kind, length, **k):
+    return {'nparts': 1, 'ndetails': 0, 'p0.kind': kind, 'p0.length': length, 'p0.diameter': 36, **{'p0.' + a: b for a, b in k.items()}}
+def st(**k): return {**SH, **{'s.' + a: b for a, b in k.items()}}
+BASE = 'one shell, standing: 36 in inside, 6 ft long, wall 0.5 in, SA516-70, joints 10 and 20, nothing else typed'
+T = [
+ ('SH1', '', 'The base of most pairs: ' + BASE, sh()),
+ ('SHH', 'SH1', 'lying (Flip)', {**sh(), 'p0.orient_name': 'left'}),
+ ('SHDIA', 'SH1', 'inside diameter 37', sh(diameter=37)),
+ ('SHLEN', 'SH1', 'length 7 ft', sh(length=7)),
+ ('SHTHK', 'SH1', 'wall 0.625', sh(wall=0.625)),
+ ('SHCORR', 'SH1', 'corrosion allowance 0.125', sh(corrosion=0.125)),
+ ('SHWIND', 'SH1', 'wind load multiplier 1.35', sh(wind_mult=1.35)),
+ ('SHEFF', 'SH1', 'efficiencies: long 0.85, round 0.7', sh(eff_long=0.85, eff_circ=0.7)),
+ ('SHPI', 'SH1', 'internal pressure 150 psig', sh(p_int=150)),
+ ('SHTI', 'SH1', 'temperature for internal pressure 400 F', sh(t_int=400)),
+ ('SHPE', 'SH1', 'external pressure 15 psig', sh(p_ext=15)),
+ ('SHTE', 'SH1', 'temperature for external pressure -20 F', sh(t_ext=-20)),
+ ('SHNODE', 'SH1', 'joints numbered 110 and 120', {**sh(), 'p0.from': 110, 'p0.to': 120}),
+ ('SHMAT', 'SH1', 'material SS430-PL from the list (Stainless Steel)', sh(material='SS430-PL', density=0.28, chart='HA-2', matthk=1.5)),
+ ('SHBIG', 'SH1', 'very large: 600 inside, 200 ft long, wall 6', sh(diameter=600, length=200, wall=6)),
+ ('SHSMALL', 'SH1', 'very small: 6.625 inside, 0.25 ft long, wall 0.0625', sh(diameter=6.625, length=0.25, wall=0.0625)),
+ ('SHFRAC', 'SH1', 'not whole: 35.4375 inside, 5.123456 ft long, wall 0.28125', sh(diameter=35.4375, length=5.12346, wall=0.28125)),
+ ('NOZ1', 'SH1', 'one nozzle N1: 2 ft up, 4 in, 0 degrees, SCH 10, class 150, GR 1.1. The base of the nozzle pairs', noz()),
+ ('NOZANG90', 'NOZ1', 'angle 90', noz(angle=90)),
+ ('NOZ270', 'NOZANG90', 'angle 270. The picture is the same as at 90', noz(angle=270)),
+ ('NOZSIZE', 'NOZ1', 'size 6 in', noz(size=6)),
+ ('NOZSCH', 'NOZ1', 'schedule SCH 160', noz(schedule='SCH 160')),
+ ('NOZCLS', 'NOZ1', 'class 300', noz(**{'class': 300})),
+ ('NOZGRD', 'NOZ1', 'flange grade GR 1.2', noz(grade='GR 1.2')),
+ ('NOZBLIND', 'NOZ1', 'blind flange Y. The picture is the same as NOZ1', noz(blind='Y')),
+ ('NOZWT', 'NOZ1', 'overriding weight 123 lb. The picture is the same as NOZ1', noz(weight=123)),
+ ('NOZDIST', 'NOZ1', 'distance 4.5 ft', noz(dist=4.5)),
+ ('NOZNAMEL', 'NOZ1', 'name typed as NOZZLE-NAME-1234567890; 16 characters are kept', noz(name='NOZZLE-NAME-1234')),
+ ('NOZTWO', 'NOZ1', 'two nozzles: N1 as in NOZ1, and N2 at 4 ft, 6 in, 180 degrees', {**noz(), 'ndetails': 2, 'd1.name': 'N2', 'd1.dist': 4, 'd1.size': 6, 'd1.angle': 180}),
+ ('NOZDEL', 'NOZTWO', 'the same two, then N1 deleted with the form\'s Delete button: only N2 is left in the file', noz(name='N2', dist=4, size=6, angle=180)),
+ ('RING1', 'SH1', 'stiffening ring R1 at 3 ft, 37 inside, 43 outside, 0.5 thick', det('ring', 'R1', 3, inner=37, thickness=0.5, outer=43, material='SA516-70')),
+ ('PLAT1', 'SH1', 'platform P1 at 3 ft, 0 to 180 degrees, 500 sq in, 900 lb', det('platform', 'P1', 3, start=0, end=180, area=500, weight=900)),
+ ('TRAY1', 'SH1', 'trays T1 from 1 ft: 3, 12 in apart, 20 lb a sq ft, 2 in of liquid of 50 lb a cu ft', det('tray', 'T1', 1, spacing=12, count=3, weight=20, liquid_height=2, liquid_density=50)),
+ ('LEG1', 'SH1', 'legs L1 at 1 ft: 2 in from the wall (stored as a circle of 41), 4 legs W8X24, 5 ft long', det('legs', 'L1', 1, circle=41, count=4, section='W8X24', length=5)),
+ ('LUG1', 'SH1', 'lugs LG1 at 3 ft: 4 on a circle of 44, 10 high, 8 wide, 30 lb each', det('lugs', 'LG1', 3, count=4, circle=44, height=10, width=8, weight=30)),
+ ('WT1', 'SH1', 'weight W1 of 500 lb at 2 ft', det('weight', 'W1', 2, weight=500)),
+ ('FORCE1', 'SH1', 'force F1 at 5 ft: 100, 200, 300 lb; moments 40, 50, 60', det('force', 'F1', 5, fx=100, fy=200, fz=300, mx=40, my=50, mz=60)),
+ ('PACK1', 'SH1', 'packing PK1 from 1 ft, 3.5 ft high, 25 lb a cu ft', det('packing', 'PK1', 1, height=3.5, density=25)),
+ ('LIQ1', 'SH1', 'liquid LQ1 from 0, 4 ft high, 60 lb a cu ft', det('liquid', 'LQ1', 0, height=4, density=60)),
+ ('INS1', 'SH1', 'insulation IN1 from 1 ft, 4 ft high, 3 in thick, 12 lb a cu ft', det('insulation', 'IN1', 1, height=4, thickness=3, density=12)),
+ ('LIN1', 'SH1', 'lining LN1 from 0.5 ft, 5 ft high, 2 in thick, 140 lb a cu ft', det('lining', 'LN1', 0.5, height=5, thickness=2, density=140)),
+ ('SAD1', 'SHH', 'saddle S1 at 1.5 ft: 6 wide, 24 high, 120 degrees, plate 0.5, wear plate 8 x 0.375, 132 degrees', {**det('saddle', 'S1', 1.5, width=6, height=24, angle=120, plate=0.5, wear_width=8, wear_thickness=0.375, wear_angle=132), 'p0.orient_name': 'left'}),
+ ('ELLI1', '', 'one elliptical head alone: 36, straight edge 0.25 ft, factor 2, curve down', one('elliptical head', 0.25, head_factor=2, orient_name='down')),
+ ('ELLIUP', 'ELLI1', 'the same, turned with Flip as the first part: it lies, curve to the left', one('elliptical head', 0.25, head_factor=2, orient_name='left')),
+ ('TORI1', '', 'one torispherical head: crown 36, knuckle 2.16 (the form\'s own values)', one('torispherical head', 0.25, crown=36, knuckle=2.16)),
+ ('HEMI1', '', 'one half sphere, straight edge 0.25 ft', one('half sphere', 0.25)),
+ ('FLAT1', '', 'one welded flat head, attachment factor 0.2, 0.5 ft (the form\'s own values)', one('flat head', 0.5, attach_factor=0.2)),
+ ('FLANGE1', '', 'one flange: 1.5 ft, outside 43.2, 4.5 thick, no hubs (the form\'s own values)', one('flange', 1.5, outside_diameter=43.2, flange_thickness=4.5, hub_small=0, hub_large=0)),
+ ('SKIRT1', '', 'one skirt: 5 ft, 36 at the foot, base ring 36 to 43.2 and 5 thick (the form\'s own values)', one('skirt', 5, diameter_at_base=36, base_inner=36, base_outer=43.2, base_thickness=5)),
+ ('CONE1', '', 'one cone: 36 at the bottom, 24 at the top, 3 ft, cone length 36 in', one('cone', 3, diameter_to=24, cone_length_in=36, toriconical='N')),
+ ('TWO', 'SH1', 'two shells like SH1 on each other, joints 10, 20, 30', {'nparts': 2, 'p0.to': 20, 'p1.from': 20, 'p1.to': 30, 'p1.length': 6}),
+ ('DELPART', 'TWO', 'three shells, then the third deleted: nothing of it is left', {'nparts': 2, 'p0.to': 20, 'p1.from': 20, 'p1.to': 30, 'records': 16}),
+ ('INSPART', 'TWO', 'two shells, then Insert on the lower one and 15 typed as its upper joint: three shells, in the file in the order of the vessel', {'nparts': 3, 'p0.from': 10, 'p0.to': 20, 'p1.from': 20, 'p1.to': 15, 'p2.from': 15, 'p2.to': 30}),
+ ('SDPRES', 'SH1', 'Global: design internal pressure 150', st(design_p=150)),
+ ('SDTEMP', 'SH1', 'Global: design internal temperature 400', st(design_t=400)),
+ ('SMISC', 'SH1', 'Global: miscellaneous weight 7 %', st(misc_weight=7)),
+ ('SBOX', 'SH1', 'Global: the first design box ticked (wall thickness for internal pressure)', st(box_internal='Y', box_external='N')),
+ ('SWIND', 'SH1', 'Wind: speed 95 instead of 70', st(wind_speed=95)),
+ ('SWCODE', 'SH1', 'Wind: code UBC instead of ASCE', st(wind_code='UBC')),
+ ('SWUSER', 'SH1', 'Wind: code USER DEFINE with 21 psf up to 10 ft and 34 psf up to 30 ft', st(wind_code='USER DEFINE', wind_profile=[[10, 21], [30, 34]])),
+ ('SSCODE', 'SH1', 'Seismic: code ASCE-93 instead of UBC, with the values that the form then shows (0.05, 2, 1.5)', st(seismic_code='ASCE-93')),
+ ('HD1', 'SH1', 'heading line 1: FIRST LINE', {**SH, 'heading': ['FIRST LINE', '', ''], 'title': ''}),
+ ('HDLONG', 'SH1', 'three heading lines of 64 characters each (line 3 was typed longer and cut)', {**SH, 'heading': ['A234567890' * 6 + 'ABCD', 'B234567890' * 6 + 'ABCD', 'C234567890' * 6 + 'ABCD']}),
+ ('TTL1', 'SH1', 'title page: one line, ONE TITLE LINE', {**SH, 'title': 'ONE TITLE LINE'}),
+ ('TTLBIG', 'TTL1', 'title page: 30 lines, TITLE LINE 01 to 30, with a Return after each', {**SH, 'title': ''.join('TITLE LINE %02d\r\n' % i for i in range(1, 31))}),
+ ('HIGHCHR', 'HD1', 'heading line 1 holds bytes above 127, typed on a German keyboard layout (see below)', {**SH, 'heading': ['HIGH \xf6 \xe4 \xfc \xdf \xd6 \xa7', '', '']}),
+ ('BIG', '', '42 parts and 73 details: see below', {'nparts': 42, 'ndetails': 73}),
+]

@@ -1,0 +1,21 @@
+#!/bin/bash
+# m WORDS... - small mouse and key language: "x,y" click; "r:x,y" right click; "d:x,y" double; "m:x,y" move; "ca:x,y" click with Ctrl and Alt; "t:text"; "k:key"; "w:secs";
+# "drag:x,y:x,y"; "slow:x,y:x,y" the same in ten steps; "set:x,y:text" replace a field; "a:keys" Alt menu keys; "win:title" wait for a window; "shot:name"; "settle"
+export DISPLAY=:536
+for a in "$@"; do case $a in
+ r:*) c=${a#r:}; xdotool mousemove ${c/,/ }; sleep .1; xdotool click 3;;
+ d:*) c=${a#d:}; xdotool mousemove ${c/,/ }; sleep .1; xdotool click --repeat 2 --delay 80 1;;
+ m:*) c=${a#m:}; xdotool mousemove ${c/,/ };;
+ drag:*) IFS=: read _ p q <<<"$a"; xdotool mousemove ${p/,/ }; sleep .1; xdotool mousedown 1; sleep .1; xdotool mousemove ${q/,/ }; sleep .15; xdotool mouseup 1;;
+ ca:*) c=${a#ca:}; xdotool mousemove ${c/,/ }; sleep .1; xdotool keydown ctrl keydown alt; sleep .1; xdotool click 1; sleep .1; xdotool keyup alt keyup ctrl;;
+ slow:*) IFS=: read _ p q <<<"$a"; x0=${p%,*}; y0=${p#*,}; x1=${q%,*}; y1=${q#*,}; xdotool mousemove $x0 $y0; sleep .2; xdotool mousedown 1; sleep .2; for i in 1 2 3 4 5 6 7 8 9 10; do xdotool mousemove $((x0+(x1-x0)*i/10)) $((y0+(y1-y0)*i/10)); sleep .06; done; sleep .2; xdotool mouseup 1;;
+ set:*) IFS=: read _ p v <<<"$a"; xdotool mousemove ${p/,/ }; sleep .1; xdotool click --repeat 2 --delay 60 1; sleep .1; xdotool key Home shift+End; xdotool type --delay 20 -- "$v"; sleep .1;;
+ a:*) c=${a#a:}; xdotool key alt+${c:0:1}; sleep .3; for ((i=1;i<${#c};i++)); do xdotool key ${c:i:1}; sleep .25; done;;
+ t:*) xdotool type --delay 25 -- "${a#t:}";;
+ k:*) xdotool key ${a#k:};;
+ w:*) sleep ${a#w:};;
+ settle) ~/work/cadre/s/settle 20;;
+ win:*) for i in $(seq 40) FAIL; do [ "$i" = FAIL ] && { echo "no window ${a#win:}" >&2; exit 1; }; xdotool search --onlyvisible --name "^${a#win:}" >/dev/null 2>&1 && break; sleep .25; done;;
+ shot:*) ~/work/cadre/s/shot ${a#shot:};;
+ *,*) xdotool mousemove ${a/,/ }; sleep .1; xdotool click 1;;
+ *) echo "what is $a?" >&2; exit 1;; esac; sleep .2; done

@@ -1,0 +1,6 @@
+begin()
+start('cone1',36,6,'cone'); shot('cone-a'); f(a1=24); f(a2=36); d('update'); time.sleep(.8); f(dist=3); time.sleep(.5); shot('cone-b'); done('cone1')
+sh('sad1',first=('flip',)); detail('saddle','S1',dist=1.5,width=6,height=24,angle=120,plate=0.5,wearw=8,weart=0.375,weara=132); done('sad1')
+sh('lin1'); detail('lining','LN1',dist=0.5,height=5,thick=2,density=140); done('lin1')
+start('two',36,6,'cyl','cyl'); done('two')
+start('delpart',36,6,'cyl','cyl','cyl'); el(3); time.sleep(.5); shot('del-a'); d('delete'); time.sleep(1); shot('del-b')

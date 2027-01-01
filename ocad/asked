@@ -1,0 +1,4 @@
+#!/bin/bash
+# asked - true when a small message box called OCAD is on the screen (the program itself has a window of that name too, off the screen)
+export DISPLAY=:535
+for w in $(xdotool search --onlyvisible --name "^OCAD$" 2>/dev/null); do eval "$(xdotool getwindowgeometry --shell $w)"; [ $WIDTH -gt 120 ] && [ $WIDTH -lt 700 ] && [ $HEIGHT -gt 60 ] && exit 0; done; exit 1

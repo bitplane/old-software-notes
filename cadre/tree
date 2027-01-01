@@ -1,0 +1,6 @@
+#!/bin/bash
+# tree [SIG] - list (or signal) everything under the sandbox that start.sh made
+. ~/work/cadre/s/env.sh; r=$(cat $W/cadre.pid 2>/dev/null) || exit 0
+k(){ local c; for c in $(cat /proc/$1/task/*/children 2>/dev/null); do echo $c; k $c; done; }
+[ -d /proc/$r ] && grep -qa sandbox /proc/$r/cmdline || exit 0
+p="$r $(k $r)"; [ "$1" ] && kill $1 $p 2>/dev/null; [ "$1" ] || echo $p; true

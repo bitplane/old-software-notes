@@ -1,6 +1,6 @@
-# mc.py - works MegaCAD on the hidden display :461 with the mouse and keyboard (run on the emulator machine)
+# mc.py - works MegaCAD on the hidden display :541 with the mouse and keyboard (run in the box)
 import subprocess,time,os
-D=os.path.expanduser('~/tmp/megacad-learn'); C=D+'/box/pfx2/drive_c'; ENV=dict(os.environ,DISPLAY=':461')
+D=os.path.expanduser('~/work/megacad'); C=D+'/box/pfx2/drive_c'; ENV=dict(os.environ,DISPLAY=':541')
 def x(*a): subprocess.run(['xdotool',*map(str,a)],env=ENV,check=True)
 def nap(s): time.sleep(s)
 def key(*k):
@@ -11,7 +11,7 @@ def click(px,py=None,b=1):
     if py is None: px,py=px
     move(px,py); x('click',b); nap(.18)
 def rclick(*p): click(*p,b=3)
-def shot(n,crop=None): subprocess.run(['import','-display',':461','-window','root',*(['-crop',crop,'+repage'] if crop else []),'+dither','-colors','200',f'PNG8:{D}/shots/{n}.png'])
+def shot(n,crop=None): subprocess.run(['import','-display',':541','-window','root',*(['-crop',crop,'+repage'] if crop else []),'+dither','-colors','200',f'PNG8:{D}/shots/{n}.png'])
 def sel(s): key('Home','shift+End'); typ(str(s))      # replaces what is in a field
 def xy(a,b): sel(a); key('Tab'); sel(b); key('Return'); nap(.35)   # the keyboard position box, when it is open
 MB=dict(rys=25,edit=73,mak=115,ele=164,zoom=217,fun=264,db=306,wla=343,sia=391,setup=435,sch=485,q=524)
@@ -48,8 +48,8 @@ def attr(G=None,L=None,P=None,W=None,S=None,C=None):  # '#' = back to the defaul
 def tool(p): click(*p); nap(.35)
 def line(*pts):
     tool(R[0]); kb(); [xy(*p) for p in pts]; key('Escape'); nap(.2); cancel(2)
-def saveas(n,d='C:\\D\\'):
-    f=f'{C}/D/{n}'
+def saveas(n,d='C:\\F\\'):
+    f=f'{C}/F/{n}'
     if os.path.exists(f): raise SystemExit('exists: '+n)
     men('rys','saveas'); typ(d+n); key('Return'); nap(.9)
     if not os.path.exists(f): shot('failed'); raise SystemExit('NOT SAVED: '+n)
@@ -99,7 +99,7 @@ def steps(*s):                                        # ('c',X,Y) click there, (
         else: kb(); xy(X,Y); key('Escape'); nap(.25)
 def dimend(): rclick(*PC); nap(.35); key('Escape'); nap(.2); cancel(1)
 import hashlib
-def look(crop): return hashlib.md5(subprocess.run(['import','-display',':461','-window','root','-crop',crop,'+repage','rgb:-'],capture_output=True).stdout).hexdigest()
+def look(crop): return hashlib.md5(subprocess.run(['import','-display',':541','-window','root','-crop',crop,'+repage','rgb:-'],capture_output=True).stdout).hexdigest()
 HOME=D+'/home.txt'
 def ishome():
     move(960,600); nap(.12); return look('88x640+1+46')+look('520x18+4+29')==open(HOME).read()
@@ -115,7 +115,7 @@ def state(): return look('30x30+8+54')+look('30x30+8+468')+look('520x18+4+29')  
 def ishome():
     move(960,600); nap(.12); return state()==open(HOME).read()
 def boxopen():                                        # a box is open when the title bar of the program is grey
-    return subprocess.run(['import','-display',':461','-window','root','-crop','1x1+700+13','+repage','rgb:-'],capture_output=True).stdout[:3]==b'\x80\x80\x80'
+    return subprocess.run(['import','-display',':541','-window','root','-crop','1x1+700+13','+repage','rgb:-'],capture_output=True).stdout[:3]==b'\x80\x80\x80'
 def waitbox(on=True,t=3):
     e=time.time()+t
     while time.time()<e:
@@ -157,14 +157,14 @@ def dbinfo(*lines):                                   # the parts-list text of a
         typ(l)
     nap(.2); shot('dbinfo'); click(121,341); nap(.6)
 def savemac(name):
-    home(); men('mak','saveas'); waitbox(); nap(.4); shot('savemac'); typ('C:\\D\\'+name); key('Return'); nap(1)
-def insmac(name,places,which='mak',path='C:\\D\\'):   # places = (x,y,angle,scale); the file is picked anew for each
+    home(); men('mak','saveas'); waitbox(); nap(.4); shot('savemac'); typ('C:\\F\\'+name); key('Return'); nap(1)
+def insmac(name,places,which='mak',path='C:\\F\\'):   # places = (x,y,angle,scale); the file is picked anew for each
     for X,Y,A,S in places:
         home(); men(which,'ins'); waitbox(); nap(.4); typ(path+name); key('Return'); nap(.9)
         if not boxopen(): shot('lost'); raise SystemExit('no insert box')
         click(215,125); sel(A); click(215,178); sel(S); shot('ins'); click(120,208); waitbox(False); nap(.3)
         kb(); xy(X,Y); nap(.3); home()
-def insmac(name,places,which='mak',path='C:\\D\\'):   # places = (x,y,angle,scale)
+def insmac(name,places,which='mak',path='C:\\F\\'):   # places = (x,y,angle,scale)
     for X,Y,A,S in places:
         home(); men(which,'ins'); waitbox(); nap(.4); typ(path+name); key('Return'); nap(.9)
         if not boxopen(): shot('lost'); raise SystemExit('no insert box')
@@ -249,3 +249,21 @@ def hand(click_=.7,key_=.25,letter=110):              # from here on at the spee
         if a[0]=='click': time.sleep(click_)
         if a[0]=='key': time.sleep(key_)
 def lap(s): print(f'{time.time()-HAND0:6.0f} s  {s}',flush=True)
+
+def opendwg(n,d='C:\\F\\'):                            # Rysunek, Wczytanie
+    home(); men('rys','load'); waitbox(t=1.5)
+    if not boxopen(): shot('lost'); raise SystemExit('no load box')
+    nap(.3); typ(d+n); key('Return'); nap(1)
+    if boxopen(): shot('lost'); raise SystemExit('box after load '+n)
+
+def ready():                                          # chain mode of the position box off, whatever it was
+    import hashlib
+    home(); tool(R[0]); kb(); nap(.2)
+    th=['-crop','136x20+432+374','+repage','-threshold','40%','-depth','8','gray:-']
+    png=subprocess.run(['import','-display',':541','-window','root','png:-'],capture_output=True).stdout
+    live=subprocess.run(['convert','png:-',*th],input=png,capture_output=True).stdout
+    on=subprocess.run(['convert',D+'/fine/chain-on.png',*th],capture_output=True).stdout
+    assert on and len(on)==len(live)
+    diff=sum(a!=b for a,b in zip(live,on)); print('chain: pixels differing from ON',diff,flush=True)
+    if diff<8: click(500,384); nap(.6); print('chain mode was on, now off')
+    nap(.4); shot('chain'); key('Escape'); home()

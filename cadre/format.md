@@ -1,6 +1,41 @@
 # CADRE's files, from our own test models
 
-The questions of `cadre-model.md` in the formats notes, tried out in CADRE 1.02 with models that we typed ourselves (`tests/data/cadre` in oldcad). "Checked" means that the file was saved by the program, matched what was typed, and that a separate frame program written for this (`tools/fecheck.py`) gave the same movements as the program, to about one part in ten million.
+The questions of `cadre-model.md` in the formats notes, tried out in CADRE 1.02 with models that we typed ourselves. "Checked" means that the file was saved by the program, matched what was typed, and that a separate frame program written for this (`tools/fecheck.py`) gave the same movements as the program, to about one part in ten million.
+
+## Layout of a `.FEM` (checked on 68 models, 1 January 2027)
+
+Text, CR LF, Windows code page (accents in titles and names are single bytes, read as cp1252). Line 1 `[CADRE102]`, line 2 `0,0`, then sections in this order: `[Title]`, `[Operation]` (1 loads, 3 vibration), `[Size]`, `[Definitions]`, `[Nodes]`, `[Elements]`, `[Bounds]`, `[Loads]`, and for vibration `[SIC]`, `[Inertia]`. Numbers are written as Visual Basic does: `.00125`, `-125000000` up to 15 digits, then `2.5E+07`, `1E-90`.
+
+**`[Size]`, first line, ten numbers, all but two known from the file itself:**
+
+| Place | Meaning |
+|---|---|
+| 1 | nodes with a beam on them |
+| 2 | nodes without (marked 1 in `[Nodes]`) |
+| 3 | always 3 (nodes of a beam, a guess) |
+| 4 | always 6 (movements of a node, a guess) |
+| 5 | beams |
+| 6 | 3 in every file we made, 0 in two samples |
+| 7 | values per beam: 4, or 8 if any beam is tapered or pinned |
+| 8 | rows in `[Bounds]` |
+| 9 | rows in `[Loads]` |
+| 10 | definitions |
+
+**`[Definitions]`:** name, type (1 straight, 2 tapered, 3 pinned), 4 or 8 values. A definition that no beam uses stays. Without Define the section is empty.
+
+**`[Nodes]`:** x, y, z, number, 1 if no beam is joined. Sorted by number, the unjoined ones last.
+
+**`[Elements]`:** two lines for a beam. First: name, type, numbers of the first, second and third node, **number of its definition** (1 = first in `[Definitions]`, 0 = none), 0, 0, then the **places of the three nodes in `[Nodes]`** (1-based). Second: a space, then the values. The name is made of the two node numbers, `0001.0002`, cut to nine characters: `12345.678` for 12345 and 67890, `0000.-   ` for 0 and -5. Don't take node numbers from it.
+
+**`[Bounds]` and `[Loads]`:** eight fields: **place of the node in `[Nodes]`**, six values, **the node's number**. With Autosort on the two agree. In `[Inertia]` there is only the number.
+
+A beam deleted in Edit leaves its nodes (now marked 1), their loads and its definition in the file. The program then opens it but won't solve: "Improper node in load".
+
+**A trap that writes a wrong file.** With Tools, Disable Autosort and "Sort Now?" answered No, `[Nodes]` is still written sorted, but the first field of `[Bounds]` and `[Loads]` counts in the order typed. The program goes by the place, so it holds and loads the wrong nodes (`fine/MESSNS`).
+
+**Text reports** (Print Input, Print Results, to a file): same data as text, with date and time on top, fields apart by nothing but spaces, Tab, the byte 0x15 (listed as "Arrow ->"), comma or semicolon. Coordinates to 4 decimals, results to 4 digits.
+
+**Results of Solve, Incr. Displacement** are saved as an ordinary `.DTA`.
 
 ## Which way is up, and how a beam is turned
 
@@ -26,7 +61,7 @@ None are named in the file, and the program never asks. It only multiplies, so a
 ## Changes for the page
 
 1. **The results end in `.DTA`**, not `.DT`. `.DT_` is only the packed name on the disk.
-2. **The 7th number of `[Size]` is the number of values in the second line of a beam**: 4 if all beams are straight, 8 if there is a pinned or tapered one. The program's own report calls it "Properties per Element". With 8, straight beams are padded with four zeros. The 6th was always 3 in our files, and is 0 in two of the samples. It isn't known. *(guess: nodes per element)*
+2. **`[Size]`**: see the table above. With 8 values per beam, straight beams are padded with four zeros. The program's own report calls the 7th "Properties per Element".
 3. **`[Size]` has two lines in our files, not three**: the counts, and one line of 32 zeros. The samples were made by an older version: `0,0` and a line of 30 zeros. A reader should look for the next line in brackets.
 4. **Type 2 is the tapered beam** (`TAPER`). Its eight values are AE, EIy, EIz and JG at the first node, then the same four at the second. They run in a straight line in between, and the bending is right for that: 1.0690 against 1.0690 worked out by integration.
 5. **Type 3, the last four values** are about y and z at the first node, then y and z at the second, as the page has it. Checked with one pin at a time (`PINS`). **Values between 0 and 1 are allowed**: f means a spring of K = 2 EI / L × f / (1 - f) between the joint and the beam's end.
@@ -68,4 +103,5 @@ The fourth number on the second line of a vibration `.DTA` says in how many ways
 
 ## Not known
 
-- The 6th number of `[Size]`, the line of 32 zeros, and the two zeros in the line of a beam. They never changed.
+- The 3rd, 4th and 6th numbers of `[Size]`, the line of 32 zeros, and the two zeros in the line of a beam. They never changed, also after Re-Identify, Re-Order, Sort and deleting.
+- DXF (needs a licence).

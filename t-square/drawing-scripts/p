@@ -1,0 +1,5 @@
+#!/bin/bash
+# p < python : run in the box with s = TSq, PC awake, frozen afterwards. T = seconds
+W=~/work/t-square
+{ cat $W/run/prelude.py; cat $W/run/lib.py $W/run/make.py 2>/dev/null; printf 'awake(1); s=TSq(speed=8)\ntry:\n'; sed 's/^/    /'; printf '    pass\nexcept Problem as e: print("PROBLEM",e); shot("problem")\nfinally: s.close(); awake(0)\n'; } > $W/run/run.py
+${SHOP:?set SHOP to the workshop folder}/tools/box bash -c "cd \~/work/t-square && timeout ${T:-110} python3 -B -u run/run.py"

@@ -1,0 +1,11 @@
+begin()
+def one(n,kind,name,first=(),**v):
+    sh(n,first=first); detail(kind,name,**v); done(n)
+sh('nozgrd'); detail('nozzle','N1',dist=2,dia=4,ok=False,close=False); c(403,261); time.sleep(.6); c(323,293); time.sleep(.6); shot('grd2'); k('Alt_L+o'); k('Alt_L+c'); done('nozgrd')
+sh('nozdel'); many('nozzle',[dict(id='N1',dist=2,dia=4),dict(id='N2',dist=4,dia=6,angle=180)],pics=False)
+d('detail'); c(187,DET['nozzle']); time.sleep(.6); k('Alt_L+d'); time.sleep(1); k('Alt_L+o'); k('Alt_L+c'); done('nozdel')
+one('ring1','ring','R1',dist=3,idia=37,odia=43,thick=0.5)
+one('plat1','platform','P1',dist=3,start=0,end=180,area=500,weight=900)
+one('tray1','tray','T1',dist=1,n=3,spacing=12,weight=20,height=2,density=50)
+one('leg1','legs','L1',dist=1,distod=2,n=4,length=5)
+one('lug1','lugs','LG1',dist=3,dia=44,height=10,width=8,weight=30,n=4)

@@ -45,6 +45,8 @@ def show(b,o,t,v,n):
         if v<11: return f'pts {r(fl(b,d,8))} sizes {r(fl(b,d+32,4))} text {r(fl(b,d+48,12))} {b[d+96:d+100].hex()} {txt(b[d+102:o+n])}'
         f=fl(b,d+92,12); return f'pts {r(fl(b,d,8))} | {r(fl(b,d+32,6))} | {txt(b[d+56:d+88].split(bytes(1))[0])} {b[d+88:d+92].hex()} | {r(f)} | flags {b[d+140:d+146].hex()} {txt(b[d+148:o+n])}'
     if t==16: return f'scale {fl(b,d,1)[0]:.5g} angle {math.degrees(fl(b,d+4,1)[0]):.5g} at {r(fl(b,d+8,2))} rest {b[d+16:o+102].hex()} {txt(b[o+104:o+n])}'
+    if t==19: f=fl(b,d,5); return f'centre {r(f[:2])} half axes {r(f[2:4])} tilt {math.degrees(f[4]):.5g}'
+    if t==20: f=fl(b,d,7); return f'centre {r(f[:2])} half axes {r(f[2:4])} tilt {math.degrees(f[4]):.5g} from {math.degrees(f[5]):.5g} to {math.degrees(f[6]):.5g} (parametric)'
     if t==13: return f'{u16(b,d)}: {r(fl(b,d+2,min(2*u16(b,d),40)))}'
     if t==21: return f'{u16(b,d)}: {r(fl(b,d+2,min(4*u16(b,d),24)))}'
     if t in(18,22):
@@ -66,7 +68,9 @@ def main():
         except Exception as e: print(f,'NOT READ',repr(e)); continue
         c=collections.Counter(); e=''
         if '-q' not in opt: print(f'== {f} version {v}, settings {len(s)}, layers {lay}, groups {grp}, extent {r(struct.unpack_from("<4d",b,0x90))}, records at {o:#x}')
-        if '-s' in opt:
+        if '-s' in opt and v>=11:
+            q=struct.unpack_from
+            print('unit',b[274],'(0 inch 1 mm 2 foot 3 cm 4 yard 5 m 6 own) paper',b[275],'decimals',b[276],'| typed origin',r(q('<2d',b,178)),'second origin',r(q('<2d',b,194)),'| dots',r(q('<2d',b,226)),'snap',r(q('<2d',b,258)))
             print('attributes:',' | '.join(f'{T.get(i,i)}: g{s[4*i]} l{s[4*i+1]} {s[4*i+2]:02x} {s[4*i+3]:02x}' for i in range(33)))
         try:
             for p,t,n in records(b,o,v):

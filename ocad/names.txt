@@ -1,0 +1,6 @@
+empty base-line line-symbol line-moved line-deleted line-optimized line-duplicated line-rotated line-cut two-lines lines-merged
+bend bend-normal bend-point-removed polyline-closed rectangle fence fence-reversed curve circle ellipse
+point point-arrow point-arrow-90 area-square area-hatched area-hatch-turned area-hole area-bordered
+rect-symbol rect-grid rect-grid-off rect-grid-all-numbered text text-accents text-long text-lines text-empty text-rotated text-box line-text
+text-size text-font text-centred sym-width sym-colour sym-round-ends sym-renamed sym-renumbered sym-dashed sym-hidden sym-protected
+colour-cmyk colour-renamed info-text offset-large many-300 tiny-line far-line

@@ -4,7 +4,7 @@ This is the program by Aik-Siong Koh, 32-bit Windows, written in Smalltalk. **It
 
 Marks: **checked** = our own drawings show it, named in brackets. *Seen* = it's so in the files, but we didn't change it on purpose. *Guess* = the most likely meaning.
 
-`tools/freecad1.py` reads all of this. It reads the 45 files of our test data and the maker's 10 samples to the last byte and finds nothing unknown in them. It complains about any class, variable, message or leftover object that it hasn't met before. Its picture lies on the program's own for all our drawings but the two unfinished sketches, which the program doesn't show, within 2 screen dots, and also for all 20 steps of a moving one.
+`freecad1.py`, beside these notes, reads all of this. It reads the files of both of our test sets and the maker's 10 samples to the last byte and finds nothing unknown in them (the samples with the first version of the reader). It complains about any class, variable, message or leftover object that it hasn't met before. Its picture lies on the program's own for all our drawings but the two unfinished sketches, which the program doesn't show, within 2 screen dots, and also for all 20 steps of a moving one.
 
 ## Where the program is from
 
@@ -65,7 +65,7 @@ The last kind is used for object numbers that don't fit in 2 bytes, and for the 
 
 Lengths are in metres, angles in radians, masses in kg, times in seconds, forces in newtons. **Checked** by typing: the dialogs name these units, except that they take degrees. A stiffness of 30 Nm for each degree is 1718.87 in the file (`TSPRING`). There's no other unit in the program, and the file doesn't name any. It has an object `MbDUnits` in which every value is 1.
 
-All numbers are 8-byte reals, and text is one byte for each letter.
+All numbers are 8-byte reals, and text is one byte for each letter, in **Windows code page 1252**. **Checked** (`ACCENT`: ü is FC, € is 80). Letters outside that code page don't survive typing: Ω was stored as `O` and Ж as `?` (a probe, under Wine, not in the test set). Names of 127 letters are stored whole (`LONGNAME`).
 
 ### Places
 
@@ -95,7 +95,7 @@ All numbers are 8-byte reals, and text is one byte for each letter.
 - `GEOExtrudedFeature`: `sketch`, `zStart`, `zEnd`, and `isCut`, which is always false. There's no way to cut in the menus.
 - `GEONotDoneFeature`: its `feature` is a `GEOSketchedFeature` with only a sketch. The outline has no height yet (`RECTSK`).
 
-`GEOSketch` has a frame and `graphics`. The three planes are three frames (`RECT`, `PLANEXZ`, `PLANEYZ`). In the graphics:
+`GEOSketch` has a frame and `graphics`, which is a set (the `IdentitySet withAll:` message below), also when there's one shape in it. The three planes are three frames (`RECT`, `PLANEXZ`, `PLANEYZ`). In the graphics:
 
 - `GEORectangle`: `xLength`, `yLength`. The frame is the lower left corner, turned by the angle typed (`RECTROT`)
 - `GEOEllipse`: `xRadius`, `yRadius`, the frame is the centre. **A circle is stored as an ellipse** with two equal radii (`CIRCLE`), though the program's own screen says "Circle" while you draw it
@@ -178,6 +178,15 @@ After a quasi-static run the numbers don't quite match: `SETTLED` has three time
 
 Nearly half of a kilobyte goes to each part for each time: `TREADLE1` has 31,868 bytes and `TREADLE2`, with 21 times, 79,358.
 
+## Found with the second set (January 2027)
+
+- **The volume has a sign.** `m1` is negative when the extrusion ends below where it starts (`ZDOWN`, `ZREV`) or when a length of the rectangle is negative (`RECTMIRR`). The typed numbers are stored as typed, so take the smaller and larger yourself. With a density the mass is negative too: `ZDOWNDENS` has -375 kg.
+- **Very small and very large** numbers are stored as typed (`TINY`, 0.001 by 0.002 by 0.0005; `BIG`, 300 by 150 by 100).
+- **Directions** typed as a z axis and a vector in the xz plane become the same matrix: z along the first, x the part of the vector at right angles to it, y = z × x (`DIRPOS`, `MASSROT`).
+- **Starting speed** (`getvOfO`) is that of the part's own origin, not of its centre of mass, and `getomeOfO` is along the world's axes. **Checked** (`FREEFALL`): the centre of mass follows c + v·t + g·t²/2 with v = vOfO + ω × c to within 2e-10 m over 1 s.
+- **Animation settings** (`GEOAnimationData`, `ANIM`): `istart` and `iend` are the Start and End pictures counted from 1, `framesPerSecond` the Speed field, `isForward` false for Backward, `icurrent` the picture shown.
+- **A motor's constant and slope** can both be negative or zero; `coeffs` keeps both (`MROTNEG`, `MROT30`).
+
 ## Leftovers and private things
 
 We looked for them with care: every text in our files and in the ten samples, and every object that the assembly doesn't lead to.
@@ -189,6 +198,8 @@ We looked for them with care: every text in our files and in the ten samples, an
 
 ## Not worked out
 
+- The order of parts, markers and joints in their sets is not the order they were made in (`MARKMANY`): go by the names.
+
 - Ten of the 14 known classes, and characters. They'd stop the reader with a message.
 - `getMbDObject` of the gravity, the solver's own copy of it. `getDiscontinuities` and `getTimesAtDiscontinuities`, always empty lists.
 - How the four neighbours of an edge are chosen.
@@ -196,4 +207,4 @@ We looked for them with care: every text in our files and in the ten samples, an
 
 ## The other file
 
-Simulation > Plot can write a table: `.txt`, with tabs between the values, one row for each time, and the names of the curves in the first row. That's the only export. There's no DXF, no VRML and no picture.
+Simulation > Plot can write a table: `.txt`, with a tab after each value and CR LF after each row, one row for each time, and the names of the curves in the first row (the time comes twice, as X and as the first curve). The plot is of one marker, and `rOfO1`, `rOfO2`, `rOfO3` are its place in the world. **Checked:** five tables agree with the places worked out from the `.asm` to 5e-14. That's the only export. There's no DXF, no VRML and no picture.

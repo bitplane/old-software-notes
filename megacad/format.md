@@ -26,13 +26,13 @@ From drawings made in MegaCAD 1.5 Lt PL (1997, writes `MegaCad11`), one change a
 | 10 | u16 | 432 | |
 | 12 | 33 × 4 bytes | what new objects get: group, layer, line byte, colour byte. The place in the list is the record type, and entry 32 is the bar at the top of the screen | checked in part |
 | 144 | 4 doubles | box round everything: x, y, x, y | checked |
-| 176 | 4 doubles | 0 in ours, now and then rubbish | |
-| 208 to 217 | | 0 in ours. Where the grid's origin is kept is a guess: somewhere from 178 to 217 | guess |
-| 218 | double | second angle of the grid, π/2. The first is just before it | |
-| 226, 234 | doubles | dot spacing of the grid on the screen, x and y | checked |
+| 178, 186 | doubles | **origin that typed positions count from**, x and y, mm (top left fields of the Siatka box) | checked: 7, 13 |
+| 194, 202 | doubles | the second origin of that box (top right fields), x and y | checked: 3, 4 |
+| 210, 218 | doubles | angles of the dot grid, 0 and π/2 | seen |
+| 226, 234 | doubles | dot spacing of the grid on the screen, x and y, **in mm**: 20 typed in inches is 508, in m 20000 | checked |
 | 242, 250 | doubles | angles of the snap grid | |
 | 258, 266 | doubles | spacing of the snap grid, x and y | checked |
-| 274 | byte | unit: 0 inch, 1 mm, 2 foot, 3 cm, 4 yard, 5 m, 6 own scale | 1, 3 and 6 checked, the rest by the order in the box |
+| 274 | byte | unit: 0 inch, 1 mm, 2 foot, 3 cm, 4 yard, 5 m, 6 own scale | 0, 1, 2, 3, 5 and 6 checked, 4 by the order in the box |
 | 275 | byte | paper size: 3 A3, 4 A4 | checked |
 | 276 | byte | decimals shown | checked |
 | 278 | double | the own scale: millimetres for each typed 1 | checked |
@@ -125,6 +125,22 @@ So the page's "text with a pointer" for type 12 looks wrong: pointers are type 1
 - A symbol's shapes are **in the drawing too**, already turned and scaled, after its type 48 record. So a drawing shows right without the symbol file. The path and the texts are for parts lists.
 - When a hatch is scaled, its base point and its scale change with it.
 
+## Found with the second set of drawings (`testdata/fine`)
+
+| What | |
+|---|---|
+| Arc, type 5 | x, y, radius, start, end, radians. It runs **anticlockwise** from start to end. The three quarters left over from a quarter 0 to 90 is stored as start π/2, end 0 |
+| Ellipse, type 19 | x, y, half axis a, half axis b, tilt of a in radians |
+| Part of an ellipse, type 20 | the same five, then start and end in radians. They are **parametric** angles, atan2(v/b, u/a), not the direction seen from the centre |
+| Symbol mirrored | its record has scale **−1** and angle π. Its shapes are stored mirrored |
+| Symbol inside a symbol | there is no nesting. A symbol file made from two placed symbols holds only their six lines, and placing it gives one symbol record and six shapes |
+| The 86 bytes of a placed symbol | the copy of the attribute bytes is 0 after mirroring, and in the one nested symbol we placed |
+| A line of text | **78 characters at most.** 199 typed gave the first 78 |
+| Characters code page 852 lacks | replaced by look-alikes: ± was stored as +, µ as u |
+| Hatch pattern names | 8 bytes, longer ones cut, so two pairs of patterns share a name (`Plastik`, `Trójkąt`). All 84 are in `hatch-patterns-1` to `-7` |
+| Deleted objects | not kept. The file just gets shorter |
+| Changing the colour of a drawn line (`EA`) | changes only that record's colour byte. Picking a colour before drawing also changes entry 32 of the settings (offset 143) |
+
 ## For a shared model
 
 | Question | Answer |
@@ -141,7 +157,7 @@ So the page's "text with a pointer" for type 12 looks wrong: pointers are type 1
 ## Other versions and formats
 
 - "Save as" only offers `.PRT` and writes `MegaCad11`. There's no choice of an older one.
-- The DXF converter writes a symbol as a block, a hatch as a block of lines, a curve as a polyline, and a dimension as loose lines and a text. No block is a real dimension. Reading that DXF back gives a symbol record without a file name for each block, so the dimension is then lines and a text for good.
+- The DXF converter writes **a symbol as loose shapes** (no block), a hatch as a block of lines, an ellipse or part of one as a circle or arc in a block that is inserted squashed, a curve as a polyline, and a dimension as loose lines and a text. No block is a real dimension. Reading that DXF back gives a symbol record without a file name for each block, so the dimension is then lines and a text for good.
 - The DWG converter writes AutoCAD 2.5, 2.6, 9, 10, 11 and 12 (`AC1002`, `AC1003`, `AC1004`, `AC1006`, `AC1009`, `AC1009`).
 - HP-GL has each letter as strokes. 40 units a millimetre, with 0,0 in the middle of the sheet.
 

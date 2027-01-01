@@ -1,0 +1,27 @@
+import sys,os; sys.path.insert(0,os.path.expanduser('~/work/megacad/fine')); from mc import *
+BASE=((20,20),(80,50))
+def done(n): saveas(n+'.PRT'); shot(n); print(n,flush=True)
+def start(): new(); attr('#','#','#','#','#')
+def two(): line(*BASE); line((20,70),(80,70))
+def job(n):
+    start()
+    if n=='line-base': line(*BASE)
+    elif n=='line-style3': attr(S=3); line(*BASE)
+    elif n=='line-width4': attr(W=4); line(*BASE)
+    elif n=='line-pen5': attr(P=5); line(*BASE)
+    elif n=='line-layer3': attr(L=3); line(*BASE)
+    elif n=='line-group3': attr(G=3); line(*BASE)
+    elif n=='line-layer3-named':
+        attr(L=3); line(*BASE); names('layer',{3:'Walls'}); names('group',{3:'Frame'}); done(n); names('layer',{3:''}); names('group',{3:''}); return
+    elif n=='two-lines': two()
+    elif n=='two-lines-deleted': two(); tool(L[14]); nap(.4); click(*px(50,70)); nap(.6); shot('del'); home()
+    elif n=='two-lines-moved': two(); edit(R[6]); picks((50,70)); kb(); xy(50,70); xy(50,90); copies(0)
+    elif n=='two-lines-turned': two(); edit(R[9]); picks((50,70)); kb(); xy(20,70); nap(.8); waitbox(); shot('tu1'); sel(30); key('Return'); nap(.8); copies(0)
+    elif n=='two-lines-mirrored': two(); edit(R[8]); picks((50,35)); kb(); xy(100,0); xy(100,100); copies(0)
+    elif n=='line-negative': line((-80,-50),(-20,-10))
+    elif n=='line-large': line((0,0),(1000000,500000))
+    elif n=='line-fraction': line((12.345,6.789),(87.654,43.21))
+    elif n=='line-tiny': line((10,10),(10.004,10.002)); line((20,20),(80,20))
+    done(n)
+ready()
+for n in sys.argv[1:]: job(n)

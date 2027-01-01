@@ -1,0 +1,33 @@
+import sys,os; sys.path.insert(0,os.path.expanduser('~/work/megacad/fine')); from mc import *
+def field(v): click(840,742); nap(.3); sel(v); key('Return'); nap(.5)
+def at(X,Y): click(*px(X,Y)); nap(.7)
+def done(n): home(); saveas(n+'.PRT'); shot(n); print(n,flush=True)
+def job(n):
+    new(); attr('#','#','#','#','#')
+    if n=='point': pts(L[7],(40,30))
+    elif n=='rectangle': pts(R[1],(20,20),(80,60))
+    elif n=='circle': pts(R[9],(60,50),(80,50))
+    elif n=='circle-radius': tool(R[8]); field(12.5); kb(); xy(60,50); key('Escape')
+    elif n=='circle-3points': pts(R[11],(40,40),(60,60),(80,40))
+    elif n=='circle-concentric': pts(R[9],(60,50),(80,50)); tool(R[13]); field(5); at(60,71)
+    elif n=='circle-tangent-2lines': line((20,20),(120,20)); line((20,20),(20,100)); tool(R[10]); field(10); at(50,20); at(20,50)
+    elif n=='circle-tangent-3lines': line((20,20),(100,20),(20,80),(20,20)); tool(R[12]); at(50,20); at(60,50); at(20,50)
+    elif n=='arc': arcs(L[0],[(60,50),(80,50),(60,70)],(74,64))
+    elif n=='arc-other-side': arcs(L[0],[(60,50),(80,50),(60,70)],(46,36))
+    elif n=='arc-across-0': arcs(L[0],[(60,50),(70,32.679),(70,67.321)],(80,50))
+    elif n=='arc-3points': pts(L[3],(20,20),(40,40),(60,20))
+    elif n in ('arc-ends-90deg','arc-ends-180deg'): tool(L[1]); field(90 if '90' in n else 180); kb(); xy(20,30); xy(60,30); key('Escape')
+    elif n=='arc-concentric': pts(L[3],(20,20),(40,40),(60,20)); tool(L[4]); field(6); at(40,41)
+    elif n=='arc-tangent':
+        line((20,20),(80,20)); tool(L[2]); at(70,20); waitbox(); shot('tg0'); click(215,627-0) if False else None
+        return
+    elif n=='ellipse': pts(L[5],(60,50),(90,50),(60,65))
+    elif n=='ellipse-turned': pts(L[5],(60,50),(85.981,65),(52.5,62.99))
+    elif n=='ellipse-part': tool(L[6]); kb(); [xy(*p) for p in ((60,50),(90,50),(60,65),(85,70),(30,40))]; key('Escape')
+    elif n=='lines-double': tool(R[2]); field(8); kb(); xy(20,20); xy(100,20); xy(120,60); key('Escape')
+    elif n=='line-parallel': line((20,20),(100,40)); tool(R[3]); field(10); at(60,31)
+    elif n=='line-tangent': pts(R[9],(40,40),(50,40)); pts(R[9],(100,60),(120,60)); tool(R[4]); at(40,50); at(100,80)
+    elif n=='polygon-5': ngon(5,25,0,(60,50),(60,80))
+    done(n)
+ready()
+for n in sys.argv[1:]: job(n)

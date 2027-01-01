@@ -1,0 +1,20 @@
+start(); var e,q,s,b;
+function box(x,y,w,h,z){ return extr(24,sketch(1,function(){ rect(x,y,w,h); }),z); }
+job3("box-base",function(){ box(0,0,30,20,12); },"Box");
+job3("box-high",function(){ box(0,0,30,20,15); },"Box");
+job3("box-moved",function(){ box(5,3,30,20,12); },"Box");
+job3("box-negative",function(){ box(-40,-30,30,20,12); },"Box");
+job3("box-big",function(){ box(0,0,3000,2000,1200); },"Box");
+job3("box-small",function(){ box(0,0,0.3,0.2,0.12); },"Box");
+job3("box-renamed",function(){ box(0,0,30,20,12); },"Bracket");
+job3("box-red",function(){ box(0,0,30,20,12); PT.SetAdvancedColor(0x0000FF,0.5,0.6,0.8,0.8,1,0.5); PT.Update(); },"Box");
+job3("box-material",function(){ box(0,0,30,20,12); PT.SetMaterial("Oak",0.7); PT.Update(); },"Box");
+job3("box-hole",function(){ box(0,0,30,20,12); extr(26,sketch(at(15,10,12),function(){ d.ksCircle(15,10,5,1); }),10,{end:1}); },"Box");
+job3("box-hole-excluded",function(){ box(0,0,30,20,12); var c=extr(26,sketch(at(15,10,12),function(){ d.ksCircle(15,10,5,1); }),10,{end:1}); c.excluded=true; R("upd",c.Update()); PT.Update(); },"Box");
+job3("cylinder",function(){ extr(24,sketch(1,function(){ d.ksCircle(10,5,8,1); }),25); });
+job3("cone",function(){ turn(27,sketch(1,function(){ d.ksLineSeg(-5,0,30,0,3); d.ksLineSeg(0,0,0,10,1); d.ksLineSeg(0,10,25,0,1); d.ksLineSeg(25,0,0,0,1); }),360); });
+job3("pattern-round-six",function(){ extr(24,sketch(1,function(){ d.ksCircle(0,0,30,1); }),8); s=extr(26,sketch(at(5,5,8),function(){ d.ksCircle(20,0,4,1); }),10,{end:1}); e=PT.NewEntity(36); q=e.GetDefinition(); q.SetAxis(at(30,0,4)); q.SetCopyParamAlongDir(6,60,false,true); q.SetCopyParamAlongDir(1,0,false,false); q.GetOperationArray().Add(s); R("round",e.Create()); });
+job3("mirror-block",function(){ box(-30,-20,60,40,10); s=extr(25,sketch(at(0,0,10),function(){ rect(10,-4,10,8); }),6); e=PT.NewEntity(48); q=e.GetDefinition(); q.SetPlane(PT.GetDefaultEntity(3)); q.GetOperationArray().Add(s); R("mirror",e.Create()); });
+job3("sweep",function(){ var path=sketch(2,function(){ d.ksLineSeg(0,0,0,-20,1); d.ksArcByPoint(15,-20,15,0,-20,15,-35,-1,1); d.ksLineSeg(15,-35,30,-35,1); }); var sec=sketch(1,function(){ d.ksCircle(0,0,4,1); }); b=PT.NewEntity(45); q=b.GetDefinition(); q.SetThinParam(false,0,1,1); q.sketchShiftType=1; q.SetSketch(sec); q.PathPartArray().Add(path); R("sweep",b.Create()); });
+job3("sketch-only",function(){ sketch(1,function(){ rect(0,0,30,20); }); },"Box");
+job3("plane-only",function(){ e=PT.NewEntity(14); q=e.GetDefinition(); q.SetPlane(PT.GetDefaultEntity(1)); q.direction=true; q.offset=15; R("plane",e.Create()); },"Box");

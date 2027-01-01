@@ -1,0 +1,11 @@
+begin()
+def one(name_,kind,nm,first=(),**v):
+    sh(name_,first=first); detail(kind,nm,**v); done(name_)
+one('tray1','tray','T1',dist=1,n=3,spacing=12,weight=20,height=2,density=50)
+one('leg1','legs','L1',dist=1,distod=2,n=4,length=5)
+one('lug1','lugs','LG1',dist=3,dia=44,height=10,width=8,weight=30,n=4)
+one('wt1','weight','W1',dist=2,weight=500)
+one('force1','force','F1',dist=5,fx=100,fy=200,fz=300,mx=40,my=50,mz=60)
+one('pack1','packing','PK1',dist=1,height=3.5,density=25)
+one('liq1','liquid','LQ1',dist=0,height=4,density=60)
+one('ins1','insulation','IN1',dist=1,height=4,thick=3,density=12)
