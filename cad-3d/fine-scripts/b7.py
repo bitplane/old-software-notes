@@ -1,0 +1,6 @@
+typ('COPY'); key('Return'); time.sleep(2); idle(); sv('MERGED2')
+tool('Spin',4,3)
+new(); block('BIG',-12,-12,12,12); turn('PIN',(0,8),(3.2,8),(3.2,-8),(0,-8)); sv('HOLE0')
+join(0,1,'Subtract','HOLE'); sv('HOLE1')
+new(); block('BIG',-12,-12,12,12); turn('PIN',(0,10),(3.2,10),(3.2,0),(0,0),shade=3,col=2); sv('POCKET0')
+join(0,1,'Subtract','POCKET'); sv('POCKET1')

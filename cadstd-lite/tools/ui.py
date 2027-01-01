@@ -2,8 +2,8 @@
 """ui.py - on EMU_HOST: mouse and keys for the hidden display. Commands, one per argument:
   c X Y | dc X Y | r X Y (right) | m X Y | drag X Y X2 Y2 | k KEY | t TEXT | s SECONDS | shot NAME [WxH+X+Y] | win"""
 import os,subprocess as S,sys,time
-os.environ['DISPLAY']=':231'
-D=os.path.expanduser('~/tmp/cadstd-lite-learn')
+os.environ['DISPLAY']=':521'
+D=os.path.expanduser('~/work/cadstd-lite')
 def x(*a): S.run(['xdotool',*map(str,a)],check=True)
 PACE='PACE' in os.environ                              # with PACE=1, about the speed of a person
 P=[640,480]
@@ -16,6 +16,7 @@ def move(X,Y):
 def yes():                                           # answers the question about writing over a file
     if S.run(['xdotool','search','--onlyvisible','--name','Warning'],capture_output=True).stdout: do('k y'); time.sleep(.6)
 def do(cmd):
+    if cmd.startswith('#'): return
     w=cmd.split(' ',1); op=w[0]; rest=w[1] if len(w)>1 else ''; a=rest.split()
     if op in('c','r','dc'):
         move(int(a[0])-1,a[1]); move(a[0],a[1]); b=3 if op=='r' else 1
@@ -28,37 +29,45 @@ def do(cmd):
         x('mouseup',1); time.sleep(.2)
     elif op=='k':
         for k in a: x('key','--delay',30,k); time.sleep(.4 if PACE else .12)
-    elif op=='t': x('type','--delay',130 if PACE else 25,rest); time.sleep(.4 if PACE else .15)
+    elif op=='t': x('type','--delay',130 if PACE else 25,'--',rest); time.sleep(.4 if PACE else .15)
     elif op=='xy':                                   # a place, typed in the X and Y boxes
         for i in range(0,len(a),2):
             do('dc 60 717'); do('t '+a[i]); do('k Return'); do('t '+a[i+1]); do('k Return'); time.sleep(.1)
     elif op=='end': do('m 402 92'); do('r 400 90')          # right button in an empty place
+    elif op=='all': do('c 121 37'); do('s .4'); do('c 124 57'); do('s .4')
+    elif op=='clear':                                # ends any tool; the Text tool comes back with its window on Escape
+        do('k Escape'); time.sleep(.5)
+        if S.run(['xdotool','search','--onlyvisible','--name','Enter Text'],capture_output=True).stdout: do('c 690 439'); time.sleep(.5)
     elif op=='new':                                  # a new drawing with the saved settings
         for go in range(3):
-            do('k Escape Escape'); time.sleep(.4); do('k alt+f n'); time.sleep(.9)
+            do('clear'); do('k alt+f n'); time.sleep(.9)
             if S.run(['xdotool','search','--onlyvisible','--name','Confirm'],capture_output=True).stdout: do('k n'); time.sleep(.9)      # don't save the changes
             if S.run(['xdotool','search','--onlyvisible','--name','Startup Wizard'],capture_output=True).stdout:
                 for c in('c 290 405','s .3','c 745 577','s .8'): do(c)
                 return
         print('NO NEW DRAWING')
     elif op=='save':
-        f=f'{D}/prefix/drive_c/d/{a[0]}.cad'; t0=time.time()
+        f=f'{D}/prefix/drive_c/n/{a[0]}.cad'; t0=time.time()
         for go in range(3):
-            for c in('k Escape','s .3','k alt+f a','s .8','t C:\\d\\'+a[0]+'.cad','k Return','s .8'): do(c)
+            for c in('clear','k alt+f a','s .8','t C:\\n\\'+a[0]+'.cad','k Return','s .8'): do(c)
             yes()
             if os.path.exists(f) and os.path.getmtime(f)>t0-2: return
         print('NOT SAVED',a[0])
     elif op=='open':
-        do('k Escape Escape'); time.sleep(.3); do('k alt+f o'); time.sleep(.9)
+        do('clear'); do('k alt+f o'); time.sleep(.9)
         if S.run(['xdotool','search','--onlyvisible','--name','Confirm'],capture_output=True).stdout: do('k n'); time.sleep(.9)
         for c in('t '+rest,'k Return','s .9'): do(c)
     elif op=='export':                               # export NAME EXT, with the type's button at its place
         X=dict(dxf=287,hpg=365,pdf=443,ps=521,svg=599,dae=677)[a[1]]
-        for c in('k Escape','s .2','k alt+f e','s .8',f'c {X} 266','s .2','c 440 549','s .9','t C:\\d\\'+a[0]+'.'+a[1],'k Return','s .8'): do(c)
+        for c in('clear','k alt+f e','s .8',f'c {X} 266','s .2','c 440 549','s .9','t C:\\n\\'+a[0]+'.'+a[1],'k Return','s .8'): do(c)
         yes(); time.sleep(1.8)
     elif op=='lt': do('c 183 57'); time.sleep(.3); do(f'c 120 {76+15*int(a[0])}')      # line type 0 to 10
+    elif op=='abs':                                  # ticks Abs if it is not
+        from PIL import Image
+        S.run(['import','-window','root','-crop','9x9+229+712','+repage',D+'/shots/abs.png'])
+        if sum(1 for p in Image.open(D+'/shots/abs.png').convert('L').getdata() if p<90)<6: do('c 233 716'); do('s .3')
     elif op=='layer':                                # twice, as the first click is sometimes lost
-        for _ in 0,1: do(f'c {850+20*(int(a[0])%8)} {380+20*(int(a[0])//8)}')
+        for _ in 0,1: do('s .4'); do(f'c {850+20*(int(a[0])%8)} {380+20*(int(a[0])//8)}')
     elif op=='dimset':                               # text style 0-2, accuracy 0-5, arrow 0-3, leader arrow 0-2
         t,n,ar,le=map(int,a)
         for c in('c 229 37','c 260 58','s .6','c 693 259','s .3',f'c 480 {278+13*t}','s .3','c 677 313','s .3',f'c 649 {332+13*n}','s .3',f'c {(357,446,528,609)[ar]} 432',f'c {(401,490,580)[le]} 494','c 458 568','s .5'): do(c)

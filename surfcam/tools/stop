@@ -1,3 +1,4 @@
 #!/bin/bash
-# stop - end every process that uses this folder's Wine prefix on :351 (nothing else)
-cd $HOME/tmp/surfcam-learn; export PATH=$HOME/tmp/surfcam-learn/tools:$PATH; p=$(tools/mine 2>/dev/null); [ "$p" ] && kill -CONT $p; [ "$p" ] && kill $p; sleep 2; p=$(tools/mine 2>/dev/null); [ "$p" ] && kill -9 $p; true
+# stop - ends only what tools/start started (by saved id)
+cd ~/work/surfcam
+for f in run.pid wm.pid xvfb.pid; do [ -f $f ] || continue; p=$(cat $f); kill -CONT $p 2>/dev/null; kill $p 2>/dev/null; : > $f; rm $f; done

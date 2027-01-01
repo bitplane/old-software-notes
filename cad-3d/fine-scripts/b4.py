@@ -1,0 +1,6 @@
+op('BOX','SCALE60',lambda:sc(2,60))
+op('BOX','SCALE130',lambda:sc(2,130))
+op('BOX','DRAGH',lambda:dr(2,'Horizontal',469,123,529,93))
+op('BOX','DRAGV',lambda:dr(2,'Vertical',469,123,529,93))
+op('BOX','DRAGOMNI',lambda:dr(2,'Omni',469,123,529,93))
+win(2); menu('Objects','Delete'); shot('delbox'); key('Return'); time.sleep(1); idle()

@@ -38,7 +38,7 @@ So a file starts with `nn nn FF FF 01 00 05 00 "CAxes"`. That's how to recognise
 
 **All versions are 1, except `CGraphObj`, which is 2.** Version 1 of `CGraphObj` is the old kind of graph, see below.
 
-**A string** has its length in 1 byte. 255 there means that the length follows in 2 bytes. Texts are in the Windows code page of the machine. The maker's are in 1253, Greek *(seen)*.
+**A string** has its length in 1 byte. 255 there means that the length follows in 2 bytes. Texts are in the Windows code page of the machine, and the file doesn't say which. The maker's are in 1253, Greek *(seen)*; ours are in 1252 (**checked**, `text-accents`: é is `E9`, æ `E6`). The long form is **checked** (`text-long`, 314 bytes: `FF 3A 01`). A text box that nothing was typed into holds `<Enter text here.>` (`text-empty`); typed and erased, it holds an empty string (`text-cleared`).
 
 ## Units, axes, angles
 
@@ -208,3 +208,22 @@ Plain EMF, 96 dots an inch. The description is "Isoptikon EMF 1.2.3", and after 
 - The six zeros and the final -1 of the cubics, and the first two numbers of the conic.
 - What the first double of the axes, 1.0, is for.
 - Whether hatched fills or other pens can be in a file. The program has no way to choose them.
+
+## Added with the fine test set (January 2027)
+
+The reader is `isoptikon.py` beside this page. It now reads text as Windows-1252; give `-cp1253` first for the maker's Greek files. All 85 drawings in `testdata/fine/`, the first set and the maker's 35 are read to the last byte.
+
+**Offsets inside a shape**, counted from the end of its tag (2 bytes, or 6 + name length for the first of a class): 0 box (4 f64), 32 active, 34 outline, 36 line style, 40 width, 44 the 2, 48 colour, 52 filled, 54 brush style, 58 fill colour, 62 hatch, 66 number of points, 70 points. A segment is 102 bytes after the tag. A text: 0 box, 32 active, 34 zero, 36 size, 40 alignment, 44 bold, italic, underlined, struck out, 48 colour, 52 font name, then the text.
+
+**Checked** with the fine set:
+
+- The points of a segment are in the order dragged; its box is left, top, right, bottom all the same (`seg`, `seg-reversed`).
+- A deleted shape isn't in the file (`seg-deleted`). "Bring to front" moves the object to the end (`order-drawn`, `order-front`).
+- An arc: centre, start, end, middle, radius, sweep. Plus is counter-clockwise (`arc-ccw`, `arc-cw`, `arc-across0`, `arc-half`).
+- The hyperbolic "Arc-H-Line" and "Arc-H-Segment" are ordinary `CArcObj` with the centre on y = 0. A "viewing angle" is an ordinary `CAngle`.
+- Points made by Set points or Divide have mark 2, width 1 and a red fill, whatever was chosen (`point`, `divide-segment`). The mark's radius is 0.08 at 50 dots a unit.
+- `CAxes`: units 10 and 10000, size 900 by 600, labels 1 and 5, colour, origin (`sheet-*`, `axes-red`).
+- All stored points of five isoptics see their two segments under equal or supplementary angles, within 0.00003 radians.
+- A circle of radius 0 can be saved (`circle-zero`).
+
+The EMF description's leftover characters are often pieces of the names of files that were open before.

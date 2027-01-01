@@ -1,0 +1,6 @@
+load('BOX.3D'); light('A',strength=0); sv('LIGHTA0')
+load('BOX.3D'); switch('A'); sv('LIGHTOFF')
+new(); block('SAME',-16,-4,-8,4); menu('Generate','Extrude'); alt('r',1); pts((80,40),(160,40),(160,-40),(80,-40)); alt('d',2)
+click(188+32*7,185); click(272,217)
+for i in range(8): key('BackSpace')
+typ('SAME'); key('Return'); time.sleep(2); shot('dup')

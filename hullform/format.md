@@ -1,4 +1,41 @@
-# Hullform hulls (.HUD): what our own hulls say
+# Hullform hulls (.HUD)
+
+## Version 3.28A: the layout
+
+ASCII, lines end in CR LF, no end-of-file mark, fixed columns (Fortran style). Offsets are from the start of a line, counted from 0.
+
+**First line**, 44 characters:
+
+| Columns | Format | What |
+|---|---|---|
+| 0-11 | F12.1 | weight (displacement) |
+| 12-21 | F10.3 | centre of mass, along |
+| 22-31 | F10.3 | centre of mass, height, **downward** |
+| 32-35 | I4 | units: 1 m and kg, 2 m and tonnes, 3 ft and lb, 4 ft and tons |
+| 36-39 | I4 | number of hull lines, 2 to 6 |
+| 40-43 | I4 | the line to which the stem fits |
+
+**Then one record for each section**, 0 to 60, up to the end of the file. The first is the stem. A record is the position (F9.4, columns 0-8), then 35 columns for each line: distance out (F9.4), height, downward (F9.4), side control (F9.4), vertical control (F8.4). Two lines go on one text line, so the first text line has the blocks at columns 9-43 and 44-78. Further text lines start with 9 spaces and have the same columns. BASE, 4 sections of 3 lines: 46 + 4 x (81 + 46) = 554 bytes.
+
+- Nothing follows the last section. (The two end-curve records, the line-end list and the tanks below are version 6 and 7.)
+- The fields can touch: a value such as -100.0000 fills its 9 columns. Read by column, not by spaces.
+- A value too large for its field is written as `*********` (OVERFLOW.HUD). Version 3.28A drops that section on opening.
+- A hull with no sections is the first line alone.
+- Negative distances out are allowed, and the spline can make very large ones (RESWILD.HUD).
+- Heel, pitch, the waterline, and the smoother's bow and stern curvature factors are not stored.
+
+## The program's exports as a check
+
+- `.OFF`: heights upward, positions from the first section (so BASE's sections read .000, .001, 2.001, 4.001). The first point marked k in a section is hull line k. 48 of our files, 1315 points: all agree with the reader, except that OVERFLOW has 59 sections there.
+- `.WL`: ` WATERLINE OFFSET h:`, then position and half width twice, at even steps along the hull. Heights of the waterlines count down from the height typed. Between sections it uses a spline along the hull, not straight steps: for BASE.WL, whose stem is at -0.001, it gives 142 m and -70 m where the box is 0.5 m wide.
+
+## Correction to the notes below
+
+"The waterline is 0, by definition, when a hull is opened" is not so in 3.28A. On opening, the current waterline is set halfway between the top edge and the keel of a section near the middle: 0.05 m for BASE (0.3 and -0.2), 0.125 m for FAIR (0.4 and -0.15). The waterline prompt for `.WL` showed FAIR's as -.125.
+
+---
+
+# Earlier notes (version 3 and the version 6 demo)
 
 Checked with Hullform 3.28A, which wrote our hulls, and with the demo of version 6, which can't save but opens files. For version 6, our own files were given marked numbers, and the program's windows showed where each one went. Compared with the page `h/hullform-hull.md`.
 

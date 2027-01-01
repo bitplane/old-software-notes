@@ -1,0 +1,15 @@
+#!/usr/bin/env python3
+"""tools/pz [-r]: freeze (or let go) the processes under run.pid, my own SURFCAM only"""
+import os,sys,signal
+W=os.path.expanduser('~/work/surfcam')
+root=int(open(W+'/run.pid').read()); kids={}
+for p in filter(str.isdigit,os.listdir('/proc')):
+    try: pp=int(open(f'/proc/{p}/stat').read().rsplit(')',1)[1].split()[1])
+    except OSError: continue
+    kids.setdefault(pp,[]).append(int(p))
+q=[root]; n=0
+while q:
+    p=q.pop(); q+=kids.get(p,[]); n+=1
+    try: os.kill(p,signal.SIGCONT if '-r' in sys.argv else signal.SIGSTOP)
+    except OSError: pass
+print('resumed' if '-r' in sys.argv else 'paused',n)

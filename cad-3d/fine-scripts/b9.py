@@ -1,0 +1,5 @@
+click(315,240,1); click(367,281,1); alt('a'); idle()
+new(); menu('Generate','Extrude'); alt('r',1); pts((-40,40),(40,40),(40,-40),(-40,-40)); alt('d',2)
+click(188+32*7,185); click(272,217)
+for i in range(8): key('BackSpace')
+key('Return'); time.sleep(2); shot('noname')

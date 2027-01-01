@@ -1,0 +1,5 @@
+click(315,240,1); click(367,281,1); alt('a'); idle()
+load('BOX.3D'); light('Ambient',strength=7); menu('Modes','Hidden'); view(h=3,v=1,zoom=5); sv('VIEWSET'); menu('Modes','Wire')
+new(); menu('Generate','Spin'); alt('r',1); tap('Shift_L+Right',15); time.sleep(1.5); shot('spinmax')
+pts((40,0),(80,40),(80,-40)); alt('d',2); name('SPINMAX',shade=7,col=1); sv('SPINMAX')
+new(); menu('Generate','Extrude'); alt('r',1); tap('Shift_L+Right',15); time.sleep(1.5); shot('extmax'); alt('a'); idle()
