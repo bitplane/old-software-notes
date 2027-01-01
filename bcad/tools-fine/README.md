@@ -1,0 +1,3 @@
+# How the fine set was made
+
+Work folder `~/work/bcad` with `C:\BCAD` (the program, without `BCAD.SES`) and `C:\D` for the drawings; these files in `my/`, `dc.conf` and `arrow.json` (from `notes/tools`) in `tools/`. `WORKSHOP` is the workshop folder. In the box: `bash my/start.sh`, then `bash my/run.sh my/drawings.txt`, then `python3 -B my/reopen.py NAME...`. `drawings.txt` has one drawing per line, the name and the words for `bc.py`; new in `bc.py` is `a:NNN`, Alt and a number on the keypad. LINEFAR was saved under the name `far2` and renamed; the printouts were made by hand (printer icon of the main menu at 66,127; `T:o,1` fit the page, `T:o,2` full size).

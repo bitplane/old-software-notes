@@ -36,7 +36,8 @@ def expand(b):
         if i==len(t) and i!=80: raise Bad(f'line {k+1} of the compressed file is {i} long without a ~')
     if out[0]*500!=len(out)-1: raise Bad(f'{len(out)-1} words where {out[0]} blocks were promised')
     return tuple(out[1:])
-def chars(ws): return b''.join(struct.pack('<i',w) for w in ws).decode('latin-1').rstrip(' ').replace('\xf9','Ø')     # F9 is the diameter sign, B0 the degree sign
+def chars(ws):      # DOS code page 437, except two codes that the program uses for its own signs: B0 is the degree sign and F9 the diameter sign
+    return ''.join({0xb0:'°',0xf9:'Ø'}.get(c) or bytes([c]).decode('cp437') for c in b''.join(struct.pack('<i',w) for w in ws).rstrip(b' '))
 class Item:
     def __init__(s,**k): s.__dict__.update(k)
     def __repr__(s): return ('- ' if s.dead else '  ')+f'{s.kind:7}'+' '.join(f'{k}={v}' for k,v in s.__dict__.items() if k not in('kind','dead','words','at'))
@@ -96,7 +97,7 @@ class Drawing:
                     last=k; k=b[2]
                 want=w[18] if v==0 else r[14+tile]
                 if want!=last: say(f'view {v}, tile {tile+1}: last block is {last}, the table says {want}')
-            s.views[v]=Item(kind='view',dead=False,num=num,den=den,tiles=nx*ny,items=out)
+            s.views[v]=Item(kind='view',dead=False,num=num,den=den,tiles=nx*ny,origin=p(*r[47:49]) if v else (0,0),items=out)
         if B(1,13)!=max(used)+1: say(f'next free block is {B(1,13)}, highest used {max(used)}')
         for k in range(2,s.nblocks-4):
             if k not in used: say(f'block {k} belongs to no view')
@@ -166,7 +167,7 @@ def png(d,out,show_all=False,width=1200):
     im.save(out)
 def main(a):
     f=[x for x in a if x[:2]!='--']; d=Drawing(words(f[0])); al='--all' in a
-    print(f"{f[0].split('/')[-1]}: level {d.level/100:.2f}, paper {d.paper[0]:g} x {d.paper[1]:g} mm, units {d.units}, {'closed' if d.closed else 'left open'}; "+', '.join(f"view {'C' if v==40 else v} (scale {x.num}/{x.den}): {sum(not i.dead for i in x.items)} objects, {sum(i.dead for i in x.items)} erased" for v,x in d.views.items()))
+    print(f"{f[0].split('/')[-1]}: level {d.level/100:.2f}, paper {d.paper[0]:g} x {d.paper[1]:g} mm, units {d.units}, {'closed' if d.closed else 'left open'}; "+', '.join(f"view {'C' if v==40 else v} (scale {x.num}/{x.den}{', origin %g,%g'%x.origin if any(x.origin) else ''}): {sum(not i.dead for i in x.items)} objects, {sum(i.dead for i in x.items)} erased" for v,x in d.views.items()))
     for n in d.notes: print('  ??',n)
     if '--list' in a:
         for v,x in d.views.items():

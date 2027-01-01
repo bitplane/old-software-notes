@@ -106,3 +106,17 @@ HP-GL as plain text, in steps of 0.001 inch, wide enough to fill the driver's pa
 - An unfinished surface at the end, which is drawn as lines.
 - Bright and dark, light and hidden-line pictures aren't stored. They're a command.
 - The last row of the page comes after a form feed (`0C 0A`) and not a new line. Seen in three files from two drivers. A reader that waits for `0D 0A` drops it.
+
+## From the one-of-each set (`testdata/fine/`, January 2027)
+
+The same reader reads all 59. Nothing above turned out wrong, except where noted in the last row.
+
+- **The window records are written when the drawing is left** (File, Create, Load or Quit), not when the view changes: after `Projection` the file still had the old view until then. Surfaces are written at once.
+- Perspective: i16 at 108 is 2, the f32s at 110 are the vanishing point and viewing distance (0,0,40), and at 182 are 5 and 35 (clipping distance, distance less clipping), in BOXPERSP.
+- **Revolve leaves the outline at each step with its own kind**: an open outline as 31 (BALL, 13), a closed one as 30 (TORUS, 25 rings among 601 closed surfaces).
+- Units codes at 844, with the marks at 826: 14 `"` .001, 16 `'` with the fraction at 832 reading 1 (feet without decimals; a bare typed number was still stored as inches), 30 `cm` .0001, 35 `m` .0001.
+- In `m` units a bare typed number is centimetres (MUNITS: 6 is stored as 2.3622), as a bare number is inches in feet and inches.
+- Arcs are left unended, in the 32. The sweep is counter-clockwise from Start over End - Start degrees, or over Start - End if End is less (ARCWRAP, ARCREV, ARCCROSS).
+- The centre field of an open line ended with `surf Last` is where the cursor was: the last typed point in LINE, but 0,-6,12 for a last point 0.0625,-6,12.345 (NUMBERS), so on the grid. Section 3 above says "the first point" for a centre set with Escape: that was seen on a closed surface, not on these.
+- Colour changed afterwards (`Grup`, `cHangecolr`) changes the u16 line colour at offset 20 of the surface (RECTCOL). The fill colour stays.
+- A part placed `Between` two points has its own X and Y scale; `Box` with its corners the other way round mirrors it. Nothing of this is stored, only points.

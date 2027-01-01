@@ -1,0 +1,6 @@
+#!/bin/bash
+# run SCRIPT.py [args] - inside the box: wake DOSBox-X, run, freeze it again
+cd ~/work/cc-surveyor; T=$HOME/tmp/tools
+$T/pause -r oc-data-cc-surveyor >/dev/null 2>&1
+PYTHONPATH=$PWD/py DISPLAY=:542 python3 -B "$@"; rc=$?
+$T/pause oc-data-cc-surveyor >/dev/null 2>&1; exit $rc

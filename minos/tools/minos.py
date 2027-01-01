@@ -183,8 +183,8 @@ class File:
                 assert len(d) == 30 and el.view in VIEWS and not d[29]
             elif what == 2:
                 assert len(d) == 10
-                el.font, el.zero, el.across, el.up = d[4], d[5:8], d[8], d[9]
-                assert not any(el.zero) and el.font
+                el.font, el.flat, el.up, el.across = d[4], d[6], d[8], d[9]
+                assert el.font and not d[5] and not d[7] and el.flat in (0, 1) and el.up in (1, 2, 3) and el.across in (1, 2, 3)
             else:
                 el.angle, el.step, el.pattern = struct.unpack_from('<2dH', d, 4)
                 assert len(d) == 22
@@ -548,6 +548,9 @@ def say(el):
     elif k == 0x16:
         out += ' "%s" at %s, height %g, step %g, font %d' % (
             el.word, pts([el.place]), math.hypot(*el.height), math.hypot(*el.along), el.parts[0].font)
+        st = el.parts[0]
+        out += ', point at %s %s%s' % ({1: 'bottom', 2: 'middle', 3: 'top'}[st.up], {1: 'left', 2: 'centre', 3: 'right'}[st.across],
+                                       ', 2D element' if st.flat else '')
     elif k == 0x11:
         out += ' ' + seen(el)
     elif k == 0x12:
