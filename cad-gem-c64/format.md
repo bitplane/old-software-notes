@@ -28,3 +28,7 @@ A positive Z is farther away (VIEW draws the point nearer the middle). What Y wr
 (expected: F = 1).
 
 Reader: `tools/cadgem_read.py`. Test files: `../testdata/`.
+
+## Found while writing files
+
+- CAD GEM opened a file with 445 points. How many it can hold isn't known.

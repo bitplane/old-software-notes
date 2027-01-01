@@ -15,3 +15,9 @@ Deleted (Select Element, group, View/Purge) and undone elements are not in the f
 Header [0]: 11, 13 (160' x 118'; metric 48 m x 35 m), 39 (1547' x 1136', the largest).
 Open: kind 4 (sample PLAN2 only); kind 12 was noted earlier but is in none of the four 3.1 samples. Past the string bytes 9..80 are zero, except N or NN after the text in some wall records.
 Home Plan Pro: same idea (header record + fixed records) but 323 bytes, i32, other kind numbers; readpln.py of home-plan-pro refuses these files by length.
+
+## Found while writing files
+
+- A plan holds at most 999 elements.
+- The program draws nothing for elements of kinds 4 and 12.
+- The metric byte is the program's setting at the time of saving: a metric plan saved again by a program that's in feet only differs in that byte.
