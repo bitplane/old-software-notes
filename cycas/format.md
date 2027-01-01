@@ -148,6 +148,8 @@ The units are only for typing. The numbers in the file stay metres and radians.
 
 The public version has one layer, but it reads the samples with 3 and 9 layers, shows the others as background, and keeps them when it saves. Seen.
 
+Only layer 0 is the active one. Another shows only if the number at 84 is 1, and then only once A (show all) is pressed or the view includes it. A drawing that has its things on other layers with 0 there opens blank. Layers without anything on them are dropped when it saves. Seen in files that we made.
+
 **The settings file** `prefs/default.prefs` has the same settings chunks, and two more. `PLOP` is six paths of 256 bytes, and `PASR` is 2 d, the shape of a screen pixel. Both are only seen.
 
 ## Elements
@@ -356,6 +358,19 @@ The file has only a name of up to 39 letters. What it looks like is in a small t
 - The lines of the signs of doors and windows, the letters, the figures of areas and volumes, and the lines of hatchings.
 - Symbols. A placed symbol is copied into the drawing with a group number (120).
 - The place and the zoom that were in view.
+
+## The figures of dimensions
+
+Seen on the screen for 14 lengths in each style, and the same in the EPS.
+
+- Metres, centimetres, millimetres, inches and feet are all rounded to four decimals, and the zeros at the end go, but one decimal always stays: 2.0, 1.6125, 161.2451, 36.0.
+- The architects' style has centimetres below one metre and metres with two decimals above it, and then the tenths of a millimetre, raised and small, without the zeros at their end: 1.61 with 25 raised is 1.61245 m.
+- A typed figure has a star in front.
+
+## Files that other programs make
+
+- The program opens drawings with elements in any order, and with its own starting settings. When it saves, every value stays. Only the bytes after the end of a name differ, as it leaves whatever was in memory there.
+- On the screen, the dashes of circles, ellipses and curves start again with every short piece, so most of them look solid. The EPS has the right type of line.
 
 ## Not worked out
 
