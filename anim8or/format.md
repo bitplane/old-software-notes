@@ -45,3 +45,11 @@ A bone with no `dof` cannot turn. Children nest.
 - Bone: `locked{}`, `dof{"X" min default max}` for each free axis, `cylinder{}` owned by a bone [figure-bone-*].
 - Light: `infinite{}`, or `local{}` `inradius{}` `outradius{}`, or `spotlight{}` with also `inangle{30}` `outangle{40}`; `percentshadow{70}`. Scene fog: `fog{color{} fogstart{} fogend{} percent{}}`; `groundgrid{0}` when off [scene-*].
 - A new scene or figure that has not been touched is not written at all.
+
+## Found while writing files
+
+- The corners of a face go clockwise, seen from outside.
+- A closed spline needs at least three knots.
+- A capital letter is 0.092 times the text's size.
+- `geodesic` starts from an octahedron and cuts up its faces.
+- `Anim8or.exe C:\a8\x.an8` opens a file.

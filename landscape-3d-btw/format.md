@@ -34,3 +34,8 @@ Keys are `\tKEY:\tvalue`; points are `<x, y>`, lists `[n: <x, y>, ...]`. Numbers
 - POLYGON of a shape lists corners and side midpoints alternately (8 for a rectangle); splitting a side adds two. BOUNDSPOLYGON is the drawn outline.
 - A deleted item leaves nothing. Paste puts the copy 2 ft right and 2 ft down, after the original.
 - Saving a reopened file again changes MINWIDTH.. -1 to -0.999756 and the last digits of NORTHVECTOR, nothing else (hous-rs).
+
+## Found while writing files
+
+- Notes on a plan are always bold.
+- After opening a very small or very large plot, View > Zoom to Fit Page brings it into the window.
