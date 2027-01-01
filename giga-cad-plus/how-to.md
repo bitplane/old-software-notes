@@ -46,3 +46,7 @@ Work subfolder `ex4/` with `lib.sh` (copy: `tools/snap-lib.sh`), `vsf2d64.py`, `
   `g.py` now has `won` and `woff`, which read the warp light in the status bar; use them instead of `warp`.
 - `menu X` = `go:X,118 j:up:0.5 f`. Editor bar x: Flächen 110, 3D-Editor 225, Korrektur 354, Form 462, Makro 545, Disk 621, Exit 680.
 - C64 ↑ is `asciicircum` once it has its own keycode: `xmodmap -e 'keycode 195 = asciicircum asciicircum'`.
+
+## The book
+
+Stefan Vilsmeier's "3D-Konstruktion mit GIGA-CAD Plus auf dem C64/C128" (Markt & Technik, 1986) is the program's manual. Scan and text: https://archive.org/details/giga-cad-plus-auf-dem-c-64-c-128
