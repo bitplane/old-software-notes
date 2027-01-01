@@ -14,5 +14,5 @@ for example `w:2` to wait and `s:screen` to take a screenshot.
 `input.sh` also supports `c:x,y`, `d:x,y` and `m:x,y` for clicks,
 double-clicks and moves. Set `JIL_SHOTS` to choose a screenshot directory.
 
-`jil2d.py DRAWING.DWG` reports the bytes in the documented subset and
-`--svg OUTPUT.svg` produces a preview. It also reads the test FIG files.
+`jil2d.py FILE` prints what a DWG, FIG, FNT or LIB holds and
+`--svg OUTPUT.svg` draws a rough preview of a drawing.

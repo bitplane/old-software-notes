@@ -77,3 +77,21 @@ it: saving again gave the same text apart from the name line. Colours are 3 hex 
   ffmpeg reads them.
 - `anim NAME`, then `save anim` per frame, `anim off`: IFF ANIM (`FORM ANIM` of ILBM frames).
 - With Icons on, every saved file gets a Workbench `.info` beside it (not part of the drawing).
+
+## More from the fine test drawings (`../testdata/fine/`, 1 January 2027)
+
+All are text; there are no fixed offsets. `tools/readfacet.py` reads facet, setup and script files.
+
+- Numbers: rounded to 3 decimals (typed 0.0005 was saved `0`, 0.0015 `0.002`); large ones lose precision
+  (1234567 saved `1234567.046`, fast floating point). `-0` can turn into `0` when a saved file is loaded and saved again.
+- `axis` turns with the object: `rotate x 90` on an upright axis saved `theta 90.000   phi 270.000`; `rotate z` leaves it.
+- `mirror` writes the copy with its corners in the opposite order; `stretch x -1` keeps the order (front flips).
+- `repro` makes a separate object (the work object); only it is saved unless `merge all` comes first.
+- `merge a b` writes b's centre.
+- A deleted facet is gone from the file. Moving a point in the Object Editor changes it in every facet that shares it.
+- A drawn outline of more than 6 corners is saved as several facets (8 corners: one of 6, one of 4).
+- Script written by `record to`: `script   NAME`, empty line, the commands as typed (a `;` line stays one line; a
+  menu or button pick is written as a command, e.g. `erase (3)`). Recording to an existing file appends: empty line,
+  `^  The following is new entry to script "NAME"`, then the commands.
+- Setup table: name/value pairs; `page width` also changes `Dimensions` and `DistOPP`. The saved `BackGround` is
+  read back but did not recolour the screen on load.

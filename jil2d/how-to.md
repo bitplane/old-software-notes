@@ -32,3 +32,17 @@ fit;redraw;
 
 Wait for the program to return to READY before entering another
 command. The DWG and FIG both reopened with the clipped strokes.
+
+## Running without the mouse (test drawings)
+
+`tools/batch/` drives the box's own Hatari 2.6.1 unattended: `--auto
+'C:\JIL2D.PRG'` starts the program, one click closes the information box, and
+`.read-macro M.JIL` runs one short command file per drawing. A second start
+opens copies and takes `write-mon` screen pictures, which `mon.py` turns into
+PNG. Copy the scripts to `~/work/jil2d/scripts`, set SHOP to the workshop root, write a spec like
+`b7.py` (name, commands, view box) and run `batch.sh SPEC` in `tools/box`
+(display 471, set in `lib.sh`). A 15-drawing batch takes about a minute.
+
+- `add` takes three points at most.
+- `set NAME = value` for numbers; without `=` an expression reads 0.
+- A nested `.read-macro` returns to the file that called it.

@@ -1,0 +1,11 @@
+from h import *
+P=(240,180)
+new(); marker(60,60,"A"); marker(120,60,"B"); save("markers-two")
+new(); add((120,60,20)); marker(60,60,"A"); save("point-then-marker")
+new(); marker(60,60,"A"); add((120,60,20)); save("marker-then-point")
+load("marker-name"); movept((60,60),(120,120)); save("marker-moved"); shot("mm")
+load("markers-two"); erase(60,60); save("marker-erased"); shot("me")
+new(); drill(*P); save("drill-nosample")
+new(); drill(*P, samples=[dict(depth=150, desc="Sand")]); save("drill-base")
+new(); drill(*P, samples=[dict(depth=250, desc="Sand")]); save("drill-depth")
+new(); drill(*P, samples=[dict(depth=150, desc="Clay")]); save("drill-description"); shot("dd")

@@ -98,6 +98,22 @@ in `../testdata/`. Plain ASCII, CRLF after every line including the last.
   `pants-front.ptn`; dashed in the preview), darts, grain line, notches and facings are all
   ordinary polylines.
 
+Confirmed with the 73 drawings in `../testdata/fine/` (reader: no file refused, all 28
+typed-coordinate files match):
+
+- Numbers are 32-bit floats printed with `%f`: far from the origin the last places are
+  rounding (548.444444 is written `548.444458`, 596.555556 as `596.555542`). Seen from
+  -1116.777832 to 607.666667 inches, and a line 0.010753 long (one screen dot at 100 %).
+- Polylines are in the order drawn and nodes keep the direction drawn (`line-reversed`).
+  Rotate writes the new coordinates only: no angle or centre is kept.
+- Show Grid, zoom, pan and the unit setting are not stored (`line-grid-on`,
+  `blouse-semi-front-metric` are byte-identical to their bases).
+- Pattern pieces are reproducible: the same measurements and choices gave the same bytes in
+  another session on another day. Adding a node and deleting it again leaves no trace.
+- Undo of a move or of a deletion leaves two empty polylines behind the restored drawing.
+- The seam allowance (`pp4.cfg`) changes only the outline polylines; it is not written.
+- "Front" in line 2 is not the piece: T-shirt and Turtle Neck fronts say `Back` (y down).
+
 ### Line 2 and the direction of y
 
 | Line 2 | y in the file | Seen in |

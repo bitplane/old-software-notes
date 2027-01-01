@@ -1,0 +1,11 @@
+from h import *
+P=(240,180); S=dict(depth=150, desc="Sand")
+def d(name, **kw): new(); drill(*P, name="S-00", **kw); save(name)
+d("drill-cota", samples=[S], cota=12)
+d("drill-two-samples", samples=[S, dict(depth=300, desc="Clay")])
+d("drill-three-samples", samples=[S, dict(depth=300, desc="Clay"), dict(depth=450, desc="Rock")])
+new(); drill(*P, samples=[S], name="S-00"); drill(120,90, samples=[dict(depth=200, desc="Peat")], name="S-01"); save("drills-two")
+d("drill-type", samples=[dict(depth=150, desc="Sand", tipo=1)])
+d("drill-weathering", samples=[dict(depth=150, desc="Sand", w=3, f=2)])
+d("drill-base", samples=[S])
+new(); amiga("g"); nap(1.5); shot("grp")

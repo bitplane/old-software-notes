@@ -1,56 +1,21 @@
 #!/usr/bin/env python3
-"""Read JIL2D 1b DWG/FIG files in the documented standalone subset."""
+"""Read JIL2D 1b drawings (.DWG), figures (.FIG) and figure libraries (.LIB).
+
+Prints what is stored as JSON, or writes a rough preview with --svg.
+Layout: notes/format.md.
+"""
 import argparse
-from dataclasses import asdict, dataclass
 from html import escape
 import json
 import math
 from pathlib import Path
-import re
 import struct
+
+DIMENSION, TEXT, HATCH = 32001, 32002, 32003
 
 
 class FormatError(ValueError):
     pass
-
-
-@dataclass
-class Point:
-    flags: int
-    x: float
-    y: float
-
-    @property
-    def position(self):
-        return self.x, self.y
-
-
-@dataclass
-class Line:
-    kind: str
-    layer: int | None
-    style: int
-    construction: bool
-    points: list[Point]
-    end_word: int
-    format_text: str | None = None
-
-
-@dataclass
-class TextLine(Line):
-    text: str = ""
-    justification: tuple[float, float] = (0, 0)
-    angle: float = 0
-    height: float = 0
-    first_flag: int = 0
-    corners: tuple[float, ...] = ()
-    unknown_bytes: str = ""
-
-
-@dataclass
-class Drawing:
-    lines: list[Line]
-    footer: int
 
 
 class Reader:
@@ -66,251 +31,180 @@ class Reader:
         self.offset += size
         return value
 
-    def dimension_format(self):
-        start = self.offset
-        end = self.data.find(b"\0", start)
+    def word(self):
+        return self.unpack(">H")[0]
+
+    def double(self):
+        value = self.unpack(">d")[0]
+        if not math.isfinite(value):
+            raise FormatError(f"non-finite number at byte {self.offset - 8}")
+        return value
+
+    def string(self):
+        end = self.data.find(b"\0", self.offset)
         if end < 0:
-            raise FormatError(f"unterminated dimension format at byte {start}")
-        raw = self.data[start:end]
-        if not re.fullmatch(rb"#\.[#]{1,6}", raw):
-            raise FormatError(f"unsupported dimension format at byte {start}: {raw!r}")
+            raise FormatError(f"unterminated string at byte {self.offset}")
+        raw = self.data[self.offset:end]
         self.offset = end + 1
-        return raw.decode("ascii")
+        return raw.decode("latin1")  # Atari character set; bytes kept one to one
 
     def point(self):
-        offset = self.offset
-        point = Point(*self.unpack(">Hdd"))
-        if not math.isfinite(point.x) or not math.isfinite(point.y):
-            raise FormatError(f"non-finite position at byte {offset}")
-        return point
+        """x, y, then the flag word that belongs to this point."""
+        x, y = self.double(), self.double()
+        return [x, y, self.word()]
 
-    def text_line(self, offset, point_count):
-        marker, = self.unpack(">H")
-        if point_count != 1 or marker != 0x2200:
-            raise FormatError(f"unsupported text at byte {offset}")
-        start = self.offset
-        end = self.data.find(b"\0", start)
-        if end < 0 or not re.fullmatch(rb"[ -~]+", self.data[start:end]):
-            raise FormatError(f"unsupported text string at byte {start}")
-        text = self.data[start:end].decode("ascii")
-        self.offset = end + 1
-        jx, jy, unknown, angle, height, flag, *corners = self.unpack(">dd32sddHdddd")
-        if height <= 0 or not all(map(math.isfinite, (jx, jy, angle, height, *corners))):
-            raise FormatError(f"invalid text geometry at byte {offset}")
-        anchor = self.point()
-        end_word, = self.unpack(">H")
-        if end_word != 0:
-            raise FormatError(f"unknown text-end word at byte {self.offset - 2}")
-        return TextLine(
-            "text", None, 1, False, [anchor], end_word,
-            text=text, justification=(jx, jy), angle=angle, height=height,
-            first_flag=flag, corners=tuple(corners), unknown_bytes=unknown.hex(),
-        )
-
-    def line(self):
-        offset = self.offset
-        point_count, layer = self.unpack(">HH")
-        if not point_count:
-            raise FormatError(f"zero point count at byte {offset}")
-        if layer == 32002:
-            return self.text_line(offset, point_count)
-        if layer == 32001:
-            marker, = self.unpack(">H")
-            if marker != 0x2100 or point_count != 3:
-                raise FormatError(f"unsupported dimension at byte {offset}")
-            number_format = self.dimension_format()
-            points = [self.point() for _ in range(point_count)]
-            if points[0].flags not in {0, 1, 2} or any(
-                point.flags not in {0, 8} for point in points[1:]
-            ):
-                raise FormatError(f"unsupported dimension flags at byte {offset}")
-            kind = "dimension"
-            style = 1
-            construction = False
-            layer = None
+    def record(self):
+        count, layer, attribute = self.unpack(">HHH")
+        item = {
+            "layer": layer,
+            "style": attribute >> 13,
+            "construction": bool(attribute & 0x0800),
+            "selected": bool(attribute & 0x1000),
+            "attribute": attribute,
+        }
+        if layer == TEXT:
+            if count != 1 or not attribute & 0x0200:
+                raise FormatError(f"unknown text record before byte {self.offset}")
+            item.update(type="text", layer=None, text=self.string())
+            item["justification"] = [self.double(), self.double()]
+            item["buffer_left_overs"] = self.unpack("32s")[0].hex()
+            item["angle"] = self.double()          # radians
+            item["height"] = self.double()
+            item["raw_word_1"] = self.word()
+            item["box"] = [self.double() for _ in range(4)]
+            item["raw_word_2"] = self.word()
+            item["points"] = [self.point()]
+            return item
+        if layer == DIMENSION:
+            if not attribute & 0x0100:
+                raise FormatError(f"unknown dimension record before byte {self.offset}")
+            item.update(type="dimension", layer=None, format=self.string())
+            item["kind"] = self.word()             # 0 sloping 1 horiz 2 vert 3..6 radius/diameter 7 angle
+        elif layer >= 32000 and layer != HATCH:
+            raise FormatError(f"unknown object type {layer} before byte {self.offset}")
         else:
-            if layer >= 32000 and layer != 32003:
-                raise FormatError(f"unsupported layer or object type {layer} at byte {offset}")
-            points = [self.point() for _ in range(point_count)]
-            style = points[0].flags >> 13
-            construction = bool(points[0].flags & 0x0800)
-            first_flags = points[0].flags & 0x1FFF
-            if not style or first_flags not in {0, 0x0800}:
-                raise FormatError(f"unsupported first point flags at byte {offset + 4}")
-            flags = [point.flags for point in points[1:]]
-            number_format = None
-            if layer == 32003:
-                if point_count < 2 or any(flag not in {0, 8} for flag in flags):
-                    raise FormatError(f"unsupported hatch flags at byte {offset}")
-                kind = "hatch"
-                layer = None
-            elif all(flag in {0, 8} for flag in flags):
-                kind = "point" if point_count == 1 else "polyline"
-            elif flags == [0x0002, 0x001B]:
-                kind = "arc"
-            elif flags == [0x0013, 0x000A]:
-                kind = "reverse_arc"
-            elif flags == [0, 0x0002, 0x001B, 0x0002]:
-                kind = "circle"
-            else:
-                raise FormatError(f"unsupported point sequence at byte {offset}: {flags!r}")
+            item["type"] = "hatch" if layer == HATCH else "line"
+            if layer == HATCH:
+                item["layer"] = None
+        item["points"] = [self.point() for _ in range(count)]
+        return item
 
-        end_word, = self.unpack(">H")
-        if end_word not in {0, 2, 8}:
-            raise FormatError(f"unknown line-end word {end_word:#x} at byte {self.offset - 2}")
-        return Line(kind, layer, style, construction, points, end_word, number_format)
+    def instance(self):
+        name = self.string()
+        x, y, angle, scale = (self.double() for _ in range(4))
+        attribute = self.word()
+        return {"type": "instance", "figure": name, "x": x, "y": y,
+                "angle": angle, "scale": scale, "attribute": attribute}
 
     def drawing(self):
-        marker, version, line_count = self.unpack(">HHH")
-        if (marker, version) != (0x014D, 0x000F):
-            raise FormatError("expected JIL2D header 01 4d 00 0f")
-        lines = [self.line() for _ in range(line_count)]
-        zero, footer = self.unpack(">HH")
-        if zero or footer not in {0, 1}:
-            raise FormatError(f"unknown footer at byte {self.offset - 4}")
-        if self.offset != len(self.data):
-            raise FormatError(f"extra bytes at byte {self.offset}")
-        return Drawing(lines, footer)
+        marker, version, count = self.unpack(">HHH")
+        if marker != 0x014D or version not in (0x0001, 0x000F):
+            raise FormatError("not a JIL2D drawing (want 01 4d 00 0f, or 00 01)")
+        objects = [self.record() for _ in range(count)]
+        objects += [self.instance() for _ in range(self.word())]
+        buffers = self.word()
+        return {"version": version, "objects": objects, "buffer_count": buffers,
+                "extra_bytes": len(self.data) - self.offset}
+
+    def library(self):
+        marker, version, count = self.unpack(">HHH")
+        if marker != 0x006F:
+            raise FormatError("not a JIL2D library (want 00 6f)")
+        figures = []
+        for _ in range(count):
+            name = self.string()
+            figures.append({"name": name,
+                            "objects": [self.record() for _ in range(self.word())]})
+        return {"version": version, "figures": figures,
+                "extra_bytes": len(self.data) - self.offset}
 
 
-def circle_points(center, radius, angle, sweep):
-    count = max(2, math.ceil(abs(sweep) / (math.pi / 72)))
-    return [
-        (
-            center[0] + radius * math.cos(angle + sweep * i / count),
-            center[1] + radius * math.sin(angle + sweep * i / count),
-        )
-        for i in range(count + 1)
-    ]
+def read(path):
+    data = Path(path).read_bytes()
+    reader = Reader(data)
+    return reader.library() if data[:2] == b"\0\x6f" else reader.drawing()
 
 
-def arc_points(start, center, end):
-    radius = math.dist(start, center)
-    if not radius or not math.isclose(radius, math.dist(end, center), rel_tol=1e-5):
-        raise FormatError("arc control points have unequal radii")
-    start_angle = math.atan2(start[1] - center[1], start[0] - center[0])
-    end_angle = math.atan2(end[1] - center[1], end[0] - center[0])
-    sweep = -((start_angle - end_angle) % math.tau)
-    return circle_points(center, radius, start_angle, sweep)
+def geometry(item):
+    """Straight segments and arcs drawn by a line or hatch record.
+
+    A point's flag word: bit 0x0008, a segment runs into this point from the
+    one before (the first point: from the last); bit 0x0002, the point belongs
+    to an arc; bit 0x0001, it is the arc's centre, the arc running from the
+    point before to the point after; bit 0x0010 on a centre, clockwise.
+    """
+    points = item["points"]
+    segments, arcs = [], []
+    for i, (x, y, flag) in enumerate(points):
+        before = points[i - 1]
+        if flag & 1:
+            if 0 < i < len(points) - 1:
+                end = points[i + 1]
+                arcs.append({"centre": [x, y], "start": before[:2], "end": end[:2],
+                             "clockwise": bool(flag & 0x10)})
+        elif flag & 8 and not before[2] & 1 and len(points) > 1:
+            segments.append([before[:2], [x, y]])
+    return segments, arcs
 
 
-def dimension_geometry(line):
-    a, b, placement = [point.position for point in line.points]
-    mode = line.points[0].flags
-    axis = {1: (1, 0), 2: (0, 1)}.get(mode, (b[0] - a[0], b[1] - a[1]))
-    magnitude = math.hypot(*axis)
-    if not magnitude:
-        raise FormatError("degenerate dimension")
-    ux, uy = (component / magnitude for component in axis)
-    vx, vy = -uy, ux
-
-    def projected(point):
-        offset = (placement[0] - point[0]) * vx + (placement[1] - point[1]) * vy
-        return point[0] + vx * offset, point[1] + vy * offset
-
-    begin, end = projected(a), projected(b)
-    width = math.dist(begin, end)
-    precision = len(line.format_text.partition(".")[2])
-    text = f"{width:.{precision}f}"
-    center = ((begin[0] + end[0]) / 2, (begin[1] + end[1]) / 2)
-    return [(a, begin), (begin, end), (end, b)], (center, text), width
+def arc_path(arc):
+    (cx, cy), (sx, sy), (ex, ey) = arc["centre"], arc["start"], arc["end"]
+    radius = math.hypot(sx - cx, sy - cy)
+    a, b = math.atan2(sy - cy, sx - cx), math.atan2(ey - cy, ex - cx)
+    sweep = (a - b if arc["clockwise"] else b - a) % math.tau or math.tau
+    if arc["clockwise"]:
+        sweep = -sweep
+    steps = max(2, int(abs(sweep) / (math.pi / 36)) + 1)
+    return [[cx + radius * math.cos(a + sweep * i / steps),
+             cy + radius * math.sin(a + sweep * i / steps)] for i in range(steps + 1)]
 
 
 def render(drawing):
-    paths = []
-    dots = []
-    dimensions = []
-    labels = []
-    for line in drawing.lines:
-        points = [point.position for point in line.points]
-        if line.kind == "text":
-            labels.append(line)
-            continue
-        if line.kind == "point":
-            dots.append(points[0])
-            continue
-        if line.kind == "dimension":
-            segments, label, width = dimension_geometry(line)
-            paths.extend((segment, line) for segment in segments)
-            dimensions.append((*label, width))
-            continue
-        if line.kind == "hatch":
-            paths.extend(
-                ((start.position, end.position), line)
-                for start, end in zip(line.points, line.points[1:])
-                if not end.flags & 8
-            )
-            continue
-        if line.kind == "circle":
-            center, edge = points[:2]
-            points = circle_points(center, math.dist(center, edge), 0, math.tau)
-        elif line.kind == "arc":
-            points = arc_points(*points)
-        elif line.kind == "reverse_arc":
-            # JIL2D opens this checked sequence with no visible segment.
-            continue
-        paths.append((points, line))
+    """Rough preview: lines, arcs, hatching, text, dimension points, instance marks."""
+    paths, labels = [], []
+    for item in drawing["objects"]:
+        if item["type"] in ("line", "hatch"):
+            segments, arcs = geometry(item)
+            paths += segments + [arc_path(a) for a in arcs]
+        elif item["type"] == "text":
+            x, y = item["points"][0][:2]
+            labels.append((x, y, item["angle"], item["height"], item["text"]))
+        elif item["type"] == "dimension":
+            paths.append([p[:2] for p in item["points"]])
+        else:
+            labels.append((item["x"], item["y"], item["angle"], 0.2, f"[{item['figure']}]"))
+    every = [p for path in paths for p in path] + [[x, y] for x, y, *_ in labels] or [[0, 0], [1, 1]]
+    xs, ys = zip(*every)
+    scale = 500 / (max(max(xs) - min(xs), max(ys) - min(ys)) or 1)
 
-    bounds = dots + [point for points, _ in paths for point in points]
-    for label in labels:
-        x1, y1, x2, y2 = label.corners
-        bounds.extend(((x1, y1), (x2, y2)))
-    if not bounds:
-        bounds = [(0, 0), (1, 1)]
-    x_values, y_values = zip(*bounds)
-    span_x = max(x_values) - min(x_values)
-    span_y = max(y_values) - min(y_values)
-    scale = 1 / (max(span_x / 496, span_y / 288) or 1)
-    cx = (min(x_values) + max(x_values)) / 2
-    cy = (min(y_values) + max(y_values)) / 2
+    def screen(x, y):
+        return 30 + (x - min(xs)) * scale, 530 - (y - min(ys)) * scale
 
-    def screen(point):
-        return (272 + (point[0] - cx) * scale, 168 - (point[1] - cy) * scale)
-
-    svg = ['<svg xmlns="http://www.w3.org/2000/svg" width="544" height="336" viewBox="0 0 544 336">',
-           '<rect width="544" height="336" fill="white"/>']
-    for points, line in paths:
-        coords = " ".join(f"{x:.3f},{y:.3f}" for x, y in map(screen, points))
-        dash = {2: "10 5", 4: "1 3", 6: "10 4 2 4"}.get(line.style)
-        if line.construction:
-            dash = "4 4"
-        option = f' stroke-dasharray="{dash}"' if dash else ""
-        weight = 2.5 if line.style in {3, 5} else 1
-        svg.append(f'<polyline points="{coords}" fill="none" stroke="black" stroke-width="{weight}"{option}/>')
-    for point in dots:
-        x, y = screen(point)
-        svg.append(f'<circle cx="{x:.3f}" cy="{y:.3f}" r="2" fill="black"/>')
-    for center, label, width in dimensions:
-        x, y = screen(center)
-        box_width = min(14 * len(label), max(10, width * scale * 0.9))
-        svg.append(f'<g transform="translate({x:.3f} {y:.3f})">')
-        svg.append(f'<rect x="{-box_width / 2:.3f}" y="-12" width="{box_width:.3f}" height="24" fill="white"/>')
-        svg.append(f'<text text-anchor="middle" y="6" font-family="sans-serif" font-size="18">{escape(label)}</text></g>')
-    for label in labels:
-        x, y = screen(label.points[0].position)
-        angle = -math.degrees(label.angle)
-        svg.append(
-            f'<text transform="translate({x:.3f} {y:.3f}) rotate({angle:.3f})" '
-            f'font-family="sans-serif" font-size="{label.height * scale:.3f}">'
-            f'{escape(label.text)}</text>'
-        )
-    svg.append("</svg>")
-    return "\n".join(svg) + "\n"
+    svg = ['<svg xmlns="http://www.w3.org/2000/svg" width="600" height="560">',
+           '<rect width="600" height="560" fill="white"/>']
+    for path in paths:
+        coords = " ".join("{:.2f},{:.2f}".format(*screen(*p)) for p in path)
+        svg.append(f'<polyline points="{coords}" fill="none" stroke="black"/>')
+    for x, y, angle, height, text in labels:
+        sx, sy = screen(x, y)
+        svg.append(f'<text transform="translate({sx:.2f} {sy:.2f}) rotate({-math.degrees(angle):.2f})" '
+                   f'font-size="{max(height * scale, 8):.2f}">{escape(text)}</text>')
+    return "\n".join(svg + ["</svg>"]) + "\n"
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("drawing", type=Path)
-    parser.add_argument("--svg", type=Path, help="write an SVG preview")
+    parser.add_argument("file", type=Path)
+    parser.add_argument("--svg", type=Path, help="write an SVG preview (drawings only)")
     args = parser.parse_args()
     try:
-        drawing = Reader(args.drawing.read_bytes()).drawing()
+        result = read(args.file)
         if args.svg:
-            args.svg.write_text(render(drawing), encoding="utf-8")
+            args.svg.write_text(render(result), encoding="utf-8")
         else:
-            print(json.dumps(asdict(drawing), indent=2))
+            print(json.dumps(result, indent=1))
     except (FormatError, OSError) as error:
-        parser.exit(1, f"{args.drawing.name}: {error}\n")
+        parser.exit(1, f"{args.file.name}: {error}\n")
 
 
 if __name__ == "__main__":

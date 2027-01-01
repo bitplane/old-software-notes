@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Read and optionally render PD CADD 2.1A demo DWG and BLK files."""
+"""Read PD CADD 2.1A demo DWG, BLK and DO files, and render DWG and BLK as SVG."""
 import argparse
 from dataclasses import dataclass
 import math
@@ -66,7 +66,7 @@ class FloatStream:
 def read_dwg(data):
     stream = FloatStream(data)
     header = stream.take(13)
-    if header[:3] != (24000, 4, 1):
+    if header[:2] != (24000, 4) or header[2] not in (0, 1, 2, 3):
         raise ValueError(f"unknown header prefix {header[:3]}")
     line_count = integer(header[5], "line count")
     unit_count = integer(header[12], "unit label length")
@@ -112,6 +112,19 @@ def read_blk(data):
         # BLK has no layer field. Use layer 1 for display.
         lines.append((pen, *points, 1))
     return Drawing((), "", lines, [], [])
+
+
+def read_do(data):
+    """Data Out list: "OR x /y" (stored Y, downward), then offsets "dx  dy" (Y up)."""
+    rows = [row.strip() for row in data.decode("ascii").split("\r\n") if row.strip()]
+    if not rows or not rows[0].startswith("OR "):
+        raise ValueError("no OR row")
+    ox, oy = rows[0][3:].split("/")
+    origin = (float(ox), float(oy))
+    points = [tuple(map(float, row.split())) for row in rows[1:]]
+    if any(len(point) != 2 for point in points):
+        raise ValueError("bad offset row")
+    return origin, points
 
 
 def render_svg(drawing, path):
@@ -175,12 +188,16 @@ def main():
     for path in args.files:
         try:
             data = path.read_bytes()
+            if path.suffix.lower() == ".do":
+                origin, points = read_do(data)
+                print(f"{path.name}: origin {origin}, offsets {points}")
+                continue
             if path.suffix.lower() == ".blk":
                 drawing = read_blk(data)
             elif path.suffix.lower() == ".dwg":
                 drawing = read_dwg(data)
             else:
-                raise ValueError("expected a DWG or BLK file")
+                raise ValueError("expected a DWG, BLK or DO file")
             print(f"{path.name}: {len(data)} bytes, {len(drawing.lines)} lines, "
                   f"{len(drawing.strokes)} text strokes, {len(drawing.circles)} circles, "
                   f"unit {drawing.unit!r}")

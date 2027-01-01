@@ -79,3 +79,67 @@ bytes around its PostScript. The HPGL capture uses absolute `PU` and
 `PD` pairs. The Roland driver writes absolute `M` moves and relative
 `I` draws, and the DMPL driver uses `AU` and `RD` respectively. The
 last three contain driver initialization and completion commands.
+
+## From the finer drawing set (testdata/fine, January 2027)
+
+Offsets are into a chunk's payload unless said otherwise. Checked against
+drawings made from typed values.
+
+**Numbers are always millimetres** in the object records and in the `LIMS`
+bounds, whatever the display unit. A line typed as 1,1 to 4,3 in inches is
+stored as 25.4,25.4 to 101.6,76.2. A decimal foot is converted as the US survey
+foot (304.8006 mm), an inch as exactly 25.4 mm. Angles are always radians.
+
+**`LIMS`** (178 bytes)
+
+| Offset | Contents |
+| --- | --- |
+| 90, 96, 102, 108 | X min, Y min, X max, Y max of the drawing bounds, six-byte numbers |
+| 166 | u16 linear unit: 3 decimal feet, 4 decimal inches, 5 mm. The program's list suggests 1 and 2 feet-and-inches, 6 cm, 7 m, 8 miles, 9 km (not tested) |
+| 176 | u16 angular unit: 1 degrees, 4 radians, 5 gradians (2 and 3: minutes and seconds forms, not tested) |
+
+**Attributes.** IDs are renumbered in name order within their table (a layer
+called `Second` sorts between `Main_Layer` and `Witness_Layer`). Group IDs
+follow the tree. Do not treat an ID as stable between drawings.
+
+| Record | Offset | Contents |
+| --- | --- | --- |
+| `LYER` | 38 | u16 flags: 1 locked, 2 ghosted, 4 not displayed, 8 not plotted |
+| `GRPI` | 36 | u16 colour (inferred) |
+| `GRPI` | 38 | u16 flags, ghost = 2 as for layers |
+| `PENS` | 36 | u16 screen colour, a palette index |
+| `PENS` | 38 | u16, 1 for a ghosted pen, 0 normally |
+| `PENS` | 62, 64, 66 | u16 plot order, carousel, autopen |
+| `TXST` | 36 | font name, NUL ended |
+| `TXST` | 74, 80, 86 | character height (mm), slant (radians), aspect ratio |
+
+**`VECT` flag word** (first u16 of a line record). Bit 0x0100 marks an
+arrowhead: it is set on the two halves of a dimension line, each of which
+starts at its arrow. The low byte varies between identical saves.
+
+**`TEXT`**: the u16 at payload offset 2 holds mirroring flags: 0x0100 after
+Flip Horizontal, 0x0200 after Flip Vertical (0x0001 is also set on all). The
+position is mirrored too and the angle stays.
+
+**Ellipses.** The three numbers are start, end and rotation, counterclockwise
+from start to end. A full ellipse has start 0 and end 2π, or start equal to end
+(both π after a horizontal flip; π/2 with rotation π/2 after a 90° turn).
+
+**`HATC`** (30 bytes): mode at 2 (1 solid, 2 pattern), group, layer, pen at
+6, 8, 10, pattern attribute ID at 12, a u32 1 at 14, rotation (radians) at 18,
+scale at 24. The record comes just before the `VECT` or `CIRC` batch of the
+outline it fills, which can be in the middle of the object stream.
+
+**Dimensions** are two witness `VECT` lines (layer `Witness_Layer`), the two
+dimension-line halves (layer `Dimension_Line`, arrow bit) and a `TEXT` with
+the measured value (layer `Dimension_Box`). Nothing links them to the object
+measured.
+
+**Symbols.** Inserting an assembly copies its lines and circles, already moved,
+turned, scaled and mirrored, into a new group named after it (`Tri`, then
+`Tri[1]`). No reference or transform is kept.
+
+**Deleted objects** are not in the saved file.
+
+Open: the low byte of the `VECT` flags, the other `TEXT` and `LIMS` fields,
+line styles (this version's pens have none), accented text.

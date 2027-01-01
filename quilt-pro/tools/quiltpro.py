@@ -92,10 +92,12 @@ def read(path):
                 raise QuiltError('LA chunk of %d bytes' % size)
             sizes = struct.unpack_from('<4d', body, 0)
             words = struct.unpack_from('<16H', body, 32)
-            out['layout'] = {'block_width': sizes[0] / 1000, 'block_height': sizes[1] / 1000,
+            out['layout'] = {'block_height': sizes[0] / 1000, 'block_width': sizes[1] / 1000,
                              'border_width': sizes[2] / 1000, 'sash_width': sizes[3] / 1000,
                              'across': words[0], 'down': words[1], 'border': bool(words[2]),
                              'sashing': bool(words[3]), 'on_point': bool(words[4]),
+                             # (mode, count): mode 1 = specific count, 2 = one per block
+                             'fit_top_bottom': words[5:7], 'fit_sides': words[7:9],
                              'other': words[5:]}
         elif tag == b'PA':
             out['palette'] = [tuple(body[i:i + 3]) for i in range(0, 768, 3)]
@@ -118,12 +120,33 @@ def read_palette(path):
 
 # ---------------------------------------------------------------- where things are
 
+def circle_offsets(shape):
+    """True if a circle's points 2-5 are stored as offsets from its centre.
+
+    The program does this to some newly drawn circles (small ones on the screen), and then
+    shows them centred on 0,0 when the file is opened again.
+    """
+    p = shape['points']
+    if shape['type'] != 402 or len(p) != 5:
+        return False
+    r = p[1][0]
+    return r > 0 and p[1:] == [(r, 0), (0, -r), (-r, 0), (0, r)] and p[0] != (0, 0)
+
+
+def circle_box(shape):
+    """Left, top, right, bottom of a circle, where its maker drew it."""
+    p = shape['points']
+    dx, dy = p[0] if circle_offsets(shape) else (0, 0)
+    return p[3][0] + dx, p[2][1] + dy, p[1][0] + dx, p[4][1] + dy
+
+
 def outline(shape):
     """The line the program draws for one object, in its stored units (1/1000 inch)."""
     kind, p = shape['type'], shape['points']
     if kind == 402:                             # centre, right, top, left, bottom
-        cx, cy = p[0]
-        rx, ry = abs(p[1][0] - cx), abs(p[4][1] - cy)
+        left, top, right, bottom = circle_box(shape)      # point 1 isn't always the middle
+        cx, cy = (left + right) / 2, (top + bottom) / 2
+        rx, ry = abs(right - left) / 2, abs(bottom - top) / 2
         return [(cx + rx * math.cos(a * math.pi / 36), cy + ry * math.sin(a * math.pi / 36))
                 for a in range(72)]
     if kind in (400, 411):                      # centre, start, end, two corners of the box
@@ -155,11 +178,8 @@ def place(q):
     border = lay['border_width'] if lay['border'] else 0.0
     sash = lay['sash_width'] if lay['sashing'] else 0.0
     across, down = lay['across'], lay['down']
-    if lay['on_point']:
-        if lay['border'] or lay['sashing']:
-            raise QuiltError('where things go in an on-point layout with a border '
-                             'or sashing is not worked out')
-        width, height = width * 2 ** .5, height * 2 ** .5
+    if lay['on_point']:                        # each place is as wide as the block's diagonal
+        width = height = math.hypot(width, height)
     total_w = 2 * border + across * width + (across - 1) * sash
     total_h = 2 * border + down * height + (down - 1) * sash
 
@@ -282,6 +302,8 @@ def describe(path):
                 s['group'], ', selected' if s['selected'] else '', fill,
                 PEN_STYLES.get(s['pen_style'], s['pen_style']), s['pen_width'][0]) +
                s['pen_rgb'] + (' '.join('%g,%g' % (x / 1000, y / 1000) for x, y in s['points']),)))
+        if circle_offsets(s):
+            print('    (points 2-5 are offsets from point 1: Quilt-Pro reopens this circle at 0,0)')
 
 
 def main(argv):

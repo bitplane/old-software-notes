@@ -25,6 +25,47 @@ CABINET_PARTS = (
 )
 
 
+# Text slots 0-92, in the order of the program's Dims.dat (all 93 checked with fine/Base/ParamsAll.ecf).
+PARAMETERS = (
+    'Cabinet Height', 'Cabinet Width', 'Cabinet Depth', 'Toekick Height',
+    'Toekick Depth', 'Stile Width Right', 'Stile Width Left', 'Rail Width Top',
+    'Rail Width Bottom', 'Blind Corner Depth', 'Adj. Shelve Width Trim', 'Adj. Shelve Length Trim',
+    'Rail Width Mid', 'Mullion Width', 'Drawer Height 1A', 'Drawer Height 2A',
+    'Drawer Height 3A', 'Drawer Height 4A', 'Drawer Height 1B', 'Drawer Height 2B',
+    'Drawer Height 3B', 'Drawer Height 4B', 'Drawer Height 1C', 'Drawer Height 2C',
+    'Drawer Height 3C', 'Drawer Height 4C', 'Drawer Offset Height', 'Drawer Depth',
+    'Dado Drawer Bottom', 'Drawer Slide Type', 'Drawer Face OverLay', 'Panel Gap',
+    'Partition 1 Offset', 'Partition 2 Offset', 'Partition 3 Offset', 'Rail Width Partition',
+    'Dado Shelf/Bottom', 'Nailer Width', 'Door Stiles Width Left', 'Door Stiles Width Right',
+    'Door Rails Width Top', 'Door Rails Width Bottom', 'Door Panels OverLay', 'Door Mullion Width',
+    'Door Rails Width Mid', 'Mortise Depth', 'Panel Offset Lower', 'Panel Offset Upper',
+    'Rail Width Carcass', 'Cabinet Offset Front', 'Cabinet Offset Bottom', 'Rabbit Toekick',
+    'Dado Partition', 'Rabbit Drawer', 'Dovetail Remainder', 'Panel Inset',
+    'Drawer Face Inset', 'Top/Carcass Offset', 'Rabbit Top/Bottom', 'Dado Top',
+    'Rabbit/Dado Nailer', 'Dado Divider', 'Rabbit Carcass Rail', 'Dado Carcass Rail',
+    'Mortise Space Length', 'Mortise Space Width', 'Top OverLay Length', 'Top OverLay Width',
+    'Scribe Depth', 'Drawer Offset Bottom', 'Mullion 1 Offset', 'Mullion 2 Offset',
+    'Mullion 3 Offset', 'Drawer Mullion Width', 'Dado Drawer Divider', 'Drawer 1PA Offset',
+    'Drawer 2PA Offset', 'Drawer 3PA Offset', 'Drawer 1PB Offset', 'Drawer 2PB Offset',
+    'Drawer 3PB Offset', 'Drawer 1PC Offset', 'Drawer 2PC Offset', 'Drawer 3PC Offset',
+    'Stiles Side Rear Width', 'Stiles Side Front Width', 'Rails Side Top Width', 'Rails Side Bottom Width',
+    'Stiles Back Left Width', 'Stiles Back Right Width', 'Rails Back Top Width', 'Rails Back Bottom Width',
+    'Rabbit Back',
+)
+
+# Single bytes that one controlled pair each showed. A 1 means the box or radio button named is on.
+OPTIONS = {
+    "divider_1_centre": 2823, "divider_1_flush_right": 2824, "divider_1_flush_left": 2825,
+    "dado_drawer_bottoms": 2830, "dado_shelves": 2832, "right_scribe": 2834, "double_partition": 2835,
+    "drawer_front_dovetail": 2840, "drawer_back_dovetail": 2841,
+    "drawer_front_butt": 2842, "drawer_back_butt": 2843, "inset_door_panels": 2844,
+    "notched_dividers": 2846, "dado_bottom": 2847,
+    "top_rabbet": 2851, "top_dado": 2852, "top_overlay": 2853,
+    "rail_rabbet": 2854, "rail_dado": 2855, "rail_butt": 2857,
+    "rabbet_back_unchecked": 2858,
+}
+
+
 class Binary:
     """Account for each field, preserving the bytes of unknown fields and padding."""
 
@@ -111,6 +152,17 @@ def read_cabinet(data):
         "toekick_height": dimensions[3],
         "toekick_depth": dimensions[4],
         "dimensions": dimensions,
+        "parameters": {name: dimensions[i] for i, name in enumerate(PARAMETERS)},
+        # three 50-byte section records from 2667
+        "sections": [
+            {"shelves": data[at], "drawers": data[at + 1], "doors": data[at + 3],
+             "mullion_offset": data[at + 4], "partition": data[at + 5],
+             "partition_moved_up": data[at + 6], "partition_moved_down": data[at + 7],
+             "upper_shelves": data[at + 8]}
+            for at in (2667, 2717, 2767)
+        ],
+        "options": {name: data[at] for name, at in OPTIONS.items()},
+        "nailers_to_cut": data[3097:3097 + data[3096]].decode("cp1252") if data[3096] == 1 else None,
         "stock": [
             {"name": name, "thickness": thickness, "price_per_sq_ft": price}
             for name, thickness, price in zip(names, thicknesses, prices)
@@ -171,12 +223,18 @@ def read_project(data):
     background = binary.string(16564, 101)
     binary.opaque(16665, 3, "last three bytes")
     walls = []
+    stale = []
     for wall in range(4):
         placements = []
         for row in range(21):
             slot = 4 * row + wall
             reference = references[18 * wall + row] if row < 18 else ""
             if not (reference or bitmaps[slot] or cabinet_flags[slot]):
+                continue
+            if row >= counts[wall]:
+                # left behind, for example by Undo Last Operation; the program does not draw it
+                stale.append({"wall": wall + 1, "slot": row, "reference": reference,
+                              "x": xs[slot]})
                 continue
             lower = bool(lower_flags[slot])
             vertical = lower_verticals[slot] if lower else upper_verticals[slot]
@@ -197,7 +255,7 @@ def read_project(data):
             "secondary_count": secondary_counts[wall], "placements": placements,
         })
     return binary.finish({"kind": "project", "title": title, "unit": "inch",
-                          "background": background, "walls": walls})
+                          "background": background, "walls": walls, "stale": stale})
 
 
 def read_bmp(data):

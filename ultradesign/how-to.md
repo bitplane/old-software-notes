@@ -13,3 +13,26 @@ The Amiga reset chord is Control plus both Amiga keys. Leave time for startup be
 Run `CADVerter` with `UD_Disk2:` as the current directory. The first-disk startup can run it in place of UltraDesign by changing the last two lines to `CD UD_Disk2:` and `CADVerter`. The utility has its own copy of `ultradesign.config` on the second disk. Set its drawing, DXF, picture and hatch drawers to the output volume for the file requesters.
 
 The converter can write a DXF even when the drawing is empty. Wait for the file to appear after the requester closes. A failed hatch-library conversion on a plain bracket left a four-byte temporary file. The tile with separate `Boundary` and `Hatch` layers in the `Tile` group wrote a 352-byte hatch library.
+
+## Making drawings from command files (January 2027)
+
+Scripts are in `tools/drawings/`. In a work folder
+`~/work/ultradesign` put copies of both disks as `UD_Disk1/` and
+`UD_Disk2/`, an empty `Test/`, the scripts in `scripts/`, `drive.py` in
+`amiga/`. In `ultradesign.config` set `DRAWING_DRAWER` and `LIBRARY_DRAWER`
+to `Test:` and `LOAD_DIALOG` to `Test:boot.uucm`, which holds the unit lines,
+the bounds and `save blank.uvw/view`. Run in the box, display 479:
+`start.sh draw`, `console.sh` (key **W** opens the console on Workbench),
+then `batch.sh b1 LASTNAME`. `gen.py` writes the command files into
+`UD_Disk1/Dialog/`. Files saved by name land in `UD_Disk1/`.
+
+- Start the program with `Run >NIL: UltraDesign` then `EndCLI >NIL:`, as
+  `start.sh` does. A shell window left behind it prints on every load, and it
+  can take the keys meant for the console.
+- Drawing-screen shortcuts work after a click in the drawing (left, then right
+  to abort the line). Alt is FS-UAE's own modifier: Alt+W turns on warp.
+- Loading a drawing drops the library in use; use **Libraries → Use Library**
+  again before inserting.
+- Insertion Setup switches (X-Flip, Y-Flip) stay on until clicked again.
+- FS-UAE does not notice files moved on the host while it runs. A later save
+  under the same name leaves only `(ucad-temporary).uvw`. Restart first.

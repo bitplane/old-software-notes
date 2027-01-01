@@ -9,7 +9,8 @@ Traps seen:
   stray segment goes. Seen several times.
 - Cubic: after one click, Esc (or picking another tool) removes it. After two clicks the curve stays, each further click
   adds a point on the curve ("INTERPOLATING C2 CUBIC SPLINE"), and Ctrl+Z removed the whole curve, not just the last
-  point. Clicking back on the first point or on a datum point did not end or close it. Making a plain 4-point Bezier
+  point. Clicking back on the first point after two clicks did not end or
+  close it; after four points it did close it (PERIODIC C2 CUBIC SPLINE, checked 1 January 2027). Making a plain 4-point Bezier
   that stays: still open.
 - Red background = the solver failed. Browser: "SOLVE FAILED! inconsistent system / remove any one of these to fix it
   c009-pt-pt-distance / It may be possible to fix the problem by selecting Edit -> Undo." (got it by dimensioning, in

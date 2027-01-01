@@ -1,0 +1,12 @@
+from piece import *
+click(544,563); time.sleep(1.5); click(590,278); time.sleep(2.5)
+if has('Personal Patterns'): key('Return'); time.sleep(1.5)
+click(304,215); click(304,364); time.sleep(0.8); click(437,416); time.sleep(0.8)
+click(646,529); time.sleep(1.2)
+if has('Drawing instructions'): click(464,440); time.sleep(0.8)
+click(500, 400, button=3); click(552, 412); time.sleep(0.8); click(291,467); time.sleep(0.8)
+tool('pan'); xdo('mousemove', 551, 396); time.sleep(0.2); xdo('click', '--repeat', 2, '--delay', 90, 1); time.sleep(1.0)
+picture('pants-jeans-front'); click(306,570); time.sleep(1.5); print(titles())
+click(640,560); time.sleep(1.5); click(430,278); time.sleep(2.5)
+if has('Personal Patterns'): key('Return'); time.sleep(1.5)
+shot('sh0'); print(titles())

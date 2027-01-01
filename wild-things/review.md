@@ -60,3 +60,9 @@ Run in wine 11.0 only, never on a real Windows PC and never on paper.
 - With the box emptied, the last value used (seen with Around Head).
 - Zoom All after Zoom Out once showed a smaller view than on entry; a second click was full size.
 - The `Error #11` box for the web link.
+
+## A thing that happened
+
+In stage 1, one click on **Help** made wine start the computer's own Chrome, with its real
+profile, on the hidden display (it had no network). It was closed at once. Since then the
+scripts in `tools/` switch `winebrowser` off and give wine an empty HOME. Keep that.

@@ -83,6 +83,48 @@ With **All** active, **Save Cutlist Editor To File** creates headerless CSV in a
 
 The unit in the supplied reports is inch. Length and width use decimals. The on-screen editor lists width before length and formats these measures as fractions. The CSV includes neither the on-screen date nor the cabinet filename. Source stock costs are in the ECF rather than these rows. The test has one clean report per cabinet, including the metric-entered cabinet exported in inch mode.
 
+## Added from the fine test set (`testdata/fine`, 1 January 2027)
+
+These replace the "unverified" and "unmapped" remarks above where they overlap.
+
+**ECF text slots.** Slot n (offset 11 × n) holds the parameter on line n of `Dims.dat`, n from 0, for all 93 names (`ParamsAll.ecf` sets every one to a different value). Slots 93–100 stayed "0". A width typed as 900 mm is stored as `35.4330000`.
+
+**Include bytes** 2641–2665 are in the order of `IncParts.dat` (nine switched singly: 2641 Top, 2642 Bottom, 2643 Left Side, 2645 Back, 2646 Front, 2647 Nailers, 2648 Toekick, 2649 Face Frame, 2660 Carcass Rails). Switching Face Frame off also rewrites the text slots: stiles and top and bottom rail 0.75, mid rail, partition rail and both mullion widths 1.125, cabinet offset bottom 0.
+
+**Section records**, 50 bytes each, from 2667, 2717 and 2767:
+
+| +0 | +1 | +3 | +4 | +5 | +6 | +7 | +8 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| lower shelves | lower drawers | lower doors | mullion offset on | partition | partition moved up (33) | moved down (33) | upper shelves |
+
+2666 is the section count. +0 and +1 are checked in all three records, the others in the first only.
+
+**Option bytes** (1 = the box or button is on):
+
+| Byte | Setting | Byte | Setting |
+| --- | --- | --- | --- |
+| 2823 / 2824 / 2825 | divider 1 centre / flush right / flush left | 2846 | notched dividers |
+| 2830 | dadoes for drawer bottoms | 2847 | dado or rabbet bottom |
+| 2832 | shelf dado | 2851 / 2852 / 2853 | top rabbet / dado / overlay |
+| 2834 | right scribe | 2854 / 2855 / 2857 | carcass rail rabbet / dado / butt |
+| 2835 | double partition | 2858 | goes 0 to 1 when Rabbit Back is clicked off |
+| 2840 / 2842 | drawer front dovetail / butt | 3096 | length byte (1) of Nailers To Cut |
+| 2841 / 2843 | drawer back dovetail / butt | 3097 | Nailers To Cut, a digit |
+| 2844 | inset door panels | | |
+
+**Stock.** Thickness and price slot order matches the part list of the Wood Settings grid (0 Top, 4 Cabinet Back checked). The new-wood box kept 13 characters of a longer name and "100." of 100.00. Accents are cp1252 (`ê` = 0xEA), in the ECF, ECP, TXT and `Wood.dat`.
+
+**ECP.**
+
+- The wall counts at 16532 decide what is drawn. A wall holds at most 18 items (the program says so). Records at or beyond the count can be stale: after Undo Last Operation the second cabinet stays in the file and is not shown (`UndoSecond.ecp`). The reader lists these under `stale`.
+- The 101-byte name at 16564 is the bitmap chosen with Modes > Background Color (`WallPaper\Wall3.bmp`).
+- An object's reference is its caption (`Range`, `Dishwasher` …) and the bitmap name list holds `Graphics\….bmp`.
+- x is from the left even when the object was placed "From Right" (dishwasher 24 wide, 10 from the right of 103.5: x = 69.5).
+- Wall width typed as 240 was stored as 192. Metric walls are stored as inches (3000 mm = 118.11).
+- The description keeps 60 characters. The Label letter of Project Manager is not in the file.
+
+**RPL.** Upper group from byte 13 behaves like the lower one: offset, then double, negative, horizontal, vertical for section 1.
+
 ## Reader and comparison
 
 `tools/easycab.py` reads all five kinds in the test set. It reports unmapped binary spans, retains their bytes when nonzero, and warns about nonzero string padding. It rejects wrong fixed lengths and inconsistent BMP or CSV structure. Its SVG option builds one wall from the ECP dimensions, ordering and coordinates, using the original fixture BMPs for the fronts. A missing bitmap is reported and drawn as a box. A full reconstruction of fronts, joinery and millwork from ECF alone is still open.
@@ -96,4 +138,4 @@ The images in `testdata/pictures` are from the application after restart. For Re
 
 The fixtures touch survey point 3 (units), 8 and 15 (external definitions and references), 24 (material attributes), 30 (unknown data to preserve), 45 (materials, with the woodworking meaning of stock and cost), and 77 (placing an item relative to the wall or previous item). A repeated cabinet contributes a generated front and a stock and joinery recipe. That manufacturing recipe and its cut list are the main additions. In the survey, FloorPlan 3D and ArCon model buildings and storeys. EasyCab's observed projects are elevations and cabinet placements. They have useful links to construction recipes for the items fitted to each wall.
 
-The standalone reader parsed 37 original fixture files and all 28 packaged ECF and ECP files examined. The packaged files stayed in the work area. The upstream oldcad checkout was unavailable, so its suite could not be run on this machine.
+The reader gives the named parameters, sections and options; `testdata/fine` (175 files) all parse and 161 typed values agree with it. Before that, it parsed 37 original fixture files and all 28 packaged ECF and ECP files examined. The packaged files stayed in the work area. The upstream oldcad checkout was unavailable, so its suite could not be run on this machine.

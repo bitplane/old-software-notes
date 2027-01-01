@@ -1,0 +1,6 @@
+exec(open(__file__.replace("b10","drv")).read())
+clear(); load("plane.iob"); M(161); click("341,403", 2); shot("pt"); d("amiga:d"); wait(3); M(119); save("plane-point-deleted.iob"); shot("m-plane-point-deleted")
+clear(); load("plane.iob"); M(217); d("drag:1:341,403:401,363"); wait(3); shot("dr"); M(119); save("plane-point-dragged.iob"); shot("m-plane-point-dragged")
+clear(); primitive(582, 286); save("torus-default.iob"); shot("m-torus-default")
+clear(); obj_add(220); save("sphere-perfect-1.iob"); transform("size", "25", "25", "25"); save("sphere-perfect-r25.iob"); shot("m-sphere-perfect-r25")
+clear(); obj_add(230); transform("trans", "0", "0", "-30"); save("ground-moved.iob"); shot("m-ground-moved")

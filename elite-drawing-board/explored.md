@@ -92,3 +92,7 @@ All tried: drag for Line, Rectangle, Rounded Rectangle, Ellipse, Arc, Pie, Chord
 
 ## Ductsize
 Installed beside it (6.01.273, duct sizing calculator with the same drawing board inside). Never started (neither under Wine nor on the Windows 98 machine), so whether it draws or saves is unknown.
+
+## Test drawings session (1 January 2027, Wine 11)
+- Tried: catalog figures place by right-click > Copy and the toolbar Paste (Furniture); Edit Object on a bezier shows four yellow control points to drag; arc and pie end handles drag through 270 degrees; details and traps in `../testdata/fine/README.md` and `format.md`.
+- Seen once: with 10 lines selected, typing Left and Top moved only one end of each line (a group moves properly).

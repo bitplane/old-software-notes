@@ -58,3 +58,11 @@ from Data:Drawings and select the HP 7475A plotter. Then run
 tools/batch-export.sh with the names of the drawings to reopen.
 It writes a plot and IFF image to the volume root and captures each
 reopen in shots. It uses ilbmtoppm to check that bitmap writes finish.
+
+## Scripts for testdata/fine (1 January 2027)
+
+`tools/fine/` drives the program in the box on display 474 with FS-UAE started straight from the Shell (no Workbench):
+boot drive = the program files, `s/startup-sequence` = `stack 40000`, `cd SYS:`, `Draw2000`, drawers `Drawings` and
+`Parts` made on it, `Draw.Defaults` pointing at them, and `modifier_key = rctrl` in the emulator config so Alt reaches
+the Amiga. `boot.sh` (re)starts, `run.py b1 NAME...` draws, saves and plots, `reopen.py NAME...` takes the pictures.
+The start/stop scripts are those of `programs/x-cad-designer/new/try/`. Tool keys must go by keycode (F1 = 67).

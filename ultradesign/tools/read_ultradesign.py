@@ -33,6 +33,28 @@ def string(data):
     return data.split(b"\0", 1)[0].decode("latin-1")
 
 
+LINEAR_UNITS = {1: "feet-inches", 2: "feet-fraction-inches", 3: "decimal feet",
+                4: "decimal inches", 5: "mm", 6: "cm", 7: "m", 8: "miles", 9: "km"}
+ANGULAR_UNITS = {1: "degrees", 2: "degrees-minutes", 3: "degrees-minutes-seconds",
+                 4: "radians", 5: "gradians"}
+
+
+def flags(value):
+    return dict(flags=value, locked=bool(value & 1), ghosted=bool(value & 2),
+                hidden=bool(value & 4), no_plot=bool(value & 8))
+
+
+def limits(data):
+    """Drawing bounds (always stored in mm) and the display units from LIMS."""
+    if len(data) < 178:
+        raise ValueError("Incomplete LIMS")
+    linear, angular = (struct.unpack_from(">H", data, at)[0] for at in (166, 176))
+    return dict(bounds_min=[number(data, 90), number(data, 96)],
+                bounds_max=[number(data, 102), number(data, 108)],
+                linear_units=LINEAR_UNITS.get(linear, linear),
+                angular_units=ANGULAR_UNITS.get(angular, angular))
+
+
 def attribute(tag, data):
     minimum, name_start, name_end = {
         b"GRPI": (50, 4, 36), b"LYER": (24, 4, 24), b"PENS": (38, 4, 24),
@@ -46,10 +68,19 @@ def attribute(tag, data):
         parent, next_sibling, previous_sibling, first_child = struct.unpack_from(">4H", data, 42)
         result.update(parent=parent, next_sibling=next_sibling,
                       previous_sibling=previous_sibling, first_child=first_child)
+        result.update(flags(struct.unpack_from(">H", data, 38)[0]))
+    elif tag == b"LYER" and len(data) >= 40:
+        result.update(flags(struct.unpack_from(">H", data, 38)[0]))
     elif tag == b"PENS":
         result["palette_index"] = struct.unpack_from(">H", data, 36)[0]
+        if len(data) >= 68:
+            result.update(zip(("plot_order", "carousel", "autopen"),
+                              struct.unpack_from(">3H", data, 62)))
     elif tag == b"TXST":
         result["font"] = string(data[36:68])
+        if len(data) >= 92:
+            result.update(height=number(data, 74), slant_radians=number(data, 80),
+                          aspect=number(data, 86))
     elif tag == b"PATT":
         result["library"] = string(data[4:44])
     return result
@@ -87,7 +118,8 @@ def object_records(tag, data):
             raise ValueError("Incomplete HATC record")
         group, layer, pen, pattern = struct.unpack_from(">4H", data, 6)
         yield dict(kind="hatch", mode=data[2], group=group, layer=layer,
-                   pen=pen, pattern=pattern, parameters=data[14:].hex())
+                   pen=pen, pattern=pattern, rotation_radians=number(data, 18),
+                   scale=number(data, 24), parameters=data[14:].hex())
 
 
 def read_hatch_library(data):
@@ -139,7 +171,9 @@ def read(data):
             result["chunks"].append(dict(form=form.decode("ascii"), tag=tag.decode("latin-1"),
                                          offset=body - 8, size=limit - body))
             content = data[body:limit]
-            if form == b"ATTR" and tag in table_tags:
+            if form == b"2DOF" and tag == b"LIMS":
+                result["settings"] = limits(content)
+            elif form == b"ATTR" and tag in table_tags:
                 result["attributes"].append(attribute(tag, content))
             elif form == b"OBJE":
                 result["objects"].extend(object_records(tag, content))

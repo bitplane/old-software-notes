@@ -1,0 +1,6 @@
+exec(open(__file__.replace("b9","drv")).read())
+click("514,228", 1); d("@WALL", "Return"); wait(3); M(119); save("plane-subgroup.iob"); shot("m-plane-subgroup")
+clear(); add_axis(); save("axis-empty.iob"); shot("m-axis-empty")
+pickall(); M(195); click("244,482"); click("364,482"); click("304,382"); M(119); save("mesh-points.iob"); shot("m-mesh-points")
+pickall(); M(183); click("244,482"); click("364,482"); M(119); save("mesh-edge.iob"); shot("m-mesh-edge")
+pickall(); M(174); click("244,482"); click("364,482"); click("304,382"); M(119); save("mesh-face.iob"); shot("m-mesh-face")

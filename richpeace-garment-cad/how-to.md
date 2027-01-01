@@ -44,3 +44,11 @@ More scripts (second agent): `open.sh FILE` (opens C:\t\FILE in RP-DGS), `box.sh
   "F4" closes the program. After stopping one program wait a few seconds before starting the other, or the screen stays black.
 - Marker: Limit rotation / Limit flip (left column, 16,225 and 16,255) start pressed and block the turn keys.
 - Menu and toolbar positions, a batch harness (load, shot, sheet): p2/lib.sh in the work folder.
+
+## Found while making the second test set
+- **Chinese (code page 936) in Wine:** in the box `localedef -i zh_CN -f UTF-8 $W/loc/zh_CN.utf8`, then inside the sandbox
+  `export LOCPATH=$W/loc LANG=zh_CN.UTF-8 LC_ALL=zh_CN.UTF-8` before `wine`. Typed Chinese then arrives; dialogs move a few px.
+- Rectangle (S): click, move the pointer the way it should grow, type width, Enter, height, Enter.
+- Typed line: free mode, click, click, right-click opens "Length and angle". Straight polyline: hold Shift while clicking.
+- Opening by typed path: File > Open, clear the name, type `C:\t\NAME.dgs`, Enter; check the title bar.
+- Scripts of that run: `~/work/richpeace-garment-cad/scripts/` (lib.sh has new/load/sav/rect/txt).

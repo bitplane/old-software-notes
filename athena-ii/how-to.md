@@ -1,6 +1,6 @@
 # Athena II 1.80 (Atari ST): how to run and drive it
 
-All through `tools/box` (from the workshop root). Work folder `~/tmp/oc-learn-athena-ii` inside the box.
+All through `tools/box` (from the workshop root). Work folder `~/work/athena-ii` inside the box.
 
 ```
 tools/box bash programs/athena-ii/new/notes/tools/start.sh      # unpacks the zip once into .../c, hidden display :171 (ATHENA_DISPLAY)
@@ -42,3 +42,14 @@ selection) press `e` before the next command that picks single objects. A `TEXT:
 On a busy host a click took up to 10 s: keep a script to about 10 clicks inside `timeout 175`, look after each tool choice, and
 wait 4 s or more between points. Screen scale seen this time: X = (px-318)/36, Y = (210-py)/30; px below 70 is the icon column.
 Pause with `kill -STOP -- -$(cat $W/run/hatari.pid)`, and `-CONT` before the next script.
+
+## Data job (1 January 2027): driving through the film's rig
+`film/tools/rig.py` (pointer set in memory, screen read from memory, Hatari `--fast-forward on`) draws and saves one drawing in
+about 7 s. What it needs on top:
+- Hold a click longer (12 ticks Alternate, 24 Insert) or GEM dialogs miss it. Check that the pointer arrived and retry.
+- Start: about 20 s, then Return; the title screen goes.
+- SAVE at (156,178) and LOAD at (372,178): left and right of the file list, or the held click opens a folder. PART menu buttons at x=370.
+- In the selector move over OK (219,360) first, then Escape, type the name, click. Now and then it still saves under a name
+  from the list (rename the newest file). Names are 8.3.
+- LOAD only asks "erases the drawing?" when there is a drawing. Magnify > REPAINT gives the drawing without a panel.
+- Fresh pixel scale: x = 318 + 32 X, y = 210 - 28 Y (magnification 0.9333).

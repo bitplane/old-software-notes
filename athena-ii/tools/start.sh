@@ -1,8 +1,8 @@
 #!/bin/bash
 # tools/box bash start.sh [desk]   Athena II 1.80 in Hatari (mono ST, 4 MB, EmuTOS 1.4) on a hidden display.
 # C: = $W/c, made from the original zip on the first run (GDOS in C:\AUTO loads at boot). "desk" boots the GEM desktop.
-# Settings: ATHENA_DISPLAY (default 171), ATHENA_WORK (default ~/tmp/oc-learn-athena-ii).
-D=$(cd "$(dirname "$(readlink -f "$0")")/../../../../.." && pwd); W=${ATHENA_WORK:-$HOME/tmp/oc-learn-athena-ii}; n=${ATHENA_DISPLAY:-171}
+# Settings: ATHENA_DISPLAY (default 171), ATHENA_WORK (default ~/work/athena-ii).
+D=$(cd "$(dirname "$(readlink -f "$0")")/../../../../.." && pwd); W=${ATHENA_WORK:-~/work/athena-ii}; n=${ATHENA_DISPLAY:-171}
 mkdir -p $W/run/shots $W/unpack
 if [ ! -f $W/c/ATHENAII.PRG ]; then
   ( cd $W/unpack && unzip -o -q $D/programs/athena-ii/original/athena_ii_1_80_iliad_software.zip && hmsa athena_ii_1_80_iliad_software.msa </dev/null &&

@@ -14,6 +14,7 @@ DATA_START = 0x7E80
 NAME_SIZE = 32
 SLOT_SIZE = 0x50
 BLOCK_SIZE = 2004
+BLOCK_DATA = 2000  # the last 4 bytes of a block point to the next one, or are 0
 MAX_EXPANDED = 64 * 1024 * 1024
 GDS_FIELDS = {
     0x00: (2, 2, "version"), 0x01: (2, 24, "library_dates"),
@@ -40,6 +41,15 @@ def require(condition, message):
 
 def zero(data, label):
     require(not any(data), f"unexpected nonzero bytes in {label}")
+
+
+def settings(data):
+    """Editor settings saved in the header, found by changing one at a time."""
+    return {"hatch_step": struct.unpack_from("<H", data, 0x12)[0],
+            "snap_pitch": struct.unpack_from("<i", data, 0x14)[0] / 1000,
+            "grid_dots": data[0x18], "grid_factor": data[0x1a], "base_marks": data[0x1e],
+            "hatch_display": data[0x22], "reference_contents": data[0x26],
+            "element": data[0x30], "text_height": data[0x36], "acute_mode": data[0x3e]}
 
 
 def fixed_string(data, label):
@@ -94,7 +104,7 @@ def entity_records(data):
             return raw
 
         kind, field = struct.unpack("<2H", take(4))
-        deleted = kind in (104, 105)
+        deleted = 100 <= kind <= 105
         if deleted:
             kind -= 100
         if kind in (0, 1):
@@ -111,9 +121,11 @@ def entity_records(data):
             require(field <= 63, f"unexpected layer {field}")
             element = {"layer": field}
             if kind == 2:
-                zero(take(8), "text reserved fields")
+                zero(take(6), "text reserved fields")
+                reflection, = struct.unpack("<H", take(2))
+                require(reflection in (0, 1), f"unknown text reflection {reflection}")
                 scale, angle, length = struct.unpack("<iiH", take(10))
-                element.update(kind="text", scale=scale / 1_000_000,
+                element.update(kind="text", reflection=bool(reflection), scale=scale / 1_000_000,
                                angle=angle / 1_000_000, text=take(length).decode("cp932"),
                                origin=point(take(8), 0))
             elif kind in (3, 4, 5):
@@ -145,7 +157,8 @@ def read_cad(raw):
     zero(data[end:], "final padding")
     layers = [
         {"id": layer, "colour": data[0x100 + layer] % 14,
-         "line_style": data[0x100 + layer] // 14, "fill_flags": data[0xC0 + layer]}
+         "line_style": data[0x100 + layer] // 14, "fill_flags": data[0xC0 + layer],
+         "visible": data[0x40 + layer], "selectable": data[0x80 + layer]}
         for layer in range(64)
     ]
     require(all(layer["line_style"] <= 4 for layer in layers), "unknown layer style")
@@ -155,7 +168,8 @@ def read_cad(raw):
         cell_data_end = names_offset
         for layer in layers:
             start = names_offset + layer["id"] * 20
-            layer["name"] = fixed_string(data[start:start + 20], "layer name")
+            # bytes after the NUL are leftovers and can be anything
+            layer["name"] = data[start:start + 20].split(b"\0")[0].decode("cp932")
     else:
         require(names_offset == 0, "unexpected layer name offset")
     cells = {}
@@ -168,15 +182,24 @@ def read_cad(raw):
         name = fixed_string(entry[:NAME_SIZE], "cell name")
         require(name and name not in cells, f"invalid or duplicate cell name {name!r}")
         x0, y0, x1, y1, size, offset = struct.unpack_from("<4i2I", entry, NAME_SIZE)
+        stored = bytearray()
         if size:
-            require(DATA_START <= offset < cell_data_end and size <= BLOCK_SIZE
-                    and offset + BLOCK_SIZE <= cell_data_end,
-                    f"invalid block for {name!r}")
-            zero(data[offset + size:offset + BLOCK_SIZE], f"unused block for {name!r}")
-            blocks.append(offset)
+            block, left = offset, size
+            while left > 0:
+                require(DATA_START <= block < cell_data_end
+                        and (block - DATA_START) % BLOCK_SIZE == 0
+                        and block + BLOCK_SIZE <= cell_data_end and block not in blocks,
+                        f"invalid block for {name!r}")
+                blocks.append(block)
+                used = min(left, BLOCK_DATA)
+                stored += data[block:block + used]
+                zero(data[block + used:block + BLOCK_DATA], f"unused block for {name!r}")
+                left -= used
+                block, = struct.unpack_from("<I", data, block + BLOCK_DATA)
+                require(bool(block) == bool(left), f"broken block chain for {name!r}")
         else:
             require(offset == 0, f"unexpected pointer on empty cell {name!r}")
-        records = list(entity_records(data[offset:offset + size]))
+        records = list(entity_records(bytes(stored)))
         cells[name] = {
             "bounds": [x0 / 1000, y0 / 1000, x1 / 1000, y1 / 1000],
             "dates": dates(entry[56:]), "offset": offset, "size": size,
@@ -190,9 +213,10 @@ def read_cad(raw):
             "unclaimed or overlapping cell data")
     for cell in cells.values():
         for element in cell["entities"]:
-            if "target" in element:
-                require(element["target"] in cells, f"missing cell {element['target']!r}")
+            if "target" in element and element["target"] not in cells:
+                element["target_missing"] = True  # the program saves these without complaint
     return {"encoding": "PC-CAD", "expanded_size": len(data), "layers": layers,
+            "settings": settings(data),
             "header_hex": data[:0x14A].hex(), "cells": cells}
 
 

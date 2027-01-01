@@ -20,7 +20,7 @@ def read(data):
     count = struct.unpack_from('<H', data, 30)[0]
     cols, p = [], 32
     for i in range(6):
-        size, kind = data[98 + 2 * i], chr(data[99 + 2 * i])
+        size, kind = data[98 + 2 * i], chr(data[99 + 2 * i] or ord('C'))  # 0 in a plan never reopened
         cols.append({'size': size, 'type': kind, 'title': text(data[p:p + size])})
         p += size
     plan = {'title': text(data[:30]), 'sheet_count': count, 'columns': cols,
@@ -36,10 +36,10 @@ def read(data):
             if r is None or not (r[0] or r[1]):
                 continue
             w, h, x, y = r
-            if h == 2 and w != 2 or (h == 2 and y in (-2, width)):
-                wall, pos, size = ('Top' if y < 0 else 'Bottom'), x, w
-            else:
+            if w == 2 and x in (-2, length):  # 2 thick, on or just outside a side wall
                 wall, pos, size = ('Left' if x < 0 else 'Right'), y, h
+            else:
+                wall, pos, size = ('Top' if y < 0 else 'Bottom'), x, w
             sh['doors' if i < 6 else 'windows'].append({'number': i % 6 + 1, 'wall': wall, 'position': pos, 'size': size})
         for i in range(26):
             r = rect(s[132 + 8 * i:140 + 8 * i])
@@ -51,6 +51,8 @@ def read(data):
             if r is None and not text(name) and not any(items):
                 continue
             w, h, x, y = r or (0, 0, None, None)
+            if y == -256:  # size typed, position never set
+                x = y = None
             sh['blocks'].append({'letter': chr(65 + i), 'name': text(name), 'length': w, 'width': h,
                                  'right': x, 'down': y, 'angle': ANGLE.get(s[354 + 15 * i], s[354 + 15 * i]),
                                  'inventory': items})
@@ -71,5 +73,6 @@ if __name__ == '__main__':
                 if s[k]:
                     print('     ' + k + ': ' + '; '.join(f"{d['number']} {d['wall']} {d['position']} {d['size']}" for d in s[k]))
             for b in s['blocks']:
-                print('     {letter} {name!r} {length}x{width} at {right},{down} {angle} deg'.format(**b),
+                at = 'not placed' if b['right'] is None else 'at {right},{down}'.format(**b)
+                print('     {letter} {name!r} {length}x{width} '.format(**b) + at + ' {angle} deg'.format(**b),
                       '|'.join(b['inventory']).rstrip('|'))

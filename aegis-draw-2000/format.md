@@ -60,7 +60,7 @@ LINE stores its two vertices in reverse click order. Rectangle,
 polygon, line and freehand all use paths. The freehand sample in
 FORMS has flag 8. The dimension in FORMS has final values 3.21429
 and 3.21429. The nearby text has final values 5, 10 and 0 after its
-anchor. The individual dimension parameters were not varied.
+anchor. The two final values of a dimension are the label's character width and height (see below).
 
 The reader uses the shared layout confirmed in the samples and
 fixtures. It keeps raw parameter values and checks terminators and
@@ -138,3 +138,37 @@ after a B60 header. The HI DMP 52 MP and Enter Computer SP1200 both
 use AU and AD, with different startup commands and separators. The
 Apple A profile has a semicolon-terminated stream, with MA and DA
 as move and draw commands. All four were written by V1.00.
+
+## What the one-change drawings in testdata/fine settle
+
+`python3 -B -I notes/tools/check-fine.py` compares all 76 with the typed numbers (70 compared, 6 read only). Open
+files as Latin-1: a text may hold bytes above 127 (`text-highbyte` has 0xA8).
+
+File bytes: signature line `81086 X Y width height 0 scale "Drawings/name"`, then one line `-1 ` when there are no
+parts. Every entity line is `type size x0 y0 x1 y1 colour layer pattern weight flags`, followed by its own fields;
+a path's points follow on tab-indented lines `1 X Y`, closed by `0`. The list and the file end with `-1`.
+Numbers are written with six significant digits (`901000`, `1.00000e+18`).
+
+| Field | Values |
+| --- | --- |
+| colour (token 7) | 0-15, the swatch counted by rows. Default 3. HP-GL pen is colour + 1 |
+| layer (token 8) | A0 0, B0 1, P0 15. Stock files also hold 25 and 50, which fits row x 25 + column (A1, A2) |
+| pattern (token 9) | line pattern 0-8 in menu order. On a filled shape it is the fill pattern 0-7: solid, horizontal, vertical, fine grid, falling, rising, crossed, grid |
+| weight (token 10) | 0-3, menu order. Default 0 |
+| flags (token 11) | 1 filled, 2 smoothed, 8 freehand |
+
+- Text: `anchorX anchorY width height angle "string"`, angle in radians counter-clockwise; `"` and `\` are escaped
+  with a backslash. Characters the stroke font lacks leave the bounds at 1e18 1e18 -1e18 -1e18.
+- Arc: start and end in radians, drawn counter-clockwise from start to end (90 to 0 is three quarters). Turning an
+  arc adds to both angles. A turned ellipse has its third number set.
+- Dimension: two end points, then character width and height, reduced from Font Size when the span is short. The
+  label text and the unit are not stored: it is computed from the points when drawn.
+- Units: nothing in the file records them. In Feet mode a typed 20' is stored as 20 and 1'8" as 1.66667, so the
+  numbers are feet.
+- Layer visibility (Layers Shown) is not stored in the drawing.
+- Part reference: `"name"X Y scaleX scaleY angle 0` (no space after the closing quote). A mirrored reference has
+  scaleY -1 and angle 3.14159. Under unequal scales the program still draws a circle in the part as round.
+- The reference that Edit > Group leaves behind has colour 0; one placed with the Part tool has colour 3.
+- Grouping a selection that holds a reference expands it into the new definition. The old definition stays in the
+  table with header value 65535.
+- The part's insertion point is the second corner of the Group box; local coordinates are relative to it.

@@ -1,0 +1,8 @@
+exec(open(__file__.replace("b4","drv")).read())
+d("282,481,1"); wait(3)
+save("plane-light.iob"); shot("m-plane-light")
+job("plane-name", lambda: field("436,188", "ZETA"), att=True)
+job("plane-name-long", lambda: field("436,188", "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789"), att=True)
+job("plane-name-empty", lambda: (click("436,188"), d("amiga:x", "Return"), wait(1)), att=True)
+job("plane-quickedges", lambda: click("605,458"), att=True)
+job("plane-boundingbox", lambda: click("415,458"), att=True)

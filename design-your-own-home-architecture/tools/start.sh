@@ -1,7 +1,7 @@
 # usage: start.sh FLOP3 [FLOP4] ; extra MAME options in $MOPT
-W=${W:-$HOME/work/apple2}
+W=${W:-~/work/apple2}
 export W
-S=~/oldcad-data/tools/sandbox
+S=$WORKSHOP/tools/sandbox
 if [ ! -S /tmp/.X11-unix/X228 ]; then
   setsid Xvfb :228 -screen 0 1024x768x24 -nolisten tcp >$W/cfg/xvfb.log 2>&1 &
   echo $! > $W/cfg/xvfb.pid

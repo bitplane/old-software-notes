@@ -1,9 +1,10 @@
-# What was explored
+# What was explored (screenshots stayed in the work folder, shots/)
 
 ## For the writer
 - Traps: Add Point is one-shot; Extrude/Clone need a drag to show; surfaces are
   per view; Multi Obj tab does not change the left button until an icon is
   clicked (my first "object move" moved one point); Ctrl+Z is camera zoom.
+- Screenshots: work folder shots/ (e*, f*, g*, sh*.png).
 
 ## Tried
 - [x] Start, language, About (2.9); New, Save As, Open, reopen after restart
@@ -41,3 +42,23 @@
       Flip, Align, Shift Position, Select menu except All, Cut/Paste
 - [ ] Popup menu (Fit, Memo, Save Clipboard), Grid Setting, background image
 - [ ] Import .mdl, Render tab buttons, OpenGL Setting, Polygon Object menus
+
+## Tried for testdata/fine (scripts: tools/data-*.sh)
+
+- [x] Flip X/Y/Z, typed Translate/Rotate/Scale (boxes stop at +-10000),
+      Create Point, Text with font box, Array with Rotate and Translate
+- [x] Peak, Round, Set Curve Weit (drag up raises the weight), Subdivide
+      Select Curve (box: count and "Only Select Part"; 3 gave 2 new points on
+      one edge), Delete Select Points, Delete Select Curve, Hide Selection
+- [x] Object New, Copy, Delete (asks "delete NAME?"), etc. menu: Blend All,
+      Show / Export / Enable Edit Only Select Object
+- [x] Light types, Shadowless, colour; pigment types; Use Finish; View Setting
+- [x] Select tool: a rectangle over selected points unselects them
+- [x] "disable edit" ticked greys Extrude, Clone, delete, Peak, Round; they
+      come back when unticked
+- [ ] Those buttons also stayed greyed once, through New and Open, until a
+      restart, after Set Curve Weit, Noise and Align Points had been clicked:
+      cause not found
+- [x] Shift Position, Move Min To 0, worked on a Plane moved to 2,1,1. Twice on
+      other shapes OK answered "Please enter a number"; Align Points showed the
+      same message

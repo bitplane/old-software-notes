@@ -7,7 +7,8 @@ import math
 from pathlib import Path
 import re
 
-TOKEN = re.compile(r'"[^"\r\n]*"|[^\s"]+')
+# A string is quoted; DRAW Plus writes " as \" and \ as \\ inside it.
+TOKEN = re.compile(r'"(?:\\.|[^"\\\r\n])*"|[^\s"]+')
 ENTITY_NAMES = {
     1: "path",
     2: "circle",
@@ -45,7 +46,7 @@ class Reader:
         token = self.take()
         if not token.startswith('"'):
             raise ValueError(f"expected a quoted string near byte {self.offset}")
-        return token[1:-1]
+        return re.sub(r"\\(.)", r"\1", token[1:-1])
 
     def entities(self):
         records = []
@@ -66,6 +67,13 @@ class Reader:
             "weight": self.integer(),
             "flags_field": self.integer(),
         }
+        flags = entity["flags_field"]
+        entity["filled"] = bool(flags & 1)
+        entity["smoothed"] = bool(flags & 2)
+        entity["freehand"] = bool(flags & 8)
+        # The third attribute is the fill swatch (0 solid) when filled, else the line pattern (0 solid).
+        entity["fill_pattern" if flags & 1 else "line_pattern"] = entity["pattern_field"]
+        entity["layer_name"] = f'{chr(65 + entity["layer"] % 25)}{entity["layer"] // 25}'
         if kind == 1:
             points = []
             while (opcode := self.integer()) != 0:
@@ -79,11 +87,13 @@ class Reader:
         elif kind == 3:
             entity["anchor"] = self.numbers(2)
             entity["text_parameters"] = self.numbers(3)
+            entity["font_width"], entity["font_height"], entity["text_angle"] = entity["text_parameters"]
             entity["text"] = self.string()
         elif kind == 4:
             entity["start"] = self.numbers(2)
             entity["end"] = self.numbers(2)
             entity["dimension_parameters"] = self.numbers(2)
+            entity["font_width"], entity["font_height"] = entity["dimension_parameters"]
         elif kind == 5:
             entity["part"] = self.string()
             entity["insertion"] = self.numbers(2)
@@ -137,7 +147,7 @@ def main():
     parser.add_argument("input", type=Path)
     args = parser.parse_args()
     try:
-        drawing = Reader(args.input.read_bytes().decode("ascii")).read()
+        drawing = Reader(args.input.read_bytes().decode("latin-1")).read()
     except (OSError, ValueError) as error:
         parser.exit(1, f"{args.input.name}: {error}\n")
     print(json.dumps(drawing, indent=2, allow_nan=False))

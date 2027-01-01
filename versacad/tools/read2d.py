@@ -11,13 +11,13 @@ def objects(path):
     if magic != 0x0800 or ver != 52:
         raise ValueError('not a .2D drawing of the kind known here')
     recs = [d[i * 128:(i + 1) * 128] for i in range(len(d) // 128)]
-    objs = [decode(r) for r in recs[nhdr:nhdr + nobj]]
+    objs = decodeall(recs[nhdr:nhdr + nobj])                 # nobj counts records, a long text takes two
     syms = {}                                                # record number of a definition -> it
     for i in range(nhdr + nobj, nhdr + nobj + nsym):
         r = recs[i]
         number, first, count = struct.unpack_from('<3H', r, 0x14)
         syms[i] = dict(library=cstr(r[2:11]), name=cstr(r[11:20]), number=number + 1,
-                       members=[decode(m) for m in recs[first:first + count]])
+                       members=decodeall(recs[first:first + count]))
     return objs, syms
 
 def library(path):
@@ -35,7 +35,20 @@ def library(path):
         number, first, count = struct.unpack_from('<3H', r, 0x14)
         w, h, hx, hy = struct.unpack_from('<4d', r, 0x1a)
         out[number + 1] = dict(library=cstr(r[2:11]), name=cstr(r[11:20]), width=w, height=h, handle=(hx, hy),
-                               members=[decode(m) for m in recs[first:first + count]])
+                               members=decodeall(recs[first:first + count]))
+    return out
+
+def decodeall(recs):
+    """Object records -> objects. A text of 30 characters or more has bit 7 set in its length byte and its
+    characters in the next record (from byte 2; byte 1 is 0x44 there, not 0x64)."""
+    out, i = [], 0
+    while i < len(recs):
+        o = decode(recs[i])
+        i += 1
+        if o['type'] == 4 and recs[i - 1][0x61] & 0x80 and i < len(recs):
+            o['text'] = recs[i][2:2 + (recs[i - 1][0x61] & 0x7f)].decode('cp437')
+            i += 1
+        out.append(o)
     return out
 
 def cstr(b):

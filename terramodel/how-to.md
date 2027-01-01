@@ -1,6 +1,6 @@
 # Start, drive, stop (Wine in the box, display :145)
 
-`W` = `$HOME/work/terramodel` (inside the box `$HOME/work/terramodel`). `notes/tools/` scripts expect to be in `W/tools/` and need `WORKSHOP` set to the workshop folder: `tools/box env WORKSHOP=$PWD bash W/tools/start.sh`. The copies in `W/tools` have it filled in already and are ready to run.
+`W` = `~/work/terramodel` (inside the box `~/work/terramodel`). `notes/tools/` scripts expect to be in `W/tools/` and need `WORKSHOP` set to the workshop folder: `tools/box env WORKSHOP=$PWD bash W/tools/start.sh`. The copies in `W/tools` have it filled in already and are ready to run.
 
 ## Build from scratch
 See `../try.md` steps 1-4 (innoextract, wineboot, setup.sh, regsvr.sh), then **add `ln -s program C:\tm2\Terramodel`** (now the last line of `tools/setup.sh`). Without it DWG/DXF export fails. The InstallShield run is not needed. The work folder is already set up.
@@ -30,3 +30,6 @@ See `../try.md` steps 1-4 (innoextract, wineboot, setup.sh, regsvr.sh), then **a
 
 ## Third agent's helpers
 `tools/e3lib.sh` (source it in a script run in the box): `cl CMD` (Escape, click command line, type), `sel Window|Layer|Points|...` (right-click select mode), `ok`, `undo`, `fld X text` (command bar field), `opn NAME.pro`, `sav NAME.pro`, `newp NAME` (C:\d), `line N,E N,E ...`, `mod Y` (Modify menu), `rep Y` (Reports menu), `sh_ NAME`, `sheet OUT NAME...`. Positions assume the maximized window; check a screenshot, the maximize click once did not take. On a busy machine allow 4-8 s after a menu click before typing into a file dialog; if a dialog is still open, later typing goes into it. Open dialog: click the File name box first. File names are relative to C:\d. xclip was installed in the box, but P3Pad put nothing on the X clipboard.
+
+## Finer test drawings (data job)
+`tools/fine-lib.sh` has the drawing helpers with their screen positions. New projects were made in `C:\d`; each `newp` of a name that already exists stops at a replace question, so use new names. Reopening many files in one session stopped responding to File > Open after some exports: restart the program when the title bar does not show the file asked for, and click "Discard the AutoSave files" if the recovery box comes up.

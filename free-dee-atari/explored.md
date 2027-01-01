@@ -2,7 +2,7 @@
 
 ## For the writer / reviewer
 Tried by one agent, 29 Dec 2026. Screenshots are in the work folder `run/shots` (letters below); model files were checked numerically.
-Open: Alt+Y and Alt+R block yaw/roll, Shift+f5 and f4 block reflections, choosing the Varia +/- items by menu, window arrows,
+Open: choosing the Varia +/- items by menu, window arrows,
 Hide mouse button, Alternate to abort a list, sideways paper, medium resolution. Print and Metafile need GDOS (not set up, by instruction).
 Traps: file columns are X, depth, height; +/- boxes keep the old sign; rotation and arc keys are swapped against the menu; MovBlock menu prints Shift+f4 twice.
 
@@ -24,7 +24,10 @@ Traps: file columns are X, depth, height; +/- boxes keep the old sign; rotation 
 - [x] f6, Shift+f6 (l2-m1); 1 2 3 4 (n*, o*); f7 (r4); f8 (t4, BLKDEL)
 ## MovBlock
 - [x] Alt+M (r1, BLKMOVE), Shift+f10 (r2-r3, BLKCOPY), Alt+X (BLKEXP), Alt+T (BLKPITCH), Shift+f3 (BLKREF)
-- [ ] Alt+Y, Alt+R, Shift+f5, Shift+f4
+- [x] Alt+Y, Alt+R, Shift+f5, Shift+f4 (testdata/fine, 1 Jan 2027): Shift+f5 turns the block upside down, Shift+f4 swaps front and back
+## Later, with testdata/fine (1 Jan 2027)
+- [x] Metafile D with GDOS 1.1 + META.SYS: Large, Small; Print not set up
+- [x] circle with odd sector angles and an off-plane start; overwriting (silent); empty model (0 bytes, .DEE crashes on load); command list Load
 ## Cursor
 - [x] f1 "Point found" (A1-A2), f9 (A3), G with Set (b1-b4), plan arrows
 - [x] Zoom with Mouse, Shift zooms out (E0-E2); Draw with Mouse, Shift+click (H1); Elastic Band (H2-H3)

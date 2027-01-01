@@ -1,5 +1,5 @@
 #!/usr/bin/python3 -I
-# readfacet.py FILE... : read PageRender3D facet files; print system, name, centre, axis, facets and bounds.
+# readfacet.py FILE... : read PageRender3D facet, setup and script files; print what is in each.
 import sys, math, re
 def cart(cs, a, b, c):
     r = math.radians
@@ -21,8 +21,31 @@ def read(path):
         v = list(map(float, w[1:]))
         o['facets'].append((w[0].lower(), [cart(o['csys'], *v[i:i+3]) for i in range(0, len(v), 3)]))
     return o
+def read_setup(path):
+    L = open(path, 'rb').read().decode('latin-1').split('\n')
+    if L[0].split()[:1] != ['setup']: raise ValueError('not a setup file')
+    labels = ('HiRes', 'Interlace', 'Pixels', 'Ham', 'Dimensions', 'BitPlanes', 'Positions', 'DualScreen', 'DrawMode', 'DistOPP',
+              'AutoDraw', 'Dither', 'Genlock', 'AutoClear', 'Outlined', 'Stereo', 'Light', 'WorkEnhanced', 'PrinterColumns',
+              'Wattage', 'FrontFacetsOnly', 'PrinterRows', 'Disk:Drawer', 'Library_Disk:Drawer', 'ViewPoint', 'Colors:',
+              'ObservPoint', 'BackGround', 'LightSource', 'Detail', 'GordOrigin', 'Register_0', 'CSysOrigin', 'Axis', 'Icons',
+              'Centers', 'Setlace', 'ArraySpacing', 'HexArraySpacing')
+    o, key = {}, None
+    for w in ' '.join(L[1:]).split():
+        if w in labels: key = w; o[key] = []
+        elif key and w not in ('centimeters', 'x', 'y', 'Page', 'Width', 'Height'): o[key].append(w)
+    o.pop('Colors:', None)
+    return {k: ' '.join(v) for k, v in o.items()}
+
+def read_script(path):
+    L = open(path, 'rb').read().decode('latin-1').split('\n')
+    if L[0].split()[:1] != ['script']: raise ValueError('not a script file')
+    return [c.strip() for line in L[1:] if line.strip() and not line.startswith('^') for c in line.split(';')]
+
 if __name__ == '__main__':
     for p in sys.argv[1:]:
+        kind = open(p, 'rb').read(20).split()[:1]
+        if kind == [b'setup']: print(p, 'setup', read_setup(p)); continue
+        if kind == [b'script']: print(p, 'script', read_script(p)); continue
         try: o = read(p)
         except (ValueError, IndexError) as e: print(p, 'ERROR', e); continue
         pts = [q for _, f in o['facets'] for q in f]

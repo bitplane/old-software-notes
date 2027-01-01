@@ -3,6 +3,7 @@
 
 import argparse
 import json
+import math
 from pathlib import Path
 import re
 
@@ -13,27 +14,46 @@ COLUMN_FRACTION = {',': 0.25, '.': 0.5, ';': 0.75}
 ROW_FRACTION = {'^': 0.25, '/': 0.5, ']': 0.75}
 POINT = rf'({COLUMN}):({ROW})'
 
-SEGMENT = re.compile(rf'{ANCHOR}(?P<code>[MNOP]?[LDE])(?P<end>{POINT})')
+SEGMENT = re.compile(rf'{ANCHOR}(?P<code>[MNOP]?[LDE])(?P<end>{COLUMN}(?::{ROW})?|:{ROW})')
 ARC = re.compile(rf'{ANCHOR}(?P<code>[MNOP]?R){POINT}R{POINT}')
 LABEL = re.compile(rf'{ANCHOR}(?P<code>[AFJBGK])(?P<text>.*)')
-REFERENCE = re.compile(rf'{ANCHOR}(?P<code>[SP])(?P<reference>.+)')
+REFERENCE = re.compile(rf'{ANCHOR}(?P<code>[MNOP]?[SP])(?P<reference>.+)')
 STATE = re.compile(r'([NVC])(\d+)')
 
 SETTINGS = (
-    'paper_width', 'paper_height', 'grid_size', 'alpha_ratio', 'fraction',
+    'paper_width', 'paper_height', 'grid_size', 'alpha_ratio', 'inches',
     'metric', 'third_line', 'pen_p', 'pen_m', 'pen_n', 'pen_o',
     'view_percent', 'plot_percent', 'view_row', 'view_column', 'grid_mask',
-    'line_snap', 'slash_zero', 'alpha_size', 'entry_level',
+    'line_snap_hv', 'slash_letter_o', 'alpha_size', 'entry_level',
     *(f'draw_level_{n}' for n in range(1, 9)),
     *(f'search_level_{n}' for n in range(1, 9)),
-    'partial_alphas', 'partial_symbols', 'partial_lines', 'isometric',
+    'hide_alphas', 'hide_symbols', 'hide_lines', 'isometric',
 )
+
+
+LINE_KIND = {'L': 'solid', 'D': 'dash_4', 'E': 'dash_2'}
+JUSTIFY = {'A': ('horizontal', 'left'), 'F': ('horizontal', 'center'), 'J': ('horizontal', 'right'),
+           'B': ('vertical', 'bottom'), 'G': ('vertical', 'center'), 'K': ('vertical', 'top')}
+
+
+def signed(value):
+    """Coordinates are 16-bit: 65533 means -3."""
+    return value - 65536 if value >= 32768 else value
 
 
 def axis(value, suffixes):
     if value[-1] in suffixes:
-        return int(value[:-1]) + suffixes[value[-1]]
-    return int(value)
+        return signed(int(value[:-1])) + suffixes[value[-1]]
+    return signed(int(value))
+
+
+def sweep(start, second, center):
+    """An arc runs clockwise (on screen, rows downward) from its first point to its second."""
+    def angle(p):
+        return math.degrees(math.atan2(center[1] - p[1], p[0] - center[0])) % 360
+    a, b = angle(start), angle(second)
+    return {'radius': round(math.dist(start, center), 3), 'start_degrees': round(a, 1),
+            'clockwise_degrees': round((a - b) % 360 or 360, 1)}
 
 
 def point(x, y):
@@ -100,14 +120,23 @@ def read_records(path):
         anchor = point(match['x'], str(row) + match['row_fraction'])
         record.update(anchor=anchor, level=level, code=match['code'])
         if segment:
-            record.update(kind='line', end=point(*segment['end'].split(':')))
+            col, _, end_row = segment['end'].partition(':')
+            end = [axis(col, COLUMN_FRACTION) if col else anchor[0],
+                   axis(end_row, ROW_FRACTION) if end_row else anchor[1]]
+            record.update(kind='line', style=LINE_KIND[match['code'][-1]],
+                          weight=match['code'][:-1] or 'P', end=end)
         elif arc:
             record.update(kind='arc', direction=point(arc[4], arc[5]),
                           center=point(arc[6], arc[7]))
+            record.update(sweep(anchor, record['direction'], record['center']))
         elif label:
-            record.update(kind='text', text=label['text'])
+            direction, justify = JUSTIFY[match['code']]
+            record.update(kind='text', text=label['text'], direction=direction, justify=justify)
+        elif match['code'][-1] == 'S':
+            record.update(kind='symbol', symbol=reference['reference'])
         else:
-            record.update(kind='reference', reference=reference['reference'])
+            name, *fields = reference['reference'].split('?')
+            record.update(kind='pseudo', name=name, fields=fields)
     if section == 0:
         raise ValueError(f'{path.name}: missing DRW END record')
     return records

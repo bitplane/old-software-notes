@@ -46,3 +46,10 @@ Set once in the prefix, program closed: `wine reg add "HKCU\Software\Wine\X11 Dr
 (x 20/52/85/116); toolbar green arrow (565,38); Smooth/Simplify slider y 76, x 185..320, green button (385,76); export type box
 (545,406), name (443,376); import: menu (22,11), Import (36,99), Down, Return, type (547,447), name (445,418). Alt+P then I does not
 open Import. Drag handles slowly, in steps.
+
+## Data pass (1 Jan 2027): faster driving, scripts in tools/data/
+Work folder `~/work/inquire-design`, display :460, scripts copied to its `s/`. Window 900x600: the whole 3D view
+paints (no black areas in pictures). `make.py NAME` (drawings listed in `spec.py`) makes, saves and exports; `reopen.py NAME` opens
+and takes the picture. Projects are kept in `C:\d`. The reminder box comes every minute or two and swallows a step, so check
+each saved file with `../check_fine.py` and `../check_dxf.py`. `xdotool type` needs `--` before a negative number.
+Tools > Selection has no usable letter for Group (G is "Select Group"): click the entry. Preferences OK needs a full Default Directory.

@@ -1,0 +1,6 @@
+exec(open(__file__.replace("b3","drv")).read())
+job("plane-shininess", lambda: single("shine", "133"), att=True)
+job("plane-brightness", lambda: single("bright", "144"), att=True)
+job("plane-refr-fog", lambda: (field("378,328", "1.52"), field("378,346", "25.5")), att=True)
+job("plane-phong-off", lambda: click("236,370"), att=True)
+job("plane-light", lambda: click("340,370"), att=True)

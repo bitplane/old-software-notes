@@ -1,0 +1,12 @@
+exec(open(__file__.replace("b2","drv")).read())
+d("733,481,1"); wait(2)
+def job(n, fn, base="plane.iob"):
+    clear(); load(base); attrib(); fn(); attr_ok(); save(n + ".iob"); shot("m-" + n)
+job("plane-color", lambda: value("color", "12", "34", "56"))
+job("plane-reflect", lambda: value("reflect", "10", "20", "30"))
+job("plane-filter", lambda: value("filter", "40", "50", "60"))
+job("plane-specular", lambda: value("specular", "70", "80", "90"))
+job("plane-hardness", lambda: value("hardness", "111"))
+job("plane-roughness", lambda: value("roughness", "122"))
+job("plane-shininess", lambda: value("shine", "133"))
+job("plane-brightness", lambda: value("bright", "144"))

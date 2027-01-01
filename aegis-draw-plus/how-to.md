@@ -54,3 +54,34 @@ file with the display number appended after a hyphen before invoking
 the mouse helpers. With EMPTY already open, the drawing drawer empty
 and HP 7475A selected, batch-export.sh can replay native fixture opens
 and save raster and plot output. It records one picture for each reopen.
+
+## In the shared box, without Workbench (used for testdata/fine)
+
+Work in `~/work/aegis-draw-plus`, with two folders under `amiga/`:
+
+- `sys/`, the boot drive `SYS:`: a copy of the whole extracted disk, with
+  `s/Startup-Sequence` replaced by `stack 40000`, `cd Results:`, `DrawPlus`.
+- `results/`, the drive `Results:`: `DrawPlus`, `DrawPlus.info`, `Draw.Defaults`,
+  `drawing.icon`, `part.icon`, `stroke.fnt`, `hires.hcol`, `medres.hcol`,
+  `Plotters/` and an empty `Drawings/`. In `Draw.Defaults` the three drawer
+  strings were changed to `"""""Plotters"`. Keep a copy as `amiga/defaults.orig`.
+
+Take `start.sh` and `stop.sh` from `programs/x-cad-designer/new/try/`, change the
+Xvfb screen to 960x720x24, use `tools/fine/box.fs-uae` as `amiga.fs-uae`, and
+start on your own display (`tools/fine/restart.sh` and `dp.py` say 473).
+
+    tools/box timeout 900 python3 -B -I .../run.py b1 line-green line-yellow
+    tools/box timeout 900 python3 -B -I .../reopen.py line-green line-yellow
+
+- `dp.py`: menus, requesters, mouse positions (`x = 110 + 4.3 X`,
+  `y = 421.6 - 3.89 Y` in host pixels with Grid Snap 5), save and plot.
+- `run.py` draws the names defined in `b1.py` to `b5.py`, saves, plots and kills
+  the drawing. `reopen.py` opens and pictures them after a restart; it needs one
+  picture of the Kill requester (`pics/rect-40.png` here) to compare with.
+- Kill Drawing keeps the Format settings for the next drawing.
+- The requester can take many seconds to appear while the program redraws.
+- A saved drawing name starts as `Drawings/Untitled`: empty the drawer field and
+  press Return before typing the name. The Group name field keeps the last name;
+  Right Amiga+X clears a string field.
+- Left Alt is an FS-UAE key here (Alt+K toggles keyboard emulation): don't send it.
+- Tab numeric entry did not open in this setup.

@@ -14,10 +14,10 @@ The lines below are records. Start coordinates inherit the last row token and cu
 | --- | --- |
 | `N10` | Set the integral part of the start row to 10. Zero padding occurs in the samples. |
 | `V2` | Set the entry level to 2 for subsequent elements. Samples contain values like `V2005` that are retained as-is. |
-| `C9` | Text setting. This agrees with the default alpha size field, but the complete meaning of the record is unverified. |
+| `C9` | Lettering size or case, the same codes as DBM line 22 (table below). **Where it stands differs:** typed data has it after the label it was set for; on loading, the program applies it to the labels after it (see below). The reader lists these records and does not assign them to text. |
 | `10L17.:13` | Solid line from column 10, row 10 to column 17.5, row 13, given `N10`. |
 | `10/D21:10/` | Four-unit dashed line at row 10.5, with columns 10 and 21. The two-unit dash in `roundings` uses `E`. |
-| `29/R26.:14R27:11` | Arc record with start/radius point (29, 11.5), second direction point (26.5, 14) and center (27, 11), given `N11`. Coincident start and second direction points made a full circle in the bracket fixture. Direction and sweep conventions need more pairs. |
+| `29/R26.:14R27:11` | Arc record with start/radius point (29, 11.5), second direction point (26.5, 14) and center (27, 11), given `N11`. Coincident first and second points make a full circle. The arc runs **clockwise on screen from the first point to the second** (`fine/arc-quarter` and `arc-quarter-swapped`). |
 | `21/A TAB` | Left-justified horizontal text at column 21 and the current row plus 0.5. The leading space in the payload is in the output. |
 | `P` followed by a name, then `Q` on its own line | Named definition, seen in samples. References look like a coordinate followed by `P` or `S` and a code. The prototype preserves the reference and definition records but does not resolve geometry. |
 | `END` | Ends a section. An empty save has five repetitions of `N1` and `V1` followed by `END`. Samples may have several further sections, also terminated by `END`. Their purpose is unverified. |
@@ -38,6 +38,27 @@ The program flattens computed linear dimensions into lines, text and symbols. `d
 The native place commands for both imported and newly authored pseudos wrote embedded definitions. `pseudos.drw` contains two library definitions and their placements. `custom.drw` contains a definition bracketed by `PTRITAG` and `Q`. Its relative rows and columns include values such as `65528.` and `65530`, consistent with wrapped 16-bit coordinates. The reader preserves these values as stored. The two references use normal drawing coordinates. In `circuit.drw`, the resistor definition name carries `?10?6` metadata and a placed reference carries separate question-mark-delimited values for pin numbers, designator and value.
 
 `isoplane.drw` pairs ordinary unprojected line records with packed `V2005`, `V1007` and `V3008` levels. In the reopened view they project onto the three colored planes. The corresponding DBM uses entry level 1, zeros in the eight display and eight search slots, and isometric flag 1. The working display procedure is in the guide.
+
+## More records (from `testdata/fine/`, 2027)
+
+- **Line opcodes:** `L` solid, `D` 4-unit dashes, `E` 2-unit dashes, each with an optional weight letter `M`, `N` or `O` in front. Weight P is the default and has no letter.
+- **Short line ends:** in definitions and samples the end may be a column only (`1./L3`, horizontal) or `:row` only (`2^L:1`, vertical). The other coordinate is the start's.
+- **Wrapped numbers:** columns and rows are 16-bit. `65533` is -3 (`turn-minus90`). Large positive values stay as they are (`708L720:508` in `far-position`).
+- **Deleting or moving** leaves the element's `N` record behind (`line-all-deleted` ends `N8`, `END`). An edited element is written again at the end.
+- **Library definitions** are written once per drawing, in the first group (`P`name ... `Q`), and stay after the last reference is deleted (`pseudo-deleted`).
+- **Order:** data typed in this session follows five leading `N1 V1` groups in entry order. A file loaded and saved again has the same records spread over those groups (`fine/resaved/`). Compare drawings as sets of (row, level, record), not as bytes.
+
+| Lettering code (`C`, DBM line 22) | 0 | 1 | 2 | 3 | 4 | 5 | 7 | 8 | 9 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Alpha Size choice | 100 | 120 | 175 | 200 | 140 lower case | 150 reverse | NON-PRINT | 80 | 140 |
+
+**A trap in `C`:** `fine/text-all-sizes` was typed at 80, 100, 120, 140, 175, 200 and saved as `80-label C8, 100-label C0, ... 200-label C3`. Reopened, the labels draw at 140, 80, 100, 120, 140, 175 (each takes the record before it; none means 140), and saving again writes the `C` before each label in that order (`fine/resaved/text-all-sizes`). So the typed sizes are lost by one place. Seen with six labels and two single ones; plot output not checked.
+
+Lower case is still stored as capitals; only the code says so. 
+
+## DBM lines
+
+3 paper, 4 width, 5 height, 6 unit size, 7 alpha/numeric ratio, **8 inches flag, 9 metric flag** (`FILEDBM.DOC` says "fraction" and "metric/inch"), 10 third line, 11-14 weights P M N O, 15 view percent, 16 plot percent, 17 view row, 18 view column, 19 grid snap as 65536 minus the step in grids (65535 every grid, 65534 every 2nd, 65520 every 16th), 20 horizontal/vertical snap only, 21 1 = slash letter O, 0 = slash zero, 22 lettering code, 23 entry level, 24-31 display levels, 32-39 search levels, **40-42: 1 = alphas, symbols, lines hidden**, 43 isometric presentation, 44 `END`.
 
 ## Other output
 

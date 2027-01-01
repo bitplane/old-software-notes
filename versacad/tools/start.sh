@@ -3,12 +3,12 @@
 #   VCW=dir      folder for run/ and shots/ (default ~/work/versacad)
 #   AUTOCMD='…'  DOS commands to run instead of 'vcad53' ('' = stay at the prompt)
 #   FLOPPY=dir   also mount dir as A: (for reinstalling)
-T=$(dirname "$(realpath "$0")"); W=${VCW:-$HOME/tmp/oc-try-versacad}
+T=$(dirname "$(realpath "$0")"); W=${VCW:-~/work/versacad}
 [ $# = 2 ] || { echo "usage: start.sh CDIR DISPLAYNUM"; exit 1; }
 C=$(realpath "$1"); N=$2
 [[ $N =~ ^[0-9]+$ ]] && [ $N -ge 100 ] || { echo "use your own hidden display number (>=100)"; exit 1; }
 [ -d "$C/VCAD53" ] || [ -n "$FLOPPY" ] || { echo "no VCAD53 in $C"; exit 1; }
-source ~/oldcad-data/shared/tools/hidden-display.sh
+source ${OLDCAD_DATA:-..}/shared/tools/hidden-display.sh
 [ -e /tmp/.X11-unix/X$N ] && { echo "display :$N already exists"; exit 1; }
 mkdir -p "$W/run" "$W/shots"
 Xvfb :$N -screen 0 1600x1200x24 -nolisten tcp >"$W/run/xvfb-$N.log" 2>&1 &

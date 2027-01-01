@@ -3,7 +3,7 @@
 Hatari, mono ST monitor (640x400), 4 MB, EmuTOS 1.4 (US), C: is a folder filled from the disk image with `mcopy -s -m -i image.st '::*' c/`.
 Everything runs in `tools/box`, the emulator inside `tools/sandbox` (no network). Scripts in `notes/tools/`:
 
-    W=$HOME/work/gfa-draft-20-fr        # holds c/ tools/ shots/ st/
+    W=~/work/gfa-draft-20-fr        # holds c/ tools/ shots/ st/
     tools/box timeout 90 bash $W/tools/start.sh mono 'C:\GFADRAFT.PRG'   # display 224 (GFA_DISPLAY), work folder GFA_WORK
     tools/box timeout 90 python3 $W/tools/drive.py home t:NAME k:Return  # inside a script, mostly
     tools/box timeout 30 bash $W/tools/stop.sh all
@@ -35,3 +35,11 @@ Printer and serial output to files: `export EXTRA="--printer $W/st/printer.prn -
 - Menu picks need waits: move to the title, wait 2 s, move to the item, wait 1 s, button down, 0.2 s, up. Check the mode word.
 - Atari mouse is relative: under load the pointer drifts from where drive.py thinks it is. `home` before each important click. Pause (kill -STOP) the emulator between scripts.
 - Run `tools/box timeout 175` with a call timeout of 179000 ms, or the call goes to the background.
+
+## The finer test drawings (testdata/fine)
+`tools/fine-lib.sh` holds shell functions for each menu and box (line type and width, circle, segment, arc, hatch, dimension, text, window, symbol, whole-picture moves); its positions are the ones that worked. `tools/fine-open.sh NAME...` boots once and opens each file through the program's own selector with a picture. In it the emulator's work folder is `~/work/gfa-draft-20-fr` (inside the box) with `c/` (the disk) and `tools/`.
+
+- Image > Effacer image between drawings gives a clean file; line type, width and text settings stay.
+- Propriétés ligne, Choix des couleurs and the other boxes with several buttons have to be clicked.
+- With Direction préférent. on, the program moves the pointer itself and relative-mouse driving loses its place.
+- Check every drawing with the reader: a click is now and then lost (a three-point outline came out as one line).

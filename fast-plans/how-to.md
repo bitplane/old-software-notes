@@ -1,7 +1,7 @@
 # Running Fast Plans 6.1 demo
 
 Everything runs in `tools/box`, the program in `tools/sandbox` (no network), Wine 11, display :119.
-`W=~/work/fast-plans`; copy `tools/*.sh` to `$W/scripts/`.
+`W=~/work/fast-plans` (your work folder); copy `tools/*.sh` to `$W/scripts/`.
 
 ## Install (once)
     mkdir -p $W/{scripts,shots,inst}; copy original/fastplans/x/* to $W/inst
@@ -35,3 +35,11 @@ Dialog positions are for the 1024x768 screen with the window placed by `go.sh`.
 ## Program folder (`C:\Fast Plans61`)
 `fp61.exe`, `fphelp.chm` and `FPWHLP.HLP` (help), `readme.txt`, `cfg\` (settings), `libs\` (symbols), `dwgs\` (drawings).
 `python3 -I tools/res.py fp61.exe` lists the menus, dialogs and status strings. `7z x fphelp.chm` gives the help as HTML.
+
+## Drawing the test set (`tools/lib.sh` + `g.sh`, `g2.sh`, `w.sh`)
+`w.sh` sources `g.sh` and has helpers for walls (`wnew`, `box`), internal walls (`iwall`), manual dimensions (`dim`), fixed
+rooms (`froom`), windows (`win`) and placing a library symbol (`sym`). `reopen.sh` restarts the program and opens every file
+listed in `$W/map.txt` (`shortname longname`), checking the title bar before each picture.
+- Wall-type radios in the "external wall" box (screen y at x 434): custom 310, cavity 329, solid brick 348, veneer 366, 100 walling 423.
+- Feet and inches "measurement" box: four fields, Tab between them (feet, inches, top and bottom of the fraction).
+- Libraries > ADD: drag round the objects, type the name over the old one, pick the group.

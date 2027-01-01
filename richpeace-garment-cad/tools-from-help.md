@@ -1,5 +1,5 @@
 # What each tool does (from the maker's Chinese help, translated and condensed; NOT tried unless explored.md says so)
-Source: RP-DGS.HLP and RP-GMS.HLP; search them for the Chinese title in brackets.
+Source: help-dgs-zh.txt (RP-DGS.HLP) and help-gms-zh.txt (RP-GMS.HLP); search them for the Chinese title in brackets.
 
 ## Top toolbar
 - New / Open / Save (新建 打开 保存). - Input pattern (读纸样): enter a hand-made base or nested pattern with a digitizer and mouse.
@@ -53,7 +53,7 @@ lines (相交等距线), extend to line (靠边), zoom (放大缩小), move patt
   Global data (area and perimeter per fabric and piece), Make pattern (ready circle/rectangle piece), Shadow (keep outline before a change).
 - Option: System setup, Use default set, length/offset dialogs on or off, Font, custom toolbar. Space bar = move the piece under the cursor.
 
-## Marker program rp-gms.exe (names of help topics)
+## Marker program rp-gms.exe (names of help topics; see help-gms-zh.txt)
 Define marker, open style file, save this bed's marker (存本床唛架), print, plot, print preview, add piece, units, settings, colours, piece data,
 rotate/flip/split/delete pieces, rotation and flip limits, measure, piece text, marker text, group, unfold folded pieces, cutting order,
 overlap check, layers, cap nesting, plaid/stripe matching, scale piece, change gap/width, shake marker, bind/fix pieces, fabric choice,

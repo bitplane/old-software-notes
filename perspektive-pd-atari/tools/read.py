@@ -20,6 +20,23 @@ def per(path):
         faces.append((obj, ring))
     return {'viewpoint': view[0], 'target': view[1], 'centre': view[2], 'points': points, 'faces': faces}
 
+def project(model, p):
+    """Where the program draws point p of a PER model, in CAD millimetres (no zoom, no panning)."""
+    def sub(a, b): return [x - y for x, y in zip(a, b)]
+    def dot(a, b): return sum(x * y for x, y in zip(a, b))
+    def unit(a): return [x / dot(a, a) ** .5 for x in a]
+    def cross(a, b): return [a[1]*b[2]-a[2]*b[1], a[2]*b[0]-a[0]*b[2], a[0]*b[1]-a[1]*b[0]]
+    eye = model['viewpoint']
+    fwd = unit(sub(model['target'], eye))
+    right = unit(cross(fwd, [0, 0, 1])) if abs(fwd[0]) + abs(fwd[1]) > 1e-9 else [1, 0, 0]
+    up = cross(right, fwd)
+    def flat(q):
+        d = sub(q, eye)
+        return dot(right, d) / dot(fwd, d), dot(up, d) / dot(fwd, d)
+    (u, v), (mu, mv) = flat(p), flat(model['centre'])
+    k = 100 * 3 ** .5
+    return 160 + k * (u - mu), 105.25 + k * (v - mv)
+
 def ffp(b):
     """Motorola Fast Floating Point: 24-bit mantissa, sign bit, 7-bit exponent (excess 64)."""
     w = struct.unpack('>I', b)[0]
@@ -37,15 +54,15 @@ def cad(path):
     return out
 
 def aob(path):
-    """Lines in units of 1/22.5 screen pixel, y downwards."""
+    """Lines in units of about 1/22.47 screen pixel (44.94 per CAD mm), y downwards, signed."""
     d = open(path, 'rb').read()
     assert d[:4] == b'tC\x00d', path
     words = struct.unpack('>I', d[8:12])[0]           # length of the records in 16-bit words
     out = []
     for o in range(18, 18 + 2*words, 26):
-        r = struct.unpack('>13H', d[o:o+26])
+        r = struct.unpack('>4H4h4hH', d[o:o+26])           # the coordinates are signed
         assert r[0] == 1 and r[12] == 0x0d, (path, o)
-        out.append(r[4:8])                            # r[8:12] repeats the same box
+        out.append(r[4:8])                            # r[8:12] repeats the same line
     return out
 
 if __name__ == '__main__':

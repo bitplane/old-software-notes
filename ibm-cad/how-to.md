@@ -19,3 +19,17 @@ The three 1.44 MB disks contain application media. The installer configuration n
 A preinstalled OS/2 1.3 guest reached the boot banner in QEMU. It reached Presentation Manager in 86Box with an ASUS ISA-386C, 20 MHz 386DX with 387, 6 MB RAM, Cirrus GD5422, and an IDE geometry of 1015 cylinders, 16 heads and 63 sectors. Set the BIOS disk to type 47 and drive A to 1.44 MB. The archived mouse configuration stopped on driver errors. Removing those driver lines from the guest's CONFIG.SYS allowed keyboard use in Presentation Manager. The CAD installer then ran from drive A. It reported an incomplete installation despite available disk space. Following the media's file map allowed a manual launch attempt. The editor first stopped on SYS0197. The isolated guest was configured to permit its documented I/O privilege requirement. After that, the Presentation Manager executable stopped on SYS1937 before drawing, although 86Box was set to emulate a 387. The 486 QEMU trial stalled at the OS boot banner. Native OS/2 saving therefore remains unverified. OS/2 trials used :701 through :709.
 
 Media references are the [application archive](https://winworldpc.com/product/ibm-cad-3x/1), the [OS/2 1.3 disk image](https://archive.org/details/Os21.3VirtualHardDisk), and the [OS/2 system messages guide](https://www.bitsavers.org/communications/3Com/3%2BOpen/5150-00_3%2BOpen_Messages_Guide_Aug89.pdf). IBM reports that it stopped selling its PLM software in 2012. [IBM support notice](https://www.ibm.com/support/pages/product-lifecycle-management-plm-product-support-ibm-software-support)
+
+## Drawing by startup macro only (the testdata/fine set)
+
+No mouse is needed. `tools/fine/` holds the scripts: `lib.py` writes a macro to `WORKING\AUTOEXEC.MAC`, starts DOSBox-X in the sandbox on a hidden display and presses space at the shareware notice; `build.py specs NAME...` makes drawings; `reopen.py NAME...` opens each again, pictures and plots it. Run them in the box from a work folder `~/work/ibm-cad` with the scripts and `dosbox.conf` in `scripts/`, the guest tree from `prepare-dos.py` in `run/guest`, empty `out/` and `shots/` folders, and `WORKSHOP` set to the workshop folder. 40000 cycles is fine.
+
+Macro words that are not obvious:
+
+- Points `" x y " XY-INPUT`, numbers `" v " NUMBER-INPUT`, strings `" s " TEXT-INPUT`. A message-line choice is its words with underscores (`ARC_OPTIONS`, `NAME_LAYER`, `SAVE_RASTER_IMAGE`). Words exist only while their prompt is showing.
+- A list entry: `CHECK-LIST n >LIST`, where 0 is the heading, or `CHECK-LIST SHORT-DASH` for line types.
+- `n >RELATIVE-SHAPE ?SHAPE-PICK` picks shape n (from 0). `m n >RELATIVE-MARKER ?MARKER-PICK` picks marker m (from 1) of shape n; Move, Copy, Trim, Fillet and linear dimensions need markers. A box's corners are markers 1 to 4 in the order left-bottom, left-top, right-top, right-bottom.
+- Save Symbol is `Add_Symbol`, Get Symbol is `Get_Symbol`.
+- `WAIT-FOR-KEY` and `PROMPT:` `" text " MACPROMPT` pause with a label on screen. Menus are only redrawn in `SLOW-MACRO`.
+- A wrong or unknown word stops playback with a message on the bottom line.
+- File names over 8 characters are cut by DOS and can overwrite another drawing.

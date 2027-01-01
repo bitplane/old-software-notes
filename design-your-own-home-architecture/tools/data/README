@@ -1,0 +1,3 @@
+# The scripts that made testdata/fine (1 January 2027)
+# W is the work folder (~/work/dyoh-arch), WORKSHOP the repository. batch.sh NAME... draws, saves and
+# extracts the drawings of draw.py; finish.sh opens them again, compares title bars and copies them out.

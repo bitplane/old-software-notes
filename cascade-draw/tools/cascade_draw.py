@@ -14,6 +14,7 @@ FIRST_OBJECT = 0x58
 PAPER_TICKS = 381_300.4
 GROUP_MEMBER = 0x08
 DELETED = 0x80
+UNITS = {1: "in", 2: "ft", 3: "yd", 4: "mi", 5: "mm", 6: "cm", 7: "m", 8: "km"}
 STYLES = {11: "solid", 12: "dash", 13: "centre", 14: "phantom"}
 COLOURS = {
     0: (255, 255, 255), 1: (0, 255, 255), 2: (255, 0, 255),
@@ -83,14 +84,15 @@ def read_object(data, offset):
         ]
         if any(code not in (0, 1) for code, _, _ in item["vertices"]):
             raise ValueError("unknown polyline vertex mode")
-        if item["flag"] not in (0, 0x78, 0x79, 0x83):
+        if item["flag"] not in (0, 0x61, 0x78, 0x79, 0x83):
             raise ValueError(f"unknown polyline flag {item['flag']:#x}")
     elif kind == 3:
         end = checked_size(data, 64)
-        direction = u16(data, 0x2C)
-        if direction not in (0, 0x101):
-            raise ValueError(f"unknown arc direction {direction:#x}")
-        item.update(clockwise=bool(direction), style=style(data, 0x2E),
+        entered, drawn = data[0x2C], data[0x2D]
+        if entered not in (0, 1) or drawn not in (0, 1):
+            raise ValueError(f"unknown arc direction bytes {entered} {drawn}")
+        item.update(clockwise=bool(drawn), entered_clockwise=bool(entered),
+                    style=style(data, 0x2E),
                     end=point(data, 0x30), centre=point(data, 0x38))
     elif kind == 4:
         checked_size(data, 63)
@@ -141,6 +143,23 @@ def read_drawing(data):
         "height": f32(data, 0x52),
         "scale": f32(data, 0x4E),
         "unit_code": u16(data, 0x20),
+        "unit": UNITS.get(u16(data, 0x20)),
+        "settings": {
+            "free_pick": bool(data[0x00]), "grid_shown": bool(data[0x05]),
+            "axis_off": bool(data[0x08]), "intensity": data[0x18],
+            "level": data[0x1E], "pen": data[0x2A], "colour": data[0x18C],
+            "isometric": bool(data[0x18F]),
+            "arrow_length": f32(data, 0x3A), "arrow_ratio": f32(data, 0x3E),
+            "hit_window": f32(data, 0x56),
+            "window_low": (f32(data, 0x62), f32(data, 0x66)),
+            "grid_spacing": (f32(data, 0x7A), f32(data, 0x7E)),
+            "view_height_width": (f32(data, 0x82), f32(data, 0x86)),
+            "dot_line_toggle": data[0x3AD], "work_colour": data[0x3AE],
+            "ref_colour": data[0x3AF], "ref_interval": data[0x3B0],
+            "text_xsize_ysize_xstep_ystep": [f32(data, at) for at in (0x3B2, 0x3B6, 0x3BA, 0x3BE)],
+            "text_angle": f32(data, 0x3CA), "text_font": u16(data, 0x3D6),
+            "text_slant": u16(data, 0x3D8),
+        },
         "buffer_size": i32(data, 0x202),
         "levels": list(data[0x206:0x306]),
     }

@@ -1,0 +1,12 @@
+exec(open(__file__.replace("b1","drv")).read())
+d("582,372,1"); wait(1.5)
+def job(n, fn):
+    clear(); load("plane.iob"); fn(); save(n + ".iob"); shot("m-" + n)
+job("plane-move-frac", lambda: transform("trans", "12.5", "-7.25", "0.125"))
+job("plane-move-big", lambda: transform("trans", "-20000", "0", "30000"))
+job("plane-rot-x90", lambda: transform("rot", "90", "0", "0"))
+job("plane-rot-y-neg45", lambda: transform("rot", "0", "-45", "0"))
+job("plane-scale", lambda: transform("scale", "2", "1", "0.5"))
+job("plane-mirror-x", lambda: transform("scale", "-1", "1", "1"))
+job("plane-scale-tiny", lambda: transform("scale", "0.001", "0.001", "0.001"))
+job("plane-axes-rot-z30", lambda: transform("rot", "0", "0", "30", ("373,353",)))

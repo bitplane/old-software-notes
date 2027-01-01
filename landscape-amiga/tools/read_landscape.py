@@ -62,6 +62,7 @@ def read_plan(data: bytes) -> dict:
         "scale_ffp_word": scale_word,
         "areas": [],
         "plants": [],
+        "null_records": 0,
         "warnings": warnings,
     }
     for list_type, list_kind in AREA_KINDS.items():
@@ -70,6 +71,10 @@ def read_plan(data: bytes) -> dict:
             record_offset = offset
             type_code, point_count, reserved = take(">IBB")
             points = [take(">hhh") for _ in range(point_count)]
+            if type_code == 0 and point_count == 0:
+                # A save with no garden writes one null record into the lawn list.
+                plan["null_records"] += 1
+                continue
             if type_code != list_type:
                 warnings.append(f"area type {type_code} in {list_kind} list at byte {record_offset}")
             plan["areas"].append({
@@ -106,8 +111,12 @@ def read_plan(data: bytes) -> dict:
             "position_cm": (x * scale, y * scale, z * scale),
             "type_code": type_code,
             "kind": kind,
+            # For trees and non-flowering plants this is whatever colour the
+            # chooser last held; only flower_colour means anything.
             "colour_code": colour_code,
             "flower_colour": flower_colour,
+            # A memory address left over from the running program. It changes
+            # with the machine's memory layout; ignore it when reading.
             "unknown_word": unknown_word,
         })
     if offset != len(data):

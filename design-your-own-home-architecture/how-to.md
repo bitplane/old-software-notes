@@ -22,3 +22,15 @@ New `k Alt_L+n`, Open `k Alt_L+o` (then arrows and Return), Cut `k Alt_L+x`, Inf
 Second round: `tools/lib.sh` (source it: pauses MAME between scripts, `menu`, `saveas`, `opt`, `new` helpers).
 Menu items are press on title, release on item (`menu TITLE_X ITEM_X ITEM_Y`). When the machine is busy a boot can take
 over two minutes: check the screenshot before going on. Keep each script under about 100 s.
+
+## Faster way (1 January 2027): emulated time, no window (`tools/data/`)
+
+`up.sh` starts MAME with `-video none -nothrottle` and the step engine `eng.lua` (about 40 times real speed);
+`run.sh STEPFILE [TIMEOUT]` runs steps (c dc d p r m w k oa t s, waits in emulated seconds), pauses MAME after;
+`dn.sh` quits it, which writes the disk images. `start.sh` boots to an empty drawing. Screen positions are pixels of the
+704x231 snapshot: a stored drawing pixel (v,h) is at x = 133+2h, y = 60+v. Menu titles at y=23.
+Traps: a Save box, Font box or big file takes 30 emulated seconds the first time, and steps sent meanwhile are lost;
+Save is dim on an empty drawing, so a name typed then places pieces (letter keys); the root of disk 1 holds 51
+entries (`Directory full - error 73` after about 40 drawings); the Open box lists files and folders in one alphabetical
+list; names typed as `Line.Red` show the same in the title bar after reopening; pattern, colour and scale settings
+stay after File > New.

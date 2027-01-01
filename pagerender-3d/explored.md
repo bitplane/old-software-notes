@@ -115,3 +115,9 @@ Lib menu, ShowANIM playback, function keys, Record To, `look`, `gord`, `color`.
 - [x] Row 2: `up down left right` after go/look/move/gord (`go up`, `look down`, `move left`, `gord right`); circled cross `forward` (circled dot by the same list: `back`, seen only as a button); x y z add the axis and show the slider; `centers off/on`; `axis off/on`; Clr `clear`; {} `{`; `*` after `}` then slider: `{ move x 5; }*2` moved twice.
 - [x] Paint panel: R slider (9af), Object `paint 9af`, Pk FCT `paint (3) 0af`, BkGrnd `paint bg 0af`, Reg0 `paint reg0 0af`, Detail `paint detail 9af`, UD, Exit. Pk OBJ: armed, nothing painted on the one click tried.
 - [x] Er panel: Object (erased the work object), Pick Object (`Pick object to erase`), Pick Facet, UD, Exit (not pressed).
+
+## Seen while making the fine test drawings (1 January 2027)
+
+Move Pt works (click near a corner, it moves by the amount at once). Read scripts (`read Results:NAME`) run whole batches
+of load/change/save. One freeze: a `read` script hung after `save iff` with the sleeping pointer; a restart cured it.
+Mouse outlines: walk the pointer in small steps and close 2 pixels below the first point (`testdata/fine/README.md`).

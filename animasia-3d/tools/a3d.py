@@ -1,83 +1,77 @@
 #!/usr/bin/env python3
-"""Reader for Animasia 3-D project files (ProDOS type $C5, aux $C008).
-Usage: python3 -I a3d.py [-v] FILE...
-Prints every object with its points, edges, surfaces and attributes; -v prints them all. See ../format.md."""
+"""usage: a3d.py FILE... ; reader of Animasia 3-D project files (ProDOS type $C5, aux $C008), layout in ../format.md.
+Prints current time, then each object with its flags, points, edges, surfaces and attribute key records.
+parse(bytes) returns the same as a dict."""
+import re, struct, sys
+TYPES = ['position', 'orientation', 'size', 'color', 'visible', 'ambient', 'body', 'highlight', 'gloss', 'opacity', 'intensity', 'fov', 'hlcolor']
+NVAL = {'position': 3, 'orientation': 3, 'size': 3, 'color': 3, 'hlcolor': 3}
+u16 = lambda d, p: struct.unpack_from('<H', d, p)[0]
+u32 = lambda d, p: struct.unpack_from('<I', d, p)[0]
+def fx(d, p, n=3): return tuple(v / 65536 for v in struct.unpack_from('<%di' % n, d, p))
 
-import re
-import struct
-import sys
+def obj(d, p):
+    """object whose name (u16 length + text) starts at p, or None if the bytes there are not one"""
+    n = u16(d, p)
+    if not 1 <= n <= 40 or p < 0x5a: return None
+    name = d[p+2:p+2+n]
+    if len(name) != n or not all(32 <= c < 127 or c >= 128 for c in name): return None
+    q = p + 2 + n
+    if q + 24 > len(d): return None
+    S, P, E, A = struct.unpack_from('<4I', d, q)
+    if not (13 <= A <= 20000 and 1 <= P <= 20000 and E <= 40000 and S <= 20000): return None
+    q += 24
+    if q + 16*P + 18*E > len(d): return None
+    o = dict(name=name.decode('mac_roman'), at=p, flags=u32(d, p-90), id=u16(d, p-86), look=u16(d, p-80), inherit=u16(d, p-76),
+             links=struct.unpack_from('<6I', d, p-70), points=[], edges=[], surfaces=[], attrs=[])
+    for i in range(P):
+        o['points'].append((u32(d, q), fx(d, q+4))); q += 16
+    for i in range(E):
+        o['edges'].append((u32(d, q+2), u32(d, q+6))); q += 18
+    for i in range(S):
+        head = d[q:q+20]; loops = u16(d, q+20); q += 22; ls = []
+        if loops > 64: return None
+        for k in range(loops):
+            m = u16(d, q); q += 2
+            if q + 8*m > len(d): return None
+            ls.append([u32(d, q+8*j) for j in range(m)]); q += 8*m
+        o['surfaces'].append(ls)
+    seen = set()
+    while q + 24 <= len(d):
+        pad, typ, index, link, t = struct.unpack_from('<HHHHI', d, q)
+        if pad or typ >= len(TYPES) or index in seen or not 0 < index <= 20000: break
+        name_ = TYPES[typ]
+        v = fx(d, q+12, NVAL.get(name_, 1))
+        if name_ == 'visible': v = (u32(d, q+12) & 0xff,)
+        o['attrs'].append((name_, t/65536, v, link)); q += 24; seen.add(index)
+    if not o['attrs']: return None
+    o['slots'] = A
+    o['end'] = q
+    return o
 
-KINDS = {0: "position", 1: "orientation", 2: "size", 3: "body colour", 4: "visible"}
+def parse(d):
+    if d[:8] != b'Anmsa3D\0': raise ValueError('not an Animasia 3-D project')
+    objs, p = [], 0x100
+    while p < len(d) - 2:
+        o = obj(d, p)
+        if o: objs.append(o); p = o['end']
+        else: p += 1
+    return dict(time=u32(d, 0xa0)/65536, objects=objs)
 
-
-def one(v):
-    return round(v / 65536, 4)
-
-
-def obj(d, o):
-    """The object whose name ends at offset o, or None when what follows is not one."""
-    if o + 24 > len(d):
-        return None
-    ns, np, ne, na, a, b = struct.unpack_from("<6I", d, o)
-    if a or b or not 0 < np < 65536 or ns > 65536 or ne > 65536 or not 0 < na < 256:
-        return None
-    o += 24
-    points, edges, surfaces, attrs = [], [], [], []
-    for _ in range(np):
-        flag, x, y, z = struct.unpack_from("<I3i", d, o)
-        points.append((one(x), one(y), one(z)))
-        o += 16
-    for _ in range(ne):
-        edges.append(struct.unpack_from("<4I", d, o + 2))
-        o += 18
-    for _ in range(ns):
-        flag, kind, ident, typ, r, g, b, n = struct.unpack_from("<3H4IH", d, o)
-        o += 24
-        ring = [struct.unpack_from("<2I", d, o + 8 * i) for i in range(n)]
-        o += 8 * n
-        surfaces.append({"colour": (one(r), one(g), one(b)), "points": [p for p, _ in ring], "edges": [e for _, e in ring]})
-    for _ in range(na):
-        flag, kind, ident, state, time, x, y, z = struct.unpack_from("<4HI3i", d, o)
-        o += 24
-        val = (x, y, z) if kind == 4 else (one(x), one(y), one(z))
-        attrs.append({"id": ident, "kind": KINDS.get(kind, kind), "time": one(time), "value": val})
-    return {"points": points, "edges": edges, "surfaces": surfaces, "attributes": attrs, "end": o}
-
-
-def read(path):
-    with open(path, "rb") as f:
-        d = f.read()
-    if d[:8] != b"Anmsa3D\0":
-        raise ValueError("not an Animasia 3-D project")
-    out, o = [], 0x34
-    for m in re.finditer(rb"(?=([\x01-\x40])\x00[ -~])", d):
-        n, s = m.group(1)[0], m.start()
-        name = d[s + 2 : s + 2 + n]
-        if s < o or not re.fullmatch(rb"[ -~]{%d}" % n, name):
-            continue
-        try:
-            x = obj(d, s + 2 + n)
-        except struct.error:
-            continue
-        if x:
-            x["name"] = name.decode()
-            out.append(x)
-            o = x["end"]
-    return d, out
-
-
-if __name__ == "__main__":
-    args = sys.argv[1:]
-    verbose = args[:1] == ["-v"]
-    for path in args[verbose:]:
-        d, objects = read(path)
-        print("%s: %d bytes" % (path, len(d)))
-        for x in objects:
-            print("  %-14s %3d points %3d edges %3d surfaces" % (x["name"], len(x["points"]) - 1, len(x["edges"]), len(x["surfaces"])))
-            for a in x["attributes"]:
-                if a["kind"] in ("position", "orientation", "size", "body colour"):
-                    print("      %-12s at %.2f s: %s" % (a["kind"], a["time"], a["value"]))
-            if verbose:
-                for k in ("points", "edges", "surfaces"):
-                    for v in x[k]:
-                        print("      ", k[:-1], v)
+def main():
+    for path in sys.argv[1:]:
+        d = open(path, 'rb').read()
+        try: w = parse(d)
+        except ValueError as e: print(path, e); continue
+        print('%s: %d bytes, current time %.2f s, %d objects' % (path, len(d), w['time'], len(w['objects'])))
+        names = [o['name'] for o in w['objects']]
+        for o in w['objects']:
+            parent = o['links'][1]
+            print(' "%s" id %d flags %08x look %04x inherit %x group %d%s: %d points (first is the centre), %d edges, %d surfaces, %d key records' % (o['name'], o['id'], o['flags'], o['look'], o['inherit'], o['links'][0],
+                  ' child of "%s"' % names[parent-1] if parent else '', len(o['points']), len(o['edges']), len(o['surfaces']), len(o['attrs'])))
+            if not re.match(r'(Ambient|Directional|Main|Front|Right|Top|Diagonal|Ground|Anchor)$', o['name']) or o['name'] == 'Main':
+                for f, x in o['points'][:6]: print('   point (%.3f, %.3f, %.3f) flag %08x' % (x + (f,)))
+                if o['edges']: print('   edges', o['edges'][:8])
+                if o['surfaces']: print('   surfaces', o['surfaces'][:4])
+            for a, t, v, link in o['attrs']:
+                print('   %-11s t=%.2f %s link %d' % (a, t, ' '.join('%.4g' % x for x in v), link))
+if __name__ == '__main__': main()
