@@ -38,6 +38,14 @@ the spline kind named. The container is the same: read `programs/x-cad-2000/new/
 - `.sym`: `ACSY`, u16 1, u32 size, u32 entities, handle f64 x, y at 0x30. From 0x80, per entity: u16 1, u32 length,
   then index u16, layer u8, type u8, `10 60`, 6 bytes, first chunk at +12; 4 bytes between chunks, as in a
   drawing. Coordinates are as drawn: take the handle off. A nested symbol is an entity 0x4e with the file name.
+- Radius and diameter dimensions: one point counts, the outer end of the line. The centre is in the third place and the
+  radius is the x of the fifth.
+- Files without strokes (flag 1 in the header) open, and the program makes the strokes. Anything over the edge of its
+  view then stops it with error 1000, and the drawing isn't opened.
+- A text of its own in a dimension (chunk `0c`, with or without bit 0 of the flags in `13`) is not shown: it writes the size.
+- An ellipse whose start angle is below 0 is drawn wrongly. Add a whole turn to both.
+- Word before the number of points in a stroke list: the length of the line in display units. With 0 it's a dot.
+- STANDARD has no lines for `< > ` ~` and most accented letters, and leaves no space for them.
 - HPGL: 40 units per mm on A4; y comes out one unit low now and then.
 
 ## Open
