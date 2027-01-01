@@ -75,3 +75,7 @@ Comparing with `base` showed no change at all after: position readout off (F2), 
 - What the 3DV and DXF imports do to the numbers (`i3dv`, the LINE in `idxf`).
 
 Eight of the drawings (txttop, idxf, patch3, arctyped, bind, txtback, rev360, boxlmove), saved again after a restart, came out byte for byte the same.
+
+## Closed splines
+
+A spline (type 17) whose last point is its first goes all the way around without a corner; `splclose` shows it.

@@ -48,3 +48,7 @@ Selecting points (PTSEL) flags only those vertices, and sets +80 on every face t
 - DXF: X = x - minx, Y = z, Z = y - miny (not negated, so with Z up the drawing is upside down). Each 3DFACE lists the face's corners in reverse order, 3, 2, 1, with corner 1 repeated as the fourth (checked on TRI.dxf and the two front faces of box.dxf).
 
 **Open:** the float64 in the .cfg; .mdd and .obq beyond the above.
+
+## Found while writing files
+
+- The front view cuts z down to whole units. When two faces are equally near, the first one in the file wins.
