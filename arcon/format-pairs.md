@@ -74,3 +74,16 @@ The bare roof viewed in Construction mode versus Design mode also changes sectio
 The u32 at file +24 is 57 in `empty`, 58 in `wall`, and 57 again in `wall-deleted`. It can decrease when geometry is deleted. Its exact accounting is still open.
 
 The single-roof projects have a section 43 of 230 bytes, starting with u32 values 8 and 1. The earlier eight-roof test has values 8 and 8 there. The one-roof section stays at 230 bytes when either solar fitting is placed. The one-roof section has u32 values 24 and 222 at +8 and +12, where 222 is the length remaining after the first eight bytes.
+
+## Opening projects that were put together
+
+Projects made from our own records, with the parts put together by a script, open in ArCon+ 5.04 without a warning if all the sums are right. Things worth knowing when checking them:
+
+- A wrong sum gives "WARNING: The project file is corrupted!". After OK there's no project, and **File > Open** then does nothing for good files either. Close the program and start it again before testing the next one.
+- The question about saving the old project comes after the file was chosen, and has the same title, `ArCon+`, as the warning.
+- **File > Save As** and a comparison of both files is the quickest check. Walls, openings, blocks, roofs, texts and dimensions come back the same. The program only adds names of rooms.
+- **Export 3d information as > VRML** from the 3D view gives the heights to compare. The 3D view also shows colours, which the plan doesn't.
+- A file with 5,000 lines, as blocks without any width, opens in a few seconds. 600 virtual walls that cross each other never finished loading.
+- Walls have to be looked at on the plan, as those with wrong sides are just missing, without a warning.
+
+The layout is in the formats page for ArCon projects.
