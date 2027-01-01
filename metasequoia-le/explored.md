@@ -35,7 +35,7 @@ Traps:
 
 ## Worked first model (a square cup, about ten minutes)
 Done twice, the second time from these steps: the two files were byte-identical, and cup.mqo opened after a restart
-(testdata/cup.mqo). Positions are for a maximised 1024x768 window.
+(shots/round2-worked-model.png; testdata/cup.mqo). Positions are for a maximised 1024x768 window.
 1. Start Metaseq.exe. If "Now basic mode is set.", press OK, maximise, File > Basic mode (untick). In the View panel click **GL**.
 2. File > New. Command panel: **Primitive**. In the Primitive panel click the cube (top row, middle), then **Create**.
 3. Command panel: **Select**. Press Ctrl+D, then click the middle of the top face (top right shows F:1).
@@ -49,7 +49,7 @@ Done twice, the second time from these steps: the two files were byte-identical,
 10. File > SaveAs, name **cup**, type Metasequoia Document (*.mqo). File > Exit.
 11. Start again, File > Open, **cup.mqo**.
 
-Checklist from the menus on screen and `Data/English/*.txt`. `[x]` tried to completion, `[ ]` open.
+Checklist from the menus on screen and `Data/English/*.txt`. `[x]` tried to completion, `[ ]` open. Shots in `notes/shots/`.
 Sources: "file" = the program's own resource files; everything else was seen on screen.
 
 ## A. File menu and System panel (shots: menus-file-attribute-object-panel.png, saveas-types.png)

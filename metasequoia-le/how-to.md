@@ -2,7 +2,8 @@
 
 Program: `original/mqle21a.zip` (MetasequoiaLE R2.1a, (c)1998-2003 O.Mizno, freeware). No installer: unzip, run `Metaseq.exe`.
 
-Once, in the box (`W` = work folder, `$HOME/work/metasequoia-le`; scripts from `notes/tools/` copied to `$W/tools/`):
+Once, in the box (`W` = work folder, `~/work/metasequoia-le`; scripts from `notes/tools/` copied to `$W/tools/`;
+export `SHOP` = the workshop folder, `env.sh` takes `tools/sandbox` from there):
 
     unzip original/mqle21a.zip into $W/app
     tools/sandbox $W -- bash tools/prefix.sh          # prefix $W/wp, UseEGL=N (else OpenGL black), GrabPointer=N
