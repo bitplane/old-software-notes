@@ -150,6 +150,14 @@ The three points are always stored in the order along the arc, also when they we
 
 *checked (TEXT, TEXTBIG, TEXTANG, TEXTSLAN, TEXTRED)* There's no line type and no name of a font. Two rows are two texts. *checked (TEXTLINE)* Fonts are said to be `.PLF` files, and none came with this copy.
 
+### The letters
+
+Every letter of a text is drawn on a grid of 16 steps across and 24 up, where the letter's width and height are 1. A place is
+rounded down to 250ths: step n across is floor(n x 250 / 16) / 250. Capitals go from 5 to 22, so the text's corner is below
+the line that the letters stand on, by 5/24 of the height. Most letters start at step 1 and the next one starts 2 after the
+widest place, so each has its own width: 5 for `I`, 12 for `O`, 16 for a space. *checked (LETTERS, and all other texts)*
+For a slanted text it rounds more, up to 0.05 of the height.
+
 ## Group
 
 The same lists 1 to 7 as in a layer, without a name and without list 8. So **a group can't hold a group**. When a group and a line were marked together and made into a group, the old group stayed as it was, and the line became a group of its own. *checked (GROUP, GRPGRP)* A group has no name and no color, but its objects have. *checked (GRPRED)*
@@ -218,6 +226,14 @@ There's no name, and the layers of the objects are lost. *checked (HOOK, HOOK2)*
 **Reading DXF** in bCAD brings a drawing back only in part. *checked (DXFIN1 to DXFIN6)* Lines, polylines, arcs, circles, colors and layers come back. A dashed circle comes back continuous, a text as loose lines and a curve as straight lines. Blocks work for a group and a hatching, but the dimension of DIMTOL came back as nothing at all, probably because of its blocks inside a block.
 
 Pictures (`.PCX`) show the window with its grid, 584 by 428 dots and 16 colors when the window fills the screen. *seen*
+
+## Writing one
+
+Drawings made by a program open in bCAD, and hold the same when they're saved again, if each record has its pieces. Two things:
+
+- **A filled polyline that isn't convex is filled wrongly.** One with a notch was filled as if the notch weren't there. Cut it
+  into parts first. *checked*
+- A thick line, circle or arc with pieces is fine, and is drawn thick.
 
 ## Later versions
 
