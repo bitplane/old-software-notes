@@ -13,7 +13,8 @@ disk. The marks are in `explored.md`.
   Makro H, E, B, D.
 - Form: keys 1-6 and 0. Disk: save and load of objects, load of pictures, after restarts.
 - Darstellen: wire frame, hidden line, shading, wire frame with perspective. Picture viewer: `S`, `←`.
-- Modi: light moved to 500,200,300, multicolour, cut plane at Y = 0, one picture each.
+- Modi: light moved to 500,200,300, multicolour, cut plane at Y = 0, one picture each
+  (`shots/proof-light-multi-cut.png`: top default light and moved light, bottom multicolour and cut).
 - 4-fold picture of `cuberot`, shaded, to the end: pieces 1-4 saved after about 45 min C64 (first two ~15 min).
 - Film (Z-axis turn, wire frame); CAD.MOVIE A, H; CAD.HARDCOPY A, B to a printer file; Zoom C.
 

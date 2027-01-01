@@ -17,6 +17,12 @@ def tokens(d):
         elif t == 3: out.append(('i', struct.unpack_from('<h', d, p)[0])); p += 2
         elif t == 4: out.append(('i', struct.unpack_from('<i', d, p)[0])); p += 4
         elif t == 5: out.append(('f', extended(d[p:p+10]))); p += 10
+        elif t in (12, 20):                                    # long string; 20 = UTF-8 (any non-ASCII text)
+            n = struct.unpack_from('<i', d, p)[0]
+            out.append(('s', d[p+4:p+4+n].decode('utf-8' if t == 20 else 'cp1252', 'replace'))); p += 4 + n
+        elif t == 18:                                          # UTF-16 string (not seen)
+            n = struct.unpack_from('<i', d, p)[0]
+            out.append(('s', d[p+4:p+4+2*n].decode('utf-16-le', 'replace'))); p += 4 + 2 * n
         elif t in (8, 9): out.append(('b', t == 9))
         elif t == 1: out.append(('[', None))
         elif t == 0: out.append((']', None))
@@ -37,7 +43,7 @@ def read(path):
     if nxt('s') != '<EPANET2>': raise ValueError('not an EPANET 2 .net file')
     r = {'version': nxt('i'), 'counters': []}
     while tk[i[0]][0] == 'i': r['counters'].append(nxt())
-    nxt('s'); lst()
+    r['title'] = nxt('s'); r['notes'] = lst()
     r['options'] = many(); nxt('b')
     r['patterns'] = [dict(id=nxt('s'), comment=nxt('s'), values=lst()) for _ in range(nxt('i'))]
     r['curves'] = [dict(id=nxt('s'), comment=nxt('s'), type=nxt('s'), x=lst(), y=lst()) for _ in range(nxt('i'))]
@@ -58,10 +64,15 @@ def read(path):
     for _ in range(nxt('i')):
         l = dict(text=nxt('s'), x=nxt('f'), y=nxt('f'), anchor=nxt('s'), font=nxt('s'), size=nxt('i'),
                  bold=nxt('b'), italic=nxt('b'))
-        nxt('i'); nxt('s'); r['labels'].append(l)
+        l['meter_type'] = nxt('i'); l['meter_id'] = nxt('s')     # 0 none, 1 node
+        r['labels'].append(l)
     r['dimensions'] = [nxt('f') for _ in range(4)]
     r['map_units'] = nxt('i')
     r['backdrop_file'] = nxt('s')
+    # display settings that follow: 2 floats (backdrop offset), 16 booleans, then integers. Only these are identified:
+    v = [t[1] for t in tk[i[0]:i[0] + 23]]
+    r['backdrop_offset'] = v[0:2]
+    r['map_options'] = dict(node_ids=v[2], link_ids=v[6], node_size=v[21] + 1, background=v[22])
     return r
 
 if __name__ == '__main__':
@@ -70,6 +81,9 @@ if __name__ == '__main__':
         sys.exit()
     r = read(sys.argv[1])
     print('version', r['version'], 'units', r['options'][0], 'headloss', r['options'][1], 'dimensions', r['dimensions'])
+    print('title', repr(r['title']), 'notes', r['notes'], 'backdrop', repr(r['backdrop_file']), 'map options', r['map_options'])
+    for k in ('controls', 'rules'):
+        for line in r[k]: print(k, line)
     for k in ('patterns', 'curves', 'junctions', 'reservoirs', 'tanks', 'pipes', 'pumps', 'valves', 'labels'):
         for o in r[k]:
             o = dict(o)
