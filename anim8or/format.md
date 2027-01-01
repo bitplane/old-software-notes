@@ -30,3 +30,18 @@ A bone with no `dof` cannot turn. Children nest.
 `sequence{"sequence02" figure{"figure01"} frames{40} jointangle{"bone01" "Z" track{floatkey{12 45 10 10 "S"}}}}`: key = frame, degrees, two tangent numbers, kind (S = smooth).
 (One save straight after Bones > Key Selected Bones gave `floatkey{0 0 10 10 "S"}` although the track showed the key at frame 12; unexplained.)
 `scene{"scene01" frames{72} groundgrid{1} shadowbias{0.001} background{153 153 153} camera{"camera01" loc{(150 100 200)} orientation{(quaternion)} fov{60} number{1}} figureelement{"efigure01" "figure01" loc{(0 0 0)} castshadow{} receiveshadows{}}}`
+
+## Found with the fine set (`../testdata/fine/`, file names in brackets)
+- `description { "..." }` between `header` and `environment`, from Window > Project Info [project-description].
+- Numbers keep five significant digits: `0.12500`, `1e+005` (three-digit exponent) [box-fraction, box-huge]. A value with more digits is rounded.
+- `base{orientation}` is (x y z w): Rotate X 90 = (0.70711 0 0 0.70711), Z 90 = (0 0 0.70711 0.70711) [box-rot-*]. Edit > Scale rewrites `scale{}`; there is no scale factor stored [box-scale2].
+- Hidden components are saved like any other: no flag [box-hidden]. A cut component leaves `object{ "object01" }` [box-cut].
+- Wide strings write non-ASCII characters as three octal digits: `L"\351"` = é [text-accents]. `textcom` flags `bold{}`, `italic{}`.
+- Material: `emissive{rgb factor}` only when set; `brilliance{n}` only when not 1; `alpha{n}` = Trans x 255, cut down (0.25 gives 63); `backsurface{}` (same layout as `surface{}`) when Two Sided; `lockambiantdiffuse{}` gone when "=" is off. Materials made on the File tab are top-level `material{}` chunks. A `material{"x"}` inside a component is a reference by name [mat-*].
+- `pathcom`: separate lines are separate `pathcom`s; Join Splines makes one with several `bezier{}` [spline-two-paths, spline-joined].
+- `group`: the group's origin is the middle, children are relative to it [group-boxes]. Join Solids writes a mesh with `pivot{origin}` [boxes-joined]. Flip Normals reverses each face's corner order [mesh-box-flipped].
+- `modifier`: a bound component is inside it, an unbound one beside it. `method{modifier "twist" parameter{"twist" 90}}`; bend's parameter is "angle", skew has "skew" and "angle" [mod-*].
+- `morphtarget{name{"morph01"}}` in the object, `morphoffsets{"morph01" }` in the mesh (empty until points are moved) [mesh-box-morph].
+- Bone: `locked{}`, `dof{"X" min default max}` for each free axis, `cylinder{}` owned by a bone [figure-bone-*].
+- Light: `infinite{}`, or `local{}` `inradius{}` `outradius{}`, or `spotlight{}` with also `inangle{30}` `outangle{40}`; `percentshadow{70}`. Scene fog: `fog{color{} fogstart{} fogend{} percent{}}`; `groundgrid{0}` when off [scene-*].
+- A new scene or figure that has not been touched is not written at all.

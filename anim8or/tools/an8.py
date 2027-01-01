@@ -7,8 +7,12 @@ TOK = re.compile(r'\s+|/\*.*?\*/|//[^\n]*|(L?"(?:\\.|[^"\\])*"|[{}()]|[^\s{}()"]
 def tokens(s):
     for m in TOK.finditer(s):
         if m.group(1): yield m.group(1)
+def unescape(m):
+    e = m.group(1)
+    return chr(int(e, 8)) if len(e) == 3 else e
 def atom(t):
-    if t.startswith(('"', 'L"')): return re.sub(r'\\(.)', r'\1', t[t.index('"') + 1:-1])
+    # wide strings write characters above ASCII as three octal digits: \351 is e-acute
+    if t.startswith(('"', 'L"')): return re.sub(r'\\([0-7]{3}|.)', unescape, t[t.index('"') + 1:-1])
     for f in (int, float):
         try: return f(t)
         except ValueError: pass
@@ -45,6 +49,16 @@ def summary(items):
             return 'mesh(%d points, %d faces)' % (n('points'), nf)
         return name
     return '; '.join(walk(c) for c in chunks(items) if c[0] not in ('header', 'environment'))
+def flat(items, path=''):
+    """every chunk as (path, arguments); named chunks get their name in the path: object[object01]/cube/scale"""
+    for name, inner in chunks(items):
+        label = next((a for a in inner if isinstance(a, str)), None)
+        # material { "x" } inside a component is a reference by name, not a definition
+        named = name in NAMED and (name != 'material' or chunks(inner))
+        p = path + name + ('[%s]' % label if label is not None and named else '')
+        yield p, [a for a in inner if not isinstance(a, tuple)]
+        yield from flat(inner, p + '/')
+NAMED = ('object', 'material', 'figure', 'bone', 'sequence', 'scene', 'group', 'light', 'camera', 'dof', 'parameter', 'morphtarget')
 if __name__ == '__main__':
     for p in sys.argv[1:]:
         print('%s: %s' % (p.rsplit('/', 1)[-1], summary(parse(p))))
