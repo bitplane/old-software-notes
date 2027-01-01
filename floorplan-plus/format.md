@@ -64,3 +64,9 @@ Starts `FPWIN/3D Symbol Library Version 1.0` NUL; description at 0x2c. Not decod
 - DXF: R12-style, `HEADER` with `$EXTMIN/$EXTMAX` and `ENTITIES`; `LINE`, `POLYLINE`, `TEXT`, `SOLID`. Entities have
   x >= 0, y <= 0 (top left of the drawing is 0,0) while the header says 0,0 to +w,+h. Holds one building level.
 - 1992 `.FPW`: about 6,600 bytes for one object; not analysed. 2.0 reads it with File > Import.
+
+## Found while writing files
+
+- A symbol can hold texts as well as shapes.
+- Byte 0xD0 of a wall says which side of its line the thickness is on.
+- The program crashes on a shape with 80 points or more; 64 are fine.
