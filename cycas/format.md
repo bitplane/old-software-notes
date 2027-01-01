@@ -247,15 +247,15 @@ The signs, measured in the EPS of 33, 44 and 45. i runs from corner 0 to corner 
 | door | 1 | one leaf as long as the opening is wide, and a quarter circle |
 | | 2 | two leaves of w/2 |
 | | 3 | a leaf of w/2 at the hinge side, one of w/2 at the other side that opens the other way, and a line across at w/2 |
-| | 4 | a frame with one pane. A leaf with its quarter circle, line type 1, from i w - 0.08, j 0.08, length w - 0.16 |
+| | 4 | a frame with one pane. A leaf with its quarter circle, line type 1, from the frame's post at the hinge side, i 0.08 or w - 0.08, j 0.08, length w - 0.16 |
 | | 5 | a frame with two panes. Two leaves, line type 1, from i 0.08 and w - 0.08, length w/2 - 0.12 |
-| | 6 | posts from i w - 0.08 to w, and from -0.15 to -0.07. A leaf of w - 0.01 from i w - 0.08, j 0.08, full lines |
+| | 6 | a door with a pane beside it. The post at the hinge side is as in 4. The leaf has full lines, and is always 1 m. Then there's a post of 0.08, and the pane up to the post at the other side |
 | window | 1, 3, 5 | a frame with one, two or three panes |
 | | 2, 4, 6 | the same and a line along j d |
 
-A frame is 0.08 deep: lines along j 0 and 0.08, posts of 0.08 at both ends and at w/2 or w/3 and 2w/3, and a line at j 0.04 for each pane. Doors 4 to 6 were only drawn with the hinge at corner 1.
+A frame is 0.08 deep: lines along j 0 and 0.08, posts of 0.08 at both ends and at w/2 or w/3 and 2w/3, and a line at j 0.04 for each pane. Doors 4 to 6 always open inwards.
 
-A leaf that opens past the outer side starts at j 0. The others start at j d, or at the depth of the stop. A window with a stop has its frame behind the stop, longer by the width of the stop at both ends, and a line along j 0. The corners of the stop in the wall are in the wall's own lines (45).
+A leaf that opens past the outer side starts at j 0. The others start at j d, or at the depth of the stop. Anything with a frame has that behind the stop, longer by the width of the stop at both ends, and a line along j 0. The leaves and panes fit that longer frame. The middle line of an opening with a stop is halfway between the stop and j d, and longer by the width of the stop at both ends too. The corners of the stop in the wall are in the wall's own lines (45).
 
 **`ROO2`.** A room. Checked (60 to 69).
 

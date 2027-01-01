@@ -96,3 +96,49 @@ A line drawn with +GL on is an ordinary type 1 record with pen byte (+10) 5.
 ### Ellipse tool
 
 Centre, then a corner point: no rotation is asked. ELL3 holds two records, the first with both radii 0 (the corner was clicked on the centre), the second with radii 6 and 2. A rotated ellipse is still not drawn.
+
+## Third round: drawings with one of everything
+
+Made by writing the records ourselves, opening them in CYCAS 1.78 and comparing its EPS stroke by stroke. The records have the same order of values as CYCAS 2's ([cycas/format.md](../cycas/format.md)), which says what every one means. These are the parts that are different or were open above.
+
+### Header
+
++8 is a u16, the number of the group that something is in, and 0 if it isn't in any. The u8 after a layer's number means nothing, and neither do +2 and the u16 after most points: they're what was in memory.
+
+### Fonts
+
+A number in place of a name: 0 Simpel, 1 Freihand, 2 Rund, 3 SimpelProp, 4 RundProp, 5 Outline. It can't open a drawing with a higher one, as it asks for each text again. The files of the fonts are the same as CYCAS 2's. Simpel and Rund have the same steps for every letter, 54 and 59 hundredths of the height, and the letter is in the middle of that.
+
+| Record | Font | Alignment |
+|---|---|---|
+| Text | u8 at +30 | u8 at +31: 0 left, 1 right, 2 centre, 3 stretched to the length at +72 (f64) |
+| Dimension | u8 at +12 | |
+| Room | u8 at +30 | |
+
+### Dimension chain
+
++13 is the style: 0 the architect's with small raised millimetres, 1 metres, 2 centimetres, 3 millimetres, 4 inches, 5 feet. Above that it writes no figures. +14 is the mark: 0 a slanted line half as long as the figures are high, 1 a circle, 2 an arrow, 3 nothing. A figure that somebody typed has no star in an EPS.
+
+### Openings
+
++208 is the kind (1 opening, 2 door, 3 window), +210 the sign from 0 to 6, +211 the leaf (add 1 for the other side and 2 for outwards). +228 and +236 (f64) are the width and depth of the stop. All the signs are the same as in CYCAS 2, with and without a stop.
+
+### Patterns
+
+Line type 100 makes a grid of points. There are no colour fillings. A very close pattern looks filled.
+
+### Settings
+
+| Offset | Type | Meaning |
+|---|---|---|
+| +72 | u32 | 1 shows patterns |
+| +76 | u32 | 1 shows guide points |
+| +80 | u32 | 1 shows the outlines of rooms |
+
+With the other bytes at 0, apart from the revision and the scale, a drawing opens, looks right and is saved with the same settings. The lists of walls, texts and so on are empty then, until somebody loads some preferences.
+
+On loading it shows the active layer. Which others are behind it isn't in the file. It leaves out layers that have nothing on them when it saves.
+
+### EPS
+
+Only what's selected is in it, and that's from the active layer. An ellipse comes out as a round arc with the X radius, though the screen has it right. The outline of a room is in the pen of whatever came before it.
