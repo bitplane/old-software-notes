@@ -148,7 +148,7 @@ The units are only for typing. The numbers in the file stay metres and radians.
 
 The public version has one layer, but it reads the samples with 3 and 9 layers, shows the others as background, and keeps them when it saves. Seen.
 
-Only layer 0 is the active one. Another shows only if the number at 84 is 1, and then only once A (show all) is pressed or the view includes it. A drawing that has its things on other layers with 0 there opens blank. Layers without anything on them are dropped when it saves. Seen in files that we made.
+Only layer 0 is the active one. Another shows only if the number at 84 is 1, which we looked at after A (show all). A drawing that has its things on other layers with 0 there opens blank. Layers without anything on them are dropped when it saves. Seen in files that we made.
 
 **The settings file** `prefs/default.prefs` has the same settings chunks, and two more. `PLOP` is six paths of 256 bytes, and `PASR` is 2 d, the shape of a screen pixel. Both are only seen.
 
