@@ -98,3 +98,8 @@ Run [xtrkcad.py](tools/xtrkcad.py) with Python 3. Give it the fixture paths to v
 Private supplied examples also showed TABLEEDGE, NOTE MAIN and older layout revisions. Those are outside the reader's fixture coverage. Unknown lines, other legacy encodings, text escaping, full-circle tracks, tunnel states, elevation variants, persistent dimensions and untested shape or style records still need independent samples before expanding the reader.
 
 Survey examples cover 1 (exact arcs and transitions), 3 (units and axis direction), 4 (layout scale and view scale versus real model size), 5 (numeric colour), 7 (stored text), 9 and 14 (named inlined compound geometry), 16 (layer visibility), 67 (transition curves), and 68 (connected endpoints). Point 38 is related to the marked exits and 50 is related to the explicit connections. The list of alternative traversable routes through one turnout is useful railway data beyond a plain connection between ends. Keep those paths and their shared segments in the model.
+
+## Found while writing files
+
+- XTrkCad changes a colour that it doesn't have to the nearest one it has when it opens a plan.
+- The unregistered program can open a plan with more than about 50 objects, but can't draw more in it.
