@@ -11,9 +11,12 @@ def ffp(b):
     return -v if e & 128 else v
 
 def floats(b): return [round(ffp(b[i:i+4]), 3) for i in range(0, len(b) - len(b) % 4, 4)]
-def text(b): return b.split(b'\0')[0].decode('cp437', 'replace')
+def text(b): return b.split(b'\0')[0].decode('cp437', 'replace').replace('\x1f', '{diameter}')
 
-DIM = {13: ('linear', 12), 14: ('angle', 13), 16: ('diameter, number outside', 10), 17: ('diameter/radius or leader', 4)}   # type: name, number of floats
+LAYER = {2: 'active', 1: 'shown', 0: 'hidden'}
+HEAD = {1: 'arrow', 2: 'dot', 3: 'stroke', 0xff: 'arrow from outside', 0: 'none'}
+
+DIM = {13: ('linear', 12), 14: ('angle', 13), 16: ('diameter, number outside', 10), 17: ('two-point (diameter, radius, leader, or linear without extension lines)', 4)}   # type: name, number of floats
 
 def library(d, path):
     """one entry of a .TSY symbol library (only a one-symbol file has been seen)"""
@@ -26,13 +29,13 @@ def read(path):
     if path.upper().endswith('.TSY'):
         return library(d, path)
     scale, w, h = floats(d[12:24])
-    print(f'{path}: {len(d)} bytes, sheet {w:g} x {h:g} mm, scale {scale:g}')
+    print(f'{path}: {len(d)} bytes, sheet {w:g} x {h:g} mm, scale {scale:g} (numbers below are mm on the sheet = typed value x scale)')
     records(d, 24, len(d))
 
 def records(d, o, end):
     while o + 4 <= end:
         if d[o] == 0x1e and d[o+2] == 0x28:                      # 40-byte layer block
-            print(f'  layer {int.from_bytes(d[o+8:o+12], "big")} ({ {2: "active", 1: "not active", 0: "contour copy"}.get(d[o+1], d[o+1]) }), byte count field {int.from_bytes(d[o+4:o+8], "big")}')
+            print(f'  layer {int.from_bytes(d[o+8:o+12], "big")} ({LAYER.get(d[o+1], d[o+1])}), byte count field {int.from_bytes(d[o+4:o+8], "big")}')
             o += 40; continue
         kind, _, n, attr = d[o:o+4]
         if n < 4 or o + n > len(d):
@@ -48,9 +51,11 @@ def records(d, o, end):
         elif kind in DIM:
             x, y, angle, height = floats(r[:16]); what, k = DIM[kind]
             v = floats(r[22:22 + 4 * k])
-            rest = r[22 + 4 * k:]; cut = rest.find(b'\0') + 1; tol = rest[cut + cut % 2:].split(b'\0')[:2]
-            if any(t.isdigit() for t in tol): print('  tolerances of the next dimension, upper and lower:', [t.decode('cp437', 'replace') for t in tol])
-            print(f'  {what} dimension "{text(r[22 + 4 * k:])}" at ({x:g},{y:g}) angle {angle:g} height {height:g} arrows {r[20:22].hex()} values {v} pen {attr >> 3}')
+            flags = int.from_bytes(r[18:20], 'big')
+            rest = r[22 + 4 * k:]; cut = rest.find(b'\0') + 1
+            parts = [rest] + rest[cut + cut % 2:].split(b'\0') + [b'', b'']     # the tolerances start at an even offset
+            tol = f' tolerance upper "{text(parts[1])}" lower "{text(parts[2])}"' if flags & 2 else ''
+            print(f'  {what} dimension "{text(parts[0])}"{tol} at ({x:g},{y:g}) angle {angle:g} height {height:g} ends {HEAD.get(r[20], r[20])} / {HEAD.get(r[21], r[21])}, points {v} pen {attr >> 3}')
         elif kind == 10:                                          # group head: the hatch lines follow
             print(f'  hatch: next {int.from_bytes(r[:4], "big")} bytes are its lines, box {floats(r[4:20])} pen {attr >> 3}')
         elif kind == 20:                                          # group head: the symbol's elements follow

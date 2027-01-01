@@ -1,7 +1,7 @@
 # Draw4D-Pro 1.0 drawing (.4d), partial notes
 
 Big-endian. Worked out from `testdata/box.4d`, `linebox.4d`, `extrude.4d`, `lathe.4d` (one space, no paths, lights,
-textures, text or animation). Reader: `tools/read4d.py` (stops with an error on `texture.4d`: textures are not handled).
+textures, text or animation). Reader: `tools/read4d.py`.
 
 | Offset | Size | What |
 |---|---|---|
@@ -64,3 +64,44 @@ Tools > Preview Animation with Save On writes an IFF ANIM file and an icon.
 - Render settings (Fill Defaults) and the view are stored in the file (kept over a restart); offsets not decoded.
 - Textures are referenced, not embedded (`texture.4d`, 1405 bytes).
 - `walk.24`: ILBM, 24 planes, uncompressed, ffmpeg reads it.
+
+## From the fine set (`../testdata/fine`, 1 January 2027; replaces anything above that it contradicts)
+**Spaces.** Each space is a block that starts with `NWSP`. The first is at 0x187; the next starts right after the
+last polygon of the one before. Offsets from the `N`:
+
+| Rel. | Size | What |
+|---|---|---|
+| +0x04 | u32 | Window Dist (2500) |
+| +0x08 | u32 | Image Dist (100000) |
+| +0x0c | 3 x i32 | view angles X, Y, Z (90,180,0 front; 60,0,210 in `view-3d`) |
+| +0x3c | u16 | lights (= 0x1c3 in space 1) |
+| +0x40 | u16 | other polygons (= 0x1c7) |
+| +0x46 | | first record (= 0x1cd) |
+
+An empty drawing is 463 bytes: nothing after the block header.
+
+**Polygon record:** u8 flags, 3 bytes (zero in the first record, `00 00 0x` later), u16 points, u32 path number, Ref,
+Red, Grn, Blu, Trn, a second Trn byte, a zero, Hrd, a zero (15 bytes from the count), the points, then light or texture data if the flags say so. (Notes above that
+speak of "4 bytes between records" or a u16 at 0x1cd mean this flags byte and what follows it.)
+
+| Flag | Meaning | Seen in |
+|---|---|---|
+| 0x01 | shown (clear on a hidden polygon) | `hide-one` |
+| 0x02 | selected when saved | `colour-red` against `rect-base`, `tex-set` against `tex-set2` |
+| 0x04 | path | `anim` and other path files |
+| 0x08 | light | `light-default`, `scene` |
+| 0x10, 0x40 | textured (always together; 0x40 is the one the reader uses) | `tex-set`, `texture` |
+- Typing Trn writes two bytes alike (`trn-50` 32 32, `trn-100` 64 64; the requester shows Hrd 0). Hrd is the
+  fourth byte after Blu (`hrd-100`: `00 00 00 64`). What the second Trn byte is for is not known.
+- Fill Defaults: u8 at 0xdb is 0 with Light and Fill Mode Off, 3 with both On (`fill-on`). Which bit is which: not tested.
+- A hidden polygon is kept as an ordinary record with flag 0x01 clear (`hide-one`). A deleted polygon is gone.
+
+**Light** (the 38 bytes after its points): floats at rel. 18 start strength, 22 end strength, 26 current (= start);
+rel. 32 u32 range. Colours at rel. 8, 11, 14: setting Red, Grn, Blu changed 8 and 14 and left 11 white.
+
+**Textured polygon:** after the points, 1 flag byte (0; 4 with Antialiasing), then one (float u, float v) per point:
+(0,0), (193,0), (193,108), (0,108) for a rectangle with `Checks.bru`. Then the usual 4 bytes. After the last record
+comes the texture table: u16 slot, u32 length + drawer (`Disk2:Textures`), a NUL, u8 length + name (`Checks.bru`),
+then 00 00 00 00 c8 c8. A loaded, unused slot gives the table without u, v (`tex-slot`).
+
+**PDraw clip** (`scene.clip`) and `scene.pic` (ILBM) are the other formats of the set; the clip was not decoded.

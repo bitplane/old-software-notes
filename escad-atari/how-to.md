@@ -41,3 +41,10 @@ Warteschleife." and drops keys meanwhile.
 - The MOVE/ROTA/MIRR choice list: 1 PIC is at about 320,170; click it without moving the pointer elsewhere first.
 - A menu stays dropped down until a click; keys are ignored meanwhile.
 - Put a space, not a hyphen, before a number in typed commands (wink 90).
+
+## The fine test set (testdata/fine, 31 Dec 2026 - 1 Jan 2027)
+Scripts in tools/: mk.py SPEC NAME... (draw, save; s3.py is the spec, it loads s2.py and s1.py), reopen.py (frame drawing,
+HINZULADEN, save back and compare), dxall.py (converter), esu.py and apt.py (exports), check.py (numbers). They expect
+the work folder in ESCAD_WORK (mk.py at its top, drive.py and start/stop.sh in its tools/ folder) and ESCAD_DISPLAY.
+- SADB answers "KEINE ELEMENTE !" when a delete has left one element. Mirror needs two picks. Names in capitals.
+- Do not type ; commands while a dialog is open: the keys go astray. Wait for the start screen before clicking it.

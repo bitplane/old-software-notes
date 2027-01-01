@@ -78,7 +78,9 @@ def read_native(data):
         {"points": indices[a:b], "state": state}
         for a, b, state in zip(offsets, offsets[1:], data[state_start:palette_start])
     ]
-    palette = list(struct.iter_unpack(">3H", data[palette_start:]))
+    # Stored by channel: 16 red words, then 16 green, then 16 blue.
+    words = struct.unpack_from(">48H", data, palette_start)
+    palette = list(zip(words[:16], words[16:32], words[32:]))
     return {
         "format": "Design 3D native",
         "objects": objects,

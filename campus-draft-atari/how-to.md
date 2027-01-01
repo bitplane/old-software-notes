@@ -1,6 +1,6 @@
 # Running Campus Draft and ZZ-Draft for the workshop
 
-The working directory is `$HOME/tmp/oc-try-campus-draft-atari`, also accessible as `~/work/campus-draft-atari`. In it, `c-de/` and `c-fr/` are writable GEMDOS C: drives. The emulator is Hatari 2.6.1 with EmuTOS 1.4, Atari ST, 4 MiB ST-RAM and the 640×400 monochrome monitor. Both editors require monochrome. The two releases identify themselves on the Atari menu as Campus Draft by Technobox GmbH, April 1988 and ZZ-DRAFT v1.0, published by Human Technologies, April 1988.
+The working directory is `~/work/campus-draft-atari`. In it, `c-de/` and `c-fr/` are writable GEMDOS C: drives. The emulator is Hatari 2.6.1 with EmuTOS 1.4, Atari ST, 4 MiB ST-RAM and the 640×400 monochrome monitor. Both editors require monochrome. The two releases identify themselves on the Atari menu as [Campus Draft by Technobox GmbH, April 1988](screens/de-about.png) and [ZZ-DRAFT v1.0, published by Human Technologies, April 1988](screens/fr-about.png).
 
 Run `./prepare.sh` from this notes directory to build fresh drives in an empty `CAMPUS_WORK` directory. It unpacks the two German LZH archives and the original French floppy into separate directories. The German file pairs are `DRAFT.PRG` with `DRAFT.RSC`, and `OUTPUT.PRG` with `OUTPUT.RSC`. The French editor uses `ZZ_DRAFT.PRG` with `ZZ_DRAFT.RSC`. The French root includes its own Output 1.2, `OUTPUT.SET`, `SLM804.SYS`, and `TRACE.SYS`. Keep each PRG with its own same-named RSC. French disk extraction requires `MTOOLS_SKIP_CHECK=1` because mtools otherwise complains about the media bytes `f7/f9`. The script uses the repository's Hatari and mtools build and the workshop EmuTOS 1.4 ROM.
 
@@ -40,10 +40,18 @@ Quit the emulator, restart it, open `Datei > Laden` or `Fichier > Charge`, and d
 
 Launch the German `OUTPUT.PRG`. The title in the active window is `Campus Output`. Double-click the blank first numbered row near `180,63`, then double-click the PLT in the selector. Click the monitor icon at `47,248`, then select the `SCREEN.SYS` driver at the root of C:. The output view displays a rectangular page boundary and the plotted line. Return closes the preview. Both original drawing files were successfully previewed using German Campus Output. To reproduce the French PLT preview, copy the saved `LINEFR.PLT` into `c-de/` and open it there.
 
-French Output 1.2 can queue its own PLT. The French disk lacks `SCREEN.SYS`, and loading the German `SCREEN.SYS` in French Output produced System Error!. Use the successful German preview to inspect French PLT until a matching French screen driver is available. The French plotter and laser drivers are separate from this preview path.
+French Output 1.2 can queue its own PLT. The French disk lacks `SCREEN.SYS`, and loading the German `SCREEN.SYS` in French Output produced [System Error!](screens/fr-output-german-screen-error.png). Use the successful German preview to inspect French PLT until a matching French screen driver is available. The French plotter and laser drivers are separate from this preview path.
 
 ## Reference material
 
 The archive sets contain program and resource files, German and French example drawings, library files and Output drivers. There is no German manual or help file in these archives. The GEM Desk menu runs the About dialog and has room for installed desk accessories. The French disk's short `LISEZ.MOI` was read above. The contemporary [Campus Draft review in ST-Computer, July 1988](https://stcarchiv.de/st-computer/1988/07/campus-draft) covers the five toolbar sections, pen widths and styles, nine layers, symbols, hatching, dimensioning, and printer/plotter/laser use. It reports that Campus CAD 1.3 reads Campus Draft drawings and libraries. Its text is secondary evidence alongside the resources and the menus observed here.
 
 The finish stage used `CAMPUS_WORK` set to its own folder and displays 1558-1559; `--printer FILE` after the edition argument of `launch.sh` captures what Campus Output prints. Quitting a program from its menu leaves Hatari running: stop it too.
+
+## Scripting notes from the one-of-each drawings (January 2027)
+
+- Move down from the menu title before moving sideways (`m:head,9 m:head,27 m:x,27`), or a neighbouring menu opens.
+- In the symbol list hold the button (`down w:.4 up`); a short click is not taken. Activate the library again after **Neu**.
+- A typed second point at symbol placement and definition is relative to the first.
+- Text with umlauts: start Hatari with `etos512de.img`; the US keys `' ; [` then give ä ö ü (Shift for capitals, Shift+3 for §). Type `x=30,y=40` with `=` as Shift+0.
+- **Datei > Blatt information** (the fourth button, at 98,35) shows the open drawing's name: check it before a screenshot.

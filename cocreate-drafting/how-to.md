@@ -1,9 +1,10 @@
 # Starting and driving ME10 11.00 (CoCreate OneSpace Drafting) in the box
 
-Work folder `~/work/cocreate-drafting` (inside the box `$HOME/work/cocreate-drafting`): `wine/` prefix (installed program), `shots/`.
+Work folder `~/work/cocreate-drafting` (inside the box `~/work/cocreate-drafting`): `wine/` prefix (installed program), `shots/`.
 Scripts in `new/notes/tools/` (settings in `env.sh`: `ME_DISPLAY` default 196, `ME_WORK`, `WORKSHOP`). The second explorer uses a copy of the folder on display 200.
 
-    B=~/oldcad-data/tools/box ; T=~/oldcad-data/programs/cocreate-drafting/new/notes/tools
+    cd WORKSHOP   # the folder with programs/ and tools/
+    B=$PWD/tools/box ; T=$PWD/programs/cocreate-drafting/new/notes/tools
     $B timeout 90 bash -c "bash $T/start.sh; sleep 25; bash $T/shot.sh s0"     # Xvfb + openbox + ME10
     $B timeout 90 bash $T/cmd.sh NAME 'LINE TWO_PTS 0,0 100,80' 'END' '@600,400' '!Escape' 'sleep 2'
     $B timeout 60 bash $T/stop.sh                                              # EXIT, CONFIRM, stop display

@@ -1,7 +1,10 @@
 # FLASH! CAD 1.8 (menu: Rel. 1.89): what is explored
 
 ## For the writer
-**Sources.** The program's on-line manual (key `H`), the quick start in its `READ.ME` and the keys in `KEYS.MSG`. Everything not marked tried here comes **only from the manual**.
+**Sources.** `from-manual.md` = the on-line MANUAL (program key H), per command. The whole text is in the work folder,
+`txt/manual.txt` (6864 lines, read off the screen by OCR; job work folder `oc-try-flash-cad`); lessons in `txt/lessons.txt`,
+quick start in the program's `READ.ME`, keys in `KEYS.MSG`. Screenshots named below are in the work folder, `shots/`.
+Everything not marked tried here comes **only from the manual**.
 
 **Tried (keyboard only):** drawing: line, RECTANGLES, CIRCLES, ARCS, ELLIPSE, POLYGONS, CURVES, DASHEDLINE, HATCH CC, GRID,
 ALLVECTORS, TEXT, DIMENSION. Editing: ERASE CC/PC/CUT, COPY RANDOM/LINEAR/RADIAL (CC), MOVE CC, UNDO, EXTENDTRIM (extend,

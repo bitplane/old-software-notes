@@ -109,3 +109,24 @@ The tested library created in ZZ-Draft starts empty at zero bytes. After definin
 The stored geometry in this entry has its original sheet coordinates. The editor maps the two source references to the two new points when recalling a variable symbol. The two placed copies in `MARKS.DRA` and `MARKS.PLT` are expanded into ordinary segment records. The drawing opens independently of the source library and retains the three pairs of lines, including the original model.
 
 Activating a working copy of the supplied French `EXEMPLE.SYM` removed its ten entries flagged 254 or 255. It changed from 23,282 to 10,610 bytes and retained the original order of the nine active entries, whose flags are 1 and 2. Traverse all entries by their byte counts even when omitting removed ones from an application-facing list.
+
+## What the one-of-each set added (`../testdata/fine/`, January 2027)
+
+The reader was run over 89 DRA/PLT pairs and 6 libraries and compared with the typed numbers.
+
+- **Type 17 is both radius and diameter.** Record byte +25 says which: 0 radius, 1 diameter
+  (`DIMRAD`, `DIMDIAM`; the same in `../testdata/DIMS.DRA`). Type 13, 14 and 16 records have 01 01 at +24, +25.
+- **Dimensions** are written with attribute `11` (pen 2, solid) whatever the current pen is set to by default (3).
+- **Text** is in the Atari ST character set: as code page 437 for ä ö ü Ä Ö Ü (`84 94 81 8E 99 9A`), but § is `DD`
+  (ß is `9E` in that set; not drawn here). Slant +20 is 90 upright, 75 italic. The input field holds 40 characters.
+  Multi-line input writes one type-12 record per line; at height 5 the lines are 9 mm apart.
+- **Hatch with no strokes** (`HATEMPTY`): a type-10 record with byte count 0 whose bounds are (0,0) and
+  (2097152, 2097152) (`f42400 55`). Readers must not take those bounds into the drawing's extent.
+- **Layers:** states 0 hidden, 1 visible, 2 active confirmed; an empty layer is written with length 0 (`LAYER2`).
+  Layer 1's header holds the sheet size at +28, +32.
+- **Erased objects leave no record** (`ERASED` is byte-identical to `LINE`).
+- **Units and origin** are not in the file: coordinates are always millimetres from the sheet's corner.
+- **Empty drawing:** Datei > Sichern als does nothing; Plotdatei writes the 24-byte header alone (`EMPTY.PLT`).
+- **Libraries:** deleting a symbol changes the entry's first byte to 255 and nothing else (`SYMTWO` to `SYMDEL`);
+  the next activation rewrites the file without it (`SYMPACK`, byte-identical in length to `SYMONE`).
+  The four values at +10 are the two corners of the frame as clicked; the references at +26 are exact when typed.

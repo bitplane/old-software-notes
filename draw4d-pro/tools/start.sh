@@ -1,7 +1,7 @@
 #!/bin/bash
 # start.sh DISPLAY [fs-uae options]  : hidden display and FS-UAE with Kickstart 3.1, inside the box.
-# Copy start.sh stop.sh drive.py amiga.fs-uae to ~/work/draw4d-pro/amiga/, then, from the workshop folder:
-#   tools/box timeout 60 bash ~/work/draw4d-pro/amiga/start.sh DISPLAY
+# Copy start.sh stop.sh drive.py amiga.fs-uae to ~/work/JOB/amiga/, then, from the workshop folder:
+#   tools/box timeout 60 bash ~/work/JOB/amiga/start.sh DISPLAY
 # amiga/sys is the boot drive SYS: and amiga/results is the shared drive Results:
 D=${1:?display number}; shift
 W=$(cd "$(dirname "$0")" && pwd); S=$PWD

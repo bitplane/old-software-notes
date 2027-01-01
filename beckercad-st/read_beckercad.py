@@ -45,10 +45,11 @@ def _real(field):
 
 
 def _arc_sweep(start, end):
-    delta = end - start
-    if abs(delta) >= 360:
-        return 360
-    return delta % 360
+    # BeckerCAD draws from the smaller stored angle to the larger one, never through 0.
+    return min(abs(end - start), 360)
+
+
+TEXT_ATTRIBUTES = {1: "bold", 2: "italic", 4: "underline", 8: "mirrored", 16: "proportional"}
 
 
 def _shape(row, symbol):
@@ -82,6 +83,10 @@ def _shape(row, symbol):
             "kind": "character",
             "position": (x1, y1),
             "size": x2,
+            "attributes": [name for bit, name in TEXT_ATTRIBUTES.items()
+                           if (row[5] // (1000 if symbol else 1)) & bit],
+            "angle_degrees": row[6] / (1000 if symbol else 1) - 180,
+            "width_code": row[7] // (1000 if symbol else 1),
             "character_code": char_code,
             "ascii": chr(char_code) if 32 <= char_code <= 126 else None,
         }
@@ -236,7 +241,7 @@ def write_svg(drawing, path, layers=None):
                 points.extend(((cx - rx, cy - ry), (cx + rx, cy + ry)))
                 ET.SubElement(geometry, "ellipse", common, cx=f"{cx:g}", cy=f"{cy:g}", rx=f"{rx:g}", ry=f"{ry:g}")
                 continue
-            start, end = obj["start_degrees"], obj["end_degrees"]
+            start, end = sorted((obj["start_degrees"], obj["end_degrees"]))
             sweep = _arc_sweep(start, end)
             tail = _point_on_ellipse(center, radii, start)
             if sweep == 0:

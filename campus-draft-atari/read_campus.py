@@ -33,8 +33,13 @@ def point(data, offset):
     return [mffp(data, offset), mffp(data, offset + 4)]
 
 
-def ascii_label(data):
-    return data.split(b"\0", 1)[0].decode("ascii", errors="replace")
+# The Atari ST character set agrees with code page 437 for the accented letters; these differ.
+ATARI = {0x9E: "\u00df", 0xDD: "\u00a7"}
+
+
+def label(data):
+    raw = data.split(b"\0", 1)[0]
+    return "".join(ATARI.get(byte) or bytes([byte]).decode("cp437") for byte in raw)
 
 
 def text_layout(record):
@@ -88,7 +93,7 @@ def entity_fields(record, offset, end):
             "bounds_mm": [point(record, 8), point(record, 16)],
         }
     if tag == 12 and size > 24:
-        return {"kind": "text", **text_layout(record), "text": ascii_label(record[24:])}
+        return {"kind": "text", **text_layout(record), "text": label(record[24:])}
     if tag in DIMENSIONS:
         name, pair_count, label_at = DIMENSIONS[tag]
         if size > label_at:
@@ -96,10 +101,12 @@ def entity_fields(record, offset, end):
                 "kind": name,
                 **text_layout(record),
                 "points_mm": [point(record, 26 + 8 * index) for index in range(pair_count)],
-                "text": ascii_label(record[label_at:]),
+                "text": label(record[label_at:]),
             }
             if tag == 14:
                 result["measure_angle_degrees"] = mffp(record, 74)
+            if tag == 17 and record[25] in (0, 1):
+                result["kind"] = ("radius_dimension", "diameter_dimension")[record[25]]
             return result
     return {}
 
@@ -159,7 +166,7 @@ def read_symbols(data):
             "offset": offset,
             "flag": header[0],
             "deleted": header[0] in (254, 255),
-            "name": ascii_label(header[50:62]),
+            "name": label(header[50:62]),
             "bounds_mm": [point(header, 10), point(header, 18)],
             "references_mm": [point(header, 26), point(header, 34)],
             "header_hex": header.hex(),
@@ -173,7 +180,7 @@ def read_queue(data):
     slots = data.split(b"\0")
     require(len(slots) == 21 and slots[-1] == b"", 0, "expected 20 terminated queue slots")
     return [
-        {"number": index, "path": ascii_label(path) if path else None, "raw_hex": path.hex()}
+        {"number": index, "path": label(path) if path else None, "raw_hex": path.hex()}
         for index, path in enumerate(slots[:-1], 1)
     ]
 

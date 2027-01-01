@@ -31,7 +31,9 @@ The Amiga notes put the group two bytes earlier; on Atari files it is at 20. Wor
 | 3 / 4 / 6 | circle / arc / ellipse | cx cy r1 r2 rotation start end |
 | 0x0b | solid | 4 x (x y); triangle repeats the third point |
 | 0x66 | 3D line | 2 x (x y z), then 128 bytes of view projections |
-| 0x68 | 3D arc or circle | 11 doubles: centre x y z, radius 1, radius 2, 0, start, end, three rotation angles; then 224 bytes, not studied (record 334 bytes). Seen as the mesh arcs of a revolve: start pi, end 3 pi |
+| 0x67 | 3D circle (`INSERT CIRCLE` in 3D) | same 334-byte record as 0x68 |
+| 7 | elliptical arc | as the ellipse, with start and end |
+| 0x68 | 3D arc | 11 doubles: centre x y z, radius 1, radius 2, 0, start, end, three rotation angles; then 224 bytes, not studied (record 334 bytes). Seen as the mesh arcs of a revolve: start pi, end 3 pi |
 | 0x6f | 3D face | 4 x (x y z) |
 
 Types 9 (B-spline) and 10 (Bezier): type, count (2), 8 left-over bytes, type, 11 attribute bytes, count again (2), then count x (x y). Four control points give count 5; the last pair is not a control point.
@@ -43,6 +45,25 @@ Type 8 (text): type, length with NUL (2), 8 left-overs, type, 11 attribute bytes
 - **DXF**: text, no `$ACADVER`. 2D out: POINT, LINE, CIRCLE, ARC, SOLID, TEXT; ellipse, Bezier and B-spline become POLYLINE (3 for the 3, 124 VERTEX); dimensions and hatch are plain LINE/SOLID/TEXT. 3D out: 3DFACE, LINE.
 - **3D2**: binary CAD-3D 2.0 file (`3d 02` first). Contents not studied.
 - **GEM** from the plotter's Disk switch: see `new/try.md` (`new/try/SAVET`).
+
+## From the one-of-each set (1 January 2027, `../testdata/fine`)
+- 75 drawings; the reader reads every `.DPT` and `.PRT` of them, and every number that was typed comes back (`.PRT` 3D, `.DPT` 2D, inches x 2.54 = cm).
+- No polyline: chains, boxes and polygons are single lines (polygons share a group number). Hatch and section are plain lines in a group; dimensions and leaders are lines, solids, circles, arcs and text in a group; an inserted figure is its entities copied, in a new group. No figure name, block or instance record.
+- Deleting removes the record (a drawing with its only line deleted is 37 bytes, like an empty one). An empty text stores nothing.
+- Pen attributes, prefix bytes 11-14: layer, colour (1 default), style (0 solid), weight (0 default; the third weight is 2).
+- Text: width then height in doubles 3 and 4 (inches). Typed text height 10 and width 7 on a cm sheet gave 1 cm and 0.7 cm, so the number box for text sizes took mm here. Font name `OLD_ENGL` for a loaded font.
+- FILLET stores the upright line as (2,12)-(2,5) after trimming: an edit can reverse a line's direction.
+
+### SHEET.DWG (21262 bytes), by comparing pairs
+| Offset | What |
+| --- | --- |
+| 0x0A2A | double: drawing units per inch (1 in, 2.54 cm, 25.4 mm) |
+| 0x35A4 | name of layer 0, NUL-ended (LAYNAME) |
+| 0x48A4 + n | 1 if layer n is on, 0 if off (LAYOFF, layer 5) |
+
+2D DXF export in a running session can hold lines that were deleted or replaced earlier (seen in LINEDEL, LINECP, LINEMV before a fresh start); after a restart the same drawings export cleanly. Every DEF and DXF now in the set agrees with its `.DPT` (count and line ends).
+
+Layer lock: LAYLOCK differs from LINE only in bytes that also change between sessions (0x987, 0x9D7, 0x0A27), so where a lock is stored, if it is, is not known.
 
 ## Not tried
 Whether Atari and Amiga builds open each other's native files. 3D conics, figures (`.FIG`), 10-byte-float TT build.

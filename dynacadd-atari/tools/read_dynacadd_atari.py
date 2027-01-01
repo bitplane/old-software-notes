@@ -15,8 +15,10 @@ FIXED_NATIVE = {
     3: ("2D_Circle", 1, 7),
     4: ("2D_Arc", 1, 7),
     6: ("2D_Ellipse", 1, 7),
+    7: ("2D_EllArc", 1, 7),
     11: ("2D_Solid", 2, 4),
     0x66: ("3D_Line", 3, 2),
+    0x67: ("3D_Circle", 1, 11),  # same layout as the 3D arc
     0x68: ("3D_Arc", 1, 11),  # centre x y z, radius 1, radius 2, 0, start, end, three rotation angles
     0x6F: ("3D_Face", 3, 4),
 }
@@ -27,6 +29,8 @@ DEF_AXES = {
     "2D_Circle": 1,
     "2D_Arc": 1,
     "2D_Ellipse": 1,
+    "2D_EllArc": 1,
+    "2D_Ell_Arc": 1,  # the name DEF writes for an elliptical arc
     "2D_Solid": 2,
     "2D_Bspline": 2,
     "2D_Bezier": 2,
@@ -102,7 +106,7 @@ def read_native(data):
         next_record = first_value + axes * count * 8
         if code == 0x66:
             next_record += 128
-        elif code == 0x68:
+        elif code in (0x67, 0x68):
             next_record += 224  # view projections, not studied
         elif code == 8:
             # +48: 12 zero bytes, +60: 10-byte font name, +70: 4 box corners, +134: length, text, one byte per character
@@ -122,6 +126,18 @@ def read_native(data):
         offset = next_record
 
     raise ValueError("Missing terminator")
+
+
+def read_dwg(data):
+    """The few settings found so far in a SHEET.DWG (21262 bytes)."""
+    if len(data) != 21262 or data[:2] != b"\x00\xc8":
+        raise ValueError("Expected a 21262-byte DynaCADD 2.04 Atari SHEET.DWG")
+    per_inch = doubles(data, 0xA2A, 1)[0]
+    return {
+        "units_per_inch": per_inch,  # 1 inches, 2.54 cm, 25.4 mm
+        "layer_0_name": data[0x35A4 : data.index(b"\x00", 0x35A4)].decode("latin-1"),
+        "layers_off": [n for n in range(12) if data[0x48A4 + n] == 0],  # checked with layer 5 only
+    }
 
 
 def read_def(data):
@@ -168,11 +184,13 @@ def read_def(data):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("drawing", type=Path, help="A .PRT, .DPT, .FIG or .DEF file")
+    parser.add_argument("drawing", type=Path, help="A .PRT, .DPT, .FIG, .DEF or SHEET.DWG file")
     args = parser.parse_args()
     try:
         data = args.drawing.read_bytes()
-        if args.drawing.suffix.lower() == ".def":
+        if args.drawing.suffix.lower() == ".dwg":
+            result = read_dwg(data)
+        elif args.drawing.suffix.lower() == ".def":
             result = read_def(data)
         else:
             result = {"units": "inch", "entities": read_native(data)}

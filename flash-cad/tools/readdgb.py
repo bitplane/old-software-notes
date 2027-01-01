@@ -2,6 +2,7 @@
 """Reader for FLASH! CAD .DGB drawings.  Usage: python3 -I readdgb.py [--svg OUTDIR] FILE.DGB...
 Prints the header and every group: lines, text, 3D settings and view points. See ../format.md."""
 
+import math
 import os
 import struct
 import sys
@@ -20,6 +21,12 @@ def records(b, o=86):
         raise ValueError("odd byte at the end")
 
 
+def fixed(w):
+    """A 15-bit signed number, 8192 = 1.0."""
+    w &= 0x7FFF
+    return (w - 0x8000 if w & 0x4000 else w) / 8192
+
+
 def definition(rec, i):
     """The lines or text that start at definition record i."""
     zero, level, a, b = struct.unpack("<4H", rec[i])
@@ -33,6 +40,7 @@ def definition(rec, i):
             "width": a,
             "height": b,
             "centred": align == 0x2000,
+            "colour": (info >> 5) & 7,
             "text": text,
         }
     ends = (a, b) + struct.unpack("<4H", rec[i + 1])
@@ -63,17 +71,27 @@ def read(path):
     defs = r[p + 2 + ngroups :]
     if len(defs) != ndefs:
         out["warning"] = "%d definition records, header says %d" % (len(defs), ndefs)
+    # where the middle of the drawing is on the board; group positions count from here
+    out["origin"] = struct.unpack("<2h", r[p + 1][8:12])
     out["groups"] = []
     for g in placed:
-        _, first, _, _, x0, y0, x1, y1, x, y, turn = struct.unpack("<4H6hI", g[:24])
+        _, first, _, _, x0, y0, x1, y1, x, y, sin, cos = struct.unpack("<4H6h2H", g[:24])
         d = dict(definition(defs, first), box=(x0, y0, x1, y1), position=(x, y))
-        d["angle"] = round((turn - 0x20000000) / 0x80000000 * 360, 2)
+        # mirrored left to right first, then turned anticlockwise
+        d["mirrored"] = bool(sin & 0x8000)
+        d["angle"] = round(math.degrees(math.atan2(fixed(sin), fixed(cos))), 1)
         if len(g) == 36 and "lines" in d:
             tag, base, high = struct.unpack("<Hhh", g[24:30])
-            if tag == 0x0180:
+            if tag >> 8 == 0x01:
                 d["view_point"] = {"height": base, "rotation": high}
-            elif tag == 0x0580:
-                d["block"] = {"base": base, "height": high}
+            elif tag >> 8 == 0x05:
+                d["block"] = {
+                    "base": base,
+                    "height": high,
+                    "top": bool(tag & 1),
+                    "bottom": bool(tag & 2),
+                    "see_through": bool(tag & 8),
+                }
         out["groups"].append(d)
     return out
 
@@ -86,14 +104,15 @@ def svg(d):
         % (x0 - m, -y1 - m, x1 - x0 + 2 * m, y1 - y0 + 2 * m)
     ]
     for g in d["groups"]:
-        o.append('<g transform="translate(%d %d) rotate(%s)">' % (g["position"][0], -g["position"][1], -g["angle"]))
+        turn = "rotate(%s)%s" % (-g["angle"], " scale(-1 1)" if g["mirrored"] else "")
+        o.append('<g transform="translate(%d %d) %s">' % (g["position"][0], -g["position"][1], turn))
         for c, xa, ya, xb, yb in g.get("lines", []):
             o.append('<path stroke="%s" d="M%d %dL%d %d"/>' % (COLOURS[c - 1], xa, -ya, xb, -yb))
         if "text" in g:
             t = g["text"].replace("&", "&amp;").replace("<", "&lt;")
             o.append(
-                '<text fill="black" font-family="monospace" font-size="%d" text-anchor="%s">%s</text>'
-                % (g["height"], "middle" if g["centred"] else "start", t)
+                '<text fill="%s" font-family="monospace" font-size="%d" text-anchor="%s">%s</text>'
+                % (COLOURS[(g["colour"] or 1) - 1], g["height"], "middle" if g["centred"] else "start", t)
             )
         o.append("</g>")
     return "\n".join(o + ["</svg>\n"])

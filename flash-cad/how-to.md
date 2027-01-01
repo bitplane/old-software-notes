@@ -1,7 +1,7 @@
 # FLASH! CAD 1.8 (menu says "Rel. 1.89"): how to run and drive it
 
 ## Set up
-1. Unzip `original/top1117.zip` into `W/un/flashcad`, where W = `~/work/flash-cad`.
+1. Unzip `original/top1117.zip` into `W/un/flashcad`, where W = `~/work/JOB`.
 2. Copy `tools/drv.sh`, `gen.sh` and `set*.sh` to `W/s/`.
 3. First time: `tools/box timeout 120 bash W/s/drv.sh start "t:d:" "t:cd flashcad" "t:install c" s:8 k:space s:2 k:space s:3` (installs to C:\FLASH!).
 4. Run: `... drv.sh start go s:2 k:Escape s:3`. Name prompt takes the default `ARCHI`. If the manual viewer is up, Escape and wait (it "searches" to the end first).
@@ -37,6 +37,9 @@ not started and the keys go to the DOS prompt: check the first screenshot.
 - `M:X,Y` positions are those of the 640 x 350 picture (the program's window, at 192,184 on the screen); list in explored.md.
   The menu must be open first (`k:1`).
 - Exploring scripts run over 180 s: give the shell call a long timeout, and keep `timeout` inside the box.
+- The manual as text: `man.sh` (in the box; program showing the manual at line 33 after pages 1 and 17 were shot as
+  `shots/h2`, `h3`, with `h1`) pages through and saves pictures to `W/man/`; then `W=... python3 -I ocr.py` and `ocr2.py`
+  (the glyph order in ocr2.py was read off `man/glyphs.png`), then `extract.py` wrote `from-manual.md`.
 
 ## Added by the third round
 - `tools/lib.sh` (helpers: `new`, `rect`, `m X,Y` menu button, `keep NAME`, `save NAME`, `clr`), `base.sh` and `dim.sh` (the worked
@@ -44,3 +47,5 @@ not started and the keys go to the DOS prompt: check the first screenshot.
 - For points in the drawing, Home is at about (320,171) of the picture, not (317,180): add 9 to y in `M:X,Y`.
 - `F10` (in drawing functions, DIMENSION, FILLET, BEVELS) places a point exactly: the surest way to pick.
 - A script over 180 s goes to the background; one that changes many things takes 3 to 5 minutes.
+
+`drv.sh` needs `SHOP` set to the workshop folder (it calls `tools/sandbox` there).

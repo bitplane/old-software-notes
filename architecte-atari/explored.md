@@ -51,6 +51,8 @@ Fresh start of the program. Positions are pixels of the 640x400 screen; they onl
 11. **Plan > Quitter** (quit), `j`. Start again, **Plan > Ouvrir** (open), drive C, `SEJOUR`.
 
 ## Commands
+Pictures: `screens/second-round.png` (load library, component placed, component being made, mirror, repeat prompts, height
+prompts, repeated lines, point move, precision, angle prompt, perspective), `screens/menus.png`, `screens/file-selector.png`.
 
 ### Acc
 - [x] L'Architecte: T, nothing visible happened (O).

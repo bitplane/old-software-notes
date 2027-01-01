@@ -18,7 +18,9 @@ def records(b):
         r = dict(n=n, kind=kind, type=lt, bottom=lo, top=hi)
         if kind >= 4:
             r['component'] = w4
-            if kind == 4: r['library place'] = w6
+            if kind == 4:
+                r['place'] = w6                         # its place (from 1) in the library's .DIR
+                if lt > 127: r['type'], r['mirrored'] = 256 - lt, True     # a mirrored component: the type byte negated
         else:
             r['level'], r['b5'], r['w6'] = w4 >> 8, w4 & 255, w6
         body = b[o + 16:end]
@@ -32,15 +34,24 @@ def records(b):
         o = end
 
 def fmt(r):
-    s = f"{KIND[r['kind']]:17} type {r['type']:2} h {r['bottom']:g}..{r['top']:g}"
-    for k in ('level', 'component', 'library place'):
+    word = 'size' if r['kind'] in (2, 3) else 'type'        # texts and dimensions keep the text size there
+    s = f"{KIND[r['kind']]:17} {word} {r['type']:2} h {r['bottom']:g}..{r['top']:g}"
+    for k in ('level', 'component', 'place'):
         if k in r: s += f" {k} {r[k]}"
+    if r.get('mirrored'): s += ' mirrored'
     p = []
     for x, y in r['points']:
         p.append(f'(arc {y:.4f} rad)' if abs(x) > 1e30 else f'({x:g},{y:g})')
     s += ' ' + ' '.join(p)
     if 'text' in r: s += f" {r['text']!r}"
     return s
+
+def levels(path):
+    """the .des: one (u16 shown, u16 start) pair per level; shown is 1, or 0xFFFF for a hidden level.
+    start counts 8-byte units from 1; a level ends where the next one starts. {level: (start, end, hidden)}"""
+    d = open(path, 'rb').read()
+    e = [struct.unpack_from('>HH', d, i) for i in range(0, len(d) - 3, 4)]
+    return {k + 1: (a, z, f == 0xffff) for k, ((f, a), (_, z)) in enumerate(zip(e, e[1:]))}
 
 def directory(path):
     """[(number, start, end)] byte ranges in the library's .elm"""
@@ -78,10 +89,14 @@ def main(args):
         print(f"{os.path.basename(f)}: {len(b)} bytes, {len(rs)} records, {len(b) - used} left over  {dict(c)}")
         des = sibling(f, 'des')
         if des and not summary:
-            d = open(des, 'rb').read()
-            w = struct.unpack_from('>239H', d) if len(d) >= 478 else ()
-            lv = [(k + 1, w[2 * k + 1], w[2 * k + 3]) for k in range(118) if w and w[2 * k + 3] > w[2 * k + 1]]
-            print('  des: level table (level: first..end, 8-byte units from 1):', ', '.join(f'{k}: {a}..{z}' for k, a, z in lv))
+            lv = levels(des)
+            table = ', '.join(f'{k}: {a}..{z}' for k, (a, z, h) in lv.items() if z > a)
+            hidden = [k for k, (a, z, h) in lv.items() if h]
+            print('  des: level table (level: first..end, 8-byte units from 1):', table, f'; hidden {hidden}' if hidden else '')
+            for o, r in rs:
+                at = [k for k, (a, z, h) in lv.items() if a <= o // 8 + 1 < z]
+                if 'level' in r and at != [r['level']]:
+                    print(f"  ! the record at {o} says level {r['level']}, the table says {at}")
         if not summary:
             for o, r in rs: print(f'  {o:6} {fmt(r)}')
 

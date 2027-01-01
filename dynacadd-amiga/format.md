@@ -21,6 +21,7 @@ The tested records are big-endian and use eight-byte IEEE doubles for geometry. 
 | `0003` | 2D circle | Centre XY, radius twice, rotation, start and end angle |
 | `0004` | 2D circular arc | Same as circle, with its own angles |
 | `0006` | 2D ellipse | Centre XY, two radii, rotation, start and end angle |
+| `0007` | 2D elliptic arc | Same as ellipse; DEF calls it `2D_Ell_Arc` |
 | `000b` | 2D filled quadrilateral | Four XY pairs, with the first point repeated for the arrowhead triangles |
 | `0066` | 3D line | Two XYZ triples, then four slots of 32 bytes |
 | `006f` | 3D face | Four XYZ triples, with the third repeated for a triangle |
@@ -31,7 +32,7 @@ The four 3D line slots each hold two projected XY pairs when all views are activ
 
 For 2D Bézier (`000a`) and B-spline (`0009`), two bytes after the type give a pair count, followed by the repeated type byte and attributes. Two more bytes at offset 16 repeat the count. The XY pairs start at offset 18. Both four-control-point examples have count 5. The final pair in each has a nonzero first value and zero second value and is omitted from the DEF control points. Its purpose is unconfirmed.
 
-For 2D text (`0008`), two bytes after the type give the NUL-inclusive length, then the repeated type byte and attributes. Fifteen doubles start at offset 16. The first six match the anchor, character width and height, rotation and slant. Later values describe a bounding box in the tested text. After the doubles are four bytes, a ten-byte NUL-terminated font name field and a repeated two-byte text length. Then come the text, its NUL and a small trailing field. For the tested strings of 5 and 6 characters the total record size was `153 + 2 * length`, with length including the NUL. The size of the font name slot is fixed and its bytes past the terminator varied in a fresh import and resave of the same label. The reader ignores the padding. The plate fixtures are DEF and DXF because the native writer stored those unused bytes. No font definition was embedded in the tested text records.
+For 2D text (`0008`), two bytes after the type give the NUL-inclusive length, then the repeated type byte and attributes. Fifteen doubles start at offset 16. The first six are anchor X, anchor Y, character width, character height, slant and rotation, in that order (slant at offset 48, rotation at 56). The next eight are the four corners of the text box (lower left, lower right, upper left, upper right) and the last was zero. Justification is not stored: centred and right-justified text differ from left text only in the anchor and box, and the anchor is where the lettering starts. A text of several lines is written as one record per line. After the doubles are four bytes, a ten-byte NUL-terminated font name field and a repeated two-byte text length. Then come the text, its NUL and a small trailing field. For the tested strings of 5 and 6 characters the total record size was `153 + 2 * length`, with length including the NUL. The size of the font name slot is fixed and its bytes past the terminator varied in a fresh import and resave of the same label. The reader ignores the padding. The plate fixtures are DEF and DXF because the native writer stored those unused bytes. No font definition was embedded in the tested text records.
 
 ## DEF and DXF
 
@@ -54,3 +55,31 @@ The [Surfaces fixture](../testdata/list.md#filled-geometry-a-hole-and-device-out
 **OUTPUT PRINTER** with ILBM072 writes a one-plane IFF ILBM with no colormap in the checked file. IMG072 writes a one-plane GEM IMG with a big-endian version-1 header. Both had a 512 × 723 raster. Inverting the palette interpretation of the IFF output made the decoded pixels byte-identical to GEM IMG. **OUTPUT POSTSCRPT** writes direct PostScript instructions in PS mode. EPS adds the EPSF header, a bounding box and a title, and omits `showpage`. The published EPS uses a simple title in place of the emitted Amiga path. Image contents matched after rendering. **OUTPUT POINTFILE** writes `.PTF`. It carries selected point-object coordinates in decimal drawing units with comma delimiters and LF endings. The fixture has exactly three XY rows.
 
 The [offset pair](../testdata/list.md#one-offset-with-native-lettering) retains a native `0008` text record. Its ten-byte font field is `4c 45 52 4f 59 5f 52 00 1b 58`. The final two bytes are outside the NUL-terminated font name. The two sheets have identical settings and the after stream differs only by an appended 70-byte circle record before the terminator.
+
+## Sheet settings (`Sheet.DWG`)
+
+19,704 bytes, starting `02 04`. Two sheets with the same settings are byte for byte the same, so each offset below was found by changing one setting and comparing ([fine](../testdata/fine/README.md)). Big-endian. `read_dynacadd.py` reads these.
+
+| Offset | Type | Meaning |
+| --- | --- | --- |
+| 2092, 2100 | 2 doubles | page origin X, Y in inches (0, 0 until moved) |
+| 2200 | u16 | units code as in DEF: 1 inch, 5 mm, 6 cm |
+| 2202, 2210 | 2 doubles | sheet width and height in inches |
+| 2218 | double | drawing scale (2.0 for 2:1) |
+| 2578 | double | drawing units per inch: 1, 2.54, 25.4 |
+| 2708 | u16 | active layer |
+| 2718 | u16 x3 | units code, then the two scale numbers (`6 1 1`, `6 2 1` at 2:1) |
+| 13678 | text | name of layer 5 (the only layer renamed in the tests) |
+| 18286 | 256 bytes | one per layer, 1 = locked |
+| 18542 | 256 bytes | one per layer, 1 = on |
+
+`EDITLAYER SELLAYER n` makes n active and clears the "on" byte of every other layer, as the program's help says.
+
+## More from the one-change set
+
+- Style byte: 0 continuous, 1 `HIDDEN`; the long strokes of a `DIMCLINE` centre mark have 60. Width byte: 0, 1, 2 for the buttons 1, 2, 3 (2 tested). Colour byte: the number of the colour button.
+- The last two bytes of the 14-byte prefix differ between identical lines in different files; treat them as unused.
+- Deleted entities are not kept in the file.
+- `BOX`, connected `LINE` and `SOLID` are separate ungrouped records. `POLYGON`, dimensions, hatches (plain lines) and placed figures are groups. A nested figure is flattened: each insertion is one group. `INSERT POLYFIG` gives no group.
+- Circle and dimension arrowheads are three concentric small circles at each end (filled dot), ticks are one line, open heads are three lines.
+- Angles: an arc from 90 to 360 degrees is stored as 1.5708 and 6.2832; -45 to 45 as -0.7854 and 0.7854.

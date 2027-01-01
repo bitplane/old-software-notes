@@ -71,3 +71,31 @@ From our files in `testdata/`; reader: `python3 -I notes/tools/mi_elements.py FI
 - The `#~3` header carries the unit after the extents: `A1 1 mm RAD` (PMIX) against `A1 25.4 in RAD` (PINCH): millimetres per unit, then its name.
 - Coordinates, sizes and text heights are written in that unit: PINCH (typed after `UNITS INCHES`) has points `2 0.9999999999999998` and a text height `0.1377952755905512` (3.5 mm). Its dimension reads `50.8`: the dimension unit is separate and stayed mm. A reader must apply the factor.
 - Angles in records are radians (`RAD`).
+
+## From the finer drawings (testdata/fine/, 31 December 2026); these correct what is above
+
+- **Element record**: `TYPE / id / colour / linetype / width / 0 / n / n attribute ids / data`. `width`: 0 none, positive = pen size (`PENSIZE 0.5` gives `0.5`), negative = line size (`LINESIZE 0.7` gives `-0.7`).
+- **Colour**: 0..7 are the eight basic colours. Any other is `65 + (r<<2) + (g<<12) + (b<<22)` with r, g, b 0..255 (seven colours checked, e.g. 0.2 0.4 0.6 = 642146573).
+- **Polyline** (`POLYELEM`): a `COC` record in `#~63` naming its elements: `... / kind / 0 / count / ids`. kind 1 = hatch outline, 2 = open polyline, 3 = closed. The elements stay ordinary LIN and FIL records.
+- **Hatch pattern** (`HAPP` in `#~41`): `HAPP / id / n / n times (offset, distance, angle, colour, linetype)`. Offset and distance are multiples of the hatch distance, the angle is added to the hatch angle. `HAT` names it as its attribute; `HAT` carries the reference point, angle and distance.
+- **Face**: `PFA / id / n / n attributes / HAT id / outer COC id / number of holes / hole COC ids`.
+- **ASSE**: `ASSE / id / n / n ids (PSTAT) / name / drawing scale / 0 / 0 / x / y / number of subparts`, then for each subpart `shared-with part id or 0 / 0 / 0 / n / n attribute ids / part id / 3x3 matrix by rows / part number`. x y was (30,20) after moving the part by that and (40,0) after a mirror, else 0 (meaning not settled). `PSTAT / id / 0 / 1` marks a symbol part. A shared part is named `name\`~S`, two unshared copies `name\`~1`, `name\`~2`.
+- A move, turn, scale or mirror of a single placed part (`MODIFY PARTS`) changes the coordinates inside it; the matrix stays unit. Only placements of a shared part carry the turn in the matrix.
+- **TEX** (after the attribute ids): adjust point 1..9, 3x3 matrix, font, two-byte font, id of the frame record or 0, 0, character width, height, slant (rad), line spacing, filled 0/1, number of lines, then `text / 0` per line. Text is **HP Roman-8**, not Latin-1 (`Ä` is `D8`; the DXF export converts it to Latin-1, except µ, which came out as ø; the IGES export loses accented letters). Symbol-font characters stay between `0E` and `0F`.
+- **Frame** (`BAL` in `#~71`): four corners as x y after `0 0 0 0`-style fields, then two numbers: box `2 0`, balloon `2 3.5`, flag `3 4.9985`.
+- **LED**: first number after the attributes is the terminator (1 arrow, 2 dot), then 1, the number of vertices and x y z of each. The terminator size is not in `LED`: it is the last number of the `#~3` header (3.5, or 7 after `LEADER_ARROW 7`, in the drawing's unit). This is the number read above as a text height.
+- **BSPL**: after the knots comes the number of interpolation points (0 for a control spline), then 7 values per point: point id, curve parameter, five zeros.
+- **Not stored**: a layer switched off (`SHOW INFOS ... OFF`) and `HIDE_PART` leave no mark that was found; both show again on loading. A deleted line or part is not in the file. An empty drawing stores and loads.
+- The reader now gives colours, widths, layers and info texts, polylines, texts, leaders, hatch patterns and the part tree. Dimensions (`DSGL`, `DDIA`, `DT*`) and `BAL`, `PFA` are still listed as raw fields.
+
+## 1 January 2027 (the last eight drawings in testdata/fine/, and a check of all of them)
+
+- **Covering face** (`HL_GENERATE_FACE`): a `PFA` record with no hatch (`HAT id` = 0), `PFA / id / n / n attributes / HAT id or 0 / outer COC / holes / hole COCs`. Its colour is an info text among the attributes: `ASSP / id / 1 / FACE_COLOR: v`, v decimal. As generated `v = 0x002F2F64` (drawn 47,47,100); after `HL_SET_FACE_COLOR` it is `0x01RRGGBB` (red 33488896, blue 16777471). The hidden-line view that shows it (`HL_REDRAW_MODE`) is not stored. DXF, DWG, IGES and HPGL carry only the outlines.
+- **Bitmaps** are inside the MI file, in `#~31` after the preview: `PXMAP / id / 1 (preview: -1) / name / width / height / bits / x1 y1 x2 y2 / 9 numbers / colour count / r g b ... / runs COUNTxINDEX`, index from 1, rows from the top, ending `|~`. The preview is the same record (id 1, name `preview`). Loading `LOAD "file.bmp" 'name' x,y` placed 40 x 20 pixels as 6.77 x 3.39 mm (150 dpi). The exports drop it.
+- **Element URL** (`ADD_ELEM_URL`): one more info text, `URL: http://...`. Exports drop it.
+- **Scaling unevenly** (`MODIFY AFFINE`) turns a circle into a `BSPL` of order 4, closed, with no interpolation points (on the ellipse within 0.01 % of its radius).
+- **ASSE x y** after two `MODIFY PARTS MOVE`, (30,20) then (5,7), is (35,27): the moves add up in it. What it was after a mirror is still not explained.
+- A line on another layer lists both `LAYER: 2` and `LAYER: 1`; the `LAYER: 1` is the one that `ATNS SYS:LAYER_SCOPE` names.
+- `DSGL` (straight dimension), fields after the attribute ids, from 0: 0..3 point ids, 7 8 place of the number, 20 measured value, 21 value shown (2.362 for an inch dimension).
+- An ellipse from `BSPLINE CLOSED` through three points is stored with order 3, not 4.
+- A new drawing's `Top` can keep the x y of an earlier one in the same session (seen as -2.517 -14 after `DELETE ALL`); restarting ME10 gives 0 0.

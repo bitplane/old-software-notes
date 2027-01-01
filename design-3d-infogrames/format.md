@@ -12,7 +12,7 @@ The file normally has no extension. It begins with three big-endian 16-bit integ
 | Facet indices | Flat u16 array of one-based point references. Slice between consecutive offsets for each ordered face loop. Some loops repeat their first index. |
 | Point records | `point_count` records of 38 bytes, detailed below. |
 | Facet state | One u8 per facet in facet table order, followed immediately by the palette. The converter calls the value `etat`. Observed values are 0, 1, 2 and 3. Retain the raw byte. |
-| Palette | 16 triples of big-endian u16, in red, green, blue order. The components observed are 0–15. Multiply by 17 for normal 8-bit RGB. |
+| Palette | 96 bytes of big-endian u16, **stored by channel**: 16 red values, then 16 green, then 16 blue (corrected 29 Dec 2026, see Additions). The components in ordinary files are 0–15. Multiply by 17 for normal 8-bit RGB. |
 
 Record boundaries are consecutive even when the preceding array has odd length. Let **O** be the number of object records, **P** the number of points, **F** the number of facets and **I** the last facet offset. Then the byte count is `6 + 32*O + 2*(F+1) + 2*I + 38*P + F + 96`.
 
@@ -75,3 +75,68 @@ python3 notes/read_design3d.py --font /path/to/3D_fonts/initial.f
 ```
 
 The CLI emits JSON. Native face and connection indices stay one-based. VSO indices stay zero-based. Geometry for bitmaps and rendered animations can be decoded with ILBM/ANIM tools independently.
+
+## Additions, 29 December 2026
+
+From pairs written by `c/ASC_DESIGN` and dumped again by `c/DESIGN_ASC` (both Gold Disk, 1989) from a program disk with its
+manual check intact. The editor was not run for these. Files: [testdata/fine](../testdata/fine/README.md). Offsets below are
+file offsets in the 299-byte `sqbase` (one object, four points, one four-point facet).
+
+- **The palette is planar, not 16 RGB triples.** With P the palette's start (file length − 96): red of entry *n* is at
+  P + 2n, green at P + 32 + 2n, blue at P + 64 + 2n. In `sqbase` P = 203. Changing entry 1 from 15 15 15 to 15 0 0
+  changes bytes 238 and 270 only. `read_design3d.py` read triples until now and is fixed. All 33 native files in
+  testdata/fine with a dump beside them now give the dump's palette. The text dump prints triples, so the earlier
+  comparison of the dump with the typed text could not show this.
+- **Palette words are not clipped:** 255, 16, 4660 are stored as `00ff 0010 1234` (`xpal255`).
+- **Colour is one byte** at point offset 12 (file 62). Typed 259 is stored as 3, and offset 13 stays 0.
+- **Line pattern** is a big-endian u16 at point offset 14 (file 64); 0, 1, `aaaa`, `f0f0` and `ffff` are kept as typed.
+- **Facet state** is one byte (file 202). 0–3 are kept; typed 258 is stored as 2. What the values mean is still open.
+- **Connections:** ten slots. With eleven typed, the count byte holds 11, ten are stored and the dump prints 0 for the last
+  (`hub11`). One-way links are kept as typed.
+- **Frames and ranges are stored as typed.** The converter does not recompute the frame from the points (`sqframe`) or
+  normalise object ranges (`sqrange0`).
+- **Object vs converter:** `wedgecnv` differs from the editor-saved `Wedge` in one byte, offset 11 (first facet: 1 typed,
+  2 as saved by the editor).
+- **Numbers:** 0.1 is `cccccd3d`, 65536 `80000051`, 1000000 `f4240054`, −1000000 `f42400d4`, zero `00000000`.
+- Point offsets 13 and 17 were 0 in every file; their use is still unknown.
+
+### Running the converters without the editor
+
+FS-UAE, Kickstart 3.1, our own boot drawer whose `s/startup-sequence` says `stack 40000`, `cd Results:`, then
+`df0:c/ASC_DESIGN in/NAME.txt NAME` and `df0:c/DESIGN_ASC NAME NAME.asc`. Program disk in `df0:`, and
+`--hard_drive_0_priority=10` so that the floppy does not boot. No `3D:` or `TOOLS:` assign was needed.
+
+### About the disks
+
+The workshop's `original/` ADFs are marked "[cr Mystix]" and carry "Cracked by MYSTIX" inside. The Bamiga Sector One part 18
+program disk that earlier work here ran (SHA-256 `f7f27a86…`) says "Cracked by The Chameleon" inside. Neither was run for
+these additions.
+
+
+## Additions, 1 January 2027: checked in the editor
+
+Editor from the Bamiga Sector One part 18 pair, FS-UAE A1200. Files: [testdata/fine](../testdata/fine/README.md).
+
+- All 33 converter-made files load with Project > Load > Object. Saved again at once, each is byte for byte the same except
+  the **first-facet number of every object, which goes up by 1** (u16 at file offset 10, and 42 for a second object).
+  `sqrange0` (typed 0) also had its first point go from 0 to 1. Frames are **not** recomputed (`sqframe` keeps −5 25).
+- **Range convention of editor-made objects:** a drawn Object has first point 1 and first facet **0** (`ed-rect`: points 1–4,
+  facets 0–1; `ed-two-rects`: 1–8, 0–2, one object for two rectangles drawn without New; text: one object per letter,
+  facets 0–16 and 17–24). The same model saved as Part has points 0–4, facets 1–1 (offsets 7 and 11). So do not slice the
+  global tables by these fields without checking; take geometry from the global counts.
+- **Facet state** (u8): 0 and 1 are filled by Solid Model; **2 and 3 are not filled** (the pane looks as it does with no
+  facet). What else the two bits mean is open.
+- **Fill colour:** with point 1 colour 2 and points 2–4 colour 1 (`sqcol1pt`) the facet `1 2 3 4` is filled in colour 2.
+  One case only; it suggests the facet takes its first point's colour.
+- **Wire and faces are independent on screen:** no links, no lines in the flat views, but the facet still fills
+  (`sqnolink`). A one-way link is drawn. Unlinked or lone points draw nothing (`point`, `numbers`).
+- **Palette:** words above 15 survive a load and save (`xpal255`). Project > New keeps the palette of the last file loaded.
+- **Tenth link slot:** after load and save, `hub10` and `hub11` hold 1 in the tenth slot of point 1 where 11 was typed; the
+  count byte is unchanged (10 and 11). Treat a tenth link from the editor with suspicion.
+- **Line patterns** picked in the left strip are ordinary masks; the one used in `ed-rect-dashed` is `cccc`.
+- **Empty drawing:** 136 bytes, three zero counts, one all-zero object record, one zero facet offset, the palette.
+- **Degenerate shapes from the editor** are real input for a reader: a facet `1 2 1` (`ed-edge-from-polygon`) and 24
+  coincident points in one facet (`ed-collapsed-from-ellipse`).
+- The reader was compared with the typed values of 32 converter files: 31 agree in ranges, frames, facets, states, points,
+  colours, patterns, links and palette; it rejects `hub11` (11 links) by design, though the editor loads it.
+  `wedgecnv` is compared with `../Wedge` instead. It reads all the `ed-` and `resaved-` files.
