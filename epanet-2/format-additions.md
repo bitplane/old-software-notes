@@ -34,7 +34,7 @@ Order after that (`tools/epanet_net.py` reads every `.net` in `testdata/`):
 8. labels: count; text, X, Y, anchor node, font name, size, bold, italic, meter type int (0 none, 1 node), meter ID.
 9. map dimensions (4 extended), int map units (0 Feet, 1 Meters, 2 Degrees, 3 None), backdrop file (full path), backdrop
    offset X, Y, then display settings: 16 bools (of these, 1st = show node IDs, 5th = show link IDs) and ints, of which
-   the 4th is node size minus 1 and the 5th the background (1 white, 3 grey). The rest (legend colours and intervals,
+   the first is the node size, the second the link width and the 5th the background (1 white, 3 grey). The rest (legend colours and intervals,
    defaults, preferences) is not decoded. The map view selection (what is coloured) is not stored.
 
 A node with no coordinates is still written, with X and Y = -1E10 (`fine/coords-none.net`; the `.inp` leaves it out).
