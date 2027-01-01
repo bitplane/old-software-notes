@@ -164,3 +164,8 @@ Not explained: of the sample `SPECIAL_LINES`, 25 dimensions have a text that isn
 - The V03 header can be filled in from the table above.
 - In the text form, version 6.03 writes the sector of an ellipse, kind 10, as number 11 with the name `ESEG`.
 - Dates have a year since 1900, so three digits from 2000. The text form shows them as `******`.
+
+## Found while writing files
+
+- DESI-III 6.03 stops importing a `.din` at the second drawing in it, with "INVALID CLASS NAME !". It does so with its own files too.
+- A plot only has the active layer.
