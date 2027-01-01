@@ -50,3 +50,8 @@ For OUTPUT.PRG. Big-endian 32-bit: `1`, `zoom` (100), then one record of four nu
 (a wall gives its line twice, top and bottom; vertical edges are left out). With zoom 1:100 and the page frame placed by a
 click at the screen centre: `page_x = 32750 - 2500*X`, `page_y = 25000 - 2500*Y` (turned half round; 2500 per metre).
 Reader: `read_prf` in `tools/readobj.py`.
+
+## Found while writing files
+
+- Print files (`.PRF`) always have 2500 steps to a metre, on a page of 655 x 500 steps times the zoom. `fine/RECTZ50.PRF` is one at 1:50.
+- With 4 MB, the program stops reading without a word at about 3000 elements or 10,000 points. The limit with 1 MB isn't known.
