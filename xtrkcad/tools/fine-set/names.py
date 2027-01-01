@@ -1,0 +1,7 @@
+N=dict(g01='line-black',g02='polyline-open',g03='arc-quarter',g04='line-red',g05='line-width1',g06='line-width10',g07='triangle-closed',g08='box',g09='circle',g10='arc-across-0deg',g11='arc-270deg',g12='line-zero-length',g13='line-fraction',x01='text-small',x02='text-medium',x03='text-large',x04='text-accents',x05='text-quotes',x06='text-long',x07='text-font-courier',x08='text-basesize12',x09='text-empty')
+N.update(l01='layers-1-2-3',l02='layer-10',l03='layers-2-3-hidden',o01='ops-base-two-lines',o02='ops-one-deleted',o03='ops-moved',o04='ops-rotated',o05='ops-moved-negative',o06='ops-copy-paste',o07='ops-moved-to-layer4',o08='ops-delete-undone',n01='note-empty-modified')
+N.update(s01='titles-set',s02='room-48x24',s03='track-scale-nn3',s04='track-scale-ho',t01='track-straight',t02='track-straight-layer5',t03='track-curve-left',t04='track-curve-right',t05='track-curve-across-0deg')
+N.update(t06='track-turntable-d10',t12='track-turntable-3stalls',t07='track-scurve-easement',t08='track-join-noease',t09='track-join-sharp',t10='track-join-broad',t11='track-curve-split')
+N.update(u01='turnout-medium-right',u02='turnout-medium-left',u03='turnout-medium-right-45deg',u04='turnout-wye',u05='crossing-8deg',u06='turnout-two')
+N.update(z01='structure-tree',z02='structure-tree-turned',z03='structure-two-trees',b01='many-objects')
+N.update(m01='mixed',w01='line-width3-at-zoom-in',n02='layout-note')

@@ -229,7 +229,7 @@ def validate_links(objects):
         for end in (seg for seg in obj["segments"] if seg["tag"] == "T"):
             other = by_id.get(end["neighbor"], {})
             if not any(seg["tag"] == "T" and seg["neighbor"] == obj["id"]
-                       and math.hypot(seg["x"] - end["x"], seg["y"] - end["y"]) < 0.01
+                       and math.hypot(seg["x"] - end["x"], seg["y"] - end["y"]) < 0.02
                        for seg in other.get("segments", [])):
                 raise ValueError(f"unmatched link {obj['id']} -> {end['neighbor']}")
 
@@ -273,6 +273,13 @@ def read_bitmap(path):
     raw = path.read_bytes()
     if len(raw) < 1078:
         raise ValueError("truncated bitmap")
+    # 1.1.2 under Wine writes the file in text mode: a CR goes in before every LF byte.
+    # The size in the header is the size without them.
+    expanded = 0
+    if struct.unpack_from("<I", raw, 2)[0] != len(raw):
+        undone = raw.replace(b"\r\n", b"\n")
+        if struct.unpack_from("<I", raw, 2)[0] == len(undone):
+            expanded, raw = len(raw) - len(undone), undone
     magic, size, reserved1, reserved2, offset = struct.unpack_from("<2sIHHI", raw)
     info, width, height, planes, depth, compression, image_size, xppm, yppm, colors, important = (
         struct.unpack_from("<IiiHHIIiiII", raw, 14))

@@ -17,3 +17,7 @@ The tests used [input.sh](tools/input.sh) under the hidden display. It drives mo
 - **Small shed.** The design palette took a text label followed by Tab, then a box and a short sloping line. The app wrote its own custom library. Loading a copy as a Parameter File made the shed available for the layout. Attempts at rotating it with a right drag left its stored angle at zero. Those repeated saves are omitted from the fixtures.
 
 The layout Notes attempt crashed Wine with an unhandled page fault. The file saved before opening Notes reopened in the next session. The curve and ruler operations are recorded in the [screen notes](pictures/README.md).
+
+## The finer drawings (testdata/fine)
+
+The scripts in [tools/fine-set](tools/fine-set) drove them in the box on a hidden display: `drv.py` (screen positions, palettes and dialogs; at 8:1 the room's lower left is at pixel (34,716) with 12 pixels an inch, for a window sized 1100 × 775 at (0,0)), `sets.py` (one function per drawing), `run.py` (draw and save), `reopen.py` (open each after a restart, print the bitmap, export). They expect the work folder `~/work/xtrkcad`, display 462 and the Wine drive in its `pfx`.
