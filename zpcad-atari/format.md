@@ -55,3 +55,8 @@ There is **no object count**: objects follow each other until a type 0. A nested
 **Plain-text export:** `KL_WRITE("name.txt")` from `KLARTEXT.ZBS` lists every object except points, with plane, pen, typ, just and coordinates. It is the check for the reader.
 
 `DIM.ZNG`: dimensions are plain `l`/`m`, `e`, `t` records; there is no dimension type. `DETAIL.ZNG`: one nested detail.
+
+## Found while writing files
+
+- ZPCAD refuses a hatching of 1024 lines. 1023 is the most.
+- A text with font number 7 crashed it.
