@@ -55,9 +55,9 @@ Reader: `tools/slvs.py [-v] FILE...` (-v lists point coordinates).
   (`76.19999999999998900000`), `Group.scale=1.0...` is in every group, records are in the order of their handles (so what a
   group makes, 0x8..., comes last), and `actVisible` is 0 for the workplane of every group but the active one.
 - A filled style only fills if nothing else in its group is in the way of its contour. Two lines in the same place, in
-  different styles, stop it ("contour intersects itself!"). In a group of its own it fills.
+  different styles, stop it, with a red message. In a group of its own it fills.
 - Lines without a style are white in the last group and brown in the others.
-- 225 loose lines in a group (900 unknowns) still solve. The comment's `disp.style` and a style's `textOrigin` are hex.
+- 150 loose lines in 3D in one group (900 unknowns) still solve; more than that wasn't tried. The comment's `disp.style` and a style's `textOrigin` are hex.
 - A curve through points (`extraPoints`) is the smooth one: with the on-curve points P and the first and last slopes
   3(C1-P0) and 3(Pn-C2), the slopes S between satisfy S[i-1]+4S[i]+S[i+1] = 3(P[i+1]-P[i-1]), and each piece has its control
   points a third of the slope from its ends. Within 0.002 mm of the SVG export.
