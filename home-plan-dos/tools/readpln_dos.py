@@ -8,6 +8,9 @@ FIGURES = ['sofa', 'love seat', 'dining set', 'chair', 'coffee table', 'tv', 'wo
            'commode', 'bath sink', 'wash & dry', 'desk', 'dresser', 'king size', 'queen size', 'full size',
            'twin size', 'kitchen sink', 'cook top', 'refrigerator']
 STYLES = ['solid', 'thick', 'dotted']
+# door string: way of the doorway from the hinge, then the way the door opens
+DOORS = {'1': 'down, opens left', '2': 'up, opens left', '3': 'down, opens right', '4': 'up, opens right',
+         '5': 'right, opens up', '6': 'left, opens up', '7': 'right, opens down', '8': 'left, opens down'}
 
 def read(path):
     b = open(path, 'rb').read()
@@ -31,10 +34,13 @@ def show(path):
         else:
             name = KINDS.get(k, 'unknown')
         line = STYLES[r[81]] if r[81] < 3 else r[81]
-        print('  %3d %3d %-28s %5d %5d %5d %5d  %-6s %r' % ((n, k, name) + struct.unpack_from('<4h', r, 1) + (line, pstr(r))))
+        if k == 242:
+            name = 'door, ' + DOORS.get(pstr(r), '?')
+        print('  %3d %3d %-32s %5d %5d %5d %5d  %-6s %r' % ((n, k, name) + struct.unpack_from('<4h', r, 1) + (line, pstr(r))))
 
-for p in sys.argv[1:]:
-    try:
-        show(p)
-    except (ValueError, OSError) as e:
-        print('%s: %s' % (p, e))
+if __name__ == '__main__':
+    for p in sys.argv[1:]:
+        try:
+            show(p)
+        except (ValueError, OSError) as e:
+            print('%s: %s' % (p, e))

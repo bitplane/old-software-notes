@@ -39,30 +39,54 @@ def read(data):
          'unknown_00': data[0], 'unknown_67': data[0x67:0x6A].hex(), 'polygons': []}
     # The polygons lie one after another; each ends in a flag byte whose low bits
     # give the point count modulo 16, so a polygon is found from the end of the file.
+    # A candidate start is right only if the 12 bytes before the flag agree with the
+    # points (the second of the two "normal" points is the middle of two of them),
+    # and only if the whole file then comes out even.
     end = len(data)
-    polys = []
-    for _ in range(n):
-        flags = data[end - 1]
-        start = None
-        for count in range((flags & 15) or 16, 256, 16):
-            s = end - 13 - 6 * count
-            if s == HEADER or (s > HEADER and data[s - 1] & 0xC0):
-                start = s
-                break
-        if start is None:
-            raise ValueError('polygon boundary not found before offset %d' % end)
+    if n == 0 and data[HEADER:] == b'\0':      # an empty drawing has one 00 byte after the header
+        end = HEADER
+
+    def parse(s, end):
         pts = []
-        for i in range(start, end - 13, 6):
+        for i in range(s, end - 13, 6):
             z, x, y = struct.unpack('>3h', data[i:i + 6])
             pts.append((x, -y, z))
         t = struct.unpack('>6h', data[end - 13:end - 1])
         # two points (z, x, y): a point moved 512 along the normal, then the point itself
         tip, base = (t[1], -t[2], t[0]), (t[4], -t[5], t[3])
-        polys.append({'points': pts, 'flags': flags, 'colour': flags >> 6, 'two_faced': bool(flags & 0x10), 'normal_tip': tip, 'normal_base': base})
-        end = start
-    if end != HEADER:
-        raise ValueError('%d bytes left over' % (end - HEADER))
-    d['polygons'] = polys[::-1]    # in file order: the order of entry, merged files after
+        flags = data[end - 1]
+        return {'points': pts, 'flags': flags, 'colour': flags >> 6, 'two_faced': bool(flags & 0x10),
+                'normal_tip': tip, 'normal_base': base}
+
+    def is_middle(p):
+        b, pts = p['normal_base'], p['points']
+        return any(all(abs((u[k] + v[k]) / 2 - b[k]) <= 1.5 for k in range(3))
+                   for i, u in enumerate(pts) for v in pts[i:])
+
+    def walk(end, left, strict):
+        if left == 0:
+            return [] if end == HEADER else None
+        flags = data[end - 1]
+        for count in range((flags & 15) or 16, 256, 16):
+            s = end - 13 - 6 * count
+            if s < HEADER:
+                break
+            if s != HEADER and not data[s - 1] & 0xC0:
+                continue
+            p = parse(s, end)
+            if strict and not is_middle(p):
+                continue
+            rest = walk(s, left - 1, strict)
+            if rest is not None:
+                return rest + [p]
+        return None
+
+    polys = walk(end, n, True)
+    if polys is None:
+        polys = walk(end, n, False)     # the middle-point rule did not hold: fall back
+    if polys is None:
+        raise ValueError('cannot divide %d bytes into %d polygons' % (end - HEADER, n))
+    d['polygons'] = polys    # in file order: the order of entry, merged files after
     return d
 
 

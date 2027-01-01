@@ -30,3 +30,13 @@ A drawing made by script, saved and read back:
 - 29 Dec, later: `tools/drive.sh` fixed: column 3 of MENU #2 was counted one line low (colchg, face1, face2, abface), joystick
   steps and key taps are longer, and `t:` can type `"` and `:`. The CBM key is Tab in VICE's default layout (CTRL is left Ctrl).
 - With the host busy, a script of several edits takes 2-3 minutes an edit; keystrokes can be lost, so look at each result.
+
+## Scripting it without lost keys (31 Dec 2026)
+
+- Start VICE with `-remotemonitor` and send `keybuf \xNN...` for every menu move (PETSCII 0x91 up, 0x11 down, 0x1d right,
+  0x9d left, 0x0d RETURN) and for all typing (COORDS, names, notes). CAD-M reads them from the KERNAL buffer, so none is lost.
+  Only "choose" has to be a real key: hold joystick fire (keypad Enter) about 0.3 s. A fresh VICE for each drawing.
+- A VICE snapshot (`dump`, then `undump`) of CAD-M does **not** work: after restoring it, COORDS takes no input.
+- In MENU #2 the highlight stops at the edges: from anywhere, 5 lefts and 13 ups (or downs) reach a known corner.
+- NEWCOL takes a while to follow the keys; end it with fire, then RETURN twice.
+- Saving 144 polygons takes over a minute on the true-drive 1541.
