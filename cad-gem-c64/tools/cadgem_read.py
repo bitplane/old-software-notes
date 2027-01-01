@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Read CAD GEM (C64) figure files (SEQ, extracted from the disk)."""
+"""Read CAD GEM (C64) figure files (SEQ, extracted from the disk). Usage: cadgem_read.py FILE..."""
 import sys
 
 def read(path):
@@ -24,3 +24,8 @@ if __name__ == '__main__':
         print(p.split('/')[-1], 'figures', figs)
         print('  points', pts)
         print('  lines', lines)
+        # EDIT > ADD / delete can leave counts and indices that do not agree (see ../format.md)
+        for f in figs:
+            if f['points'][1] >= len(pts): print('  WARNING: figure %s ends at point %d, only %d written' % (f['name'], f['points'][1], len(pts)))
+        for a, b in lines:
+            if max(a, b) >= len(pts): print('  WARNING: line %d-%d points past the end' % (a, b))
