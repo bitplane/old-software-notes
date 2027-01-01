@@ -95,3 +95,7 @@ overview is stored elsewhere than it showed (`../testdata/TXT10` against `TXTN`)
 ## Open
 Umlauts and other characters above 127; a user-defined line; colour of fills; a third and fourth turn of text; enlarging scales;
 A1, A2; header 0x4C..0x57; dimensions (no number could be made); libraries (`.LIB`); the screen file's inside.
+
+## The checksum in full
+
+Before adding each of the six longs, the program clears the highest two bits of its running total: `total = (total & 0x3FFFFFFF) + number`. The last total is stored as a signed 32-bit number. That gives the right value for every file. In an empty drawing it's left over from an earlier one.
