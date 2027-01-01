@@ -81,3 +81,22 @@ python3 read_sailcut.py testdata/main-flat.sail3d --svg > main-flat.svg
 ```
 
 The fixture README identifies inputs, file origin, reopen method and the separate picture for each file.
+
+## The sail's surface, worked out from a definition (1 January 2027)
+Measured from the exported panels of all 38 definitions. Exact for simple sails, within about 2 mm on a full one 3 m tall.
+
+- **Corners, main sail:** tack at (`tackX`, `tackY`). The luff is `luffL` long and its head is `rake` further aft. The gaff leaves the
+  head at `gaffDeg` from the luff. The clew is where a foot of `footL` and a leech of `leechL` from the peak meet.
+- **Jib:** the tack is on the stay from (0, 0) to (`foreJ`, `foreI`) at the height `tackY`, and the luff runs up the stay. `tackX`, `rake` and
+  `gaffDeg` do nothing: its head always rises 10 degrees (checked in the program with three other jibs).
+- **Rounds:** two halves of a parabola that meet at the round's position.
+- **Depth at a height:** chords are level, from the luff to the leech, both extended past their ends. With t the distance from `vertpos` (0 there,
+  1 at the end; heights from tack to peak), the depth is middle + (end - middle) t^2, and `kluff` goes evenly with t. `kleech` stays
+  close to the middle one above `vertpos`, and goes with about the root of t below it. That last part is a fit, not a rule.
+- **Along a chord:** the second derivative is -((1 - x)^kluff + kleech x), 0 at both ends, scaled so that its greatest height is the depth. The
+  gaff itself is straight.
+- **Twist:** each chord turns about its luff end by `sheetDeg` + `twistDeg` times its height from clew to peak.
+- **Wing:** the half above leans by (180 - `dihedralDeg`) / 2 about the line y = `tackY`, and the other half is its mirror in y = 0.
+
+The rig window opens panels with no width, so any line can be one: its top goes along the line and its bottom comes back. The sides of a panel
+can have any number of points.
