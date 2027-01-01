@@ -1,7 +1,7 @@
 # usage: start.sh FLOP3 [FLOP4] ; extra MAME options in $MOPT
-W=${W:-$HOME/work/dyoh-int}
+W=${W:-~/work/dyoh-int}
 export W
-S=~/oldcad-data/tools/sandbox
+S=${WORKSHOP:?workshop folder}/tools/sandbox
 if [ ! -S /tmp/.X11-unix/X255 ]; then
   setsid Xvfb :255 -screen 0 1024x768x24 -nolisten tcp >$W/cfg/xvfb.log 2>&1 &
   echo $! > $W/cfg/xvfb.pid
