@@ -59,7 +59,7 @@ Each program that `oldcad` supports gets all five:
 | [TurboCAD 4 trial (1997)](turbocad-4/) | yes | yes | yes | bench around an old tree | [YouTube](https://youtu.be/PW2ZtOWNpQA) |
 | [CAD-3D 1.0 (Atari ST)](cad-3d/) | yes | yes | yes | knob for a pan lid | [YouTube](https://youtu.be/bAkKkO0KwIE) |
 | [MaxonCAD 2.5 demo (Amiga)](maxoncad/) | no, layout known | can't save | yes | adapter ring for a motor | [YouTube](https://youtu.be/L9OHVemWsTE) |
-| [MaxonCAD 2.5, full version (Amiga)](maxoncad-full/) | no, layout known | yes | yes | bunkroom for five apple pickers | [YouTube](https://youtu.be/e0qn69Ep28U) |
+| [MaxonCAD 2.5, full version (Amiga)](maxoncad-full/) | yes | yes | yes | bunkroom for five apple pickers | [YouTube](https://youtu.be/e0qn69Ep28U) |
 | [Varkon 1.15 (Linux, 1997)](varkon/) | no, layout known | yes | yes | pantry shelves | [YouTube](https://youtu.be/lFJQtL3tFXE) |
 | [CYCAS 2.08 (Linux, 2000)](cycas/) | yes | yes | yes | small roof over a side door | [YouTube](https://youtu.be/iB2jnxDNlAU) |
 | [STudent-CAD2 3.5d (Atari ST)](student-cad2/) | yes | yes | yes | supper in a hall | [YouTube](https://youtu.be/EX0D-yDQAxI) |
@@ -90,7 +90,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [ATcad Max 3.35 (Amiga)](atcad-max/) | no, layout known | yes | yes | six-spoke wheel for a garden cart | [YouTube](https://youtu.be/S_Zr5NF5T4s) |
 | [CYCAS 1.78 (Amiga)](cycas-amiga/) | yes | yes | yes | pump shed that a tank has to come out of | [YouTube](https://youtu.be/wXCHfSDPdcI) |
 | [Home Builders CAD 2.0 (Amiga, 1990)](home-builders-cad/) | yes | yes | yes | farm stand | [YouTube](https://youtu.be/lsVPZ8eQVL4) |
-| [GFA-DRAFT plus 3.13 (Atari ST, 1988)](gfa-draft/) | no, layout known | yes | yes | new front for a nest box | [YouTube](https://youtu.be/ACHqOUPJWEk) |
+| [GFA-DRAFT plus 3.13 (Atari ST, 1988)](gfa-draft/) | yes | yes | yes | new front for a nest box | [YouTube](https://youtu.be/ACHqOUPJWEk) |
 | [XTrkCad 1.1.2 (Windows 3.1, 1997)](xtrkcad/) | yes | yes | yes | runaround track at a creamery | [YouTube](https://youtu.be/H-GPo90IFI8) |
 | [MetalMan 2.0 evaluation (Windows, 1996)](metalman/) | no, layout known | can't save | yes | chute for a seed cleaner | [YouTube](https://youtu.be/S-IOJylAJNo) |
 | [Visual CADD 2.04 (Windows, 1998)](visual-cadd/) | yes | yes | yes | dial plate for a grain mill | [YouTube](https://youtu.be/Nil2WGIDmaE) |
@@ -98,7 +98,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [IBM CAD/3SX 3.0.1 (DOS, 1993)](ibm-cad/) | no, layout known | yes | yes | boot jack | [YouTube](https://youtu.be/QldLBY7S82o) |
 | [UltraDesign 1.0 (Amiga, 1990)](ultradesign/) | no, layout known | yes | yes | seed metering slide | [YouTube](https://youtu.be/OhGEZmkNFRg) |
 | [Thinking2D 3.0 (Windows, 2000)](thinking2d/) | yes | yes | yes | tin panel for a pie safe | [YouTube](https://youtu.be/pawX_s_XZ5s) |
-| [JIL2D 1b (Atari ST, 1988)](jil2d/) | no, layout known | yes | yes | wrench for a feed grinder | [YouTube](https://youtu.be/hHLaEU78WNg) |
+| [JIL2D 1b (Atari ST, 1988)](jil2d/) | yes | yes | yes | wrench for a feed grinder | [YouTube](https://youtu.be/hHLaEU78WNg) |
 | [Aegis DRAW 2000 1.00 (Amiga, 1988)](aegis-draw-2000/) | no, layout known | yes | yes | lid for a sap bucket | [YouTube](https://youtu.be/oav3hTVTtYU) |
 | [GFX-CAD 3.2 (Amiga, 1992)](gfx-cad/) | X-CAD's format | no, needs its hardware key | yes | barn door roller guide, planned | needs the key |
 | [DeltaCad 2.4 (Windows, 1997)](deltacad/) | yes | yes | yes | a boat shuttle for a hand loom | [YouTube](https://youtu.be/XYRnHeteWmY) |
@@ -204,7 +204,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [DR Draw 1.0.1 (Amstrad CPC 6128, 1985)](cpc-dr-draw/) | no, layout known | yes | yes | a crop rotation chart | [YouTube](https://youtu.be/c8gI34LfVTQ) |
 | [DynaCADD 2.04 (Atari ST, 1993)](dynacadd-atari/) | yes | yes | yes | a bell for a ferry landing | [YouTube](https://youtu.be/_ZlZUo4t-Qg) |
 | [ESCAD A.63 (Atari ST, 1994)](escad-atari/) | no, layout known | yes | yes | a flat key for a pump house | [YouTube](https://youtu.be/PRAgdPq0jJ0) |
-| [GFA-DRAFT plus 1.5E (Atari ST, 1987)](gfa-draft-plus-15e/) | no, layout known | yes | yes | a wheelbarrow | [YouTube](https://youtu.be/p_Rjgxcd7NA) |
+| [GFA-DRAFT plus 1.5E (Atari ST, 1987)](gfa-draft-plus-15e/) | yes | yes | yes | a wheelbarrow | [YouTube](https://youtu.be/p_Rjgxcd7NA) |
 | [Malz++Kassner CAD 5 (Windows, 2001)](malz-kassner-cad-5/) | no, layout known | no | yes | not yet | not yet |
 | [myHouse 9 demo (Windows, 2008)](myhouse/) | no, layout known | no | yes | a house for a teacher | [YouTube](https://youtu.be/sJTnGFYGoWw) |
 | [ProCAD+ 1.08 evaluation copy (RISC OS)](procad-plus/) | no, layout known | no | yes | a ball diamond | [YouTube](https://youtu.be/GtanMRjYFm8) |
@@ -224,7 +224,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [Knitwear Designer (BBC Micro, 1987)](knitwear-designer-bbc/) | no, layout known | yes | yes | a raglan work sweater | [YouTube](https://youtu.be/wYaI2kAQ80o) |
 | [LayOut 4.0 (DOS, 1993)](layout-dos/) | no, layout known | yes | yes | a farm shop plan and inventory | [YouTube](https://youtu.be/qeUZEzKBDf8) |
 | [Draw4D-Pro 1.0 (Amiga, 1991)](draw4d-pro/) | no, layout known | yes | yes | a toy train engine | [YouTube](https://youtu.be/hDO8zuYdZBo) |
-| [GFA-Draft 2.0, French version (Atari ST, 1986)](gfa-draft-20-fr/) | no, layout known | yes | yes | not yet | not yet |
+| [GFA-Draft 2.0, French version (Atari ST, 1986)](gfa-draft-20-fr/) | yes | yes | yes | not yet | not yet |
 | [Home Plan 3.1 (DOS, 1997)](home-plan-dos/) | yes | yes | yes | a new house for an old river scow | [YouTube](https://youtu.be/tZpPrT0dkaE) |
 | [Anim8or 0.9 (Windows, 2005)](anim8or/) | yes | yes | yes | a mailbox flag | [YouTube](https://youtu.be/C4i84p1bWtw) |
 | [Cad Master 1.9 (TI-99/4A, year unknown)](cad-master-ti99/) | no, layout known | yes | yes | a ride-on engine drawn around old wheels | [YouTube](https://youtu.be/bCLJU4jujSQ) |
