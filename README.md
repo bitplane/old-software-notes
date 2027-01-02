@@ -84,7 +84,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [Professional Draw 3](professional-draw/) | short, in `pillow-prodraw` | [YouTube](https://youtu.be/uVoIl3bo5z4) |
 | [DrawStudio Lite 2.0](drawstudio/) | in `pillow-drawstudio` | [YouTube](https://youtu.be/i_8etHcvJrQ) |
 | [Imagemaster R/t 1.60](imagemaster/) | in `pillow-imagemaster` | [YouTube](https://youtu.be/RNxZatjfOiI) |
-| [Aegis DRAW Plus 2.01 (Amiga)](aegis-draw-plus/) | no, layout known | yes | yes | wall rack for garden rakes | [YouTube](https://youtu.be/BjrE7y0JXPg) |
+| [Aegis DRAW Plus 2.01 (Amiga)](aegis-draw-plus/) | yes | yes | yes | wall rack for garden rakes | [YouTube](https://youtu.be/BjrE7y0JXPg) |
 | [Generic CADD 6.0 (DOS, 1992)](generic-cadd/) | yes | yes | yes | drill jig for drawer pulls | [YouTube](https://youtu.be/bSNtnimwfZY) |
 | [mCAD 1.2.5 (Amiga, 1987)](mcad-amiga/) | yes | yes | yes | tail vane for a windmill | [YouTube](https://youtu.be/1WO-fRiTEkY) |
 | [ATcad Max 3.35 (Amiga)](atcad-max/) | no, layout known | yes | yes | six-spoke wheel for a garden cart | [YouTube](https://youtu.be/S_Zr5NF5T4s) |
@@ -99,7 +99,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [UltraDesign 1.0 (Amiga, 1990)](ultradesign/) | no, layout known | yes | yes | seed metering slide | [YouTube](https://youtu.be/OhGEZmkNFRg) |
 | [Thinking2D 3.0 (Windows, 2000)](thinking2d/) | yes | yes | yes | tin panel for a pie safe | [YouTube](https://youtu.be/pawX_s_XZ5s) |
 | [JIL2D 1b (Atari ST, 1988)](jil2d/) | yes | yes | yes | wrench for a feed grinder | [YouTube](https://youtu.be/hHLaEU78WNg) |
-| [Aegis DRAW 2000 1.00 (Amiga, 1988)](aegis-draw-2000/) | no, layout known | yes | yes | lid for a sap bucket | [YouTube](https://youtu.be/oav3hTVTtYU) |
+| [Aegis DRAW 2000 1.00 (Amiga, 1988)](aegis-draw-2000/) | yes | yes | yes | lid for a sap bucket | [YouTube](https://youtu.be/oav3hTVTtYU) |
 | [GFX-CAD 3.2 (Amiga, 1992)](gfx-cad/) | X-CAD's format | no, needs its hardware key | yes | barn door roller guide, planned | needs the key |
 | [DeltaCad 2.4 (Windows, 1997)](deltacad/) | yes | yes | yes | a boat shuttle for a hand loom | [YouTube](https://youtu.be/XYRnHeteWmY) |
 | [DynamicCAD Rev 2.10 (Amiga, 1986)](dynamiccad/) | no, layout known | yes | yes | a faceplate for a letter box | [YouTube](https://youtu.be/hhctyXMCUD8) |
