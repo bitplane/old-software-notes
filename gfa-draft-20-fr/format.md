@@ -4,10 +4,10 @@ Big-endian 16-bit words in records of three (6 bytes), file padded to 512 bytes 
 
 **Header record:** `0000, N, M`. N = words in use, header included (records = N/3). M equals N in a new drawing; in ROUNDED, where lines were shortened, N = 45 and M = 51, so M is probably a high-water mark (guess). Bytes beyond N words are stale.
 
-**Point records:** `code, x, y`. x, y unsigned, **48 units per mm, zero at the bottom left of the start view**.
+**Point records:** `code, x, y`. x, y signed, **48 units per mm, zero at the bottom left of the start view**.
 Low nibble of code: move 1 / draw 3 (solid), 5/7 type 2, 9/B type 3, D/F type 4. Bits 4-7: width in steps of 0.3 mm (0011 = 0.3 mm, 0051 = 1.5 mm, 0001/0003 = width 0, used for dimension lines and hatching).
 
-**Text:** one record per character: `8000 + 2*char, x, y` (0x8082 = "A"); spaces are stored too only in some cases (DIM holds one before "60"; the spaces of TEXT are not stored). Characters 3 mm apart at the default size; the top bits probably carry the size (untested).
+**Text:** one record per character: `8000 + 2*char, x, y` (0x8082 = "A"); spaces are stored too only in some cases (DIM holds one before "60"; the spaces of TEXT are not stored). Characters 3 mm apart at the default size; the top three bits are the size, see format-additions.md.
 
 **Shapes:** circles, ellipses, arcs, rounded corners are chains of short straight records (circle and ellipse: 36 draws). CIRCLE, ELLIPSE and the segments start with `0001 0000 0000`. Dimension: width-0 line, two arrow heads of 0.3 mm segments, then the figure as text records. Hatch: width-0 move/draw pairs after the outline. No record marks these as objects.
 
