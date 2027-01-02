@@ -105,7 +105,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [DynamicCAD Rev 2.10 (Amiga, 1986)](dynamiccad/) | no, layout known | yes | yes | a faceplate for a letter box | [YouTube](https://youtu.be/hhctyXMCUD8) |
 | [JustCad 4.00 (Windows 95, 2001)](justcad/) | yes | yes | yes | a winder for a mason's line | [YouTube](https://youtu.be/ZuSAIxycKJk) |
 | [SunsetCAD 1.00 (Windows 3.1, 1992)](sunsetcad/) | yes | yes | yes | a drain board for a cider press | [YouTube](https://youtu.be/Tn3WsdcVh68) |
-| [DynaCADD 2.04 (Amiga, 1993)](dynacadd-amiga/) | no, layout known | yes | yes | a cradle for a cream can | [YouTube](https://youtu.be/dLnAq_1Qs4Y) |
+| [DynaCADD 2.04 (Amiga, 1993)](dynacadd-amiga/) | yes | yes | yes | a cradle for a cream can | [YouTube](https://youtu.be/dLnAq_1Qs4Y) |
 | [EasyCAD 4.50 (Windows 3.1, 1996)](easycad/) | yes | yes | yes | a gasket for a cistern | [YouTube](https://youtu.be/m-dNv5JtKKQ) |
 | [Claris CAD 2.0v3 (Macintosh, 1991)](claris-cad/) | yes | yes | yes | a screen for drying seeds | [YouTube](https://youtu.be/PtBnGgVp2eU) |
 | [CNC-CAD-CAM 3 (DOS, 1995)](cnc-cad-cam-3/) | no, layout known | yes | yes | the blade of a canoe paddle | [YouTube](https://youtu.be/OYwrYMm1Mro) |
@@ -135,12 +135,12 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [Garment Designer 2.1.2 demo (Windows, 2006)](garment-designer/) | no, layout known | measurements only | yes | a pullover for a seed store | [YouTube](https://youtu.be/R2mPJ_7P6FQ) |
 | [PatternMaster Boutique 2.2 demo (Windows, 2002)](patternmaster-boutique/) | no, layout known | design sheet DXF only | yes | a hooded rain cape | [YouTube](https://youtu.be/DkRaruMQ2uM) |
 | [Personal Patterns 4 Deluxe demo (Windows, 1999)](personal-patterns/) | no, layout known | yes | yes | a potter's work blouse | [YouTube](https://youtu.be/bqVYsm2z4y4) |
-| [VersaCAD Design 5.3 (DOS, 1988)](versacad/) | no, layout known | yes | yes | a face board for an old shop clock | [YouTube](https://youtu.be/dfVsVktoopc) |
+| [VersaCAD Design 5.3 (DOS, 1988)](versacad/) | yes | yes | yes | a face board for an old shop clock | [YouTube](https://youtu.be/dfVsVktoopc) |
 | [Dress Shop 4 Lite (Windows, 2001)](dress-shop-4/) | no, layout known | measurements only | yes | a market-stall vest | [YouTube](https://youtu.be/qkjWH6YOMeU) |
 | [My Pattern Designer 1.05 demo (Windows, 2006)](my-pattern-designer/) | no, layout known | measurements only | yes | a work-trouser fitting pattern | [YouTube](https://youtu.be/790FGJxKJbc) |
-| [BeckerCAD ST US-1.29 and 1.2 (Atari ST, 1989)](beckercad-st/) | no, layout known | yes | yes | a butter print | [YouTube](https://youtu.be/2RXwYY3KIHI) |
+| [BeckerCAD ST US-1.29 and 1.2 (Atari ST, 1989)](beckercad-st/) | yes | yes | yes | a butter print | [YouTube](https://youtu.be/2RXwYY3KIHI) |
 | [LandScape 1.0 (Amiga, 1991)](landscape-amiga/) | no, layout known | yes | yes | a front yard | [YouTube](https://youtu.be/BclGhEaOj0w) |
-| [Campus Draft and ZZ-Draft 1.0 (Atari ST, 1988)](campus-draft-atari/) | no, layout known | yes | yes | a head gate hand wheel | [YouTube](https://youtu.be/3TcLZ8g6ku4) |
+| [Campus Draft and ZZ-Draft 1.0 (Atari ST, 1988)](campus-draft-atari/) | yes | yes | yes | a head gate hand wheel | [YouTube](https://youtu.be/3TcLZ8g6ku4) |
 | [Professional Power CADD 6.5 (DOS, 1992)](power-cadd/) | yes | yes | yes | a hand wheel for an irrigation headgate | [YouTube](https://youtu.be/e8MRYUYtOQk) |
 | [Drafix 1.00 (Atari ST, 1988)](drafix-atari/) | yes | yes | yes | a chain guard for a delivery bicycle | [YouTube](https://youtu.be/d8RnEPWeYrs) |
 | [Key CAD Complete 6.0 (DOS, 1993)](keycad/) | yes | yes | yes | a sundial plate | [YouTube](https://youtu.be/5WxAqhi_GxQ) |
@@ -172,7 +172,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [GeoCAD 1.0 (Atari ST, 1995)](geocad-atari/) | no, layout known | yes | yes | a map of the north of Ireland | [YouTube](https://youtu.be/VskH8_IRapI) |
 | [RoadEng 3.138 (Windows 3.1, 2002)](roadeng-early/) | no, layout known | yes | yes | a culvert under a haul road | [YouTube](https://youtu.be/Ybb_LMH3Y6A) |
 | [Spectrum C.A.D. (ZX Spectrum, 1984)](zx-spectrum-cad/) | no, layout known | yes | yes | a dog house | [YouTube](https://youtu.be/iXzYhsSw44g) |
-| [Campus CAD 1.2a (Atari ST, about 1987)](campus-cad-12es/) | no, layout known | yes | yes | a guitar top | [YouTube](https://youtu.be/l-5c9IH0MTA) |
+| [Campus CAD 1.2a (Atari ST, about 1987)](campus-cad-12es/) | yes | yes | yes | a guitar top | [YouTube](https://youtu.be/l-5c9IH0MTA) |
 | [3D-Dreh (Amstrad CPC, 1986)](cpc-3d-dreh/) | no, layout known | yes | yes | a bird feeder | [YouTube](https://youtu.be/65uhObTyE7c) |
 | [3D Mini-Painter (Amstrad CPC, 1989)](cpc-3d-mini-painter/) | no, layout known | yes | yes | a pulpit sand glass | [YouTube](https://youtu.be/BDx2CEqu6Qc) |
 | [Model Universe (Amstrad CPC, 1986)](cpc-model-universe/) | no, layout known | yes | yes | a bandstand | [YouTube](https://youtu.be/Z8chuf-5hs4) |
@@ -202,7 +202,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [CAD 64 by Orpheus (Commodore 64, 1985)](cad-64-orpheus/) | no, layout known | yes | yes | a wedding cake | [YouTube](https://youtu.be/w8S0a-mg4Ks) |
 | [CAD-M (Commodore 64, 1989)](cad-m-c64/) | yes | yes | yes | a water tank on legs | [YouTube](https://youtu.be/78gudwnDNbA) |
 | [DR Draw 1.0.1 (Amstrad CPC 6128, 1985)](cpc-dr-draw/) | no, layout known | yes | yes | a crop rotation chart | [YouTube](https://youtu.be/c8gI34LfVTQ) |
-| [DynaCADD 2.04 (Atari ST, 1993)](dynacadd-atari/) | no, layout known | yes | yes | a bell for a ferry landing | [YouTube](https://youtu.be/_ZlZUo4t-Qg) |
+| [DynaCADD 2.04 (Atari ST, 1993)](dynacadd-atari/) | yes | yes | yes | a bell for a ferry landing | [YouTube](https://youtu.be/_ZlZUo4t-Qg) |
 | [ESCAD A.63 (Atari ST, 1994)](escad-atari/) | no, layout known | yes | yes | a flat key for a pump house | [YouTube](https://youtu.be/PRAgdPq0jJ0) |
 | [GFA-DRAFT plus 1.5E (Atari ST, 1987)](gfa-draft-plus-15e/) | no, layout known | yes | yes | a wheelbarrow | [YouTube](https://youtu.be/p_Rjgxcd7NA) |
 | [Malz++Kassner CAD 5 (Windows, 2001)](malz-kassner-cad-5/) | no, layout known | no | yes | not yet | not yet |
@@ -210,7 +210,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [ProCAD+ 1.08 evaluation copy (RISC OS)](procad-plus/) | no, layout known | no | yes | a ball diamond | [YouTube](https://youtu.be/GtanMRjYFm8) |
 | [Richpeace Garment CAD 8.0 (Windows, 2017)](richpeace-garment-cad/) | no, layout known | yes | yes | a canvas tool roll | [YouTube](https://youtu.be/YRqFE9Aa7fU) |
 | [Sierra LandDesigner 3D 7.0 (Windows, 2000)](sierra-landdesigner/) | yes | yes | yes | a nursery yard | [YouTube](https://youtu.be/GDJhCcw0s-Q) |
-| [Technobox Drafter light 2.0 (Atari ST, 1990)](technobox-drafter-atari/) | no, layout known | yes | yes | a meat chopper plate | [YouTube](https://youtu.be/oAyLftnkKdg) |
+| [Technobox Drafter light 2.0 (Atari ST, 1990)](technobox-drafter-atari/) | yes | yes | yes | a meat chopper plate | [YouTube](https://youtu.be/oAyLftnkKdg) |
 | [CoCreate OneSpace Drafting (ME10) 11.00 (Windows, 2002)](cocreate-drafting/) | no, layout known | yes | yes | a school bell clapper | [YouTube](https://youtu.be/THedYDqEh9Q) |
 | [Imagine 4.0 (Amiga, 1995)](imagine-amiga/) | no, layout known | yes | yes | a pie-contest trophy | [YouTube](https://youtu.be/PEqngKi9T38) |
 | [MiniCAD 7 demo (Windows, 1997)](minicad/) | no, layout known | no | yes | a school bus shelter | [YouTube](https://youtu.be/21stt6N_fxM) |
