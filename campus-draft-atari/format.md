@@ -32,10 +32,11 @@ PLT proceeds directly into a flat sequence of entity records at offset 24. DRA p
 | 3 | 1 | Zero in examined files |
 | 4 | 4 | Number of bytes of entity data following the header |
 | 8 | 4 | Layer number |
-| 12 | 16 | Zero in examined originals |
+| 12 | 8 | Origin of the layer on the sheet, x and y |
+| 20 | 8 | Zero |
 | 28 | 4 | Sheet width in layer 1, zero in layer 2 fixture |
 | 32 | 4 | Sheet height in layer 1, zero in layer 2 fixture |
-| 36 | 4 | MFFP 1 in examined fixtures |
+| 36 | 4 | Scale of the layer, 1 in examined fixtures |
 | 40 | variable | Entity records |
 
 The ordinary layer fixture saved while layer 2 was active lists visible layer 1 followed by active layer 2. The hidden-layer variant saved while layer 1 was active lists hidden layer 2 followed by active layer 1. Layer order on disk can differ from numeric order. PLT outputs visible layers including active, and drops hidden layers. The hidden-layer fixture retained both lines in DRA, but its PLT was byte-identical to the original one-line PLT.
@@ -125,7 +126,7 @@ The reader was run over 89 DRA/PLT pairs and 6 libraries and compared with the t
 - **Layers:** states 0 hidden, 1 visible, 2 active confirmed; an empty layer is written with length 0 (`LAYER2`).
   Layer 1's header holds the sheet size at +28, +32.
 - **Erased objects leave no record** (`ERASED` is byte-identical to `LINE`).
-- **Units and origin** are not in the file: coordinates are always millimetres from the sheet's corner.
+- **Units** are not in the file: coordinates are always millimetres from the sheet's corner. Each layer's header has its origin and scale, and a measured size is the place on the sheet, less the origin, divided by the scale.
 - **Empty drawing:** Datei > Sichern als does nothing; Plotdatei writes the 24-byte header alone (`EMPTY.PLT`).
 - **Libraries:** deleting a symbol changes the entry's first byte to 255 and nothing else (`SYMTWO` to `SYMDEL`);
   the next activation rewrites the file without it (`SYMPACK`, byte-identical in length to `SYMONE`).

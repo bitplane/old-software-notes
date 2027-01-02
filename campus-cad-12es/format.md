@@ -5,7 +5,7 @@ Same framing as Campus Draft (`programs/campus-draft-atari/new/notes/format.md` 
 **Difference from Campus Draft:** the word at offset 8 is **120** (`0078`) in a .CAD made by this program (Campus Draft writes 101). The Campus Draft reader also rejects the `.CAD` extension.
 
 - Header 24 bytes: 0, 16, word 120, 0, FFP 1.0 (scale 1:1 drawing; other scales not tried), sheet width, height (A5 landscape 210 x 148).
-- Then one block per layer: 40-byte header (tag 30, state 0 hidden / 1 visible / 2 active, 40, 0, u32 byte count of records, u32 layer number, ...), then the records. A one-line drawing is 84 bytes.
+- Then one block per layer: 40-byte header (tag 30, state 0 hidden / 1 visible / 2 active, 40, 0, u32 byte count of records, u32 layer number, its origin on the sheet x y, 8 zero bytes, sheet width and height in layer 1, its scale), then the records. A one-line drawing is 84 bytes.
 - Record: type, sub (1), length, attribute = pen*8 + line type. Menu order Ocup, M_larg, M_P, S_2_P, M_cort, Punto; default pen 3.
 
 | Type | Len | What | Seen in |
