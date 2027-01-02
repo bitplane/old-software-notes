@@ -64,7 +64,7 @@ All distances from 0x50 on are from x,y.
 | 0x60 | bezier | control 1 x | y | control 2 x | y | end x, y |
 | 0x70 | point | | | | | |
 | 0x80 | placed symbol | see below | | | | |
-| 0x90 | angular dimension | second arm dx | dy | direction from the corner to x,y | distance from the corner to x,y | float sweep, float half width of the number (radians), float middle of the number |
+| 0x90 | angular dimension | second point dx | dy | how far the line is past the first point | distance from the corner to the first point | float sweep, float half width of the number (radians), float middle of the number |
 
 * **0x30**: the word at 0x72 is 1 for a polygon (0x70 = sides; the rotation points at a corner). Otherwise bit 2 = clockwise.
   Both angles 0: a full circle or ellipse. Else an arc from angle 1 to angle 2, anticlockwise, or clockwise with bit 2
@@ -72,6 +72,8 @@ All distances from 0x50 on are from x,y.
 * **Text**: the byte at 0x61 is twice the number of characters and the text starts at 0x62 (MacRoman). With its lowest bit set
   the text is in the **next record** instead: two bytes (the low five bits of the second are 8, a note), then the text; the length is still the byte at 0x61 / 2. Seen: 24 characters inside, 40 in the next record.
   The insertion point is the lower left corner. The fonts draw ? for äöüß, but the right letters are in the file.
+* **0x90**: the angle starts at the turn in 0x3C, and the values at 0x50, 0x58 and 0x78 are measured from that turn.
+  The first samples all start at 0 degrees, which hid this; five more that start elsewhere showed it.
 * **Linear dimension flags**, byte 0x79: bits 2-3 dimension line style, bits 4-5 line 0 normal, 1 broken for the number,
   2 arrows from outside, bits 6-7 kind of end mark. The number is a separate text record after the dimension and does not
   change by itself. Tolerances are more text records.
