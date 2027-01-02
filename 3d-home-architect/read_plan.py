@@ -41,6 +41,10 @@ def parse_plan(data):
         "size": stored_size,
         "wall_count_in_header": wall_count,
         "wall_slots_in_header": wall_slots,
+        # Options > Show Items, saved with the plan.
+        "show_room_labels": len(data) > 0xF3 and bool(data[0xF2] & 0x04),
+        "show_room_area": len(data) > 0xF3 and bool(data[0xF3] & 0x10),
+        "show_room_size": len(data) > 0xF3 and bool(data[0xF3] & 0x20),
         "records": [],
     }
     offset = body_offset

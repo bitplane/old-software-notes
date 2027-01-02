@@ -1,0 +1,387 @@
+{
+ "blouse-basic-bodice": {
+  "g": "a",
+  "s": "a"
+ },
+ "blouse-unfitted-shirt": {
+  "g": "a",
+  "s": "b"
+ },
+ "blouse-fitted-shirt": {
+  "g": "a",
+  "s": "c"
+ },
+ "blouse-shell": {
+  "g": "a",
+  "s": "d"
+ },
+ "blouse-oversized": {
+  "g": "a",
+  "s": "e"
+ },
+ "blouse-princess-bodice": {
+  "g": "a",
+  "s": "f"
+ },
+ "skirt-basic-straight": {
+  "g": "b",
+  "s": "a"
+ },
+ "skirt-a-line": {
+  "g": "b",
+  "s": "b"
+ },
+ "skirt-three-tiered": {
+  "g": "b",
+  "s": "c"
+ },
+ "skirt-circle": {
+  "g": "b",
+  "s": "d"
+ },
+ "skirt-box-pleat": {
+  "g": "b",
+  "s": "e"
+ },
+ "skirt-knife-pleat": {
+  "g": "b",
+  "s": "f"
+ },
+ "skirt-wrap": {
+  "g": "b",
+  "s": "g"
+ },
+ "skirt-flared": {
+  "g": "b",
+  "s": "h"
+ },
+ "pants-basic-trouser": {
+  "g": "c",
+  "s": "a"
+ },
+ "pants-tapered-jean": {
+  "g": "c",
+  "s": "b"
+ },
+ "pants-warm-up": {
+  "g": "c",
+  "s": "c"
+ },
+ "pants-leggings": {
+  "g": "c",
+  "s": "d"
+ },
+ "pants-slack": {
+  "g": "c",
+  "s": "e"
+ },
+ "pants-culottes": {
+  "g": "c",
+  "s": "f"
+ },
+ "dress-basic-sheath": {
+  "g": "d",
+  "s": "a"
+ },
+ "dress-basic-shift": {
+  "g": "d",
+  "s": "b"
+ },
+ "dress-shirt-dress": {
+  "g": "d",
+  "s": "c"
+ },
+ "dress-wrap-around": {
+  "g": "d",
+  "s": "d"
+ },
+ "dress-a-line": {
+  "g": "d",
+  "s": "e"
+ },
+ "dress-shirtwaist": {
+  "g": "d",
+  "s": "f"
+ },
+ "dress-blouson": {
+  "g": "d",
+  "s": "g"
+ },
+ "dress-princess": {
+  "g": "d",
+  "s": "h"
+ },
+ "outerwear-blazer-fitted": {
+  "g": "e",
+  "s": "a"
+ },
+ "outerwear-blazer-unfitted": {
+  "g": "e",
+  "s": "b"
+ },
+ "outerwear-double-breasted": {
+  "g": "e",
+  "s": "c"
+ },
+ "outerwear-cape": {
+  "g": "e",
+  "s": "d"
+ },
+ "outerwear-vest-fitted": {
+  "g": "e",
+  "s": "e"
+ },
+ "outerwear-vest-unfitted": {
+  "g": "e",
+  "s": "f"
+ },
+ "blouse-bodice-neck-scoop": {
+  "g": "a",
+  "s": "a",
+  "o": "2"
+ },
+ "blouse-bodice-neck-vee": {
+  "g": "a",
+  "s": "a",
+  "o": "4"
+ },
+ "blouse-bodice-neck-square": {
+  "g": "a",
+  "s": "a",
+  "o": "5"
+ },
+ "blouse-bodice-neck-sweetheart": {
+  "g": "a",
+  "s": "a",
+  "o": "6"
+ },
+ "blouse-bodice-collar-standard": {
+  "g": "a",
+  "s": "a",
+  "o": ".2"
+ },
+ "blouse-bodice-collar-mandarin": {
+  "g": "a",
+  "s": "a",
+  "o": ".4"
+ },
+ "blouse-bodice-closure-fbutton": {
+  "g": "a",
+  "s": "a",
+  "o": "..2"
+ },
+ "blouse-bodice-sleeve-dart": {
+  "g": "a",
+  "s": "a",
+  "o": "...2"
+ },
+ "blouse-bodice-sleeve-nodart": {
+  "g": "a",
+  "s": "a",
+  "o": "...3"
+ },
+ "blouse-bodice-sleeve-gathered": {
+  "g": "a",
+  "s": "a",
+  "o": "...5"
+ },
+ "blouse-bodice-sleeve-short": {
+  "g": "a",
+  "s": "a",
+  "o": "...3",
+  "ans": [
+   [
+    "Enter Sleeve Length",
+    "2"
+   ]
+  ]
+ },
+ "blouse-bodice-sleeve-cuff-elastic": {
+  "g": "a",
+  "s": "a",
+  "o": "...3",
+  "ans": [
+   [
+    "Enter Cuff Type",
+    "B"
+   ]
+  ]
+ },
+ "skirt-straight-waistband-fitted": {
+  "g": "b",
+  "s": "a",
+  "o": "2"
+ },
+ "skirt-straight-waistband-elastic": {
+  "g": "b",
+  "s": "a",
+  "o": "3"
+ },
+ "skirt-straight-kickpleat": {
+  "g": "b",
+  "s": "a",
+  "o": "...2"
+ },
+ "skirt-straight-1dart": {
+  "g": "b",
+  "s": "a",
+  "ans": [
+   [
+    "dart skirt",
+    "1"
+   ]
+  ]
+ },
+ "pants-trouser-waistband-elastic": {
+  "g": "c",
+  "s": "a",
+  "o": "3"
+ },
+ "pants-trouser-capri": {
+  "g": "c",
+  "s": "a",
+  "o": "...2"
+ },
+ "pants-trouser-knee": {
+  "g": "c",
+  "s": "a",
+  "o": "...5"
+ },
+ "pants-trouser-cuff": {
+  "g": "c",
+  "s": "a",
+  "o": "....2"
+ },
+ "outerwear-blazer-neck-vee": {
+  "g": "e",
+  "s": "a",
+  "o": "3"
+ },
+ "outerwear-blazer-vee-notch": {
+  "g": "e",
+  "s": "a",
+  "o": "32"
+ },
+ "outerwear-blazer-2piece": {
+  "g": "e",
+  "s": "a",
+  "o": "...3"
+ },
+ "outerwear-blazer-curve": {
+  "g": "e",
+  "s": "a",
+  "o": "....3"
+ },
+ "blouse-bodice-seam0": {
+  "g": "a",
+  "s": "a",
+  "ans": [
+   [
+    "standard seam allowance",
+    "0"
+   ]
+  ]
+ },
+ "blouse-bodice-ease-bust4": {
+  "g": "a",
+  "s": "a",
+  "ease": {
+   "0": "4"
+  }
+ },
+ "blouse-bodice-left": {
+  "g": "a",
+  "s": "a",
+  "set": {
+   "FRORL": "L"
+  }
+ },
+ "m-bust-plus2": {
+  "g": "a",
+  "s": "a",
+  "set": {
+   "FME01": 2,
+   "FME01FL": 0.5,
+   "FME01FR": 0.5,
+   "FME01BL": 0.5,
+   "FME01BR": 0.5
+  }
+ },
+ "m-backlength-plus1": {
+  "g": "a",
+  "s": "a",
+  "set": {
+   "FME05B": 1
+  }
+ },
+ "m-waist-plus2": {
+  "g": "b",
+  "s": "a",
+  "set": {
+   "FME02": 2,
+   "FME02FL": 0.5,
+   "FME02FR": 0.5,
+   "FME02BL": 0.5,
+   "FME02BR": 0.5
+  }
+ },
+ "m-hip-plus2": {
+  "g": "b",
+  "s": "a",
+  "set": {
+   "FME04": 2,
+   "FME04FL": 0.5,
+   "FME04FR": 0.5,
+   "FME04BL": 0.5,
+   "FME04BR": 0.5
+  }
+ },
+ "m-floortohem-plus4": {
+  "g": "b",
+  "s": "a",
+  "set": {
+   "FDRSHEM": 4
+  }
+ },
+ "m-arm-plus2": {
+  "g": "a",
+  "s": "a",
+  "set": {
+   "FME33L": 2,
+   "FME33R": 2
+  },
+  "o": "...3"
+ },
+ "m-bicep-plus2": {
+  "g": "a",
+  "s": "a",
+  "set": {
+   "FME37L": 2,
+   "FME37R": 2
+  },
+  "o": "...3"
+ },
+ "m-inseam-plus2": {
+  "g": "c",
+  "s": "a",
+  "set": {
+   "FME43L": 2,
+   "FME43R": 2
+  }
+ },
+ "blouse-unfitted-shirt-shirttail": {
+  "g": "a",
+  "s": "b",
+  "o": "....2"
+ },
+ "pants-trouser-floor6": {
+  "g": "c",
+  "s": "a",
+  "ans": [
+   [
+    "Enter inches from floor",
+    "6"
+   ]
+  ]
+ }
+}

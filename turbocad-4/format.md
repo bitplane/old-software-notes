@@ -100,3 +100,28 @@ Sections 0x08 and 0x10 (empty in all of these too). Pictures, embedded objects, 
 ### What the script functions didn't do
 
 `TCWDrawingPropertySet` for colour, width or current layer changed nothing in the file. `TCWLayerPropertySet` returned an error. `TCWDoubleLinePerpendicular` made a second double line of no length (`dblperp`).
+
+## Paper space (2 January 2027, `testdata/paper/`)
+
+The program has no paper space of its own in any window, but its DXF filter reads one.
+
+- **An object is in paper space when bit 0x40000000 of its flags (0x0E) is clear.** 0x30000003 for a paper line, 0x30000043 for a paper text, circle, arc or point; model objects have the bit set. In all 164 older drawings every drawn object has 0x70000000.
+- Paper and model objects are all children of the one root object in section 0x0A. Section 0x07 doesn't appear. `$TILEMODE` stays "1".
+- Imported paper objects are stored first, whatever their order in the DXF (`paper`: ids 2, 3 paper, 4, 5 model).
+- Bit 0x20000000 is something else. Clear on model objects from a DXF without a paper viewport (0x50000003, `model-only`); set on drawn objects, on paper objects and on model objects that an AutoCAD viewport has moved (`paper-mview`). It doesn't change what a frame shows.
+- A TurboCAD frame (kind 4, flags 0x70000043) shows model objects only: `paper-viewport` against `model-only-viewport`.
+- An AutoCAD `VIEWPORT` in the DXF isn't stored. The model objects are transformed through it once, into paper positions (`paper-mview`), and their own positions are lost.
+
+Flag words as byte offsets in the stream `Contents` (each is the 4 bytes after `0E 07`, little-endian; objects in stored order):
+
+| File | 1st | 2nd | 3rd | 4th | frame |
+|---|---|---|---|---|---|
+| model-only | 0x2137 = 50000003 (line A) | 0x217E = 50000043 (circle) | 0x2223 = 50000003 (line B) | 0x226E = 50000043 (text) | |
+| paper | 0x2137 = 30000003 (line B) | 0x217E = 30000043 (text) | 0x2243 = 50000003 (line A) | 0x229B = 50000043 (circle) | |
+| paper-mview | 0x2137 = 30000003 | 0x217E = 30000043 | 0x2243 = 70000003 | 0x229B = 70000043 | |
+| model-only-viewport | 0x2172 = 50000003 | 0x21B9 = 50000043 | 0x225E = 50000003 | 0x22A9 = 50000043 | 0x236E = 70000043 |
+| paper-viewport | 0x2172 = 30000003 | 0x21B9 = 30000043 | 0x227E = 50000003 | 0x22D6 = 50000043 | 0x237B = 70000043 |
+
+Adding the view and the frame also adds the view to section 0x0B, a line style `$AUXILIARY` to section 5, and changes the order of the two line families of our hatch pattern `OURWALL` in section 0x11.
+
+`psdxf.py TEMPLATE.dxf OUTDIR` writes the three source DXFs.

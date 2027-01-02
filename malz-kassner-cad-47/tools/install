@@ -1,0 +1,22 @@
+# install - run INSIDE the box, once: unpack original/mkw470d.exe (a self-extracting ZIP) into $W/x, make the Wine prefix
+# $W/wp and start the installer on the hidden display. Then click
+# through it with ./x: "Komplett-Installation", Enter, Enter; "Ueberspringen" at the unlock disk.
+HERE=$(dirname "$(readlink -f "$0")"); . "$HERE/env.sh"
+mkdir -p "$W"
+if ! xdpyinfo >/dev/null 2>&1; then
+  setsid Xvfb :$D -screen 0 1024x768x24 -nolisten tcp -extension MIT-SHM >"$W/xvfb.log" 2>&1 & echo $! >"$W/xvfb.pid"; sleep 1
+  setsid openbox >"$W/openbox.log" 2>&1 & echo $! >"$W/openbox.pid"; sleep 1
+fi
+[ -f "$W/x/install.exe" ] || unzip -o -q "$SHOP/programs/malz-kassner-cad-47/original/mkw470d.exe" -d "$W/x"
+[ -d "$W/locale/de_DE.UTF-8" ] || { mkdir -p "$W/locale"; localedef -i de_DE -f UTF-8 "$W/locale/de_DE.UTF-8"; }
+cat >"$W/inst-inner.sh" <<'IN'
+export LOCPATH=$PWD/locale LANG=de_DE.UTF-8 LC_ALL=de_DE.UTF-8   # names with umlauts: without this setup stops with "Fehler MKUNZIP (28)"
+wineboot -i >/dev/null 2>&1
+wine reg add 'HKCU\Software\Wine\X11 Driver' /v UseEGL /d N /f
+wine reg add 'HKCU\Software\Wine\X11 Driver' /v GrabPointer /d N /f
+cd x && wine install.exe
+wineserver -w
+IN
+env WINEPREFIX="$W/$PREFIX" WINEDEBUG=-all LANG=de_DE.UTF-8 LC_ALL=de_DE.UTF-8 LOCPATH="$W/locale" WINEDLLOVERRIDES="winebrowser.exe=d;winemenubuilder.exe=d;mscoree,mshtml=" \
+  setsid "$SHOP/tools/sandbox" --display $D "$W" -- bash "$W/inst-inner.sh" >"$W/install.log" 2>&1 &
+echo $! >"$W/app.pid"

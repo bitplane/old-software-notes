@@ -21,6 +21,7 @@ Each program that `oldcad` supports gets all five:
 |---|---|---|---|---|---|
 | [X-CAD 2000](x-cad-2000/) | 2D yes, 3D no | yes, 3D model not read yet | yes | wind pump | [YouTube](https://youtu.be/cnmJWEe4sgk) |
 | [X-CAD Designer 1.0 (Amiga, 1989)](x-cad-designer/) | yes | yes | yes | stove bellows board | [YouTube](https://youtu.be/Q6SiQJpAi5E) |
+| [X-CAD Professional 1.0 (Amiga, 1989)](x-cad-professional/) | no | symbols only, drawings need its hardware key | yes | none | none |
 | [DraftChoice 2.15](draftchoice/) | yes | yes | yes | covered wagon | [YouTube](https://youtu.be/uxTnX42DiwM) |
 | [ProtoCAD 3D 2.0](protocad-3d/) | yes | yes | yes | chess pieces | [YouTube](https://youtu.be/i8P2f0zrrNc) |
 | [DESI-III 6.03](desi-iii/) | yes | yes | yes | stained glass window | [YouTube](https://youtu.be/Qlv81hBB9Co) |
@@ -137,6 +138,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [Personal Patterns 4 Deluxe demo (Windows, 1999)](personal-patterns/) | no, layout known | yes | yes | a potter's work blouse | [YouTube](https://youtu.be/bqVYsm2z4y4) |
 | [VersaCAD Design 5.3 (DOS, 1988)](versacad/) | yes | yes | yes | a face board for an old shop clock | [YouTube](https://youtu.be/dfVsVktoopc) |
 | [Dress Shop 4 Lite (Windows, 2001)](dress-shop-4/) | no, layout known | measurements only | yes | a market-stall vest | [YouTube](https://youtu.be/qkjWH6YOMeU) |
+| [Dress Shop 2.0 (DOS, 1994)](dress-shop-2/) | no, layout known | yes | yes | a black-fly blouse | [YouTube](https://youtu.be/mYZLU2fbMAU) |
 | [My Pattern Designer 1.05 demo (Windows, 2006)](my-pattern-designer/) | no, layout known | measurements only | yes | a work-trouser fitting pattern | [YouTube](https://youtu.be/790FGJxKJbc) |
 | [BeckerCAD ST US-1.29 and 1.2 (Atari ST, 1989)](beckercad-st/) | yes | yes | yes | a butter print | [YouTube](https://youtu.be/2RXwYY3KIHI) |
 | [LandScape 1.0 (Amiga, 1991)](landscape-amiga/) | no, layout known | yes | yes | a front yard | [YouTube](https://youtu.be/BclGhEaOj0w) |
@@ -152,6 +154,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [MicroCAD 2.0 (DOS, 1992)](micro-cad/) | yes | yes | yes | a rack for stove wood | [YouTube](https://youtu.be/ALeB7EV9_BI) |
 | [EPANET 2.00.12 (Windows, 2008)](epanet-2/) | yes | yes | yes | which water pipe to dig up | [YouTube](https://youtu.be/z13M36YOmKA) |
 | [MiniDraft 1.10 (Atari ST, 1992)](minidraft-atari/) | yes | yes | yes | a brick smokehouse front | [YouTube](https://youtu.be/tVHOCoH9RTU) |
+| [Mini-CAD (Atari ST, 1986)](mini-cad-atari/) | no files | no, can't save | yes | none | none |
 | [SolveSpace 2.0 (Windows, 2013)](solvespace-2/) | yes | yes | yes | a grindstone axle block | [YouTube](https://youtu.be/5ha8DVeEZxo) |
 | [Easymodel 2.1 (Windows 95, 2000)](easymodel/) | yes | yes | yes | a ring stacking toy | [YouTube](https://youtu.be/B9t4HXKaBdk) |
 | [Fast Plans 6.1 (Windows, 2000)](fast-plans/) | no, layout known | yes | yes | a bunkhouse for sheep shearers | [YouTube](https://youtu.be/feBHD5Kt68Y) |
@@ -206,6 +209,7 @@ Next in line, all able to save: Cascade DRAW and PD CADD. EasyCab Pro 5.0 (kitch
 | [ESCAD A.63 (Atari ST, 1994)](escad-atari/) | no, layout known | yes | yes | a flat key for a pump house | [YouTube](https://youtu.be/PRAgdPq0jJ0) |
 | [GFA-DRAFT plus 1.5E (Atari ST, 1987)](gfa-draft-plus-15e/) | yes | yes | yes | a wheelbarrow | [YouTube](https://youtu.be/p_Rjgxcd7NA) |
 | [Malz++Kassner CAD 5 (Windows, 2001)](malz-kassner-cad-5/) | no, layout known | no | yes | not yet | not yet |
+| [Malz++Kassner CAD 4.7 test version (Windows, 1999)](malz-kassner-cad-47/) | no | no, can't save | yes | none | none |
 | [myHouse 9 demo (Windows, 2008)](myhouse/) | no, layout known | no | yes | a house for a teacher | [YouTube](https://youtu.be/sJTnGFYGoWw) |
 | [ProCAD+ 1.08 evaluation copy (RISC OS)](procad-plus/) | no, layout known | no | yes | a ball diamond | [YouTube](https://youtu.be/GtanMRjYFm8) |
 | [Richpeace Garment CAD 8.0 (Windows, 2017)](richpeace-garment-cad/) | no, layout known | yes | yes | a canvas tool roll | [YouTube](https://youtu.be/YRqFE9Aa7fU) |
