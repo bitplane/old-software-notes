@@ -22,7 +22,14 @@ numbers are big-endian IEEE binary64.
 | 6 | | records, in drawing order |
 | | 2 | number of figure instances |
 | | | instances |
-| | 2 | 1 when the writer was given a buffer name (the DWG save gives `DWGSCALE`), 0 without. No buffer content follows: `DWGSCALE` = 1 or 2, or a buffer holding `hello`, give the same file |
+| | 2 | number of text buffers that follow. The DWG save gives `DWGSCALE` and writes 1, but leaves the buffer itself out |
+| | | text buffers, each with a name, its contents and a command that end with a zero. Only after `save-textbuf DWGSCALE` and `.write-binary all NAME.DWG TEXTBUFS` |
+
+When the program opens a file with buffers it sets each, does the command that the
+buffer had before if the contents changed, and then takes the new command. So a
+scale in a file is only used if `DWGSCALE` is there twice: first `1` with
+`.draw-scale $DWGSCALE`, then the real one with `print-title`, which is the usual one.
+Without that, `.draw-scale $DWGSCALE` has to be typed.
 
 An empty drawing is ten bytes. A DWG and a FIG of one drawing differ only in
 the last word. The command is `.write-binary <attribute> <file> [<savebuffer>]`:
@@ -71,9 +78,18 @@ zero-length strokes where the hatch meets the circle.
 
 Attribute `2100`, then the format string (NUL-terminated, no padding), a word
 for the kind, then the points (x, y, flag). Kind: 0 sloping, 1 horizontal,
-2 vertical, 3 and 5 radius, 4 and 6 diameter (inside, outside), 7 angular.
-Points: the two measured ones and the label position (four for angular).
+2 vertical, 3 and 4 radius (from outside, from the centre), 5 and 6 diameter
+(from outside, right across), 7 angular. Points: the two measured ones and a place
+on the line; centre, a point on the circle and the bend in the line to the number
+for the round ones; a point on one leg, the corner, a point on the other and the
+middle of the number for 7. `RADPAIR`, `RADIN` and `DIAMIN` have the point on the
+circle first, so the program draws their lines around that.
 The number shown is not stored.
+
+The program draws them in inches on paper, divided by `DWGSCALE`: letters 3/16 high,
+arrows .2 long, lines from .05 past what's measured to .1 past the dimension line.
+A sum such as `#:dimval*25.4:` works too, with two decimals. `#:frac:` forgets a
+fraction that rounds to 32/32, so 5.99 shows as 5.
 
 Format strings seen: `#.#`, `#.##`, `#.###`, `#:frac:`, `#:ft-in:`,
 `#:in2mm:`, `#:in2dual:`, `#:'":`, `#.##R`, `#.##DIA`, `#.#` + byte `01`
@@ -91,14 +107,16 @@ Count 1, layer 32002, attribute `2200`, then:
 | 16 | justification x and y |
 | 32 | unset memory: zeros, or scraps of earlier strings and macros |
 | 8 | angle, radians |
-| 8 | height |
+| 8 | height, in inches on paper: on the screen it's divided by `DWGSCALE` |
 | 2 | raw word, varies |
 | 32 | four numbers: corners of the text's box |
 | 2 | raw word, varies |
 | 18 | anchor x, y, flag 0 |
 
-The stock font has no shapes for the accented letters tried (`82`, `81`,
-`9e`, `f1`); they load and show as gaps.
+A letter's square is as wide as the height, and rows after byte 10 are 1.5 heights apart.
+Byte 1 is the degree sign, 15 a diameter sign and 20 plus-minus. A byte from 128 on shows
+the glyph for 256 less that, so `9e` shows as `b`, and there is often none. There's none for
+`& * @ \ ^ _` and for 96 and 123 to 126. An `@` in a text makes the program draw for ever.
 
 ### Figure instances
 
@@ -131,7 +149,8 @@ internal bin, so a drawing saved while a layer is hidden does not contain them
 ## Coordinates and units
 
 X goes right and Y up, in the program's units. The unit setting and the drawing
-scale are not saved. Saving with a live current point can shift the drawing so
+scale are not saved by the usual commands. Opening gets slow with many points in one line:
+8 s for 1000, 27 s for 2000, and no end with 4000. A drawing with 5000 lines of two points opened. Saving with a live current point can shift the drawing so
 that this point becomes (0, 0) (`testdata/BASE` and `OFFSET`); ending the line
 with `newln` first keeps the typed numbers, which all of `fine/` does.
 
