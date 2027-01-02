@@ -1,0 +1,33 @@
+0:00.2  We take on five pickers in September, and last year they slept in their trucks. There's a room over the packing shed that isn't doing a thing.
+0:08.6  Before I haul one bed up those stairs, I want to know if five will fit, with a chest apiece and a clear walk to the door.
+0:15.7  This is MaxonCAD two point five, for the Amiga, from nineteen ninety-four. It talks German. This is the full one, so it can save what I draw.
+0:26.2  Zeichnung is a drawing, and Neue is new. It asks for a name, and a Maßstab, which is the scale. One to fifty.
+0:36.4  From here on I give it real sizes, in millimeters, and the program does the shrinking.
+0:42.6  Doppellinie. Double line, just the thing for a wall. D L starts one. I type where it begins, because a click is only as good as your wrist.
+0:51.8  Then where it ends. How thick, two hundred. And which side of the line, outside.
+1:00.0  Ansetzen means to add on. D A takes hold of a corner and miters it for me. Then I type where the wall ends, and point which side gets the thickness. Up the left. Across the back. Down the right, and home. Seven point two meters by four point eight, inside.
+1:19.5  The last corner overlaps. I take out the two end strokes, then T two trims the outside faces till they meet.
+1:28.6  Ausbruch is a breaking out. D B. I pick one face of the wall, say nine hundred wide, then pick the other. There's my doorway.
+1:37.5  Same again on the left wall, twelve hundred wide, and one thin line for the window glass.
+1:49.0  The furniture goes on a sheet of its own. Ebene means layer. Neue Ebene, a new one.
+1:55.0  I call it furniture. E A shows me the layers I have.
+2:00.6  I pick the new one, so whatever I draw now lands there.
+2:04.6  Bibliothek is a library. The program comes with one for the insides of a house. Innenarch.
+2:13.0  Türe is a door. Only it wants to swing outdoors. So I tell it two Punkten, two points to line up on, and round it comes.
+2:23.9  Bett is a bed. Ninety centimeters by two meters. Head to the back wall.
+2:30.7  Two. Three. Four. Half a meter between them, so a body can sit down and pull off boots.
+2:37.2  Five. And there's still a little air at each end.
+2:41.5  Each one gets a chest at the foot for their things. The library hasn't got a chest. So I draw one. R E, a rectangle.
+2:49.9  Then I start a library of my own. Neue Bibliothek. I call it Pickers.
+2:57.0  Symbol definieren. I point at the box, then at the spot I want to hang it by. Its name is Kiste. German for a chest.
+3:07.9  Speichern means save. The little demo wouldn't. This one puts my library on the disk, so next September the chest is still there.
+3:17.7  Now it goes down like any other piece. Kiste, and four more of them.
+3:27.7  A table, and a bench down each side. Rectangles again.
+3:33.9  Bemaßung is the sizing. Two corners, then where I want the number. Seven thousand two hundred.
+3:42.1  And four thousand eight hundred the other way.
+3:49.4  What I care about is the walk from the door, between the chests and the bench. A little over a meter. That'll do.
+3:58.5  Now to keep it. Zeichnung speichern als, save as. MaxonCAD two point oh.
+4:06.6  Then I shut it. Gone.
+4:09.7  Laden is load. And it all comes back, walls, beds, chests and numbers.
+4:18.6  It'll write D X F too, for the carpenter's boy, who has some other program.
+4:28.5  Five beds, five chests, and the door has its room. They can leave the trucks outside.
